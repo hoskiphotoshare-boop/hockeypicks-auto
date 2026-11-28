@@ -125,13 +125,31 @@ def summarize(history: dict[str, Any], days: int = DEFAULT_DAYS) -> dict[str, An
 
     start = str(window[0]["date"]) if window else None
     end = str(window[-1]["date"]) if window else None
+    instrumentation_start = None
+    for day in sorted(history.get("days", []), key=lambda d: str(d.get("date", ""))):
+        if _eligible_day(day):
+            instrumentation_start = str(day.get("date"))
+            break
+    ready = len(window) >= days and days > 0
+    note = None
+    if not ready:
+        if instrumentation_start:
+            note = (
+                f"Eligible days are counted from {instrumentation_start}, the first capture with frozen "
+                "prior-season inputs. Earlier settled days predate that instrumentation and cannot be "
+                "reconstructed without post-lock information."
+            )
+        else:
+            note = "No captured day has the frozen pre-lock inputs yet."
     return {
         "generated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "window_days_requested": days,
         "eligible_days": len(eligible),
         "window": {"start": start, "end": end, "days": len(window)},
-        "ready": len(window) >= days and days > 0,
+        "ready": ready,
         "remaining_days": max(0, days - len(window)) if days > 0 else 0,
+        "instrumentation_start": instrumentation_start,
+        "note": note,
         "summary": summary,
         "days": rows,
     }

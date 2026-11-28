@@ -567,6 +567,32 @@ def summarize_admin(admin_calls: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
+def _merge_remote_ledger(local: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Merge the canonical KV ledger into the local copy (no-op when unconfigured)."""
+    try:
+        from src.ledger_store import fetch_remote_calls, merge_calls
+
+        remote = fetch_remote_calls()
+        if not remote:
+            return local
+        return merge_calls(remote, local)
+    except Exception as exc:  # pragma: no cover - best-effort guard
+        print(f"Warning: remote ledger merge skipped: {exc}")
+        return local
+
+
+def _push_remote_ledger(calls: list[dict[str, Any]]) -> None:
+    """Persist the merged ledger to KV so every workflow shares one copy."""
+    try:
+        from src.ledger_store import push_remote_calls
+
+        result = push_remote_calls(calls)
+        if result.get("saved"):
+            print(f"Admin ledger -> synced {len(calls)} calls to KV")
+    except Exception as exc:  # pragma: no cover - best-effort guard
+        print(f"Warning: remote ledger sync skipped: {exc}")
+
+
 def update_calls_ledger(
     docs_dir: str,
     games: list[dict[str, Any]],
@@ -583,6 +609,7 @@ def update_calls_ledger(
 
     public_calls = load_calls(history_path)
     admin_calls = load_calls(ledger_path)
+    admin_calls = _merge_remote_ledger(admin_calls)
 
     snapshot_calls(games, public_calls, now, admin=False)
     snapshot_calls(games, admin_calls, now, admin=True)
@@ -592,6 +619,7 @@ def update_calls_ledger(
 
     save_calls(history_path, public_calls)
     save_calls(ledger_path, admin_calls)
+    _push_remote_ledger(admin_calls)
 
     summary = summarize(public_calls)
     admin_summary = summarize_admin(admin_calls)

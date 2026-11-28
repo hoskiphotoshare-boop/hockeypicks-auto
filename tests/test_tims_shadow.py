@@ -64,6 +64,28 @@ class TimsShadowReportTests(unittest.TestCase):
         report = summarize(history, days=30)
         self.assertEqual(report["eligible_days"], 0)
         self.assertEqual(report["window"]["days"], 0)
+        self.assertIsNone(report["instrumentation_start"])
+        self.assertIn("No captured day", report["note"])
+
+    def test_instrumentation_start_is_first_eligible_day(self) -> None:
+        history = {
+            "days": [
+                _day("2026-11-25", {"1": [{"player": "X", "final_score": 0.4}]}, {}),
+                _day(
+                    "2026-11-27",
+                    {
+                        "1": [_cand("A", 0.4, 0.5, 6)],
+                        "2": [_cand("C", 0.3, 0.3, 3)],
+                        "3": [_cand("E", 0.2, 0.2, 1)],
+                    },
+                    {"A": 1, "C": 1, "E": 0},
+                ),
+            ]
+        }
+        report = summarize(history, days=30)
+        self.assertEqual(report["instrumentation_start"], "2026-11-27")
+        self.assertIn("2026-11-27", report["note"])
+        self.assertIn("first capture", report["note"])
 
     def test_ready_when_window_is_full(self) -> None:
         day = _day(
