@@ -1,47 +1,88 @@
 {
-  "generated_utc": "2026-11-26 09:08 UTC",
+  "generated_utc": "2026-11-28 17:43 UTC",
   "window_days_requested": 30,
-  "eligible_days": 0,
+  "eligible_days": 1,
   "window": {
-    "start": null,
-    "end": null,
-    "days": 0
+    "start": "2026-11-27",
+    "end": "2026-11-27",
+    "days": 1
   },
   "ready": false,
-  "remaining_days": 30,
+  "remaining_days": 29,
   "summary": {
     "model": {
-      "days": 0,
-      "hit_1plus_pct": 0.0,
+      "days": 1,
+      "hit_1plus_pct": 100.0,
       "hit_2plus_pct": 0.0,
       "sweep_3_pct": 0.0,
-      "mean_hits": 0.0,
-      "expected_points_per_day": 0.0
+      "mean_hits": 1.0,
+      "expected_points_per_day": 10.0
     },
     "blend_50": {
-      "days": 0,
-      "hit_1plus_pct": 0.0,
-      "hit_2plus_pct": 0.0,
+      "days": 1,
+      "hit_1plus_pct": 100.0,
+      "hit_2plus_pct": 100.0,
       "sweep_3_pct": 0.0,
-      "mean_hits": 0.0,
-      "expected_points_per_day": 0.0
+      "mean_hits": 2.0,
+      "expected_points_per_day": 25.0
     },
     "emp_blend": {
-      "days": 0,
-      "hit_1plus_pct": 0.0,
-      "hit_2plus_pct": 0.0,
+      "days": 1,
+      "hit_1plus_pct": 100.0,
+      "hit_2plus_pct": 100.0,
       "sweep_3_pct": 0.0,
-      "mean_hits": 0.0,
-      "expected_points_per_day": 0.0
+      "mean_hits": 2.0,
+      "expected_points_per_day": 25.0
     },
     "prior_gp": {
-      "days": 0,
-      "hit_1plus_pct": 0.0,
+      "days": 1,
+      "hit_1plus_pct": 100.0,
+      "hit_2plus_pct": 100.0,
+      "sweep_3_pct": 0.0,
+      "mean_hits": 2.0,
+      "expected_points_per_day": 25.0
+    },
+    "shipped_actual": {
+      "days": 1,
+      "hit_1plus_pct": 100.0,
       "hit_2plus_pct": 0.0,
       "sweep_3_pct": 0.0,
-      "mean_hits": 0.0,
-      "expected_points_per_day": 0.0
+      "mean_hits": 1.0,
+      "expected_points_per_day": 10.0
     }
   },
-  "days": []
+  "days": [
+    {
+      "date": "2026-11-27",
+      "hits": {
+        "model": 1,
+        "blend_50": 2,
+        "emp_blend": 2,
+        "prior_gp": 2
+      },
+      "picks": {
+        "model": [
+          "Leon Draisaitl",
+          "Jack Quinn",
+          "Morgan Barron"
+        ],
+        "blend_50": [
+          "Leon Draisaitl",
+          "Jason Robertson",
+          "Morgan Barron"
+        ],
+        "emp_blend": [
+          "Leon Draisaitl",
+          "Jason Robertson",
+          "Morgan Barron"
+        ],
+        "prior_gp": [
+          "Connor McDavid",
+          "Jason Robertson",
+          "Brandon Montour"
+        ]
+      },
+      "shipped_hits": 1
+    }
+  ]
 }
