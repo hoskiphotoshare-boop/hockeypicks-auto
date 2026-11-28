@@ -90,5 +90,42 @@ class TestMergePair(unittest.TestCase):
         self.assertEqual(out["away_score"], 3)
 
 
+class TestRemoteGuard(unittest.TestCase):
+    def test_failed_read_blocks_push(self):
+        from unittest import mock
+
+        from src import calls_ledger
+
+        with mock.patch("src.ledger_store.fetch_remote_calls_ex", return_value=(False, None)), \
+             mock.patch("src.ledger_store.push_remote_calls") as push:
+            calls, ok, count = calls_ledger._merge_remote_ledger([_call()])
+            self.assertFalse(ok)
+            self.assertEqual(count, 0)
+            self.assertEqual(len(calls), 1)
+            self.assertFalse(push.called)
+
+    def test_empty_remote_is_a_successful_read(self):
+        from unittest import mock
+
+        from src import calls_ledger
+
+        with mock.patch("src.ledger_store.fetch_remote_calls_ex", return_value=(True, [])):
+            calls, ok, count = calls_ledger._merge_remote_ledger([_call()])
+            self.assertTrue(ok)
+            self.assertEqual(count, 0)
+            self.assertEqual(len(calls), 1)
+
+    def test_shrinking_ledger_does_not_push(self):
+        from unittest import mock
+
+        from src import calls_ledger
+
+        with mock.patch("src.ledger_store.push_remote_calls") as push, \
+             mock.patch("builtins.print") as printed:
+            calls_ledger._push_remote_ledger([_call()], remote_count=5)
+            self.assertFalse(push.called)
+            self.assertTrue(any("silent reset" in str(a) for a in printed.call_args_list))
+
+
 if __name__ == "__main__":
     unittest.main()

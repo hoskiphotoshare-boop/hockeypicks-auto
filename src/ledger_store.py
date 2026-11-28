@@ -109,11 +109,16 @@ def merge_calls(
     return list(merged.values())
 
 
-def fetch_remote_calls(timeout: int = 15) -> list[dict[str, Any]] | None:
-    """Fetch the canonical ledger, or None when unavailable/unconfigured."""
+def fetch_remote_calls_ex(timeout: int = 15) -> tuple[bool, list[dict[str, Any]] | None]:
+    """Fetch the canonical ledger.
+
+    Returns ``(ok, calls)``. ``ok`` is False when the ledger is unconfigured or
+    the read failed; callers must not push in that case, or a transient network
+    error would overwrite the canonical history with a partial local list.
+    """
     token = ledger_token()
     if not token or not ledger_sync_enabled():
-        return None
+        return False, None
     try:
         req = urllib.request.Request(
             ledger_url(),
@@ -128,13 +133,21 @@ def fetch_remote_calls(timeout: int = 15) -> list[dict[str, Any]] | None:
             raw = resp.read().decode("utf-8", errors="replace")
         parsed = json.loads(raw) if raw else {}
         calls = parsed.get("calls") if isinstance(parsed, dict) else parsed
-        return calls if isinstance(calls, list) else None
+        if not isinstance(calls, list):
+            return True, []
+        return True, calls
     except urllib.error.HTTPError as exc:
         print(f"Warning: calls ledger fetch failed: HTTP {exc.code}")
-        return None
+        return False, None
     except Exception as exc:  # pragma: no cover - network guard
         print(f"Warning: calls ledger fetch failed: {exc}")
-        return None
+        return False, None
+
+
+def fetch_remote_calls(timeout: int = 15) -> list[dict[str, Any]] | None:
+    """Backwards-compatible wrapper returning only the calls (or None)."""
+    ok, calls = fetch_remote_calls_ex(timeout=timeout)
+    return calls if ok else None
 
 
 def push_remote_calls(calls: list[dict[str, Any]], timeout: int = 25) -> dict[str, Any]:

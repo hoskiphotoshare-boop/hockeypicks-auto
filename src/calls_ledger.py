@@ -567,22 +567,39 @@ def summarize_admin(admin_calls: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
-def _merge_remote_ledger(local: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Merge the canonical KV ledger into the local copy (no-op when unconfigured)."""
-    try:
-        from src.ledger_store import fetch_remote_calls, merge_calls
+def _merge_remote_ledger(
+    local: list[dict[str, Any]],
+) -> tuple[list[dict[str, Any]], bool, int]:
+    """Merge the canonical KV ledger into the local copy.
 
-        remote = fetch_remote_calls()
+    Returns ``(calls, remote_ok, remote_count)``. ``remote_ok`` is False when
+    sync is unconfigured or the read failed; the caller must not push then, or
+    a transient read error would replace the canonical history with a partial
+    local list.
+    """
+    try:
+        from src.ledger_store import fetch_remote_calls_ex, merge_calls
+
+        ok, remote = fetch_remote_calls_ex()
+        if not ok:
+            return local, False, 0
+        remote_count = len(remote or [])
         if not remote:
-            return local
-        return merge_calls(remote, local)
+            return local, True, 0
+        return merge_calls(remote, local), True, remote_count
     except Exception as exc:  # pragma: no cover - best-effort guard
         print(f"Warning: remote ledger merge skipped: {exc}")
-        return local
+        return local, False, 0
 
 
-def _push_remote_ledger(calls: list[dict[str, Any]]) -> None:
+def _push_remote_ledger(calls: list[dict[str, Any]], remote_count: int = 0) -> None:
     """Persist the merged ledger to KV so every workflow shares one copy."""
+    if len(calls) < remote_count:
+        print(
+            f"Warning: remote ledger has {remote_count} calls but merged has {len(calls)}; "
+            "skipping push to avoid a silent reset"
+        )
+        return
     try:
         from src.ledger_store import push_remote_calls
 
@@ -609,7 +626,7 @@ def update_calls_ledger(
 
     public_calls = load_calls(history_path)
     admin_calls = load_calls(ledger_path)
-    admin_calls = _merge_remote_ledger(admin_calls)
+    admin_calls, remote_ok, remote_count = _merge_remote_ledger(admin_calls)
 
     snapshot_calls(games, public_calls, now, admin=False)
     snapshot_calls(games, admin_calls, now, admin=True)
@@ -619,7 +636,8 @@ def update_calls_ledger(
 
     save_calls(history_path, public_calls)
     save_calls(ledger_path, admin_calls)
-    _push_remote_ledger(admin_calls)
+    if remote_ok:
+        _push_remote_ledger(admin_calls, remote_count)
 
     summary = summarize(public_calls)
     admin_summary = summarize_admin(admin_calls)
