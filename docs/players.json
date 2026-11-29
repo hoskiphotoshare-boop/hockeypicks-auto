@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29T15:18:42.922762+00:00",
+  "updated_utc": "2026-11-29T21:18:44.176681+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-11-26T04:15:27.584591+00:00",
@@ -80,18 +80,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
-        "goal_rate": 0.603,
-        "goal_prob": 0.4528323316296945,
-        "def_multiplier": 1.051,
+        "state": "LIVE",
+        "goal_rate": 0.604,
+        "goal_prob": 0.45337922580540235,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -100,7 +100,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "1",
+      "tims_group": null,
       "expected": {
         "goals": 0.592,
         "goals_lo": 0.0,
@@ -191,18 +191,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
-        "goal_rate": 0.519,
-        "goal_prob": 0.4048846341224499,
-        "def_multiplier": 1.051,
+        "state": "LIVE",
+        "goal_rate": 0.52,
+        "goal_prob": 0.4054794520298056,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -211,7 +211,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "1",
+      "tims_group": null,
       "expected": {
         "goals": 0.547,
         "goals_lo": 0.0,
@@ -302,18 +302,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.468,
         "goal_prob": 0.37374647634244407,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -322,7 +322,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "1",
+      "tims_group": null,
       "expected": {
         "goals": 0.395,
         "goals_lo": 0.0,
@@ -525,17 +525,17 @@
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.4,
-        "goal_prob": 0.3296799539643607,
+        "goal_rate": 0.401,
+        "goal_prob": 0.33034993896206544,
         "def_multiplier": 0.924,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -544,7 +544,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "1",
+      "tims_group": null,
       "expected": {
         "goals": 0.323,
         "goals_lo": 0.0,
@@ -643,10 +643,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -655,7 +655,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "1",
+      "tims_group": null,
       "expected": {
         "goals": 0.298,
         "goals_lo": 0.0,
@@ -669,6 +669,117 @@
         "points": 1.114,
         "points_lo": 0.0,
         "points_hi": 3.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8476399,
+      "name": "Blake Coleman",
+      "team": "MIN",
+      "position": "L",
+      "gp": 28,
+      "goals": 11,
+      "assists": 7,
+      "points": 18,
+      "sog": 60,
+      "toi_pg": 16.038,
+      "pp_points": 3,
+      "gpg": 0.39285714285714285,
+      "ppg": 0.6428571428571429,
+      "sog_pg": 2.142857142857143,
+      "last6": [
+        {
+          "date": "2026-11-17",
+          "opp": "NSH",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 2,
+          "toi": "16:51"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "15:19"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "VAN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "15:04"
+        },
+        {
+          "date": "2026-11-23",
+          "opp": "SJS",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 2,
+          "toi": "17:56"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "UTA",
+          "g": 2,
+          "a": 0,
+          "p": 2,
+          "sog": 4,
+          "toi": "13:52"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 4,
+          "toi": "19:09"
+        }
+      ],
+      "tonight": {
+        "opp": "CHI",
+        "home": false,
+        "state": "LIVE",
+        "goal_rate": 0.359,
+        "goal_prob": 0.30162564864842645,
+        "def_multiplier": 1.053,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.895,
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.343,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.323,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 2.455,
+        "sog_lo": 0.0,
+        "sog_hi": 5.0,
+        "points": 0.666,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -747,9 +858,9 @@
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.36,
-        "goal_prob": 0.302323673928969,
-        "def_multiplier": 0.981,
+        "goal_rate": 0.359,
+        "goal_prob": 0.30162564864842645,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -778,117 +889,6 @@
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 0.659,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8476399,
-      "name": "Blake Coleman",
-      "team": "MIN",
-      "position": "L",
-      "gp": 28,
-      "goals": 11,
-      "assists": 7,
-      "points": 18,
-      "sog": 60,
-      "toi_pg": 16.038,
-      "pp_points": 3,
-      "gpg": 0.39285714285714285,
-      "ppg": 0.6428571428571429,
-      "sog_pg": 2.142857142857143,
-      "last6": [
-        {
-          "date": "2026-11-17",
-          "opp": "NSH",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "16:51"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "15:19"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "15:04"
-        },
-        {
-          "date": "2026-11-23",
-          "opp": "SJS",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "17:56"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "UTA",
-          "g": 2,
-          "a": 0,
-          "p": 2,
-          "sog": 4,
-          "toi": "13:52"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "COL",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 4,
-          "toi": "19:09"
-        }
-      ],
-      "tonight": {
-        "opp": "CHI",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.359,
-        "goal_prob": 0.30162564864842645,
-        "def_multiplier": 1.051,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Spencer Knight",
-          "name_clean": "spencer knight",
-          "confirmation": "Expected",
-          "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": "2",
-      "expected": {
-        "goals": 0.343,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.323,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.455,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.666,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -1113,6 +1113,62 @@
         "points": 1.028,
         "points_lo": 0.0,
         "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8485395,
+      "name": "James Hagens",
+      "team": "BOS",
+      "position": "C",
+      "gp": 17,
+      "goals": 6,
+      "assists": 6,
+      "points": 12,
+      "sog": 34,
+      "toi_pg": 13.341,
+      "pp_points": 1,
+      "gpg": 0.35294117647058826,
+      "ppg": 0.7058823529411765,
+      "sog_pg": 2.0,
+      "last6": [],
+      "tonight": {
+        "opp": "VAN",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.314,
+        "goal_prob": 0.26948097184057507,
+        "def_multiplier": 1.118,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.286,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.167,
+        "assists_lo": 0.0,
+        "assists_hi": 1.0,
+        "sog": 0.808,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.453,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -1412,18 +1468,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.295,
         "goal_prob": 0.2554684125340906,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -1635,9 +1691,9 @@
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.278,
-        "goal_prob": 0.24270317848566447,
-        "def_multiplier": 0.981,
+        "goal_rate": 0.277,
+        "goal_prob": 0.24194550288949168,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -1654,7 +1710,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.316,
         "goals_lo": 0.0,
@@ -1666,339 +1722,6 @@
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 0.792,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8480078,
-      "name": "Filip Chytil",
-      "team": "VAN",
-      "position": "C",
-      "gp": 15,
-      "goals": 4,
-      "assists": 3,
-      "points": 7,
-      "sog": 29,
-      "toi_pg": 18.418,
-      "pp_points": 0,
-      "gpg": 0.26666666666666666,
-      "ppg": 0.4666666666666667,
-      "sog_pg": 1.9333333333333333,
-      "last6": [
-        {
-          "date": "2026-11-16",
-          "opp": "UTA",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "19:04"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "SEA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "21:52"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "MIN",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "21:24"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "CHI",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "16:41"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "18:09"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "5:16"
-        }
-      ],
-      "tonight": {
-        "opp": "BOS",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.274,
-        "goal_prob": 0.2396679247391179,
-        "def_multiplier": 0.981,
-        "goalie": {
-          "team": "BOS",
-          "goalie_name": "Michael DiPietro",
-          "name_clean": "michael dipietro",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.922,
-          "gaa": 2.15,
-          "details": "DiPietro will start vs. Vancouver on Sunday. "
-        }
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": "2",
-      "expected": {
-        "goals": 0.282,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.522,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.766,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.804,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8483525,
-      "name": "Danila Yurov",
-      "team": "MIN",
-      "position": "R",
-      "gp": 28,
-      "goals": 9,
-      "assists": 3,
-      "points": 12,
-      "sog": 45,
-      "toi_pg": 15.277,
-      "pp_points": 2,
-      "gpg": 0.32142857142857145,
-      "ppg": 0.42857142857142855,
-      "sog_pg": 1.6071428571428572,
-      "last6": [
-        {
-          "date": "2026-11-17",
-          "opp": "NSH",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "12:57"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "14:58"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "16:53"
-        },
-        {
-          "date": "2026-11-23",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "15:56"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "UTA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 3,
-          "toi": "16:28"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:39"
-        }
-      ],
-      "tonight": {
-        "opp": "CHI",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.264,
-        "goal_prob": 0.23202646034329388,
-        "def_multiplier": 1.051,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Spencer Knight",
-          "name_clean": "spencer knight",
-          "confirmation": "Expected",
-          "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.2,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.28,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 1.435,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.48,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8477479,
-      "name": "Tyler Bertuzzi",
-      "team": "CHI",
-      "position": "L",
-      "gp": 24,
-      "goals": 6,
-      "assists": 8,
-      "points": 14,
-      "sog": 33,
-      "toi_pg": 16.927,
-      "pp_points": 4,
-      "gpg": 0.25,
-      "ppg": 0.5833333333333334,
-      "sog_pg": 1.375,
-      "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "BUF",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:30"
-        },
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "13:30"
-        },
-        {
-          "date": "2026-11-17",
-          "opp": "TOR",
-          "g": 2,
-          "a": 1,
-          "p": 3,
-          "sog": 3,
-          "toi": "15:34"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "CBJ",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "18:31"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "CGY",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "17:39"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "VAN",
-          "g": 1,
-          "a": 2,
-          "p": 3,
-          "sog": 4,
-          "toi": "13:41"
-        }
-      ],
-      "tonight": {
-        "opp": "WPG",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.245,
-        "goal_prob": 0.21729546175813186,
-        "def_multiplier": 0.924,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Spencer Knight",
-          "name_clean": "spencer knight",
-          "confirmation": "Expected",
-          "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "Bertuzzi (illness) will be a game-time call against Minnesota on Sunday, per Ben Pope of the Chicago Sun-Times."
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.333,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.336,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.0,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.669,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -2079,9 +1802,9 @@
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.242,
-        "goal_prob": 0.21494382244817045,
-        "def_multiplier": 0.981,
+        "goal_rate": 0.241,
+        "goal_prob": 0.21415837361165446,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -2190,9 +1913,9 @@
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.235,
-        "goal_prob": 0.20942915037126442,
-        "def_multiplier": 0.981,
+        "goal_rate": 0.234,
+        "goal_prob": 0.20863818410441615,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -2301,9 +2024,9 @@
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.199,
-        "goal_prob": 0.1804501066670744,
-        "def_multiplier": 0.981,
+        "goal_rate": 0.198,
+        "goal_prob": 0.17963014686216894,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -2616,9 +2339,9 @@
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.185,
-        "goal_prob": 0.16889571614787435,
-        "def_multiplier": 0.981,
+        "goal_rate": 0.184,
+        "goal_prob": 0.16806419617332824,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -2635,7 +2358,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.223,
         "goals_lo": 0.0,
@@ -2734,10 +2457,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -2746,7 +2469,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.166,
         "goals_lo": 0.0,
@@ -2837,18 +2560,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.176,
         "goal_prob": 0.16138201666292595,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -2857,7 +2580,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.148,
         "goals_lo": 0.0,
@@ -2948,18 +2671,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.174,
         "goal_prob": 0.1597031023415686,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -2968,7 +2691,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.18,
         "goals_lo": 0.0,
@@ -3067,10 +2790,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -3079,7 +2802,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.246,
         "goals_lo": 0.0,
@@ -3281,18 +3004,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.165,
         "goal_prob": 0.15210629591208413,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -3301,7 +3024,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.215,
         "goals_lo": 0.0,
@@ -3313,117 +3036,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.424,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8482691,
-      "name": "Aatu Rty",
-      "team": "VAN",
-      "position": "C",
-      "gp": 7,
-      "goals": 1,
-      "assists": 0,
-      "points": 1,
-      "sog": 7,
-      "toi_pg": 11.345,
-      "pp_points": 0,
-      "gpg": 0.14285714285714285,
-      "ppg": 0.14285714285714285,
-      "sog_pg": 1.0,
-      "last6": [
-        {
-          "date": "2026-10-04",
-          "opp": "VGK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "9:56"
-        },
-        {
-          "date": "2026-10-08",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "8:36"
-        },
-        {
-          "date": "2026-10-11",
-          "opp": "NYR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "12:37"
-        },
-        {
-          "date": "2026-11-23",
-          "opp": "NYI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "15:32"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:27"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "PIT",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "9:47"
-        }
-      ],
-      "tonight": {
-        "opp": "BOS",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.163,
-        "goal_prob": 0.15040881158540975,
-        "def_multiplier": 0.981,
-        "goalie": {
-          "team": "BOS",
-          "goalie_name": "Michael DiPietro",
-          "name_clean": "michael dipietro",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.922,
-          "gaa": 2.15,
-          "details": "DiPietro will start vs. Vancouver on Sunday. "
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.098,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.161,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 0.938,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.259,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -3506,7 +3118,7 @@
         "state": "FUT",
         "goal_rate": 0.163,
         "goal_prob": 0.15040881158540975,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -3535,6 +3147,117 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.286,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8482691,
+      "name": "Aatu Rty",
+      "team": "VAN",
+      "position": "C",
+      "gp": 7,
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "sog": 7,
+      "toi_pg": 11.345,
+      "pp_points": 0,
+      "gpg": 0.14285714285714285,
+      "ppg": 0.14285714285714285,
+      "sog_pg": 1.0,
+      "last6": [
+        {
+          "date": "2026-10-04",
+          "opp": "VGK",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "9:56"
+        },
+        {
+          "date": "2026-10-08",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "8:36"
+        },
+        {
+          "date": "2026-10-11",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "12:37"
+        },
+        {
+          "date": "2026-11-23",
+          "opp": "NYI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "15:32"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "BOS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "13:27"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "PIT",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "9:47"
+        }
+      ],
+      "tonight": {
+        "opp": "BOS",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.162,
+        "goal_prob": 0.14955879545976702,
+        "def_multiplier": 0.98,
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.098,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.161,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 0.938,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.259,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -3617,7 +3340,7 @@
         "state": "FUT",
         "goal_rate": 0.157,
         "goal_prob": 0.14529594118231492,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -3634,7 +3357,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.127,
         "goals_lo": 0.0,
@@ -3955,10 +3678,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -3967,7 +3690,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.106,
         "goals_lo": 0.0,
@@ -4058,18 +3781,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.131,
         "goal_prob": 0.12278222560895646,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -4078,7 +3801,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.148,
         "goals_lo": 0.0,
@@ -4177,10 +3900,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -4283,7 +4006,7 @@
         "state": "FUT",
         "goal_rate": 0.124,
         "goal_prob": 0.1166201591172491,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -4399,10 +4122,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -4505,7 +4228,7 @@
         "state": "FUT",
         "goal_rate": 0.115,
         "goal_prob": 0.10863385609316867,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -4843,10 +4566,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -4954,10 +4677,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -5065,10 +4788,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -5077,7 +4800,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.162,
         "goals_lo": 0.0,
@@ -5176,10 +4899,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -5282,7 +5005,7 @@
         "state": "FUT",
         "goal_rate": 0.098,
         "goal_prob": 0.09335109624607907,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -5390,18 +5113,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.098,
         "goal_prob": 0.09335109624607907,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -5410,7 +5133,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.105,
         "goals_lo": 0.0,
@@ -5501,18 +5224,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.097,
         "goal_prob": 0.0924439938667273,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -5723,18 +5446,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
-        "goal_rate": 0.089,
-        "goal_prob": 0.08515442642554805,
-        "def_multiplier": 1.051,
+        "state": "LIVE",
+        "goal_rate": 0.09,
+        "goal_prob": 0.08606881472877181,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -5743,7 +5466,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.063,
         "goals_lo": 0.0,
@@ -5834,18 +5557,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
-        "goal_rate": 0.089,
-        "goal_prob": 0.08515442642554805,
-        "def_multiplier": 1.051,
+        "state": "LIVE",
+        "goal_rate": 0.09,
+        "goal_prob": 0.08606881472877181,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -5948,7 +5671,7 @@
         "state": "FUT",
         "goal_rate": 0.089,
         "goal_prob": 0.08515442642554805,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -5965,7 +5688,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "3",
       "expected": {
         "goals": 0.094,
         "goals_lo": 0.0,
@@ -6056,18 +5779,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.085,
         "goal_prob": 0.08148771559854262,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -6076,7 +5799,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.084,
         "goals_lo": 0.0,
@@ -6088,117 +5811,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.24,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8478413,
-      "name": "Jordan Greenway",
-      "team": "CHI",
-      "position": "L",
-      "gp": 19,
-      "goals": 1,
-      "assists": 2,
-      "points": 3,
-      "sog": 22,
-      "toi_pg": 12.974,
-      "pp_points": 0,
-      "gpg": 0.05263157894736842,
-      "ppg": 0.15789473684210525,
-      "sog_pg": 1.1578947368421053,
-      "last6": [
-        {
-          "date": "2026-10-31",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "11:59"
-        },
-        {
-          "date": "2026-11-04",
-          "opp": "FLA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:00"
-        },
-        {
-          "date": "2026-11-07",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "10:29"
-        },
-        {
-          "date": "2026-11-12",
-          "opp": "BUF",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "9:45"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "VAN",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "13:34"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "SEA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "10:31"
-        }
-      ],
-      "tonight": {
-        "opp": "WPG",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.083,
-        "goal_prob": 0.07964885277987532,
-        "def_multiplier": 0.924,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Spencer Knight",
-          "name_clean": "spencer knight",
-          "confirmation": "Expected",
-          "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "Greenway (upper body) is considered a game-time decision for Sunday's home clash against the Wild, per Ben Pope of the Chicago Sun-Times."
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.093,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.123,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 0.864,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.216,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -6392,7 +6004,7 @@
         "state": "FUT",
         "goal_rate": 0.078,
         "goal_prob": 0.07503557345646072,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -6500,18 +6112,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.077,
         "goal_prob": 0.07411014639350466,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -6520,7 +6132,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.106,
         "goals_lo": 0.0,
@@ -6619,10 +6231,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -6631,7 +6243,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.056,
         "goals_lo": 0.0,
@@ -7174,10 +6786,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -7285,10 +6897,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -7391,7 +7003,7 @@
         "state": "FUT",
         "goal_rate": 0.054,
         "goal_prob": 0.05256789349820168,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -7502,7 +7114,7 @@
         "state": "FUT",
         "goal_rate": 0.054,
         "goal_prob": 0.05256789349820168,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -7613,7 +7225,7 @@
         "state": "FUT",
         "goal_rate": 0.053,
         "goal_prob": 0.051619987517701804,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -7729,10 +7341,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -7835,7 +7447,7 @@
         "state": "FUT",
         "goal_rate": 0.053,
         "goal_prob": 0.051619987517701804,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -7943,18 +7555,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.053,
         "goal_prob": 0.051619987517701804,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -8062,10 +7674,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -8074,7 +7686,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.05,
         "goals_lo": 0.0,
@@ -8165,18 +7777,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.044,
         "goal_prob": 0.04304604252695332,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -8276,18 +7888,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.044,
         "goal_prob": 0.04304604252695332,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -8387,18 +7999,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.041,
         "goal_prob": 0.0401708700522011,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -8407,7 +8019,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.04,
         "goals_lo": 0.0,
@@ -8612,7 +8224,7 @@
         "state": "FUT",
         "goal_rate": 0.04,
         "goal_prob": 0.03921056084767682,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -8720,18 +8332,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.038,
         "goal_prob": 0.03728705910880048,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -8839,10 +8451,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -8942,18 +8554,18 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.036,
         "goal_prob": 0.03535970651687692,
-        "def_multiplier": 1.051,
+        "def_multiplier": 1.053,
         "goalie": {
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
@@ -9056,7 +8668,7 @@
         "state": "FUT",
         "goal_rate": 0.032,
         "goal_prob": 0.0314934179208024,
-        "def_multiplier": 0.981,
+        "def_multiplier": 0.98,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
@@ -9172,10 +8784,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
-          "gaa": 3.21,
-          "details": ""
+          "gaa": 3.2,
+          "details": "Knight will start vs. Minnesota on Sunday. "
         }
       },
       "injury": {
