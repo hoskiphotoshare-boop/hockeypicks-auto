@@ -1,6 +1,6 @@
 {
   "artifact_schema_version": 4,
-  "trained_et": "2026-11-29 12:02 AM ET",
+  "trained_et": "2026-11-29 10:18 AM ET",
   "active_mp_year": 2026,
   "skater_baseline_source": "2026 Regular + 2025 Playoffs",
   "sync_stats": {
@@ -14,47 +14,47 @@
     "downloaded": 32,
     "cached": 160,
     "errors": 0,
-    "total_rows": 14838
+    "total_rows": 14840
   },
   "line_metrics": {
     "spread": {
-      "brier": 0.2128,
-      "log_loss": 0.6153,
-      "accuracy": 0.6746,
+      "brier": 0.2127,
+      "log_loss": 0.6152,
+      "accuracy": 0.6747,
       "base_rate": 0.3263,
       "base_brier": 0.2198,
       "base_log_loss": 0.6315,
       "validated": true
     },
     "margin": {
-      "mae": 2.1482,
-      "brier_at_minus_1_5": 0.2131
+      "mae": 2.147,
+      "brier_at_minus_1_5": 0.213
     },
     "total": {
       "base_rates": {
         "5": 0.7926,
-        "6": 0.573,
+        "6": 0.5729,
         "7": 0.4611,
         "8": 0.2561
       },
       "brier": {
         "5": 0.1649,
-        "6": 0.2447,
+        "6": 0.2448,
         "7": 0.2485,
-        "8": 0.1906
+        "8": 0.1905
       },
       "log_loss": {
-        "5": 0.512,
-        "6": 0.6826,
-        "7": 0.6901,
-        "8": 0.5691
+        "5": 0.5119,
+        "6": 0.6827,
+        "7": 0.6902,
+        "8": 0.5688
       },
       "note": "Total model has no validated edge (OOF Brier not below base). Experimental only; no auto-stake.",
       "validated": false,
       "experimental": true,
       "stake_enabled": false,
-      "regressor_mae": 1.8609
+      "regressor_mae": 1.8614
     }
   },
-  "league_total_prior": 6.2398
+  "league_total_prior": 6.2396
 }

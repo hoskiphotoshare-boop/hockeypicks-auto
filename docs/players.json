@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29T05:02:51.841888+00:00",
+  "updated_utc": "2026-11-29T15:18:42.922762+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-11-26T04:15:27.584591+00:00",
@@ -22,15 +22,6 @@
       "ppg": 1.75,
       "sog_pg": 2.857142857142857,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 0,
-          "a": 2,
-          "p": 2,
-          "sog": 3,
-          "toi": "19:28"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -75,16 +66,33 @@
           "p": 0,
           "sog": 3,
           "toi": "26:02"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "24:03"
         }
       ],
       "tonight": {
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.614,
-        "goal_prob": 0.4588181933847971,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.603,
+        "goal_prob": 0.4528323316296945,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -94,16 +102,16 @@
       },
       "tims_group": "1",
       "expected": {
-        "goals": 0.558,
+        "goals": 0.592,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.652,
+        "assists": 0.636,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 3.133,
+        "sog": 3.157,
         "sog_lo": 0.0,
         "sog_hi": 6.0,
-        "points": 1.21,
+        "points": 1.228,
         "points_lo": 0.0,
         "points_hi": 3.0,
         "model": "xgboost-poisson-v1"
@@ -125,15 +133,6 @@
       "ppg": 1.1785714285714286,
       "sog_pg": 3.892857142857143,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "18:07"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -178,16 +177,33 @@
           "p": 0,
           "sog": 3,
           "toi": "24:02"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "23:20"
         }
       ],
       "tonight": {
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.52,
-        "goal_prob": 0.4054794520298056,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.519,
+        "goal_prob": 0.4048846341224499,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -197,16 +213,16 @@
       },
       "tims_group": "1",
       "expected": {
-        "goals": 0.532,
+        "goals": 0.547,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.639,
+        "assists": 0.628,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 3.398,
+        "sog": 3.317,
         "sog_lo": 0.0,
-        "sog_hi": 7.0,
-        "points": 1.171,
+        "sog_hi": 6.0,
+        "points": 1.175,
         "points_lo": 0.0,
         "points_hi": 3.0,
         "model": "xgboost-poisson-v1"
@@ -228,15 +244,6 @@
       "ppg": 1.0,
       "sog_pg": 3.2857142857142856,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:45"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -281,16 +288,33 @@
           "p": 0,
           "sog": 5,
           "toi": "21:44"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 2,
+          "a": 0,
+          "p": 2,
+          "sog": 5,
+          "toi": "22:47"
         }
       ],
       "tonight": {
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.465,
-        "goal_prob": 0.3718648948103592,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.468,
+        "goal_prob": 0.37374647634244407,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -300,16 +324,16 @@
       },
       "tims_group": "1",
       "expected": {
-        "goals": 0.388,
+        "goals": 0.395,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.511,
+        "assists": 0.512,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.883,
+        "sog": 2.963,
         "sog_lo": 0.0,
         "sog_hi": 6.0,
-        "points": 0.899,
+        "points": 0.907,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -331,15 +355,6 @@
       "ppg": 0.88,
       "sog_pg": 2.08,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 2,
-          "p": 2,
-          "sog": 2,
-          "toi": "16:15"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -384,16 +399,33 @@
           "p": 0,
           "sog": 3,
           "toi": "17:53"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 4,
+          "toi": "20:38"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.414,
-        "goal_prob": 0.3389990487340875,
+        "goal_rate": 0.416,
+        "goal_prob": 0.34031972951561096,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -403,16 +435,16 @@
       },
       "tims_group": "1",
       "expected": {
-        "goals": 0.328,
+        "goals": 0.339,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.545,
+        "assists": 0.556,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.004,
+        "sog": 2.049,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.873,
+        "points": 0.895,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -434,15 +466,6 @@
       "ppg": 0.6666666666666666,
       "sog_pg": 2.0416666666666665,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "19:07"
-        },
         {
           "date": "2026-11-17",
           "opp": "TOR",
@@ -487,16 +510,33 @@
           "p": 0,
           "sog": 2,
           "toi": "21:57"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "19:11"
         }
       ],
       "tonight": {
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.398,
-        "goal_prob": 0.3283379723379902,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "goal_rate": 0.4,
+        "goal_prob": 0.3296799539643607,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -506,16 +546,16 @@
       },
       "tims_group": "1",
       "expected": {
-        "goals": 0.328,
+        "goals": 0.323,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.436,
+        "assists": 0.426,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.292,
+        "sog": 2.2,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.764,
+        "points": 0.749,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -537,15 +577,6 @@
       "ppg": 0.7692307692307693,
       "sog_pg": 1.7307692307692308,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "22:47"
-        },
         {
           "date": "2026-11-17",
           "opp": "TOR",
@@ -590,16 +621,33 @@
           "p": 2,
           "sog": 2,
           "toi": "17:23"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "18:11"
         }
       ],
       "tonight": {
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.372,
-        "goal_prob": 0.3106457574757776,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "goal_rate": 0.377,
+        "goal_prob": 0.31408392610397984,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -609,16 +657,16 @@
       },
       "tims_group": "1",
       "expected": {
-        "goals": 0.303,
+        "goals": 0.298,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.839,
+        "assists": 0.816,
         "assists_lo": 0.0,
         "assists_hi": 3.0,
-        "sog": 5.044,
+        "sog": 4.778,
         "sog_lo": 0.0,
-        "sog_hi": 6.0,
-        "points": 1.142,
+        "sog_hi": 5.0,
+        "points": 1.114,
         "points_lo": 0.0,
         "points_hi": 3.0,
         "model": "xgboost-poisson-v1"
@@ -640,15 +688,6 @@
       "ppg": 0.5769230769230769,
       "sog_pg": 2.3461538461538463,
       "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "12:56"
-        },
         {
           "date": "2026-11-16",
           "opp": "UTA",
@@ -693,16 +732,33 @@
           "p": 0,
           "sog": 2,
           "toi": "16:18"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 3,
+          "toi": "15:09"
         }
       ],
       "tonight": {
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.368,
-        "goal_prob": 0.3078828183112696,
+        "goal_rate": 0.36,
+        "goal_prob": 0.302323673928969,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -712,16 +768,16 @@
       },
       "tims_group": "1",
       "expected": {
-        "goals": 0.36,
+        "goals": 0.376,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.286,
+        "assists": 0.283,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.584,
+        "sog": 2.57,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.646,
+        "points": 0.659,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -743,15 +799,6 @@
       "ppg": 0.6428571428571429,
       "sog_pg": 2.142857142857143,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 1,
-          "a": 2,
-          "p": 3,
-          "sog": 2,
-          "toi": "16:36"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -796,16 +843,33 @@
           "p": 2,
           "sog": 4,
           "toi": "13:52"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 4,
+          "toi": "19:09"
         }
       ],
       "tonight": {
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.352,
-        "goal_prob": 0.29671987802365907,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.359,
+        "goal_prob": 0.30162564864842645,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -815,16 +879,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.333,
+        "goals": 0.343,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.305,
+        "assists": 0.323,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.352,
+        "sog": 2.455,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.638,
+        "points": 0.666,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -846,15 +910,6 @@
       "ppg": 0.75,
       "sog_pg": 1.75,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "18:00"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -899,16 +954,33 @@
           "p": 1,
           "sog": 1,
           "toi": "20:00"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "19:40"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.34,
-        "goal_prob": 0.28822967723739035,
+        "goal_rate": 0.333,
+        "goal_prob": 0.283229805844301,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -918,16 +990,16 @@
       },
       "tims_group": "1",
       "expected": {
-        "goals": 0.39,
+        "goals": 0.385,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.626,
+        "assists": 0.589,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.87,
+        "sog": 1.869,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 1.016,
+        "points": 0.974,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -949,15 +1021,6 @@
       "ppg": 0.84,
       "sog_pg": 1.68,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "12:01"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -1002,16 +1065,33 @@
           "p": 1,
           "sog": 2,
           "toi": "15:04"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "19:26"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.333,
-        "goal_prob": 0.283229805844301,
+        "goal_rate": 0.332,
+        "goal_prob": 0.2825126771455567,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1021,16 +1101,16 @@
       },
       "tims_group": "1",
       "expected": {
-        "goals": 0.441,
+        "goals": 0.489,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.537,
+        "assists": 0.539,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.159,
+        "sog": 2.257,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.978,
+        "points": 1.028,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -1052,15 +1132,6 @@
       "ppg": 0.64,
       "sog_pg": 2.08,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "18:01"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -1105,16 +1176,33 @@
           "p": 0,
           "sog": 0,
           "toi": "21:52"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 5,
+          "toi": "20:02"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.307,
-        "goal_prob": 0.2643493990927467,
+        "goal_rate": 0.312,
+        "goal_prob": 0.26801847177168736,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1124,16 +1212,16 @@
       },
       "tims_group": "1",
       "expected": {
-        "goals": 0.345,
+        "goals": 0.347,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.399,
+        "assists": 0.385,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.127,
+        "sog": 2.147,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.744,
+        "points": 0.732,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -1155,15 +1243,6 @@
       "ppg": 0.6,
       "sog_pg": 1.32,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 2,
-          "a": 0,
-          "p": 2,
-          "sog": 3,
-          "toi": "14:21"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -1208,16 +1287,33 @@
           "p": 0,
           "sog": 2,
           "toi": "19:05"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 1,
+          "toi": "16:49"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.304,
-        "goal_prob": 0.2621391335494089,
+        "goal_rate": 0.307,
+        "goal_prob": 0.2643493990927467,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1227,16 +1323,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.214,
+        "goals": 0.211,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.363,
+        "assists": 0.368,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.329,
+        "sog": 1.304,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.577,
+        "points": 0.579,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -1258,15 +1354,6 @@
       "ppg": 0.5185185185185185,
       "sog_pg": 1.4444444444444444,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "15:12"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -1311,16 +1398,33 @@
           "p": 0,
           "sog": 1,
           "toi": "16:31"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "14:29"
         }
       ],
       "tonight": {
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.296,
-        "goal_prob": 0.2562125719798204,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.295,
+        "goal_prob": 0.2554684125340906,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1330,119 +1434,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.217,
+        "goals": 0.21,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.547,
+        "assists": 0.522,
         "assists_lo": 0.0,
         "assists_hi": 3.0,
-        "sog": 3.222,
+        "sog": 2.887,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.764,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8480078,
-      "name": "Filip Chytil",
-      "team": "VAN",
-      "position": "C",
-      "gp": 15,
-      "goals": 4,
-      "assists": 3,
-      "points": 7,
-      "sog": 29,
-      "toi_pg": 18.418,
-      "pp_points": 0,
-      "gpg": 0.26666666666666666,
-      "ppg": 0.4666666666666667,
-      "sog_pg": 1.9333333333333333,
-      "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 2,
-          "a": 0,
-          "p": 2,
-          "sog": 5,
-          "toi": "17:22"
-        },
-        {
-          "date": "2026-11-16",
-          "opp": "UTA",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "19:04"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "SEA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "21:52"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "MIN",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "21:24"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "CHI",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "16:41"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "18:09"
-        }
-      ],
-      "tonight": {
-        "opp": "BOS",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.289,
-        "goal_prob": 0.25098779459733067,
-        "def_multiplier": 0.981,
-        "goalie": null
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": "2",
-      "expected": {
-        "goals": 0.322,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.602,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.863,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.924,
+        "points": 0.732,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -1464,15 +1465,6 @@
       "ppg": 0.6,
       "sog_pg": 2.0,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "15:57"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -1517,16 +1509,33 @@
           "p": 1,
           "sog": 2,
           "toi": "15:07"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "18:33"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.288,
-        "goal_prob": 0.25023840776095874,
+        "goal_rate": 0.291,
+        "goal_prob": 0.25248432198190895,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1536,16 +1545,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.231,
+        "goals": 0.238,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.273,
+        "assists": 0.292,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.579,
+        "sog": 1.666,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.504,
+        "points": 0.53,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -1567,15 +1576,6 @@
       "ppg": 1.0,
       "sog_pg": 1.7142857142857142,
       "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 0,
-          "a": 2,
-          "p": 2,
-          "sog": 1,
-          "toi": "21:39"
-        },
         {
           "date": "2026-11-16",
           "opp": "UTA",
@@ -1620,16 +1620,33 @@
           "p": 0,
           "sog": 0,
           "toi": "17:54"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "19:11"
         }
       ],
       "tonight": {
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.277,
-        "goal_prob": 0.24194550288949168,
+        "goal_rate": 0.278,
+        "goal_prob": 0.24270317848566447,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -1639,16 +1656,127 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.328,
+        "goals": 0.316,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.48,
+        "assists": 0.476,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.112,
+        "sog": 2.129,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.808,
+        "points": 0.792,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8480078,
+      "name": "Filip Chytil",
+      "team": "VAN",
+      "position": "C",
+      "gp": 15,
+      "goals": 4,
+      "assists": 3,
+      "points": 7,
+      "sog": 29,
+      "toi_pg": 18.418,
+      "pp_points": 0,
+      "gpg": 0.26666666666666666,
+      "ppg": 0.4666666666666667,
+      "sog_pg": 1.9333333333333333,
+      "last6": [
+        {
+          "date": "2026-11-16",
+          "opp": "UTA",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 3,
+          "toi": "19:04"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "SEA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "21:52"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "MIN",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "21:24"
+        },
+        {
+          "date": "2026-11-22",
+          "opp": "CHI",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 1,
+          "toi": "16:41"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "DET",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "18:09"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "5:16"
+        }
+      ],
+      "tonight": {
+        "opp": "BOS",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.274,
+        "goal_prob": 0.2396679247391179,
+        "def_multiplier": 0.981,
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
+      },
+      "injury": {
+        "status": "DTD",
+        "out": false,
+        "dtd": true,
+        "note": "day-to-day"
+      },
+      "tims_group": "2",
+      "expected": {
+        "goals": 0.282,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.522,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.766,
+        "sog_lo": 0.0,
+        "sog_hi": 5.0,
+        "points": 0.804,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -1670,15 +1798,6 @@
       "ppg": 0.42857142857142855,
       "sog_pg": 1.6071428571428572,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 2,
-          "a": 0,
-          "p": 2,
-          "sog": 3,
-          "toi": "17:42"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -1723,6 +1842,15 @@
           "p": 1,
           "sog": 3,
           "toi": "16:28"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "16:39"
         }
       ],
       "tonight": {
@@ -1731,8 +1859,16 @@
         "state": "FUT",
         "goal_rate": 0.264,
         "goal_prob": 0.23202646034329388,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1742,16 +1878,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.193,
+        "goals": 0.2,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.277,
+        "assists": 0.28,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 1.427,
+        "sog": 1.435,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.47,
+        "points": 0.48,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -1832,10 +1968,18 @@
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.246,
-        "goal_prob": 0.21807777507452275,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "goal_rate": 0.245,
+        "goal_prob": 0.21729546175813186,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": "DTD",
@@ -1876,15 +2020,6 @@
       "ppg": 0.6785714285714286,
       "sog_pg": 1.6428571428571428,
       "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "14:08"
-        },
         {
           "date": "2026-11-16",
           "opp": "UTA",
@@ -1929,6 +2064,15 @@
           "p": 0,
           "sog": 1,
           "toi": "12:54"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "14:34"
         }
       ],
       "tonight": {
@@ -1938,7 +2082,15 @@
         "goal_rate": 0.242,
         "goal_prob": 0.21494382244817045,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -1948,16 +2100,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.175,
+        "goals": 0.176,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.237,
+        "assists": 0.231,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 1.076,
+        "sog": 1.048,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.412,
+        "points": 0.407,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -1979,15 +2131,6 @@
       "ppg": 0.42857142857142855,
       "sog_pg": 1.8571428571428572,
       "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 2,
-          "a": 0,
-          "p": 2,
-          "sog": 7,
-          "toi": "14:36"
-        },
         {
           "date": "2026-11-16",
           "opp": "UTA",
@@ -2032,16 +2175,33 @@
           "p": 0,
           "sog": 4,
           "toi": "16:35"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "14:54"
         }
       ],
       "tonight": {
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.231,
-        "goal_prob": 0.2062605339647573,
+        "goal_rate": 0.235,
+        "goal_prob": 0.20942915037126442,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -2051,16 +2211,127 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.186,
+        "goals": 0.192,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.241,
+        "assists": 0.242,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.493,
+        "sog": 1.501,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.427,
+        "points": 0.434,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8483499,
+      "name": "Liam Ohgren",
+      "team": "VAN",
+      "position": "L",
+      "gp": 27,
+      "goals": 6,
+      "assists": 5,
+      "points": 11,
+      "sog": 45,
+      "toi_pg": 14.056,
+      "pp_points": 1,
+      "gpg": 0.2222222222222222,
+      "ppg": 0.4074074074074074,
+      "sog_pg": 1.6666666666666667,
+      "last6": [
+        {
+          "date": "2026-11-16",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "11:13"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "SEA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "13:35"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "MIN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 5,
+          "toi": "14:29"
+        },
+        {
+          "date": "2026-11-22",
+          "opp": "CHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "16:56"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "DET",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "13:00"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "13:50"
+        }
+      ],
+      "tonight": {
+        "opp": "BOS",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.199,
+        "goal_prob": 0.1804501066670744,
+        "def_multiplier": 0.981,
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": "2",
+      "expected": {
+        "goals": 0.175,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.203,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.386,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.378,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -2123,10 +2394,18 @@
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.197,
-        "goal_prob": 0.17880936668734204,
+        "goal_rate": 0.195,
+        "goal_prob": 0.1771653419439816,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2152,109 +2431,6 @@
       }
     },
     {
-      "id": 8483499,
-      "name": "Liam Ohgren",
-      "team": "VAN",
-      "position": "L",
-      "gp": 27,
-      "goals": 6,
-      "assists": 5,
-      "points": 11,
-      "sog": 45,
-      "toi_pg": 14.056,
-      "pp_points": 1,
-      "gpg": 0.2222222222222222,
-      "ppg": 0.4074074074074074,
-      "sog_pg": 1.6666666666666667,
-      "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "13:57"
-        },
-        {
-          "date": "2026-11-16",
-          "opp": "UTA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "11:13"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "SEA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "13:35"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "MIN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 5,
-          "toi": "14:29"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "CHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "16:56"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "13:00"
-        }
-      ],
-      "tonight": {
-        "opp": "BOS",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.192,
-        "goal_prob": 0.17469313150831767,
-        "def_multiplier": 0.981,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": "2",
-      "expected": {
-        "goals": 0.165,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.181,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.32,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.346,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
       "id": 8483505,
       "name": "Matthew Poitras",
       "team": "BOS",
@@ -2270,15 +2446,6 @@
       "ppg": 0.3684210526315789,
       "sog_pg": 1.2105263157894737,
       "last6": [
-        {
-          "date": "2026-11-08",
-          "opp": "FLA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "11:25"
-        },
         {
           "date": "2026-11-12",
           "opp": "MTL",
@@ -2323,16 +2490,33 @@
           "p": 0,
           "sog": 0,
           "toi": "9:45"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "16:45"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.192,
-        "goal_prob": 0.17469313150831767,
+        "goal_rate": 0.19,
+        "goal_prob": 0.1730408660566377,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2342,16 +2526,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.184,
+        "goals": 0.198,
         "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.223,
+        "goals_hi": 2.0,
+        "assists": 0.237,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.469,
+        "sog": 1.455,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.407,
+        "points": 0.435,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -2373,15 +2557,6 @@
       "ppg": 0.34615384615384615,
       "sog_pg": 1.7692307692307692,
       "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:46"
-        },
         {
           "date": "2026-11-16",
           "opp": "UTA",
@@ -2426,16 +2601,33 @@
           "p": 0,
           "sog": 3,
           "toi": "13:16"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "23:00"
         }
       ],
       "tonight": {
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.188,
-        "goal_prob": 0.1713852927673194,
+        "goal_rate": 0.185,
+        "goal_prob": 0.16889571614787435,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -2445,16 +2637,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.202,
+        "goals": 0.223,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.36,
+        "assists": 0.383,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.419,
+        "sog": 1.427,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.562,
+        "points": 0.606,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -2476,15 +2668,6 @@
       "ppg": 0.34615384615384615,
       "sog_pg": 1.1538461538461537,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "12:13"
-        },
         {
           "date": "2026-11-17",
           "opp": "TOR",
@@ -2529,16 +2712,33 @@
           "p": 0,
           "sog": 0,
           "toi": "15:10"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "15:51"
         }
       ],
       "tonight": {
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.177,
-        "goal_prob": 0.16222021547700616,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "goal_rate": 0.178,
+        "goal_prob": 0.16305757651123187,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2548,16 +2748,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.156,
+        "goals": 0.166,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.169,
+        "assists": 0.196,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.345,
+        "sog": 1.472,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.325,
+        "points": 0.362,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -2579,15 +2779,6 @@
       "ppg": 0.5714285714285714,
       "sog_pg": 1.8571428571428572,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "24:29"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -2632,16 +2823,33 @@
           "p": 0,
           "sog": 2,
           "toi": "29:19"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "29:10"
         }
       ],
       "tonight": {
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.173,
-        "goal_prob": 0.15886238515537676,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.176,
+        "goal_prob": 0.16138201666292595,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2651,16 +2859,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.14,
+        "goals": 0.148,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.508,
+        "assists": 0.536,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.125,
+        "sog": 2.122,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.648,
+        "points": 0.684,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -2682,15 +2890,6 @@
       "ppg": 0.42857142857142855,
       "sog_pg": 1.4642857142857142,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "13:23"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -2735,16 +2934,33 @@
           "p": 1,
           "sog": 1,
           "toi": "10:36"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "14:10"
         }
       ],
       "tonight": {
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.172,
-        "goal_prob": 0.1580208268315001,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.174,
+        "goal_prob": 0.1597031023415686,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2754,16 +2970,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.184,
+        "goals": 0.18,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.194,
+        "assists": 0.189,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.335,
+        "sog": 1.306,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.378,
+        "points": 0.369,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -2785,15 +3001,6 @@
       "ppg": 0.44,
       "sog_pg": 1.72,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "BUF",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "17:08"
-        },
         {
           "date": "2026-11-14",
           "opp": "WPG",
@@ -2838,16 +3045,33 @@
           "p": 0,
           "sog": 2,
           "toi": "14:25"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "18:16"
         }
       ],
       "tonight": {
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.171,
-        "goal_prob": 0.1571784265283801,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "goal_rate": 0.173,
+        "goal_prob": 0.15886238515537676,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2857,16 +3081,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.222,
+        "goals": 0.246,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.331,
+        "assists": 0.345,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.181,
+        "sog": 2.232,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.553,
+        "points": 0.591,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -2888,15 +3112,6 @@
       "ppg": 0.28,
       "sog_pg": 1.0,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "16:50"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -2941,16 +3156,33 @@
           "p": 0,
           "sog": 1,
           "toi": "15:11"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "16:09"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.164,
-        "goal_prob": 0.15125797811979325,
+        "goal_rate": 0.165,
+        "goal_prob": 0.15210629591208413,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2960,16 +3192,16 @@
       },
       "tims_group": "1",
       "expected": {
-        "goals": 0.155,
+        "goals": 0.16,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.215,
+        "assists": 0.222,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.151,
+        "sog": 1.125,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.37,
+        "points": 0.382,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -2991,15 +3223,6 @@
       "ppg": 0.2857142857142857,
       "sog_pg": 1.25,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 2,
-          "a": 0,
-          "p": 2,
-          "sog": 4,
-          "toi": "14:14"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -3044,16 +3267,33 @@
           "p": 0,
           "sog": 1,
           "toi": "13:31"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "11:31"
         }
       ],
       "tonight": {
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.161,
-        "goal_prob": 0.1487079288928489,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.165,
+        "goal_prob": 0.15210629591208413,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3063,16 +3303,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.219,
+        "goals": 0.215,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
         "assists": 0.209,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.721,
+        "sog": 1.739,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.428,
+        "points": 0.424,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -3094,15 +3334,6 @@
       "ppg": 0.14285714285714285,
       "sog_pg": 1.0,
       "last6": [
-        {
-          "date": "2026-10-03",
-          "opp": "CGY",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "9:30"
-        },
         {
           "date": "2026-10-04",
           "opp": "VGK",
@@ -3138,16 +3369,42 @@
           "p": 0,
           "sog": 2,
           "toi": "15:32"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "BOS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "13:27"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "PIT",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "9:47"
         }
       ],
       "tonight": {
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.16,
-        "goal_prob": 0.14785621103378865,
+        "goal_rate": 0.163,
+        "goal_prob": 0.15040881158540975,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -3157,16 +3414,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.102,
+        "goals": 0.098,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.151,
+        "assists": 0.161,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 0.948,
+        "sog": 0.938,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.253,
+        "points": 0.259,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -3188,15 +3445,6 @@
       "ppg": 0.2857142857142857,
       "sog_pg": 1.1071428571428572,
       "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "9:57"
-        },
         {
           "date": "2026-11-16",
           "opp": "UTA",
@@ -3241,16 +3489,33 @@
           "p": 0,
           "sog": 0,
           "toi": "14:09"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "12:58"
         }
       ],
       "tonight": {
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.159,
-        "goal_prob": 0.1470036410308685,
+        "goal_rate": 0.163,
+        "goal_prob": 0.15040881158540975,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -3260,16 +3525,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.148,
+        "goals": 0.153,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.129,
+        "assists": 0.133,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 0.949,
+        "sog": 0.993,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.277,
+        "points": 0.286,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -3291,15 +3556,6 @@
       "ppg": 0.37037037037037035,
       "sog_pg": 0.7777777777777778,
       "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:09"
-        },
         {
           "date": "2026-11-16",
           "opp": "UTA",
@@ -3344,16 +3600,33 @@
           "p": 1,
           "sog": 2,
           "toi": "14:05"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "13:25"
         }
       ],
       "tonight": {
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.155,
-        "goal_prob": 0.1435848225163865,
+        "goal_rate": 0.157,
+        "goal_prob": 0.14529594118231492,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -3363,16 +3636,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.129,
+        "goals": 0.127,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.206,
+        "assists": 0.205,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 0.92,
+        "sog": 0.899,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.335,
+        "points": 0.332,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -3394,15 +3667,6 @@
       "ppg": 0.4166666666666667,
       "sog_pg": 1.0833333333333333,
       "last6": [
-        {
-          "date": "2026-11-08",
-          "opp": "FLA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "17:28"
-        },
         {
           "date": "2026-11-12",
           "opp": "MTL",
@@ -3447,6 +3711,15 @@
           "p": 1,
           "sog": 4,
           "toi": "15:13"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 3,
+          "toi": "15:32"
         }
       ],
       "tonight": {
@@ -3456,7 +3729,15 @@
         "goal_rate": 0.152,
         "goal_prob": 0.14101171925887657,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3466,13 +3747,13 @@
       },
       "tims_group": "3",
       "expected": {
-        "goals": 0.088,
+        "goals": 0.093,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.252,
+        "assists": 0.247,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.141,
+        "sog": 1.142,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.34,
@@ -3497,15 +3778,6 @@
       "ppg": 0.28,
       "sog_pg": 1.16,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "11:57"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -3550,6 +3822,15 @@
           "p": 0,
           "sog": 0,
           "toi": "10:11"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "9:52"
         }
       ],
       "tonight": {
@@ -3559,7 +3840,15 @@
         "goal_rate": 0.144,
         "goal_prob": 0.134112251940795,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3569,16 +3858,16 @@
       },
       "tims_group": "3",
       "expected": {
-        "goals": 0.147,
+        "goals": 0.14,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.126,
+        "assists": 0.114,
         "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.102,
+        "assists_hi": 1.0,
+        "sog": 1.073,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.273,
+        "points": 0.254,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -3600,15 +3889,6 @@
       "ppg": 0.3076923076923077,
       "sog_pg": 0.9230769230769231,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "11:46"
-        },
         {
           "date": "2026-11-17",
           "opp": "TOR",
@@ -3653,16 +3933,33 @@
           "p": 0,
           "sog": 1,
           "toi": "9:25"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 2,
+          "a": 0,
+          "p": 2,
+          "sog": 2,
+          "toi": "13:57"
         }
       ],
       "tonight": {
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.132,
-        "goal_prob": 0.12365900492062676,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "goal_rate": 0.134,
+        "goal_prob": 0.125409935396666,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3672,16 +3969,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.099,
+        "goals": 0.106,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.116,
+        "assists": 0.123,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 0.926,
+        "sog": 0.938,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.215,
+        "points": 0.229,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -3703,15 +4000,6 @@
       "ppg": 0.37037037037037035,
       "sog_pg": 1.5555555555555556,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "14:46"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -3756,6 +4044,15 @@
           "p": 1,
           "sog": 0,
           "toi": "9:27"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "14:00"
         }
       ],
       "tonight": {
@@ -3764,8 +4061,16 @@
         "state": "FUT",
         "goal_rate": 0.131,
         "goal_prob": 0.12278222560895646,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3775,16 +4080,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.156,
+        "goals": 0.148,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.177,
+        "assists": 0.165,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.338,
+        "sog": 1.257,
         "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.333,
+        "sog_hi": 3.0,
+        "points": 0.313,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -3806,15 +4111,6 @@
       "ppg": 0.32,
       "sog_pg": 1.44,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "11:45"
-        },
         {
           "date": "2026-11-17",
           "opp": "TOR",
@@ -3859,6 +4155,15 @@
           "p": 0,
           "sog": 0,
           "toi": "14:17"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 2,
+          "p": 2,
+          "sog": 2,
+          "toi": "15:08"
         }
       ],
       "tonight": {
@@ -3867,8 +4172,16 @@
         "state": "FUT",
         "goal_rate": 0.131,
         "goal_prob": 0.12278222560895646,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3878,16 +4191,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.115,
+        "goals": 0.126,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.197,
+        "assists": 0.211,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.105,
+        "sog": 1.189,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.312,
+        "points": 0.337,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -3909,15 +4222,6 @@
       "ppg": 0.21428571428571427,
       "sog_pg": 1.25,
       "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "12:25"
-        },
         {
           "date": "2026-11-16",
           "opp": "UTA",
@@ -3962,16 +4266,33 @@
           "p": 0,
           "sog": 1,
           "toi": "18:07"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "18:33"
         }
       ],
       "tonight": {
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.123,
-        "goal_prob": 0.1157363374391791,
+        "goal_rate": 0.124,
+        "goal_prob": 0.1166201591172491,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -3981,16 +4302,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.183,
+        "goals": 0.194,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.188,
+        "assists": 0.212,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.412,
+        "sog": 1.504,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.371,
+        "points": 0.406,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -4012,15 +4333,6 @@
       "ppg": 0.72,
       "sog_pg": 1.6,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 0,
-          "a": 2,
-          "p": 2,
-          "sog": 2,
-          "toi": "21:17"
-        },
         {
           "date": "2026-11-17",
           "opp": "TOR",
@@ -4065,16 +4377,33 @@
           "p": 1,
           "sog": 3,
           "toi": "21:28"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "25:28"
         }
       ],
       "tonight": {
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.118,
-        "goal_prob": 0.11130394738538263,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "goal_rate": 0.117,
+        "goal_prob": 0.11041480683658866,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4084,16 +4413,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.111,
+        "goals": 0.11,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.356,
+        "assists": 0.345,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.789,
+        "sog": 1.786,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.467,
+        "points": 0.455,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -4177,7 +4506,15 @@
         "goal_rate": 0.115,
         "goal_prob": 0.10863385609316867,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -4218,15 +4555,6 @@
       "ppg": 0.24,
       "sog_pg": 0.92,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "12:48"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -4271,16 +4599,33 @@
           "p": 0,
           "sog": 1,
           "toi": "8:23"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "12:12"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.111,
-        "goal_prob": 0.10506125107096898,
+        "goal_rate": 0.11,
+        "goal_prob": 0.10416586470347178,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4290,16 +4635,16 @@
       },
       "tims_group": "3",
       "expected": {
-        "goals": 0.107,
+        "goals": 0.124,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.163,
+        "assists": 0.18,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 0.996,
+        "sog": 1.056,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.27,
+        "points": 0.304,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -4321,15 +4666,6 @@
       "ppg": 0.631578947368421,
       "sog_pg": 1.4736842105263157,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "22:26"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -4374,16 +4710,33 @@
           "p": 0,
           "sog": 1,
           "toi": "25:49"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "26:49"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.11,
-        "goal_prob": 0.10416586470347178,
+        "goal_rate": 0.109,
+        "goal_prob": 0.10326958250176455,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4393,16 +4746,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.169,
+        "goals": 0.165,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.8,
+        "assists": 0.727,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.649,
+        "sog": 1.601,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.969,
+        "points": 0.892,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -4483,10 +4836,18 @@
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.107,
-        "goal_prob": 0.1014743270096945,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "goal_rate": 0.108,
+        "goal_prob": 0.10237240356956512,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4527,15 +4888,6 @@
       "ppg": 0.2692307692307692,
       "sog_pg": 1.0,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "14:01"
-        },
         {
           "date": "2026-11-17",
           "opp": "TOR",
@@ -4580,6 +4932,15 @@
           "p": 1,
           "sog": 1,
           "toi": "14:03"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "16:46"
         }
       ],
       "tonight": {
@@ -4588,8 +4949,16 @@
         "state": "FUT",
         "goal_rate": 0.105,
         "goal_prob": 0.09967547741373439,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4599,224 +4968,18 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.13,
+        "goals": 0.127,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.159,
+        "assists": 0.148,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 1.241,
+        "sog": 1.199,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.289,
+        "points": 0.275,
         "points_lo": 0.0,
         "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8476882,
-      "name": "Teuvo Teravainen",
-      "team": "CHI",
-      "position": "C",
-      "gp": 22,
-      "goals": 2,
-      "assists": 6,
-      "points": 8,
-      "sog": 16,
-      "toi_pg": 14.736,
-      "pp_points": 2,
-      "gpg": 0.09090909090909091,
-      "ppg": 0.36363636363636365,
-      "sog_pg": 0.7272727272727273,
-      "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 0,
-          "a": 2,
-          "p": 2,
-          "sog": 0,
-          "toi": "15:59"
-        },
-        {
-          "date": "2026-11-17",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "14:17"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "CBJ",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "12:37"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:29"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "16:35"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "SEA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:03"
-        }
-      ],
-      "tonight": {
-        "opp": "WPG",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.101,
-        "goal_prob": 0.09606696711413587,
-        "def_multiplier": 0.923,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.142,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.209,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.151,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.351,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8479425,
-      "name": "Filip Hronek",
-      "team": "VAN",
-      "position": "D",
-      "gp": 28,
-      "goals": 2,
-      "assists": 16,
-      "points": 18,
-      "sog": 37,
-      "toi_pg": 26.86,
-      "pp_points": 7,
-      "gpg": 0.07142857142857142,
-      "ppg": 0.6428571428571429,
-      "sog_pg": 1.3214285714285714,
-      "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "27:57"
-        },
-        {
-          "date": "2026-11-16",
-          "opp": "UTA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 4,
-          "toi": "30:45"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "SEA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "30:11"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "MIN",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "30:32"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "CHI",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "24:34"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "26:49"
-        }
-      ],
-      "tonight": {
-        "opp": "BOS",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.099,
-        "goal_prob": 0.0942572919764515,
-        "def_multiplier": 0.981,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": "3",
-      "expected": {
-        "goals": 0.103,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.591,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.668,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.694,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -4836,15 +4999,6 @@
       "ppg": 0.15384615384615385,
       "sog_pg": 0.8846153846153846,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "12:38"
-        },
         {
           "date": "2026-11-17",
           "opp": "TOR",
@@ -4889,16 +5043,33 @@
           "p": 0,
           "sog": 0,
           "toi": "13:05"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "12:23"
         }
       ],
       "tonight": {
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.099,
-        "goal_prob": 0.0942572919764515,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "goal_rate": 0.1,
+        "goal_prob": 0.09516258196404048,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4908,16 +5079,349 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.166,
+        "goals": 0.162,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.231,
+        "assists": 0.228,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.336,
+        "sog": 1.297,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.397,
+        "points": 0.39,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8476882,
+      "name": "Teuvo Teravainen",
+      "team": "CHI",
+      "position": "C",
+      "gp": 22,
+      "goals": 2,
+      "assists": 6,
+      "points": 8,
+      "sog": 16,
+      "toi_pg": 14.736,
+      "pp_points": 2,
+      "gpg": 0.09090909090909091,
+      "ppg": 0.36363636363636365,
+      "sog_pg": 0.7272727272727273,
+      "last6": [
+        {
+          "date": "2026-11-17",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "14:17"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "CBJ",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "12:37"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "13:29"
+        },
+        {
+          "date": "2026-11-22",
+          "opp": "VAN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "16:35"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "SEA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "13:03"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "17:08"
+        }
+      ],
+      "tonight": {
+        "opp": "WPG",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.1,
+        "goal_prob": 0.09516258196404048,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.147,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.223,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.153,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.37,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8479425,
+      "name": "Filip Hronek",
+      "team": "VAN",
+      "position": "D",
+      "gp": 28,
+      "goals": 2,
+      "assists": 16,
+      "points": 18,
+      "sog": 37,
+      "toi_pg": 26.86,
+      "pp_points": 7,
+      "gpg": 0.07142857142857142,
+      "ppg": 0.6428571428571429,
+      "sog_pg": 1.3214285714285714,
+      "last6": [
+        {
+          "date": "2026-11-16",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 4,
+          "toi": "30:45"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "SEA",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "30:11"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "MIN",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "30:32"
+        },
+        {
+          "date": "2026-11-22",
+          "opp": "CHI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "24:34"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "DET",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "26:49"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 3,
+          "toi": "28:43"
+        }
+      ],
+      "tonight": {
+        "opp": "BOS",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.098,
+        "goal_prob": 0.09335109624607907,
+        "def_multiplier": 0.981,
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": "3",
+      "expected": {
+        "goals": 0.102,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.595,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.694,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.697,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8475220,
+      "name": "Marcus Foligno",
+      "team": "MIN",
+      "position": "L",
+      "gp": 14,
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "sog": 9,
+      "toi_pg": 10.237,
+      "pp_points": 0,
+      "gpg": 0.07142857142857142,
+      "ppg": 0.14285714285714285,
+      "sog_pg": 0.6428571428571429,
+      "last6": [
+        {
+          "date": "2026-11-17",
+          "opp": "NSH",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 2,
+          "toi": "12:35"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "11:32"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "VAN",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "8:49"
+        },
+        {
+          "date": "2026-11-23",
+          "opp": "SJS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "8:45"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "10:30"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "8:31"
+        }
+      ],
+      "tonight": {
+        "opp": "CHI",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.098,
+        "goal_prob": 0.09335109624607907,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": "3",
+      "expected": {
+        "goals": 0.105,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.107,
+        "assists_lo": 0.0,
+        "assists_hi": 1.0,
+        "sog": 1.008,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.212,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -5000,8 +5504,16 @@
         "state": "FUT",
         "goal_rate": 0.097,
         "goal_prob": 0.0924439938667273,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5042,15 +5554,6 @@
       "ppg": 0.24,
       "sog_pg": 1.24,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "20:53"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -5095,6 +5598,15 @@
           "p": 1,
           "sog": 4,
           "toi": "22:04"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "18:16"
         }
       ],
       "tonight": {
@@ -5104,7 +5616,15 @@
         "goal_rate": 0.096,
         "goal_prob": 0.09153598393129381,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5114,119 +5634,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.091,
+        "goals": 0.086,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.316,
+        "assists": 0.303,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.496,
+        "sog": 1.446,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.407,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8475220,
-      "name": "Marcus Foligno",
-      "team": "MIN",
-      "position": "L",
-      "gp": 14,
-      "goals": 1,
-      "assists": 1,
-      "points": 2,
-      "sog": 9,
-      "toi_pg": 10.237,
-      "pp_points": 0,
-      "gpg": 0.07142857142857142,
-      "ppg": 0.14285714285714285,
-      "sog_pg": 0.6428571428571429,
-      "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "8:40"
-        },
-        {
-          "date": "2026-11-17",
-          "opp": "NSH",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "12:35"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "11:32"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "VAN",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "8:49"
-        },
-        {
-          "date": "2026-11-23",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "8:45"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "UTA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "10:30"
-        }
-      ],
-      "tonight": {
-        "opp": "CHI",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.096,
-        "goal_prob": 0.09153598393129381,
-        "def_multiplier": 1.052,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": "3",
-      "expected": {
-        "goals": 0.116,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.114,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 1.032,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.23,
+        "points": 0.389,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -5248,15 +5665,6 @@
       "ppg": 0.5263157894736842,
       "sog_pg": 1.2105263157894737,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "20:37"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -5301,16 +5709,33 @@
           "p": 0,
           "sog": 1,
           "toi": "21:50"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "21:34"
         }
       ],
       "tonight": {
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.092,
-        "goal_prob": 0.08789485045490963,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.089,
+        "goal_prob": 0.08515442642554805,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5320,16 +5745,16 @@
       },
       "tims_group": "3",
       "expected": {
-        "goals": 0.069,
+        "goals": 0.063,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.228,
+        "assists": 0.23,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.121,
+        "sog": 1.126,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.297,
+        "points": 0.293,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -5410,10 +5835,18 @@
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.088,
-        "goal_prob": 0.08423912327667438,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.089,
+        "goal_prob": 0.08515442642554805,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5454,15 +5887,6 @@
       "ppg": 0.2857142857142857,
       "sog_pg": 0.8928571428571429,
       "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "17:22"
-        },
         {
           "date": "2026-11-16",
           "opp": "UTA",
@@ -5507,16 +5931,33 @@
           "p": 0,
           "sog": 0,
           "toi": "25:50"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "24:35"
         }
       ],
       "tonight": {
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.086,
-        "goal_prob": 0.08240576877984906,
+        "goal_rate": 0.089,
+        "goal_prob": 0.08515442642554805,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -5526,16 +5967,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.1,
+        "goals": 0.094,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.321,
+        "assists": 0.34,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.181,
+        "sog": 1.112,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.421,
+        "points": 0.434,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -5557,15 +5998,6 @@
       "ppg": 0.3076923076923077,
       "sog_pg": 0.46153846153846156,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "10:48"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -5610,16 +6042,33 @@
           "p": 0,
           "sog": 0,
           "toi": "9:28"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "9:42"
         }
       ],
       "tonight": {
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.084,
-        "goal_prob": 0.08056874390487534,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.085,
+        "goal_prob": 0.08148771559854262,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5629,16 +6078,127 @@
       },
       "tims_group": "3",
       "expected": {
-        "goals": 0.09,
+        "goals": 0.084,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.168,
+        "assists": 0.156,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 0.888,
+        "sog": 0.868,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.258,
+        "points": 0.24,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8478413,
+      "name": "Jordan Greenway",
+      "team": "CHI",
+      "position": "L",
+      "gp": 19,
+      "goals": 1,
+      "assists": 2,
+      "points": 3,
+      "sog": 22,
+      "toi_pg": 12.974,
+      "pp_points": 0,
+      "gpg": 0.05263157894736842,
+      "ppg": 0.15789473684210525,
+      "sog_pg": 1.1578947368421053,
+      "last6": [
+        {
+          "date": "2026-10-31",
+          "opp": "BOS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "11:59"
+        },
+        {
+          "date": "2026-11-04",
+          "opp": "FLA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "13:00"
+        },
+        {
+          "date": "2026-11-07",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "10:29"
+        },
+        {
+          "date": "2026-11-12",
+          "opp": "BUF",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "9:45"
+        },
+        {
+          "date": "2026-11-22",
+          "opp": "VAN",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "13:34"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "SEA",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "10:31"
+        }
+      ],
+      "tonight": {
+        "opp": "WPG",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.083,
+        "goal_prob": 0.07964885277987532,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": "DTD",
+        "out": false,
+        "dtd": true,
+        "note": "Greenway (upper body) is considered a game-time decision for Sunday's home clash against the Wild, per Ben Pope of the Chicago Sun-Times."
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.093,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.123,
+        "assists_lo": 0.0,
+        "assists_hi": 1.0,
+        "sog": 0.864,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.216,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -5719,10 +6279,18 @@
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.083,
-        "goal_prob": 0.07964885277987532,
+        "goal_rate": 0.08,
+        "goal_prob": 0.07688365361336424,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5744,109 +6312,6 @@
         "points": 0.609,
         "points_lo": 0.0,
         "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8478413,
-      "name": "Jordan Greenway",
-      "team": "CHI",
-      "position": "L",
-      "gp": 19,
-      "goals": 1,
-      "assists": 2,
-      "points": 3,
-      "sog": 22,
-      "toi_pg": 12.974,
-      "pp_points": 0,
-      "gpg": 0.05263157894736842,
-      "ppg": 0.15789473684210525,
-      "sog_pg": 1.1578947368421053,
-      "last6": [
-        {
-          "date": "2026-10-31",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "11:59"
-        },
-        {
-          "date": "2026-11-04",
-          "opp": "FLA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:00"
-        },
-        {
-          "date": "2026-11-07",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "10:29"
-        },
-        {
-          "date": "2026-11-12",
-          "opp": "BUF",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "9:45"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "VAN",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "13:34"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "SEA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "10:31"
-        }
-      ],
-      "tonight": {
-        "opp": "WPG",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.082,
-        "goal_prob": 0.0787280413036513,
-        "def_multiplier": 0.923,
-        "goalie": null
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "Greenway (upper body) is considered a game-time decision for Sunday's home clash against the Wild, per Ben Pope of the Chicago Sun-Times."
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.093,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.123,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 0.864,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.216,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -5925,10 +6390,18 @@
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.079,
-        "goal_prob": 0.07596007555491324,
+        "goal_rate": 0.078,
+        "goal_prob": 0.07503557345646072,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -5969,15 +6442,6 @@
       "ppg": 0.18518518518518517,
       "sog_pg": 0.8888888888888888,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:26"
-        },
         {
           "date": "2026-11-14",
           "opp": "BOS",
@@ -6022,16 +6486,33 @@
           "p": 1,
           "sog": 0,
           "toi": "10:52"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "11:22"
         }
       ],
       "tonight": {
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.076,
-        "goal_prob": 0.07318379344061776,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.077,
+        "goal_prob": 0.07411014639350466,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6041,16 +6522,16 @@
       },
       "tims_group": "3",
       "expected": {
-        "goals": 0.107,
+        "goals": 0.106,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.201,
+        "assists": 0.196,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.103,
+        "sog": 1.08,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.308,
+        "points": 0.302,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -6072,15 +6553,6 @@
       "ppg": 0.11538461538461539,
       "sog_pg": 1.2307692307692308,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "20:04"
-        },
         {
           "date": "2026-11-17",
           "opp": "TOR",
@@ -6125,16 +6597,33 @@
           "p": 0,
           "sog": 2,
           "toi": "21:57"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "14:21"
         }
       ],
       "tonight": {
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.071,
-        "goal_prob": 0.06853810787240788,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "goal_rate": 0.075,
+        "goal_prob": 0.07225651367144714,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6144,16 +6633,16 @@
       },
       "tims_group": "3",
       "expected": {
-        "goals": 0.055,
+        "goals": 0.056,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.253,
+        "assists": 0.247,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.106,
+        "sog": 1.084,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.308,
+        "points": 0.303,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -6175,15 +6664,6 @@
       "ppg": 0.09090909090909091,
       "sog_pg": 1.2727272727272727,
       "last6": [
-        {
-          "date": "2026-10-31",
-          "opp": "CHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "8:45"
-        },
         {
           "date": "2026-11-05",
           "opp": "PIT",
@@ -6228,16 +6708,33 @@
           "p": 0,
           "sog": 1,
           "toi": "9:51"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "9:23"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.07,
-        "goal_prob": 0.06760618009405173,
+        "goal_rate": 0.073,
+        "goal_prob": 0.07039916997420725,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6247,16 +6744,16 @@
       },
       "tims_group": "3",
       "expected": {
-        "goals": 0.133,
+        "goals": 0.126,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.193,
+        "assists": 0.162,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.306,
+        "sog": 1.185,
         "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.326,
+        "sog_hi": 3.0,
+        "points": 0.288,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -6278,15 +6775,6 @@
       "ppg": 0.2,
       "sog_pg": 0.92,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 4,
-          "toi": "20:40"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -6331,16 +6819,33 @@
           "p": 0,
           "sog": 0,
           "toi": "19:10"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "16:44"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.07,
-        "goal_prob": 0.06760618009405173,
+        "goal_rate": 0.071,
+        "goal_prob": 0.06853810787240788,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6353,13 +6858,13 @@
         "goals": 0.073,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.252,
+        "assists": 0.24,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 1.203,
+        "sog": 1.192,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.325,
+        "points": 0.313,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -6381,15 +6886,6 @@
       "ppg": 0.15384615384615385,
       "sog_pg": 1.2307692307692308,
       "last6": [
-        {
-          "date": "2026-10-29",
-          "opp": "STL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "14:12"
-        },
         {
           "date": "2026-11-14",
           "opp": "MIN",
@@ -6434,16 +6930,33 @@
           "p": 0,
           "sog": 0,
           "toi": "14:53"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "14:59"
         }
       ],
       "tonight": {
         "opp": "VAN",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.069,
-        "goal_prob": 0.06667331992179804,
+        "goal_rate": 0.07,
+        "goal_prob": 0.06760618009405173,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6456,13 +6969,13 @@
         "goals": 0.04,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.18,
+        "assists": 0.172,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 0.996,
+        "sog": 0.952,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.22,
+        "points": 0.212,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -6546,7 +7059,15 @@
         "goal_rate": 0.066,
         "goal_prob": 0.06386913570838115,
         "def_multiplier": 1.118,
-        "goalie": null
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6586,15 +7107,78 @@
       "gpg": 0.08695652173913043,
       "ppg": 0.30434782608695654,
       "sog_pg": 0.8260869565217391,
-      "last6": [],
+      "last6": [
+        {
+          "date": "2026-11-07",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "20:44"
+        },
+        {
+          "date": "2026-11-12",
+          "opp": "BUF",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "18:29"
+        },
+        {
+          "date": "2026-11-14",
+          "opp": "WPG",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "18:28"
+        },
+        {
+          "date": "2026-11-17",
+          "opp": "TOR",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "18:01"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "CBJ",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "17:24"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "13:46"
+        }
+      ],
       "tonight": {
         "opp": "WPG",
         "home": false,
         "state": "FUT",
         "goal_rate": 0.063,
         "goal_prob": 0.06105652631086678,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6604,16 +7188,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.04,
+        "goals": 0.051,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.145,
+        "assists": 0.184,
         "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 0.703,
+        "assists_hi": 2.0,
+        "sog": 0.903,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.185,
+        "points": 0.235,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -6635,15 +7219,6 @@
       "ppg": 0.125,
       "sog_pg": 1.0,
       "last6": [
-        {
-          "date": "2026-10-25",
-          "opp": "FLA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "12:41"
-        },
         {
           "date": "2026-10-27",
           "opp": "LAK",
@@ -6688,16 +7263,33 @@
           "p": 0,
           "sog": 2,
           "toi": "5:37"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "8:19"
         }
       ],
       "tonight": {
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.059,
-        "goal_prob": 0.05729323084290028,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "goal_rate": 0.057,
+        "goal_prob": 0.05540593063347665,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6707,7 +7299,7 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.079,
+        "goals": 0.077,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
         "assists": 0.121,
@@ -6716,7 +7308,118 @@
         "sog": 0.641,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.2,
+        "points": 0.198,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8476467,
+      "name": "Jamie Oleksiak",
+      "team": "VAN",
+      "position": "D",
+      "gp": 26,
+      "goals": 2,
+      "assists": 6,
+      "points": 8,
+      "sog": 17,
+      "toi_pg": 17.023,
+      "pp_points": 0,
+      "gpg": 0.07692307692307693,
+      "ppg": 0.3076923076923077,
+      "sog_pg": 0.6538461538461539,
+      "last6": [
+        {
+          "date": "2026-11-16",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "11:12"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "SEA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "14:45"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "MIN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "20:19"
+        },
+        {
+          "date": "2026-11-22",
+          "opp": "CHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "18:19"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "DET",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "18:14"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "14:44"
+        }
+      ],
+      "tonight": {
+        "opp": "BOS",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.054,
+        "goal_prob": 0.05256789349820168,
+        "def_multiplier": 0.981,
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.048,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.175,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 0.863,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.223,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -6797,10 +7500,18 @@
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.056,
-        "goal_prob": 0.05446086410960371,
+        "goal_rate": 0.054,
+        "goal_prob": 0.05256789349820168,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -6820,212 +7531,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.225,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8484901,
-      "name": "Jacob Quillan",
-      "team": "VAN",
-      "position": "C",
-      "gp": 7,
-      "goals": 0,
-      "assists": 3,
-      "points": 3,
-      "sog": 4,
-      "toi_pg": 12.069,
-      "pp_points": 0,
-      "gpg": 0.0,
-      "ppg": 0.42857142857142855,
-      "sog_pg": 0.5714285714285714,
-      "last6": [
-        {
-          "date": "2026-10-31",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "11:58"
-        },
-        {
-          "date": "2026-11-03",
-          "opp": "ANA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "10:31"
-        },
-        {
-          "date": "2026-11-05",
-          "opp": "WPG",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "12:29"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "MIN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "10:52"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "CHI",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "12:55"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "DET",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "13:13"
-        }
-      ],
-      "tonight": {
-        "opp": "BOS",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.055,
-        "goal_prob": 0.05351485204651618,
-        "def_multiplier": 0.981,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.081,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.13,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 0.808,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.211,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8476467,
-      "name": "Jamie Oleksiak",
-      "team": "VAN",
-      "position": "D",
-      "gp": 26,
-      "goals": 2,
-      "assists": 6,
-      "points": 8,
-      "sog": 17,
-      "toi_pg": 17.023,
-      "pp_points": 0,
-      "gpg": 0.07692307692307693,
-      "ppg": 0.3076923076923077,
-      "sog_pg": 0.6538461538461539,
-      "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "16:43"
-        },
-        {
-          "date": "2026-11-16",
-          "opp": "UTA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "11:12"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "SEA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "14:45"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "MIN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "20:19"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "CHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "18:19"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "18:14"
-        }
-      ],
-      "tonight": {
-        "opp": "BOS",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.054,
-        "goal_prob": 0.05256789349820168,
-        "def_multiplier": 0.981,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.046,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.173,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 0.85,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.219,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -7109,7 +7614,15 @@
         "goal_rate": 0.053,
         "goal_prob": 0.051619987517701804,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -7194,6 +7707,15 @@
           "p": 0,
           "sog": 0,
           "toi": "7:47"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "6:01"
         }
       ],
       "tonight": {
@@ -7202,8 +7724,16 @@
         "state": "FUT",
         "goal_rate": 0.053,
         "goal_prob": 0.051619987517701804,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -7216,13 +7746,124 @@
         "goals": 0.083,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.229,
+        "assists": 0.218,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
         "sog": 1.312,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.312,
+        "points": 0.301,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8484901,
+      "name": "Jacob Quillan",
+      "team": "VAN",
+      "position": "C",
+      "gp": 7,
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "sog": 4,
+      "toi_pg": 12.069,
+      "pp_points": 0,
+      "gpg": 0.0,
+      "ppg": 0.42857142857142855,
+      "sog_pg": 0.5714285714285714,
+      "last6": [
+        {
+          "date": "2026-11-03",
+          "opp": "ANA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "10:31"
+        },
+        {
+          "date": "2026-11-05",
+          "opp": "WPG",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "12:29"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "MIN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "10:52"
+        },
+        {
+          "date": "2026-11-22",
+          "opp": "CHI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "12:55"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "DET",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "13:13"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "12:31"
+        }
+      ],
+      "tonight": {
+        "opp": "BOS",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.053,
+        "goal_prob": 0.051619987517701804,
+        "def_multiplier": 0.981,
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.081,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.129,
+        "assists_lo": 0.0,
+        "assists_hi": 1.0,
+        "sog": 0.808,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.21,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -7303,10 +7944,18 @@
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.052,
-        "goal_prob": 0.05067113315711047,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.053,
+        "goal_prob": 0.051619987517701804,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -7347,15 +7996,6 @@
       "ppg": 0.23076923076923078,
       "sog_pg": 1.0384615384615385,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "25:23"
-        },
         {
           "date": "2026-11-17",
           "opp": "TOR",
@@ -7400,16 +8040,33 @@
           "p": 0,
           "sog": 1,
           "toi": "27:03"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "27:12"
         }
       ],
       "tonight": {
         "opp": "WPG",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.051,
-        "goal_prob": 0.04972132946757302,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "goal_rate": 0.05,
+        "goal_prob": 0.048770575499285984,
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -7419,16 +8076,16 @@
       },
       "tims_group": "3",
       "expected": {
-        "goals": 0.052,
+        "goals": 0.05,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.273,
+        "assists": 0.272,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 0.999,
+        "sog": 0.98,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.325,
+        "points": 0.322,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -7511,8 +8168,16 @@
         "state": "FUT",
         "goal_rate": 0.044,
         "goal_prob": 0.04304604252695332,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -7553,15 +8218,6 @@
       "ppg": 0.1111111111111111,
       "sog_pg": 0.8518518518518519,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:20"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -7606,6 +8262,15 @@
           "p": 0,
           "sog": 0,
           "toi": "11:06"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "12:51"
         }
       ],
       "tonight": {
@@ -7614,8 +8279,16 @@
         "state": "FUT",
         "goal_rate": 0.044,
         "goal_prob": 0.04304604252695332,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -7625,325 +8298,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.032,
+        "goals": 0.031,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.109,
+        "assists": 0.111,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 0.741,
+        "sog": 0.709,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.141,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8477507,
-      "name": "Nikita Zadorov",
-      "team": "BOS",
-      "position": "D",
-      "gp": 24,
-      "goals": 0,
-      "assists": 7,
-      "points": 7,
-      "sog": 22,
-      "toi_pg": 19.574,
-      "pp_points": 0,
-      "gpg": 0.0,
-      "ppg": 0.2916666666666667,
-      "sog_pg": 0.9166666666666666,
-      "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "21:00"
-        },
-        {
-          "date": "2026-11-14",
-          "opp": "MIN",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "17:56"
-        },
-        {
-          "date": "2026-11-17",
-          "opp": "LAK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "18:01"
-        },
-        {
-          "date": "2026-11-18",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "23:45"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "WSH",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "20:35"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "20:17"
-        }
-      ],
-      "tonight": {
-        "opp": "VAN",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.043,
-        "goal_prob": 0.04208860993296937,
-        "def_multiplier": 1.118,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.073,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.251,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.209,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.324,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8476463,
-      "name": "Jonas Brodin",
-      "team": "MIN",
-      "position": "D",
-      "gp": 28,
-      "goals": 0,
-      "assists": 10,
-      "points": 10,
-      "sog": 31,
-      "toi_pg": 22.546,
-      "pp_points": 0,
-      "gpg": 0.0,
-      "ppg": 0.35714285714285715,
-      "sog_pg": 1.1071428571428572,
-      "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "BOS",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "19:15"
-        },
-        {
-          "date": "2026-11-17",
-          "opp": "NSH",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "19:46"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "22:01"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "24:50"
-        },
-        {
-          "date": "2026-11-23",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "23:00"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "UTA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "21:51"
-        }
-      ],
-      "tonight": {
-        "opp": "CHI",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.041,
-        "goal_prob": 0.0401708700522011,
-        "def_multiplier": 1.052,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.067,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.263,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.337,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.33,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8484240,
-      "name": "Tom Willander",
-      "team": "VAN",
-      "position": "D",
-      "gp": 24,
-      "goals": 0,
-      "assists": 4,
-      "points": 4,
-      "sog": 21,
-      "toi_pg": 20.124,
-      "pp_points": 0,
-      "gpg": 0.0,
-      "ppg": 0.16666666666666666,
-      "sog_pg": 0.875,
-      "last6": [
-        {
-          "date": "2026-11-15",
-          "opp": "VGK",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "23:51"
-        },
-        {
-          "date": "2026-11-16",
-          "opp": "UTA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:42"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "SEA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "22:37"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "MIN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "19:54"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "CHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "19:28"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "19:37"
-        }
-      ],
-      "tonight": {
-        "opp": "BOS",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.04,
-        "goal_prob": 0.03921056084767682,
-        "def_multiplier": 0.981,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.076,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.229,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 0.992,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.305,
+        "points": 0.142,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -7965,15 +8329,6 @@
       "ppg": 0.13333333333333333,
       "sog_pg": 0.7333333333333333,
       "last6": [
-        {
-          "date": "2026-11-03",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "12:38"
-        },
         {
           "date": "2026-11-06",
           "opp": "SJS",
@@ -8018,16 +8373,33 @@
           "p": 0,
           "sog": 0,
           "toi": "9:56"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "10:18"
         }
       ],
       "tonight": {
         "opp": "CHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.039,
-        "goal_prob": 0.038249290853633267,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "goal_rate": 0.041,
+        "goal_prob": 0.0401708700522011,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8037,16 +8409,349 @@
       },
       "tims_group": "3",
       "expected": {
-        "goals": 0.049,
+        "goals": 0.04,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.305,
+        "assists": 0.306,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.336,
+        "sog": 1.31,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.354,
+        "points": 0.346,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8477507,
+      "name": "Nikita Zadorov",
+      "team": "BOS",
+      "position": "D",
+      "gp": 24,
+      "goals": 0,
+      "assists": 7,
+      "points": 7,
+      "sog": 22,
+      "toi_pg": 19.574,
+      "pp_points": 0,
+      "gpg": 0.0,
+      "ppg": 0.2916666666666667,
+      "sog_pg": 0.9166666666666666,
+      "last6": [
+        {
+          "date": "2026-11-14",
+          "opp": "MIN",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "17:56"
+        },
+        {
+          "date": "2026-11-17",
+          "opp": "LAK",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "18:01"
+        },
+        {
+          "date": "2026-11-18",
+          "opp": "DET",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "23:45"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "WSH",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "20:35"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "WPG",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "20:17"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "19:55"
+        }
+      ],
+      "tonight": {
+        "opp": "VAN",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.041,
+        "goal_prob": 0.0401708700522011,
+        "def_multiplier": 1.118,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 3.6,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.074,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.257,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.284,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.331,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8484240,
+      "name": "Tom Willander",
+      "team": "VAN",
+      "position": "D",
+      "gp": 24,
+      "goals": 0,
+      "assists": 4,
+      "points": 4,
+      "sog": 21,
+      "toi_pg": 20.124,
+      "pp_points": 0,
+      "gpg": 0.0,
+      "ppg": 0.16666666666666666,
+      "sog_pg": 0.875,
+      "last6": [
+        {
+          "date": "2026-11-16",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "16:42"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "SEA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "22:37"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "MIN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "19:54"
+        },
+        {
+          "date": "2026-11-22",
+          "opp": "CHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "19:28"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "DET",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "19:37"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "17:12"
+        }
+      ],
+      "tonight": {
+        "opp": "BOS",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.04,
+        "goal_prob": 0.03921056084767682,
+        "def_multiplier": 0.981,
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.077,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.223,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 0.974,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.3,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8476463,
+      "name": "Jonas Brodin",
+      "team": "MIN",
+      "position": "D",
+      "gp": 28,
+      "goals": 0,
+      "assists": 10,
+      "points": 10,
+      "sog": 31,
+      "toi_pg": 22.546,
+      "pp_points": 0,
+      "gpg": 0.0,
+      "ppg": 0.35714285714285715,
+      "sog_pg": 1.1071428571428572,
+      "last6": [
+        {
+          "date": "2026-11-17",
+          "opp": "NSH",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "19:46"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "22:01"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "VAN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "24:50"
+        },
+        {
+          "date": "2026-11-23",
+          "opp": "SJS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "23:00"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "UTA",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "21:51"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "25:20"
+        }
+      ],
+      "tonight": {
+        "opp": "CHI",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.038,
+        "goal_prob": 0.03728705910880048,
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.071,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.253,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.306,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.324,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -8068,15 +8773,6 @@
       "ppg": 0.25,
       "sog_pg": 0.6875,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:06"
-        },
         {
           "date": "2026-11-17",
           "opp": "TOR",
@@ -8121,6 +8817,15 @@
           "p": 1,
           "sog": 0,
           "toi": "18:29"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "16:13"
         }
       ],
       "tonight": {
@@ -8129,8 +8834,16 @@
         "state": "FUT",
         "goal_rate": 0.036,
         "goal_prob": 0.03535970651687692,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8140,16 +8853,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.075,
+        "goals": 0.069,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.112,
+        "assists": 0.122,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 0.72,
+        "sog": 0.733,
         "sog_lo": 0.0,
         "sog_hi": 2.0,
-        "points": 0.187,
+        "points": 0.191,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -8171,15 +8884,6 @@
       "ppg": 0.10526315789473684,
       "sog_pg": 1.0,
       "last6": [
-        {
-          "date": "2026-11-12",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "12:31"
-        },
         {
           "date": "2026-11-17",
           "opp": "NSH",
@@ -8224,6 +8928,15 @@
           "p": 0,
           "sog": 0,
           "toi": "18:09"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "20:04"
         }
       ],
       "tonight": {
@@ -8232,8 +8945,16 @@
         "state": "FUT",
         "goal_rate": 0.036,
         "goal_prob": 0.03535970651687692,
-        "def_multiplier": 1.052,
-        "goalie": null
+        "def_multiplier": 1.051,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8243,16 +8964,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.11,
+        "goals": 0.116,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.171,
+        "assists": 0.179,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
         "sog": 0.836,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.281,
+        "points": 0.295,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -8274,15 +8995,6 @@
       "ppg": 0.1875,
       "sog_pg": 0.625,
       "last6": [
-        {
-          "date": "2026-10-31",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "10:19"
-        },
         {
           "date": "2026-11-07",
           "opp": "EDM",
@@ -8327,16 +9039,33 @@
           "p": 0,
           "sog": 1,
           "toi": "12:02"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "11:49"
         }
       ],
       "tonight": {
         "opp": "BOS",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.031,
-        "goal_prob": 0.030524426923974057,
+        "goal_rate": 0.032,
+        "goal_prob": 0.0314934179208024,
         "def_multiplier": 0.981,
-        "goalie": null
+        "goalie": {
+          "team": "BOS",
+          "goalie_name": "Michael DiPietro",
+          "name_clean": "michael dipietro",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.922,
+          "gaa": 2.15,
+          "details": "DiPietro will start vs. Vancouver on Sunday. "
+        }
       },
       "injury": {
         "status": null,
@@ -8346,16 +9075,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.026,
+        "goals": 0.028,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.104,
+        "assists": 0.109,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 0.543,
+        "sog": 0.573,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.13,
+        "points": 0.137,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -8377,15 +9106,6 @@
       "ppg": 0.038461538461538464,
       "sog_pg": 0.7307692307692307,
       "last6": [
-        {
-          "date": "2026-11-14",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "24:31"
-        },
         {
           "date": "2026-11-17",
           "opp": "TOR",
@@ -8430,6 +9150,15 @@
           "p": 0,
           "sog": 0,
           "toi": "23:19"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "26:27"
         }
       ],
       "tonight": {
@@ -8438,8 +9167,16 @@
         "state": "FUT",
         "goal_rate": 0.026,
         "goal_prob": 0.025664910391250628,
-        "def_multiplier": 0.923,
-        "goalie": null
+        "def_multiplier": 0.924,
+        "goalie": {
+          "team": "CHI",
+          "goalie_name": "Spencer Knight",
+          "name_clean": "spencer knight",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 3.21,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8449,16 +9186,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.049,
+        "goals": 0.054,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
         "assists": 0.242,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 0.935,
+        "sog": 1.062,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.291,
+        "points": 0.296,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
