@@ -46,6 +46,11 @@ from src.report_builder import (
     write_terminal_log_html,
 )
 from src.admin_publish import publish_admin_artifacts
+from src.model_calibration import (
+    build_calibration_entry,
+    build_calibration_manifest,
+    save_calibration_manifest,
+)
 from src.skater_model import (
     build_inference_baseline,
     build_prior_goal_rate_frame,
@@ -147,6 +152,7 @@ def _artifact_paths(models_dir: str) -> dict[str, str]:
         "team_profiles": os.path.join(models_dir, "team_profiles_snapshot.json"),
         "skater_pool": os.path.join(models_dir, "skater_pool.csv.gz"),
         "meta": os.path.join(models_dir, "inference_meta.json"),
+        "calibration": os.path.join(models_dir, "calibration.json"),
     }
 
 
@@ -305,6 +311,73 @@ def run_training(
             line_bundle = None
 
     active_mp_year = int(sync_stats["active_mp_year"])
+
+    # Structured calibration manifest (NFL-ML pattern). Each entry records
+    # whether calibration is enabled for inference plus before/after CV RMSE.
+    calib_entries: list[dict[str, Any]] = []
+    pm: dict[str, Any] = pairwise_bundle.get("metrics", {}) or {}
+    try:
+        raw_ll = float(pm.get("oof_log_loss_raw", 0.0) or 0.0)
+        cal_ll = float(pm.get("oof_log_loss_calibrated", raw_ll) or raw_ll)
+        calib_entries.append(
+            build_calibration_entry(
+                model="pairwise_temperature",
+                rmse_before=raw_ll,
+                rmse_after=cal_ll,
+                cv_rmse=cal_ll,
+                a=1.0,
+                b=float(pairwise_bundle.get("optimal_T", 1.0) or 1.0),
+                n=int(pm.get("games_trained", 0) or 0),
+                force_enabled=True,
+            )
+        )
+    except Exception as exc:  # pragma: no cover - defensive
+        print(f"Warning: pairwise calibration entry skipped: {exc}")
+    if line_bundle is not None:
+        try:
+            sm = line_bundle["spread"].get("metrics", {})
+            n_games = int(pm.get("games_trained", 0) or 0)
+            calib_entries.append(
+                build_calibration_entry(
+                    model="spread",
+                    rmse_before=float(sm.get("base_brier", 0.0) or 0.0),
+                    rmse_after=float(sm.get("brier", 0.0) or 0.0),
+                    cv_rmse=float(sm.get("brier", 0.0) or 0.0),
+                    n=n_games,
+                )
+            )
+            tm = line_bundle["total"].get("metrics", {})
+            base_rates = tm.get("base_rates", {}) or {}
+            brier_by_thr = tm.get("brier", {}) or {}
+            # Over-5.5 (threshold 6) is the headline total. The constant-predictor
+            # Brier is p*(1-p) from the base rate, which is exactly the base line
+            # reported in the experiments log.
+            thr = "6"
+            p_base = float(base_rates.get(thr, 0.5) or 0.5)
+            base_b = p_base * (1.0 - p_base)
+            after_b = float(brier_by_thr.get(thr, base_b) or base_b)
+            calib_entries.append(
+                build_calibration_entry(
+                    model="total_over_5_5",
+                    rmse_before=base_b,
+                    rmse_after=after_b,
+                    cv_rmse=after_b,
+                    n=n_games,
+                )
+            )
+        except Exception as exc:  # pragma: no cover - defensive
+            print(f"Warning: line calibration entry skipped: {exc}")
+    try:
+        calib_manifest = build_calibration_manifest(calib_entries)
+        save_calibration_manifest(calib_manifest, paths["calibration"])
+        enabled = [e["model"] for e in calib_entries if e.get("enabled")]
+        print(
+            f"Calibration manifest -> {len(calib_entries)} entries, "
+            f"enabled: {enabled or 'none'}"
+        )
+    except Exception as exc:  # pragma: no cover - defensive
+        print(f"Warning: calibration manifest write failed: {exc}")
+
     profiles_regular, _ = build_live_team_profiles(
         df_team_hist=df_team_hist,
         df_stars=df_stars,

@@ -1,3 +1,5 @@
+function zzzSetup() { return setupHockeypicksTriggers(); }
+
 /**
  * Hockeypicks AI External GitHub Actions Dispatcher (Google Apps Script)
  *
@@ -212,6 +214,8 @@ function hockeypicksCronTick() {
           inputs: s.inputs,
           status: "dispatched",
           statusCode: dispatchRes.statusCode,
+          attempts: dispatchRes.attempts,
+          verified: dispatchRes.verified === true,
           etTime: etLabel
         };
         props.setProperty(HP_CONFIG.lastDispatchProperty, JSON.stringify(record));
@@ -242,6 +246,8 @@ function hockeypicksCronTick() {
             inputs: {},
             status: "dispatched",
             statusCode: hRes.statusCode,
+            attempts: hRes.attempts,
+            verified: hRes.verified === true,
             hourStamp: hourStamp,
             etTime: etLabel
           };
@@ -353,6 +359,8 @@ function hockeypicksCronTick() {
               triggers: triggerLabels,
               status: "dispatched",
               statusCode: wRes.statusCode,
+              attempts: wRes.attempts,
+              verified: wRes.verified === true,
               etTime: etLabel
             };
             props.setProperty(HP_CONFIG.lastDispatchProperty, JSON.stringify(wRecord));
@@ -584,6 +592,8 @@ function handleHockeypicksDoGet(e) {
             inputs: inputs,
             status: "dispatched",
             statusCode: dispatchRes.statusCode,
+            attempts: dispatchRes.attempts,
+            verified: dispatchRes.verified === true,
             etTime: etLabel
           }));
         }
@@ -592,6 +602,8 @@ function handleHockeypicksDoGet(e) {
           workflow: workflow,
           inputs: inputs,
           statusCode: dispatchRes.statusCode,
+          attempts: dispatchRes.attempts,
+          verified: dispatchRes.verified === true,
           error: dispatchRes.error || null,
           etTime: etLabel
         };
@@ -611,6 +623,43 @@ function handleHockeypicksDoGet(e) {
 function hpGetToken_(props) {
   var p = props || PropertiesService.getScriptProperties();
   return p.getProperty(HP_CONFIG.tokenProperty) || p.getProperty("HP_GITHUB_TOKEN") || "";
+}
+
+/**
+ * Confirms a run was actually created for `workflowFile` since `sinceIso`.
+ * Informational only: a false result never triggers a second dispatch, it is
+ * recorded as `verified: false` on the dispatch record so a silent 204-with-no-run
+ * (e.g. a disabled workflow) is visible in `HP_LAST_DISPATCH` / status.
+ */
+function hpVerifyDispatch_(workflowFile, token, sinceIso) {
+  var url = "https://api.github.com/repos/" +
+    HP_CONFIG.owner + "/" + HP_CONFIG.repo +
+    "/actions/workflows/" + encodeURIComponent(workflowFile) +
+    "/runs?event=workflow_dispatch&per_page=5";
+  var since = new Date(sinceIso).getTime() - 120000; // allow clock skew
+  for (var attempt = 0; attempt < 3; attempt++) {
+    if (attempt > 0) Utilities.sleep(2000);
+    try {
+      var resp = UrlFetchApp.fetch(url, {
+        method: "get",
+        muteHttpExceptions: true,
+        headers: {
+          "Authorization": "Bearer " + token,
+          "Accept": "application/vnd.github+json",
+          "X-GitHub-Api-Version": "2022-11-28",
+          "User-Agent": "hockeypicks-gas-dispatcher"
+        }
+      });
+      if (resp.getResponseCode() !== 200) continue;
+      var runs = (JSON.parse(resp.getContentText()).workflow_runs) || [];
+      for (var i = 0; i < runs.length; i++) {
+        if (new Date(runs[i].created_at).getTime() >= since) return true;
+      }
+    } catch (e) {
+      /* try again */
+    }
+  }
+  return false;
 }
 
 /**
@@ -996,28 +1045,50 @@ function hpDispatchWorkflow_(workflowFile, inputs, token) {
     payload.inputs = inputs;
   }
 
-  var resp = UrlFetchApp.fetch(url, {
-    method: "post",
-    contentType: "application/json",
-    muteHttpExceptions: true,
-    headers: {
-      "Authorization": "Bearer " + token,
-      "Accept": "application/vnd.github+json",
-      "X-GitHub-Api-Version": "2022-11-28",
-      "User-Agent": "hockeypicks-gas-dispatcher"
-    },
-    payload: JSON.stringify(payload)
-  });
-
-  var code = resp.getResponseCode();
-  if (code === 204 || (code >= 200 && code < 300)) {
-    return { ok: true, statusCode: code };
+  var last = { ok: false, statusCode: 0, error: "not attempted", attempts: 0 };
+  for (var attempt = 1; attempt <= 3; attempt++) {
+    var startedAt = new Date().toISOString();
+    try {
+      var resp = UrlFetchApp.fetch(url, {
+        method: "post",
+        contentType: "application/json",
+        muteHttpExceptions: true,
+        headers: {
+          "Authorization": "Bearer " + token,
+          "Accept": "application/vnd.github+json",
+          "X-GitHub-Api-Version": "2022-11-28",
+          "User-Agent": "hockeypicks-gas-dispatcher"
+        },
+        payload: JSON.stringify(payload)
+      });
+      var code = resp.getResponseCode();
+      if (code === 204 || (code >= 200 && code < 300)) {
+        return {
+          ok: true,
+          statusCode: code,
+          attempts: attempt,
+          verified: hpVerifyDispatch_(workflowFile, token, startedAt)
+        };
+      }
+      last = {
+        ok: false,
+        statusCode: code,
+        attempts: attempt,
+        error: "HTTP " + code + ": " + resp.getContentText().slice(0, 400)
+      };
+      // Auth/config errors will not improve on retry.
+      if (code !== 429 && code < 500) return last;
+    } catch (err) {
+      last = {
+        ok: false,
+        statusCode: 0,
+        attempts: attempt,
+        error: String(err)
+      };
+    }
+    if (attempt < 3) Utilities.sleep(attempt * 1500);
   }
-  return {
-    ok: false,
-    statusCode: code,
-    error: "HTTP " + code + ": " + resp.getContentText().slice(0, 400)
-  };
+  return last;
 }
 
 
