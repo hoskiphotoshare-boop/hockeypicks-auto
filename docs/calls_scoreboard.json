@@ -1,22 +1,22 @@
 {
   "calls": 32,
-  "graded": 27,
-  "open": 5,
-  "wins": 14,
-  "losses": 13,
-  "win_rate": 0.5185185185185185,
-  "brier": 0.2603514814814815,
+  "graded": 29,
+  "open": 3,
+  "wins": 15,
+  "losses": 14,
+  "win_rate": 0.5172413793103449,
+  "brier": 0.25338051724137933,
   "current_streak": {
-    "type": "W",
-    "n": 7
+    "type": "L",
+    "n": 1
   },
   "by_confidence": {
     "50-55": {
-      "calls": 10,
-      "n": 10,
+      "calls": 11,
+      "n": 11,
       "wins": 6,
-      "losses": 4,
-      "win_rate": 0.6
+      "losses": 5,
+      "win_rate": 0.5454545454545454
     },
     "55-60": {
       "calls": 8,
@@ -33,11 +33,11 @@
       "win_rate": 0.3333333333333333
     },
     "65+": {
-      "calls": 3,
-      "n": 3,
-      "wins": 2,
+      "calls": 4,
+      "n": 4,
+      "wins": 3,
       "losses": 1,
-      "win_rate": 0.6666666666666666
+      "win_rate": 0.75
     }
   },
   "recent": [
@@ -186,11 +186,11 @@
       "home_prob": 0.7440000000000001,
       "kickoff": "2026-11-29T02:00:00Z",
       "snapshot_at": "2026-11-27T05:02:34.916299+00:00",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.728,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "win",
+      "final_score": "3-6",
+      "graded_at": "2026-11-29T04:52:30.127010+00:00",
       "closing_at": "2026-11-29T01:40:35.174937+00:00"
     },
     {
@@ -205,11 +205,11 @@
       "home_prob": 0.49700000000000005,
       "kickoff": "2026-11-29T02:00:00Z",
       "snapshot_at": "2026-11-27T05:02:34.916299+00:00",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.512,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "loss",
+      "final_score": "4-5",
+      "graded_at": "2026-11-29T04:52:30.127010+00:00",
       "closing_at": "2026-11-29T01:40:35.174937+00:00"
     },
     {
@@ -248,7 +248,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-11-29T04:16:32.012808+00:00"
+      "closing_at": "2026-11-29T04:52:30.127010+00:00"
     },
     {
       "id": 2026020429,
@@ -267,7 +267,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-11-29T04:16:32.012808+00:00"
+      "closing_at": "2026-11-29T04:52:30.127010+00:00"
     }
   ]
 }
