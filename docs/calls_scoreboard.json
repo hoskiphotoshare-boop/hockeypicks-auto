@@ -1,14 +1,14 @@
 {
   "calls": 32,
-  "graded": 26,
-  "open": 6,
-  "wins": 13,
+  "graded": 27,
+  "open": 5,
+  "wins": 14,
   "losses": 13,
-  "win_rate": 0.5,
-  "brier": 0.2631871538461539,
+  "win_rate": 0.5185185185185185,
+  "brier": 0.2603514814814815,
   "current_streak": {
     "type": "W",
-    "n": 6
+    "n": 7
   },
   "by_confidence": {
     "50-55": {
@@ -19,11 +19,11 @@
       "win_rate": 0.6
     },
     "55-60": {
-      "calls": 7,
-      "n": 7,
-      "wins": 3,
+      "calls": 8,
+      "n": 8,
+      "wins": 4,
       "losses": 4,
-      "win_rate": 0.42857142857142855
+      "win_rate": 0.5
     },
     "60-65": {
       "calls": 6,
@@ -167,11 +167,11 @@
       "home_prob": 0.568,
       "kickoff": "2026-11-29T01:00:00Z",
       "snapshot_at": "2026-11-27T05:02:34.916299+00:00",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.581,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "win",
+      "final_score": "4-7",
+      "graded_at": "2026-11-29T04:16:32.012808+00:00",
       "closing_at": "2026-11-29T00:46:26.224084+00:00"
     },
     {
@@ -248,7 +248,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-11-29T03:40:18.253346+00:00"
+      "closing_at": "2026-11-29T04:16:32.012808+00:00"
     },
     {
       "id": 2026020429,
@@ -267,7 +267,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-11-29T03:40:18.253346+00:00"
+      "closing_at": "2026-11-29T04:16:32.012808+00:00"
     }
   ]
 }
