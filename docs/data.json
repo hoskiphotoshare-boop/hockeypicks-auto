@@ -2,8 +2,8 @@
   "meta": {
     "status": "live",
     "run_mode": "infer",
-    "updated_utc": "2026-11-29 00:46:41 UTC",
-    "updated_et": "2026-11-28 07:46 PM ET",
+    "updated_utc": "2026-11-29 01:04:40 UTC",
+    "updated_et": "2026-11-28 08:04 PM ET",
     "today_date": "2026-11-28",
     "nhl_season": "20262027",
     "nhl_season_label": "2026-27",
@@ -156,30 +156,6 @@
         "injury_dtd": false,
         "injury_note": "",
         "group": 1
-      },
-      {
-        "player": "Jason Robertson",
-        "team": "DAL",
-        "position": "F",
-        "opponent": "UTA",
-        "base_pred": 0.474,
-        "prior_goals_per_game": 0.568,
-        "prior_gp": 88.0,
-        "prior_goals": 50.0,
-        "model_score": 0.459,
-        "live_gp": 25,
-        "live_goals": 12,
-        "live_shots": 80,
-        "live_g_gp": 0.48,
-        "eb_live_weight_pct": 44.7,
-        "def_multiplier": 0.971,
-        "final_score": 0.459,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 1
       }
     ],
     "2": [
@@ -232,30 +208,6 @@
         "group": 2
       },
       {
-        "player": "Roope Hintz",
-        "team": "DAL",
-        "position": "F",
-        "opponent": "UTA",
-        "base_pred": 0.325,
-        "prior_goals_per_game": 0.283,
-        "prior_gp": 53.0,
-        "prior_goals": 15.0,
-        "model_score": 0.329,
-        "live_gp": 25,
-        "live_goals": 9,
-        "live_shots": 45,
-        "live_g_gp": 0.36,
-        "eb_live_weight_pct": 44.7,
-        "def_multiplier": 0.971,
-        "final_score": 0.329,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 2
-      },
-      {
         "player": "Matty Beniers",
         "team": "SEA",
         "position": "F",
@@ -296,30 +248,6 @@
         "eb_live_weight_pct": 42.7,
         "def_multiplier": 0.97,
         "final_score": 0.222,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 2
-      },
-      {
-        "player": "Kailer Yamamoto",
-        "team": "UTA",
-        "position": "F",
-        "opponent": "DAL",
-        "base_pred": 0.232,
-        "prior_goals_per_game": 0.215,
-        "prior_gp": 65.0,
-        "prior_goals": 14.0,
-        "model_score": 0.211,
-        "live_gp": 18,
-        "live_goals": 3,
-        "live_shots": 32,
-        "live_g_gp": 0.167,
-        "eb_live_weight_pct": 36.8,
-        "def_multiplier": 0.972,
-        "final_score": 0.211,
         "mode": "Regular Season",
         "injury_status": null,
         "injury_out": false,
@@ -525,15 +453,15 @@
   },
   "tims_timing": {
     "status": "evaluated",
-    "decision": "BORDERLINE_WATCH",
-    "headline": "Select Now \u2014 Lock Current Ticket Before 8:00 PM ET",
-    "detail": "Current best ticket (0.995 xG) is near-optimal; deferring to 9:00 PM ET projects only +0.004 xG (26% of sims) even if unlisted late scorers enter, so lock the current ticket.",
+    "decision": "SELECT_NOW",
+    "headline": "Select Current Best Now (Before 9:00 PM ET)",
+    "detail": "Deferring past 9:00 PM ET loses 0.086 xG by shrinking the top-tier pool",
     "defer_threshold": 0.02,
-    "recommended_wave_et": "9:00 PM ET",
+    "recommended_wave_et": "10:00 PM ET",
     "v_now": 0.9946,
-    "v_defer_best": 0.9988,
-    "ev_delta": 0.0042,
-    "locked_picks_if_defer_1": 0,
+    "v_defer_best": 0.9086,
+    "ev_delta": -0.086,
+    "locked_picks_if_defer_1": 2,
     "current_best": {
       "1": {
         "player": "Leon Draisaitl",
@@ -611,10 +539,10 @@
       }
     },
     "lock_basis": "now",
-    "first_wave_utc": "2026-11-29T01:00:00Z",
-    "selection_lock_utc": "2026-11-29T01:00:00Z",
-    "selection_lock_et": "8:00 PM ET",
-    "selection_wave": 4,
+    "first_wave_utc": "2026-11-29T02:00:00Z",
+    "selection_lock_utc": "2026-11-29T02:00:00Z",
+    "selection_lock_et": "9:00 PM ET",
+    "selection_wave": 5,
     "hidden_upside_players": [
       {
         "player": "Beckett Sennecke",
@@ -649,18 +577,6 @@
         "p_goal_pct": 33.9,
         "wave_idx": 5,
         "wave_et": "10:00 PM ET",
-        "injury_status": null,
-        "injury_dtd": false
-      },
-      {
-        "player": "Logan Cooley",
-        "team": "UTA",
-        "opponent": "DAL",
-        "position": "C",
-        "final_score": 0.41,
-        "p_goal_pct": 33.6,
-        "wave_idx": 3,
-        "wave_et": "8:00 PM ET",
         "injury_status": null,
         "injury_dtd": false
       }
@@ -724,43 +640,14 @@
         "matchups": [
           "UTA @ DAL"
         ],
-        "est_ev": 0.9946,
+        "est_ev": 0.0,
         "ev_delta": 0.0,
         "beat_now_pct": 0.0,
-        "visible_carried": 19,
-        "hidden_available": 148,
-        "unlisted_scorers": [
-          {
-            "player": "Logan Cooley",
-            "team": "UTA",
-            "final_score": 0.41,
-            "p_goal_pct": 33.6,
-            "injury_status": null
-          },
-          {
-            "player": "Dylan Guenther",
-            "team": "UTA",
-            "final_score": 0.384,
-            "p_goal_pct": 31.9,
-            "injury_status": null
-          },
-          {
-            "player": "Wyatt Johnston",
-            "team": "DAL",
-            "final_score": 0.382,
-            "p_goal_pct": 31.8,
-            "injury_status": null
-          },
-          {
-            "player": "Mikko Rantanen",
-            "team": "DAL",
-            "final_score": 0.358,
-            "p_goal_pct": 30.1,
-            "injury_status": null
-          }
-        ],
-        "is_current": true,
-        "is_past": false
+        "visible_carried": 0,
+        "hidden_available": 0,
+        "unlisted_scorers": [],
+        "is_current": false,
+        "is_past": true
       },
       {
         "wave": 5,
@@ -769,31 +656,11 @@
           "SJS @ COL",
           "ANA @ LAK"
         ],
-        "est_ev": 0.9988,
-        "ev_delta": 0.0043,
-        "beat_now_pct": 26.0,
+        "est_ev": 0.9946,
+        "ev_delta": 0.0,
+        "beat_now_pct": 0.0,
         "visible_carried": 16,
         "hidden_available": 110,
-        "projected_ticket": {
-          "1": {
-            "player": "Leon Draisaitl",
-            "team": "EDM",
-            "group": "1",
-            "final_score": 0.669
-          },
-          "2": {
-            "player": "Macklin Celebrini",
-            "team": "SJS",
-            "group": "2",
-            "final_score": 0.438
-          },
-          "3": {
-            "player": "Nikita Nesterenko",
-            "team": "ANA",
-            "group": "3",
-            "final_score": 0.165
-          }
-        },
         "unlisted_scorers": [
           {
             "player": "Beckett Sennecke",
@@ -824,7 +691,7 @@
             "injury_status": null
           }
         ],
-        "is_current": false,
+        "is_current": true,
         "is_past": false
       },
       {
@@ -833,9 +700,9 @@
         "matchups": [
           "EDM @ SEA"
         ],
-        "est_ev": 0.8848,
-        "ev_delta": -0.1098,
-        "beat_now_pct": 0.0,
+        "est_ev": 0.9086,
+        "ev_delta": -0.086,
+        "beat_now_pct": 14.3,
         "visible_carried": 6,
         "hidden_available": 37,
         "projected_ticket": {
@@ -2459,7 +2326,7 @@
       "away": "NSH",
       "home": "DET",
       "away_score": 2,
-      "home_score": 0,
+      "home_score": 1,
       "away_prob": 46.3,
       "home_prob": 53.7,
       "home_roster_churn": 0.419,
@@ -2632,7 +2499,7 @@
       "away": "TOR",
       "home": "PIT",
       "away_score": 0,
-      "home_score": 0,
+      "home_score": 1,
       "away_prob": 45.6,
       "home_prob": 54.4,
       "home_roster_churn": 0.0,
@@ -3915,7 +3782,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-11-29T00:46:26.224084+00:00"
+        "closing_at": "2026-11-29T01:04:27.086112+00:00"
       },
       {
         "id": 2026020426,
@@ -3934,7 +3801,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-11-29T00:46:26.224084+00:00"
+        "closing_at": "2026-11-29T01:04:27.086112+00:00"
       },
       {
         "id": 2026020427,
@@ -3953,7 +3820,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-11-29T00:46:26.224084+00:00"
+        "closing_at": "2026-11-29T01:04:27.086112+00:00"
       },
       {
         "id": 2026020428,
@@ -3972,7 +3839,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-11-29T00:46:26.224084+00:00"
+        "closing_at": "2026-11-29T01:04:27.086112+00:00"
       },
       {
         "id": 2026020429,
@@ -3991,7 +3858,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-11-29T00:46:26.224084+00:00"
+        "closing_at": "2026-11-29T01:04:27.086112+00:00"
       }
     ]
   },
@@ -4146,7 +4013,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-11-29T00:46:26.224084+00:00"
+      "closing_at": "2026-11-29T01:04:27.086112+00:00"
     },
     {
       "id": 2026020426,
@@ -4165,7 +4032,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-11-29T00:46:26.224084+00:00"
+      "closing_at": "2026-11-29T01:04:27.086112+00:00"
     },
     {
       "id": 2026020427,
@@ -4184,7 +4051,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-11-29T00:46:26.224084+00:00"
+      "closing_at": "2026-11-29T01:04:27.086112+00:00"
     },
     {
       "id": 2026020428,
@@ -4203,7 +4070,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-11-29T00:46:26.224084+00:00"
+      "closing_at": "2026-11-29T01:04:27.086112+00:00"
     },
     {
       "id": 2026020429,
@@ -4222,7 +4089,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-11-29T00:46:26.224084+00:00"
+      "closing_at": "2026-11-29T01:04:27.086112+00:00"
     }
   ],
   "tims_board_players": [
