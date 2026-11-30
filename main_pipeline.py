@@ -910,6 +910,18 @@ def run_inference(
     existing_payload = _load_existing_payload(os.path.join(data_dir, "full_data.json"))
     if not existing_payload:
         existing_payload = _load_existing_payload(os.path.join(docs_dir, "data.json"))
+        # Infer/live-loop runs have no data/ cache and the committed data.json is
+        # sanitized, so pull the previous full payload from KV to keep ML prices,
+        # spread/total markets, edges and usage counters instead of wiping them.
+        try:
+            from src.admin_payload import fetch_admin_payload
+
+            remote_payload = fetch_admin_payload()
+        except Exception as exc:  # pragma: no cover - best-effort guard
+            print(f"Warning: admin payload sync skipped: {exc}")
+            remote_payload = None
+        if remote_payload:
+            existing_payload = remote_payload
     cached_odds = extract_cached_odds_lookup(existing_payload)
     prev_usage = load_odds_usage(docs_dir, existing_payload)
     prev_live_fetches = (
