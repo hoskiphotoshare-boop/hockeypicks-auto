@@ -737,8 +737,80 @@
           "injury_out": false
         }
       },
-      "settled": false,
-      "results": null,
+      "settled": true,
+      "results": {
+        "hits_of_3": 0,
+        "total_picks": 3,
+        "group_hits": {
+          "1": {
+            "player": "Kirill Kaprizov",
+            "team": "MIN",
+            "goals": 0,
+            "scored": false
+          },
+          "2": {
+            "player": "Blake Coleman",
+            "team": "MIN",
+            "goals": 0,
+            "scored": false
+          },
+          "3": {
+            "player": "Mason Lohrei",
+            "team": "BOS",
+            "goals": 0,
+            "scored": false
+          }
+        },
+        "group_random_probs": {
+          "1": 0.25,
+          "2": 0.1333,
+          "3": 0.0
+        },
+        "player_goals": {
+          "Kirill Kaprizov": 0,
+          "Matt Boldy": 0,
+          "Joel Eriksson Ek": 0,
+          "Elias Lindholm": 0,
+          "Frank Nazar": 0,
+          "Roman Kantserov": 0,
+          "Jake DeBrusk": 0,
+          "Pavel Zacha": 1,
+          "Morgan Geekie": 1,
+          "JJ Peterka": 1,
+          "Jonathan Lekkerimaki": 0,
+          "Marat Khusnutdinov": 0,
+          "Blake Coleman": 0,
+          "Casey Mittelstadt": 0,
+          "Fraser Minten": 0,
+          "Filip Chytil": 0,
+          "Linus Karlsson": 0,
+          "Liam Ohgren": 1,
+          "Matthew Poitras": 0,
+          "Ryan Donato": 0,
+          "Brock Faber": 0,
+          "Bobby Brink": 0,
+          "Anton Frondell": 0,
+          "Ryan Hartman": 0,
+          "Andrew Mangiapane": 0,
+          "Michael McCarron": 1,
+          "Ryan Greene": 0,
+          "Mason Lohrei": 0,
+          "Mark Kastelic": 0,
+          "Tanner Jeannot": 0,
+          "Marcus Foligno": 0,
+          "Filip Hronek": 0,
+          "Jared Spurgeon": 0,
+          "Luke Glendening": 0,
+          "Nick Foligno": 0,
+          "Yakov Trenin": 0,
+          "Artyom Levshunov": 0,
+          "Sean Kuraly": 0,
+          "Ty Mueller": 0,
+          "Landon Slaggert": 0,
+          "Alex Vlasic": 0,
+          "David Spacek": 0
+        }
+      },
       "timing": {
         "decision": "SELECT_NOW",
         "basis": "now",
@@ -824,7 +896,8 @@
           "lock_et": "2:00 PM ET",
           "selection_wave": 1
         }
-      ]
+      ],
+      "settled_et": "2026-11-29 08:22 PM ET"
     },
     {
       "date": "2026-11-28",
@@ -6939,25 +7012,25 @@
   ],
   "summary": {
     "total_days_logged": 12,
-    "settled_days": 11,
-    "pending_days": 1,
+    "settled_days": 12,
+    "pending_days": 0,
     "ai_hits": 13,
-    "ai_possible": 33,
-    "ai_hit_rate_pct": 39.4,
-    "random_expected_pct": 24.6,
+    "ai_possible": 36,
+    "ai_hit_rate_pct": 36.1,
+    "random_expected_pct": 23.6,
     "hit_1plus_days": 8,
     "hit_2plus_days": 4,
     "sweep_3_days": 1,
     "group_hit_rates": {
-      "1": 45.5,
-      "2": 36.4,
-      "3": 36.4
+      "1": 41.7,
+      "2": 33.3,
+      "3": 33.3
     },
     "recent_days": [
       {
         "date": "2026-11-29",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "SELECT_NOW",
           "basis": "now",
@@ -7044,25 +7117,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 0,
         "picks": {
           "1": {
             "player": "Kirill Kaprizov",
             "team": "MIN",
             "score": 0.604,
-            "scored": null
+            "scored": false
           },
           "2": {
             "player": "Blake Coleman",
             "team": "MIN",
             "score": 0.359,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Mason Lohrei",
             "team": "BOS",
             "score": 0.152,
-            "scored": null
+            "scored": false
           }
         }
       },
