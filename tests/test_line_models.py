@@ -17,6 +17,7 @@ from src.line_models import (
     build_line_training_frame,
 )
 from src.report_builder import PUBLIC_DROP_GAME_KEYS, sanitize_public_payload
+from src.team_game_model import merge_cached_line_markets
 
 
 class LineModelMathTests(unittest.TestCase):
@@ -222,6 +223,34 @@ class SanitizerTests(unittest.TestCase):
         out = sanitize_public_payload(payload)
         for k in ("spread_model", "total_model", "spread_market", "total_market"):
             self.assertNotIn(k, out["games"][0])
+
+
+class CachedLineMarketMergeTests(unittest.TestCase):
+    def test_fresh_h2h_keeps_cached_spread_and_total(self):
+        fresh = {"pinnacle": {"home": 1.9, "away": 2.0}, "bookie": "Pinnacle"}
+        cached = {"spread": {"line": -1.5, "pinnacle": {"home": 2.1, "away": 1.8}}, "total": {"line": 6.5}}
+        out = merge_cached_line_markets(fresh, cached)
+        self.assertEqual(out["pinnacle"]["home"], 1.9)
+        self.assertEqual(out["spread"]["line"], -1.5)
+        self.assertEqual(out["total"]["line"], 6.5)
+
+    def test_fresh_market_wins_over_cached(self):
+        fresh = {"spread": {"line": -1.5, "as_of": "new"}}
+        cached = {"spread": {"line": 1.5, "as_of": "old"}}
+        out = merge_cached_line_markets(fresh, cached)
+        self.assertEqual(out["spread"]["line"], -1.5)
+        self.assertEqual(out["spread"]["as_of"], "new")
+
+    def test_no_fresh_uses_cached(self):
+        out = merge_cached_line_markets(None, {"spread": {"line": -1.5}})
+        self.assertEqual(out["spread"]["line"], -1.5)
+
+    def test_both_missing_is_empty(self):
+        self.assertEqual(merge_cached_line_markets(None, None), {})
+
+    def test_carries_line_markets_as_of(self):
+        out = merge_cached_line_markets({"pinnacle": {"home": 1.9}}, {"line_markets_as_of": "t0"})
+        self.assertEqual(out["line_markets_as_of"], "t0")
 
 
 if __name__ == "__main__":

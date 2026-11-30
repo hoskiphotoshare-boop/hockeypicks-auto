@@ -1957,6 +1957,30 @@ def _fetch_nhl_odds_lookup(
     return odds_map
 
 
+def merge_cached_line_markets(
+    game_odds: dict[str, Any] | None,
+    cached_entry: dict[str, Any] | None,
+) -> dict[str, Any]:
+    """Attach cached spread/total markets to a fresh (h2h-only) odds entry.
+
+    A fresh h2h fetch has prices but no ``spread``/``total`` blocks. Without this
+    merge the line models would drop the markets fetched earlier in the day on
+    every infer/live-loop run. Fresh values always win; cached blocks only fill
+    gaps.
+    """
+    if not isinstance(cached_entry, dict) or not cached_entry:
+        return dict(game_odds or {})
+    if not isinstance(game_odds, dict) or not game_odds:
+        return dict(cached_entry)
+    merged = dict(game_odds)
+    for key in ("spread", "total"):
+        if key not in merged and isinstance(cached_entry.get(key), dict):
+            merged[key] = cached_entry[key]
+    if not merged.get("line_markets_as_of") and cached_entry.get("line_markets_as_of"):
+        merged["line_markets_as_of"] = cached_entry["line_markets_as_of"]
+    return merged
+
+
 def predict_upcoming_games(
     schedule_games: list[dict[str, Any]],
     profiles: dict[str, dict[str, Any]],
@@ -2056,7 +2080,8 @@ def predict_upcoming_games(
         b2b_h, rest_h, f3in4_h = _schedule_fatigue_for_date(st_h, g_date, extra_dates=extra_h)
         b2b_a, rest_a, f3in4_a = _schedule_fatigue_for_date(st_a, g_date, extra_dates=extra_a)
 
-        game_odds = odds_map.get((away, home)) or (cached_odds or {}).get((str(g_date or ""), away, home)) or {}
+        _cached_entry = (cached_odds or {}).get((str(g_date or ""), away, home)) or {}
+        game_odds = merge_cached_line_markets(odds_map.get((away, home)), _cached_entry)
         home_edge = evaluate_kelly_edge(home_prob, game_odds.get(home), min_edge_pct=2.0)
         away_edge = evaluate_kelly_edge(away_prob, game_odds.get(away), min_edge_pct=2.0)
         # (availability already resolved above)
