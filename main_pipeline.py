@@ -114,6 +114,40 @@ from src.tims_tracker import (
 ARTIFACT_SCHEMA_VERSION = 4
 
 
+def load_odds_usage(docs_dir: str, existing_payload: dict[str, Any] | None) -> dict[str, Any]:
+    """Load the Odds API usage counters from the payload or the public sidecar.
+
+    ``docs/data.json`` is sanitized (no ``meta.odds_usage``), and infer/live-loop
+    runs have no ``data/`` cache, so the counters also live in
+    ``docs/odds_usage.json`` (counts/markets/timestamps only — no prices).
+    """
+    usage = ((existing_payload or {}).get("meta") or {}).get("odds_usage") or {}
+    if usage:
+        return usage
+    path = os.path.join(docs_dir, "odds_usage.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            loaded = json.load(f)
+        return loaded if isinstance(loaded, dict) else {}
+    except Exception:
+        return {}
+
+
+def save_odds_usage(docs_dir: str, usage: dict[str, Any]) -> None:
+    """Persist Odds API usage counters so the daily caps survive infer/live-loop runs."""
+    if not usage:
+        return
+    try:
+        os.makedirs(docs_dir, exist_ok=True)
+        path = os.path.join(docs_dir, "odds_usage.json")
+        tmp = f"{path}.tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(usage, f, indent=2, allow_nan=False)
+        os.replace(tmp, path)
+    except Exception as exc:  # pragma: no cover - best effort
+        print(f"Warning: could not persist odds usage: {exc}")
+
+
 def select_odds_markets(
     *,
     odds_policy: str,
@@ -877,7 +911,7 @@ def run_inference(
     if not existing_payload:
         existing_payload = _load_existing_payload(os.path.join(docs_dir, "data.json"))
     cached_odds = extract_cached_odds_lookup(existing_payload)
-    prev_usage = (existing_payload.get("meta") or {}).get("odds_usage") or {}
+    prev_usage = load_odds_usage(docs_dir, existing_payload)
     prev_live_fetches = (
         int(prev_usage.get("live_loop_fetches", 0) or 0)
         if prev_usage.get("date") == context["today_str"]
@@ -1007,6 +1041,7 @@ def run_inference(
             )
 
     print(f"Power Rankings computed for {len(power_rankings)} teams | Predicted {len(game_predictions)} games.")
+    save_odds_usage(docs_dir, odds_usage)
 
     print("\n[Infer 3/4] Scoring Tim Hortons & Full Slate Skaters (Empirical Bayes + Matchup D-Mult)...")
 

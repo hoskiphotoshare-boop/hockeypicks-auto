@@ -2,9 +2,12 @@
 
 from __future__ import annotations
 
+import json
+import os
+import tempfile
 import unittest
 
-from main_pipeline import select_odds_markets
+from main_pipeline import load_odds_usage, save_odds_usage, select_odds_markets
 
 
 class TestSelectOddsMarkets(unittest.TestCase):
@@ -85,6 +88,30 @@ class TestSelectOddsMarkets(unittest.TestCase):
             ),
             "h2h,spreads,totals",
         )
+
+
+class TestOddsUsageSidecar(unittest.TestCase):
+    def test_prefers_payload_meta(self) -> None:
+        usage = load_odds_usage("/nonexistent", {"meta": {"odds_usage": {"date": "2026-11-29"}}})
+        self.assertEqual(usage["date"], "2026-11-29")
+
+    def test_falls_back_to_sidecar_when_payload_is_sanitized(self) -> None:
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "odds_usage.json"), "w", encoding="utf-8") as f:
+                json.dump({"date": "2026-11-29", "live_loop_fetches": 2}, f)
+            usage = load_odds_usage(d, {"meta": {}})
+        self.assertEqual(usage["live_loop_fetches"], 2)
+
+    def test_missing_sidecar_is_empty(self) -> None:
+        self.assertEqual(load_odds_usage("/nonexistent", None), {})
+
+    def test_save_roundtrip(self) -> None:
+        with tempfile.TemporaryDirectory() as d:
+            usage = {"date": "2026-11-29", "line_markets_fetches": 1, "markets": "h2h"}
+            save_odds_usage(d, usage)
+            with open(os.path.join(d, "odds_usage.json"), encoding="utf-8") as f:
+                loaded = json.load(f)
+        self.assertEqual(loaded, usage)
 
 
 if __name__ == "__main__":
