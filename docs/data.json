@@ -12,7 +12,7 @@
     "active_game_type": 2,
     "skater_baseline_source": "2026 Regular + 2025 Playoffs",
     "tims_status": "empty_404",
-    "odds_enabled": true,
+    "odds_enabled": false,
     "availability": {
       "injury_source": "espn",
       "injury_count": 121,
@@ -3396,119 +3396,5 @@
       "wave": 2,
       "wave_et": "5:00 PM ET"
     }
-  ],
-  "feature_importance": {
-    "skater": [
-      {
-        "feature": "I_F_xGoals_with_earned_rebounds_scoreFlurryAdjusted_per_game",
-        "importance": 0.1424
-      },
-      {
-        "feature": "I_F_xGoals_with_earned_rebounds_scoreAdjusted_per_game",
-        "importance": 0.0841
-      },
-      {
-        "feature": "I_F_xGoals_with_earned_rebounds_per_game",
-        "importance": 0.0716
-      },
-      {
-        "feature": "I_F_flurryScoreVenueAdjustedxGoals_per_game",
-        "importance": 0.0463
-      },
-      {
-        "feature": "I_F_scoreVenueAdjustedxGoals_per_game",
-        "importance": 0.0434
-      },
-      {
-        "feature": "I_F_xPlayContinuedInZone_per_game",
-        "importance": 0.0331
-      },
-      {
-        "feature": "I_F_flurryAdjustedxGoals_per_game",
-        "importance": 0.0314
-      },
-      {
-        "feature": "I_F_xGoalsFromxReboundsOfShots_per_game",
-        "importance": 0.0277
-      },
-      {
-        "feature": "OnIce_F_goals_per_game",
-        "importance": 0.0259
-      },
-      {
-        "feature": "I_F_xGoals_per_game",
-        "importance": 0.0239
-      },
-      {
-        "feature": "gameScore_per_game",
-        "importance": 0.0172
-      },
-      {
-        "feature": "I_F_xRebounds_per_game",
-        "importance": 0.0171
-      },
-      {
-        "feature": "I_F_mediumDangerGoals_per_game",
-        "importance": 0.0168
-      },
-      {
-        "feature": "OnIce_F_lowDangerxGoals_per_game",
-        "importance": 0.0125
-      },
-      {
-        "feature": "OnIce_F_xGoalsFromxReboundsOfShots_per_game",
-        "importance": 0.0124
-      }
-    ],
-    "pairwise": [
-      {
-        "feature": "Blended_WinPct_diff",
-        "importance": 0.1294
-      },
-      {
-        "feature": "Elo_diff",
-        "importance": 0.1207
-      },
-      {
-        "feature": "Blended_GD_GP_diff",
-        "importance": 0.1007
-      },
-      {
-        "feature": "EWMA_WinPct_diff",
-        "importance": 0.0995
-      },
-      {
-        "feature": "EWMA_GD_diff",
-        "importance": 0.081
-      },
-      {
-        "feature": "Prior_FenwickPct_diff",
-        "importance": 0.0582
-      },
-      {
-        "feature": "Team_GSAx_per_game_diff",
-        "importance": 0.0483
-      },
-      {
-        "feature": "Is_B2B_diff",
-        "importance": 0.0453
-      },
-      {
-        "feature": "Starter_SavePct_diff",
-        "importance": 0.0438
-      },
-      {
-        "feature": "Is_B2B_Away",
-        "importance": 0.0398
-      },
-      {
-        "feature": "Prior_GD_diff",
-        "importance": 0.039
-      },
-      {
-        "feature": "Top3_Points_per_game_diff",
-        "importance": 0.0284
-      }
-    ]
-  }
+  ]
 }

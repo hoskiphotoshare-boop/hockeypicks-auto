@@ -54,6 +54,20 @@ class PublicDocsGuardExtendedTests(unittest.TestCase):
             errors = check_docs(tmp)
             self.assertTrue(any("odds_usage" in e for e in errors))
 
+    def test_detects_data_odds_enabled_and_feature_importance(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            docs = Path(tmp) / "docs"
+            docs.mkdir()
+            (docs / "data.json").write_text(json.dumps({
+                "meta": {"odds_enabled": True},
+                "games": [],
+                "feature_importance": {"skater": []},
+            }))
+            (docs / "cup_futures.json").write_text(json.dumps({"meta": {"odds_enabled": False}, "teams": [], "summary": {}}))
+            errors = check_docs(tmp)
+            self.assertTrue(any("odds_enabled" in e for e in errors))
+            self.assertTrue(any("feature_importance" in e for e in errors))
+
     def test_detects_new_game_keys(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             docs = Path(tmp) / "docs"

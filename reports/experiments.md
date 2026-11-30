@@ -18,9 +18,9 @@ Walk-forward backtest window: **2022–2026** (train on all prior seasons, test 
 
 | Date | Model | Metric | Before | After | Decision |
 |---|---|---|---:|---:|---|
-| 2026-11-27 | Spread logistic (Brier) | Brier | 0.2199 (base) | **0.2128** | ✅ Accept — validated |
-| 2026-11-27 | Spread log loss | LogLoss | 0.6316 (base) | **0.6153** | ✅ Accept |
-| 2026-11-27 | Total over-5.5 (Brier) | Brier | 0.2447 (base) | 0.2449 | ❌ Reject — experimental, no auto-stake |
+| 2026-11-29 | Spread logistic (Brier) | Brier | 0.2198 (base) | **0.2127** | ✅ Accept — validated |
+| 2026-11-29 | Spread log loss | LogLoss | 0.6315 (base) | **0.6152** | ✅ Accept (accuracy 67.47%) |
+| 2026-11-29 | Total over-5.5 (Brier) | Brier | 0.2446 (base) | 0.2448 | ❌ Reject — experimental, no auto-stake |
 | 2026-11-24 | Fatigue (3 features) | Brier | 0.2288 | 0.2299 | ❌ Reject (see `scripts/eval_fatigue_features.py`) |
 | 2026-11-24 | Fatigue threshold/interaction | Brier | 0.2288 | 0.2299 | ❌ Reject |
 | 2026-11-25 | Depth (Top-3 vs depth split) | Brier/ΔAUC | — | −0.00002 / +0.00005 | ❌ Reject |
@@ -36,3 +36,4 @@ Walk-forward backtest window: **2022–2026** (train on all prior seasons, test 
 - **Spread logistic + margin regressor**: validated, normal +EV and Quarter-Kelly.
 - **Rolling pre-game team form (Elo, xG%, Fenwick%, GSAx, save%)**: core schema.
 - **Pre-game rolling features helper** (`src/features.py`): centralizes the NFL-style `(cumsum - current) / prior_n` pattern.
+- **Calibration manifest** (`models/calibration.json`, 2026-11-29): `enabled` is derived from measured improvement, not assumed. Current: pairwise temperature ✅, spread ✅, total over-5.5 ❌.

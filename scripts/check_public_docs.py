@@ -44,9 +44,14 @@ def check_docs(root: str | Path = ".") -> list[str]:
         return [f"invalid docs/data.json: {exc}"]
     if "calls_admin" in data:
         errors.append("docs/data.json contains calls_admin")
+    if "feature_importance" in data:
+        errors.append("docs/data.json contains feature_importance")
     meta = data.get("meta")
-    if isinstance(meta, dict) and "odds_usage" in meta:
-        errors.append("docs/data.json contains meta.odds_usage")
+    if isinstance(meta, dict):
+        if "odds_usage" in meta:
+            errors.append("docs/data.json contains meta.odds_usage")
+        if meta.get("odds_enabled"):
+            errors.append("docs/data.json meta.odds_enabled must be false")
     for game in data.get("games") or []:
         if not isinstance(game, dict):
             continue

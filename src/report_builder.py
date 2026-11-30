@@ -39,9 +39,11 @@ def sanitize_public_payload(payload: dict[str, Any]) -> dict[str, Any]:
         return payload
     out = copy.deepcopy(payload)
     out.pop("calls_admin", None)
+    out.pop("feature_importance", None)
     meta = out.get("meta")
     if isinstance(meta, dict):
         meta.pop("odds_usage", None)
+        meta["odds_enabled"] = False
     games = out.get("games")
     if isinstance(games, list):
         for game in games:
