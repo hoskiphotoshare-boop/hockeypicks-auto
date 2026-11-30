@@ -2,6 +2,11 @@ name: Hockeypicks Automated AI Pipeline
 
 on:
   workflow_dispatch:
+    inputs:
+      line_markets:
+        description: "Force h2h,spreads,totals even outside the 10:17/16:17 ET slots (manual use only)"
+        type: boolean
+        default: false
   # Thrice-daily ET runs (12:01 AM ET post-midnight Tims release, 10:17 AM ET
   # morning, 4:17 PM ET pre-puck drop) are dispatched externally by Google Apps Script
   # (scripts/gas_hockeypicks_dispatcher.gs) via workflow_dispatch on exact
@@ -48,6 +53,7 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           HP_ADMIN_PUBLISH_TOKEN: ${{ secrets.HP_ADMIN_PUBLISH_TOKEN }}
+          HP_FORCE_LINE_MARKETS: ${{ inputs.line_markets && '1' || '0' }}
         run: python main_pipeline.py --mode full
 
       - name: Check public docs contain no admin odds

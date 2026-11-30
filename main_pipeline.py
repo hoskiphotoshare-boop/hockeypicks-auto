@@ -114,6 +114,31 @@ from src.tims_tracker import (
 ARTIFACT_SCHEMA_VERSION = 4
 
 
+def select_odds_markets(
+    *,
+    odds_policy: str,
+    current_hour: int | None,
+    prev_line_fetches: int,
+    force_line_markets: bool = False,
+    line_hours: set[int] | tuple[int, ...] = (10, 16),
+    max_line_fetches: int = 2,
+) -> str:
+    """Choose the Odds API markets string for this run.
+
+    Line markets (``spreads``+``totals``) cost 3 credits per call versus 1 for
+    ``h2h`` alone, so they are limited to the scheduled 10:17/16:17 ET runs and
+    hard-capped per ET day. ``force_line_markets`` is the manual override used by
+    the ``hockeypicks_run.yml`` dispatch input; it still respects the daily cap.
+    """
+    if odds_policy != "always":
+        return "h2h"
+    if prev_line_fetches >= max_line_fetches:
+        return "h2h"
+    if force_line_markets or (current_hour is not None and current_hour in set(line_hours)):
+        return "h2h,spreads,totals"
+    return "h2h"
+
+
 def _determine_skater_target_years(
     archive_dir: str,
     historical_years: list[int],
@@ -889,16 +914,20 @@ def run_inference(
             line_hours = {int(x.strip()) for x in line_hours_raw.split(",") if x.strip()}
         except ValueError:
             line_hours = {10, 16}
+        force_line_markets = os.environ.get("HP_FORCE_LINE_MARKETS", "").strip() == "1"
         current_hour = context["now_et"].hour if hasattr(context.get("now_et"), "hour") else None
         if current_hour is None:
             try:
                 current_hour = datetime.now().astimezone().hour
             except Exception:
                 current_hour = None
-        if odds_policy == "always" and current_hour in line_hours and prev_line_fetches < 2:
-            markets = "h2h,spreads,totals"
-        else:
-            markets = "h2h"
+        markets = select_odds_markets(
+            odds_policy=odds_policy,
+            current_hour=current_hour,
+            prev_line_fetches=prev_line_fetches,
+            force_line_markets=force_line_markets,
+            line_hours=line_hours,
+        )
 
     league_total_prior = 6.24
     if trained_state is not None:
