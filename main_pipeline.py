@@ -132,9 +132,13 @@ def select_odds_markets(
     """
     if odds_policy != "always":
         return "h2h"
+    # Manual override (workflow_dispatch input) is explicit and may bypass the
+    # daily cap; automated runs stay capped.
+    if force_line_markets:
+        return "h2h,spreads,totals"
     if prev_line_fetches >= max_line_fetches:
         return "h2h"
-    if force_line_markets or (current_hour is not None and current_hour in set(line_hours)):
+    if current_hour is not None and current_hour in set(line_hours):
         return "h2h,spreads,totals"
     return "h2h"
 

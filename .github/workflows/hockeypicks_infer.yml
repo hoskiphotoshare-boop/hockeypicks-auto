@@ -8,6 +8,10 @@ on:
         required: false
         default: ""
         type: string
+      line_markets:
+        description: "Force h2h,spreads,totals (manual use only; bypasses the 2/day cap)"
+        type: boolean
+        default: false
   # Scheduled triggers are dispatched externally by Google Apps Script
   # (scripts/gas_hockeypicks_dispatcher.gs) via workflow_dispatch on exact
   # America/New_York wall-clock times (11:00 AM, 12:00 PM, 4:30 PM, 10:00 PM ET)
@@ -50,6 +54,7 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           HP_ADMIN_PUBLISH_TOKEN: ${{ secrets.HP_ADMIN_PUBLISH_TOKEN }}
+          HP_FORCE_LINE_MARKETS: ${{ inputs.line_markets && '1' || '0' }}
         run: python main_pipeline.py --mode infer
 
       - name: Check public docs contain no admin odds

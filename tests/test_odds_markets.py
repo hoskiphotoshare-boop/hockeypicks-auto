@@ -35,13 +35,23 @@ class TestSelectOddsMarkets(unittest.TestCase):
             "h2h,spreads,totals",
         )
 
-    def test_force_still_respects_daily_cap(self) -> None:
+    def test_force_bypasses_daily_cap(self) -> None:
         self.assertEqual(
             select_odds_markets(
                 odds_policy="always",
                 current_hour=19,
                 prev_line_fetches=2,
                 force_line_markets=True,
+            ),
+            "h2h,spreads,totals",
+        )
+
+    def test_scheduled_hour_still_capped(self) -> None:
+        self.assertEqual(
+            select_odds_markets(
+                odds_policy="always",
+                current_hour=10,
+                prev_line_fetches=2,
             ),
             "h2h",
         )
