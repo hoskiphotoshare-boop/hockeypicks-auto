@@ -2,8 +2,8 @@
   "meta": {
     "status": "live",
     "run_mode": "infer",
-    "updated_utc": "2026-12-01 00:04:36 UTC",
-    "updated_et": "2026-11-30 07:04 PM ET",
+    "updated_utc": "2026-12-01 00:16:46 UTC",
+    "updated_et": "2026-11-30 07:16 PM ET",
     "today_date": "2026-11-30",
     "nhl_season": "20262027",
     "nhl_season_label": "2026-27",
@@ -1483,14 +1483,24 @@
       "wave_et": "1:00 PM ET",
       "goals": 1,
       "game_state": "OFF"
+    },
+    {
+      "player": "Jackson Blake",
+      "team": "CAR",
+      "opponent": "NYR",
+      "group": "2",
+      "wave": 2,
+      "wave_et": "7:00 PM ET",
+      "goals": 1,
+      "game_state": "LIVE"
     }
   ],
   "tims_scoreboard_meta": {
     "date": "2026-11-30",
     "previous_day": false,
-    "all_final": true,
-    "scorers": 1,
-    "goals": 1
+    "all_final": false,
+    "scorers": 2,
+    "goals": 2
   },
   "slate_top_scorers": [
     {
@@ -2473,12 +2483,12 @@
       "is_today": true,
       "start_time_utc": "2026-12-01T00:00:00Z",
       "start_time_et": "7:00 PM ET",
-      "game_state": "PRE",
+      "game_state": "LIVE",
       "game_type": 2,
       "away": "CAR",
       "home": "NYR",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 1,
+      "home_score": 0,
       "away_prob": 68.3,
       "home_prob": 31.7,
       "home_roster_churn": 0.0,
@@ -2530,12 +2540,12 @@
       "is_today": true,
       "start_time_utc": "2026-12-01T00:00:00Z",
       "start_time_et": "7:00 PM ET",
-      "game_state": "PRE",
+      "game_state": "LIVE",
       "game_type": 2,
       "away": "CBJ",
       "home": "PIT",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 1,
       "away_prob": 50.5,
       "home_prob": 49.5,
       "home_roster_churn": 0.0,
@@ -2623,7 +2633,7 @@
       },
       "home_goalie": {
         "name": "Anthony Stolarz",
-        "confirmation": "Likely",
+        "confirmation": "Confirmed",
         "sv_pct": 0.907
       },
       "away_injuries": [
@@ -2674,12 +2684,12 @@
       "home_top3_pts": 92,
       "away_goalie": {
         "name": "Drew Commesso",
-        "confirmation": "Likely",
+        "confirmation": "Confirmed",
         "sv_pct": 0.88
       },
       "home_goalie": {
         "name": "Stuart Skinner",
-        "confirmation": "Likely",
+        "confirmation": "Confirmed",
         "sv_pct": 0.891
       },
       "away_injuries": [
@@ -3798,7 +3808,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-01T00:04:25.760023+00:00"
+        "closing_at": "2026-12-01T00:16:32.452837+00:00"
       },
       {
         "id": 2026020434,
@@ -3817,7 +3827,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-01T00:04:25.760023+00:00"
+        "closing_at": "2026-12-01T00:16:32.452837+00:00"
       },
       {
         "id": 2026020435,
@@ -3836,7 +3846,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-01T00:04:25.760023+00:00"
+        "closing_at": "2026-12-01T00:16:32.452837+00:00"
       },
       {
         "id": 2026020436,
@@ -3855,7 +3865,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-01T00:04:25.760023+00:00"
+        "closing_at": "2026-12-01T00:16:32.452837+00:00"
       },
       {
         "id": 2026020438,
@@ -3874,7 +3884,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-01T00:04:25.760023+00:00"
+        "closing_at": "2026-12-01T00:16:32.452837+00:00"
       },
       {
         "id": 2026020439,
@@ -3893,7 +3903,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-01T00:04:25.760023+00:00"
+        "closing_at": "2026-12-01T00:16:32.452837+00:00"
       },
       {
         "id": 2026020437,
@@ -3912,7 +3922,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-01T00:04:25.760023+00:00"
+        "closing_at": "2026-12-01T00:16:32.452837+00:00"
       },
       {
         "id": 2026020440,
@@ -3931,7 +3941,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-01T00:04:25.760023+00:00"
+        "closing_at": "2026-12-01T00:16:32.452837+00:00"
       },
       {
         "id": 2026020441,
@@ -3950,7 +3960,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-01T00:04:25.760023+00:00"
+        "closing_at": "2026-12-01T00:16:32.452837+00:00"
       },
       {
         "id": 2026020442,
@@ -3969,7 +3979,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-01T00:04:25.760023+00:00"
+        "closing_at": "2026-12-01T00:16:32.452837+00:00"
       },
       {
         "id": 2026020443,
@@ -3988,7 +3998,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-01T00:04:25.760023+00:00"
+        "closing_at": "2026-12-01T00:16:32.452837+00:00"
       },
       {
         "id": 2026020444,
@@ -4007,7 +4017,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-01T00:04:25.760023+00:00"
+        "closing_at": "2026-12-01T00:16:32.452837+00:00"
       }
     ]
   },
@@ -4029,7 +4039,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-01T00:04:25.760023+00:00"
+      "closing_at": "2026-12-01T00:16:32.452837+00:00"
     },
     {
       "id": 2026020434,
@@ -4048,7 +4058,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-01T00:04:25.760023+00:00"
+      "closing_at": "2026-12-01T00:16:32.452837+00:00"
     },
     {
       "id": 2026020435,
@@ -4067,7 +4077,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-01T00:04:25.760023+00:00"
+      "closing_at": "2026-12-01T00:16:32.452837+00:00"
     },
     {
       "id": 2026020436,
@@ -4086,7 +4096,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-01T00:04:25.760023+00:00"
+      "closing_at": "2026-12-01T00:16:32.452837+00:00"
     },
     {
       "id": 2026020438,
@@ -4105,7 +4115,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-01T00:04:25.760023+00:00"
+      "closing_at": "2026-12-01T00:16:32.452837+00:00"
     },
     {
       "id": 2026020439,
@@ -4124,7 +4134,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-01T00:04:25.760023+00:00"
+      "closing_at": "2026-12-01T00:16:32.452837+00:00"
     },
     {
       "id": 2026020437,
@@ -4143,7 +4153,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-01T00:04:25.760023+00:00"
+      "closing_at": "2026-12-01T00:16:32.452837+00:00"
     },
     {
       "id": 2026020440,
@@ -4162,7 +4172,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-01T00:04:25.760023+00:00"
+      "closing_at": "2026-12-01T00:16:32.452837+00:00"
     },
     {
       "id": 2026020441,
@@ -4181,7 +4191,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-01T00:04:25.760023+00:00"
+      "closing_at": "2026-12-01T00:16:32.452837+00:00"
     },
     {
       "id": 2026020442,
@@ -4200,7 +4210,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-01T00:04:25.760023+00:00"
+      "closing_at": "2026-12-01T00:16:32.452837+00:00"
     },
     {
       "id": 2026020443,
@@ -4219,7 +4229,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-01T00:04:25.760023+00:00"
+      "closing_at": "2026-12-01T00:16:32.452837+00:00"
     },
     {
       "id": 2026020444,
@@ -4238,7 +4248,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-01T00:04:25.760023+00:00"
+      "closing_at": "2026-12-01T00:16:32.452837+00:00"
     }
   ],
   "tims_board_players": [
