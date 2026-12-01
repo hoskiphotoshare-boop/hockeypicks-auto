@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-01T15:18:51.158617+00:00",
+  "updated_utc": "2026-12-01T21:18:57.963493+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-11-26T04:15:27.584591+00:00",
@@ -48,201 +48,201 @@
     "goals": [
       {
         "feature": "prior_sh_pct",
-        "mean_abs": 0.23333734881268606
+        "mean_abs": 0.2348522703099597
       },
       {
         "feature": "prior_g_pg",
-        "mean_abs": 0.2226038313871573
+        "mean_abs": 0.22153105933323622
       },
       {
         "feature": "roll5_toi_min",
-        "mean_abs": 0.11172055793442061
-      },
-      {
-        "feature": "roll10_sog",
-        "mean_abs": 0.058765280432356785
+        "mean_abs": 0.11452335497155548
       },
       {
         "feature": "roll10_toi_min",
-        "mean_abs": 0.05862260093069978
+        "mean_abs": 0.05924894640393818
+      },
+      {
+        "feature": "roll10_sog",
+        "mean_abs": 0.05893289720207209
       },
       {
         "feature": "prior_sog_pg",
-        "mean_abs": 0.0417783558175186
+        "mean_abs": 0.04111749728413445
       },
       {
         "feature": "prior_team_save_pct",
-        "mean_abs": 0.03747910690677545
+        "mean_abs": 0.03739519084405929
       },
       {
         "feature": "prior_opp_gf_pg",
-        "mean_abs": 0.034517469926892995
+        "mean_abs": 0.034572030008077397
       },
       {
         "feature": "roll5_sog",
-        "mean_abs": 0.02902333346045321
+        "mean_abs": 0.029544664804483284
       },
       {
         "feature": "prior_a_pg",
-        "mean_abs": 0.023276548780057908
+        "mean_abs": 0.023436555753175395
       },
       {
         "feature": "roll10_points",
-        "mean_abs": 0.023195511227846653
+        "mean_abs": 0.023322673691474508
       },
       {
         "feature": "is_home",
-        "mean_abs": 0.019040463453832646
+        "mean_abs": 0.01903330748181851
       }
     ],
     "assists": [
       {
         "feature": "prior_a_pg",
-        "mean_abs": 0.4385235932569907
+        "mean_abs": 0.4320661726211394
       },
       {
         "feature": "roll5_toi_min",
-        "mean_abs": 0.11647582231203668
+        "mean_abs": 0.11971800403762861
       },
       {
         "feature": "roll10_toi_min",
-        "mean_abs": 0.09168880035826678
+        "mean_abs": 0.09355871401459666
       },
       {
         "feature": "prior_p_pg",
-        "mean_abs": 0.07159888863426186
+        "mean_abs": 0.07043700398513504
       },
       {
         "feature": "prior_opp_gf_pg",
-        "mean_abs": 0.03420865839367545
-      },
-      {
-        "feature": "roll10_sog",
-        "mean_abs": 0.0341908340625451
+        "mean_abs": 0.03424196882138084
       },
       {
         "feature": "roll10_points",
-        "mean_abs": 0.03393516838436373
+        "mean_abs": 0.03398613818179119
+      },
+      {
+        "feature": "roll10_sog",
+        "mean_abs": 0.03391063176160161
       },
       {
         "feature": "prior_team_save_pct",
-        "mean_abs": 0.025869515960086364
+        "mean_abs": 0.025897100928973352
       },
       {
         "feature": "prior_sog_pg",
-        "mean_abs": 0.02269052005030674
+        "mean_abs": 0.02244014539738529
       },
       {
         "feature": "prior_g_pg",
-        "mean_abs": 0.02250244782637102
+        "mean_abs": 0.022374384812452276
       },
       {
         "feature": "is_home",
-        "mean_abs": 0.02208526508390335
+        "mean_abs": 0.022099069425669627
       },
       {
         "feature": "opp_ga_pg",
-        "mean_abs": 0.019689976147116723
+        "mean_abs": 0.01967901860244862
       }
     ],
     "points": [
       {
         "feature": "prior_a_pg",
-        "mean_abs": 0.4241643268930431
+        "mean_abs": 0.4174682786118554
       },
       {
         "feature": "roll5_toi_min",
-        "mean_abs": 0.2253693507545582
+        "mean_abs": 0.23142965217035763
       },
       {
         "feature": "prior_sh_pct",
-        "mean_abs": 0.2235903125794463
+        "mean_abs": 0.22508992742405592
       },
       {
         "feature": "prior_g_pg",
-        "mean_abs": 0.2011776312103854
+        "mean_abs": 0.20023247904261274
       },
       {
         "feature": "roll10_toi_min",
-        "mean_abs": 0.14975750112632666
+        "mean_abs": 0.15225676242479813
       },
       {
         "feature": "roll10_sog",
-        "mean_abs": 0.09089349874904175
+        "mean_abs": 0.09056236355802579
       },
       {
         "feature": "prior_p_pg",
-        "mean_abs": 0.0827690635582436
+        "mean_abs": 0.08144183586634567
       },
       {
         "feature": "prior_opp_gf_pg",
-        "mean_abs": 0.06731301326434254
+        "mean_abs": 0.06738162989420393
       },
       {
         "feature": "prior_team_save_pct",
-        "mean_abs": 0.061533809645857654
+        "mean_abs": 0.06146406771572241
       },
       {
         "feature": "prior_sog_pg",
-        "mean_abs": 0.05975629303433706
+        "mean_abs": 0.058615958559620866
       },
       {
         "feature": "roll10_points",
-        "mean_abs": 0.056708075122638764
+        "mean_abs": 0.056888497922932955
       },
       {
         "feature": "is_home",
-        "mean_abs": 0.041125728537735995
+        "mean_abs": 0.04113237690748814
       }
     ],
     "sog": [
       {
         "feature": "prior_sog_pg",
-        "mean_abs": 0.3990543361492163
+        "mean_abs": 0.389492434828869
       },
       {
         "feature": "roll10_sog",
-        "mean_abs": 0.07047429646787866
+        "mean_abs": 0.07063163139984809
       },
       {
         "feature": "roll5_toi_min",
-        "mean_abs": 0.06749968517480331
+        "mean_abs": 0.06948557357318942
       },
       {
         "feature": "prior_p_pg",
-        "mean_abs": 0.05388809160732811
+        "mean_abs": 0.05279582451448412
       },
       {
         "feature": "roll10_toi_min",
-        "mean_abs": 0.03156853212482262
+        "mean_abs": 0.032228580895973954
       },
       {
         "feature": "prior_a_pg",
-        "mean_abs": 0.029961632021603856
+        "mean_abs": 0.02988743410776382
       },
       {
         "feature": "roll5_sog",
-        "mean_abs": 0.019977242745311104
+        "mean_abs": 0.020324240967221678
       },
       {
         "feature": "prior_opp_gf_pg",
-        "mean_abs": 0.01666146850367889
+        "mean_abs": 0.016711667600213385
       },
       {
         "feature": "prior_team_gf_pg",
-        "mean_abs": 0.015828185062165556
+        "mean_abs": 0.01564084882060032
       },
       {
         "feature": "prior_g_pg",
-        "mean_abs": 0.014968557298954336
+        "mean_abs": 0.014909400409505955
       },
       {
         "feature": "is_home",
-        "mean_abs": 0.013307170136717505
+        "mean_abs": 0.013238289605492984
       },
       {
         "feature": "roll10_points",
-        "mean_abs": 0.011706174516262758
+        "mean_abs": 0.011732088290901065
       }
     ]
   },
@@ -3930,6 +3930,133 @@
         }
       }
     },
+    "8477955": {
+      "name": "Jared McCann",
+      "team": "SEA",
+      "position": "L",
+      "stats": {
+        "goals": {
+          "pred": 0.12855917711555956,
+          "base_prior": -0.9555114450274363,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.359215646982193
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.3186698257923126
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.2276199609041214
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.14084894955158234
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.08919009566307068
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.0694943368434906
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.1557779661566019,
+          "base_prior": -0.9555114450274363,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.39044609665870667
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.33343708515167236
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.2420491725206375
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.06473331898450851
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.04733116924762726
+            },
+            {
+              "feature": "roll10_assists",
+              "contrib": -0.034099578857421875
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.285,
+          "base_prior": -1.9110228900548727,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.7496617436408997
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.38289812207221985
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.3232342805713415
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.30171846970915794
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.2202233811840415
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.11682550609111786
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.2017903470396996,
+          "base_prior": 0.8109302162163288,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.2603614628314972
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.23017041385173798
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.08218099176883698
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.06729866564273834
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.05793754383921623
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.054639458656311035
+            }
+          ]
+        }
+      }
+    },
     "8478498": {
       "name": "Jake DeBrusk",
       "team": "VAN",
@@ -4184,128 +4311,128 @@
         }
       }
     },
-    "8480039": {
-      "name": "Martin Necas",
-      "team": "COL",
+    "8484471": {
+      "name": "Emmitt Finnie",
+      "team": "DET",
       "position": "C",
       "stats": {
         "goals": {
-          "pred": 0.3661845980852842,
-          "base_prior": -0.719122666963206,
+          "pred": 0.24713356531858444,
+          "base_prior": -1.8417698898027164,
           "top": [
             {
-              "feature": "prior_g_pg",
-              "contrib": -0.28520679473876953
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.26657834649086
-            },
-            {
               "feature": "roll5_toi_min",
-              "contrib": 0.08448393642902374
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.07435105741024017
+              "contrib": 0.05206001549959183
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.04935576766729355
+              "contrib": 0.04689468815922737
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": 0.04273957386612892
+              "contrib": 0.043992944061756134
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.027534114196896553
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.018497377634048462
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.016966093331575394
             }
           ]
         },
         "assists": {
-          "pred": 0.6935359470963478,
-          "base_prior": -0.22957444164450025,
+          "pred": 0.3569913314938545,
+          "base_prior": -1.5735059032080372,
           "top": [
             {
-              "feature": "prior_a_pg",
-              "contrib": -0.5276029706001282
+              "feature": "roll10_toi_min",
+              "contrib": 0.08524361252784729
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.0819927304983139
+              "contrib": 0.0684879794716835
             },
             {
-              "feature": "roll10_toi_min",
-              "contrib": 0.052079763263463974
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.0416610948741436
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.039737556129693985
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.0355050228536129
             },
             {
               "feature": "roll10_points",
-              "contrib": 0.05099986866116524
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.040990520268678665
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.03217161446809769
+              "contrib": -0.0339655801653862
             }
           ]
         },
         "points": {
-          "pred": 1.06,
-          "base_prior": -0.9486971086077063,
+          "pred": 0.604,
+          "base_prior": -3.4152757930107533,
           "top": [
             {
-              "feature": "prior_a_pg",
-              "contrib": -0.5331912022083998
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.2540644099935889
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.25303518027067184
+              "feature": "roll10_toi_min",
+              "contrib": 0.12923655658960342
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.16647666692733765
+              "contrib": 0.12054799497127533
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.08855578303337097
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.05400240048766136
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.1024782620370388
+              "contrib": -0.05248408205807209
             },
             {
-              "feature": "roll10_toi_min",
-              "contrib": 0.0948193371295929
+              "feature": "roll10_points",
+              "contrib": -0.05071393772959709
             }
           ]
         },
         "sog": {
-          "pred": 2.427305806684494,
-          "base_prior": 0.9711673420999893,
+          "pred": 1.7879458629846572,
+          "base_prior": 0.38077249551779285,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.31354647874832153
+              "contrib": -0.09062159061431885
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.05511844530701637
+              "contrib": 0.04686480388045311
             },
             {
-              "feature": "prior_p_pg",
-              "contrib": -0.04758048430085182
+              "feature": "roll10_toi_min",
+              "contrib": 0.02444593608379364
             },
             {
-              "feature": "roll10_sog",
-              "contrib": 0.035738300532102585
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.018572941422462463
             },
             {
               "feature": "prior_a_pg",
-              "contrib": -0.03179499879479408
+              "contrib": -0.0166481826454401
             },
             {
-              "feature": "prior_g_pg",
-              "contrib": -0.02624894678592682
+              "feature": "prior_team_gf_pg",
+              "contrib": -0.015621588565409184
             }
           ]
         }
@@ -4433,133 +4560,6 @@
             {
               "feature": "prior_a_pg",
               "contrib": -0.039032187312841415
-            }
-          ]
-        }
-      }
-    },
-    "8484471": {
-      "name": "Emmitt Finnie",
-      "team": "DET",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.24713356531858444,
-          "base_prior": -1.8417698898027164,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.05206001549959183
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.04689468815922737
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.043992944061756134
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.027534114196896553
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.018497377634048462
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.016966093331575394
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.3569913314938545,
-          "base_prior": -1.5735059032080372,
-          "top": [
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.08524361252784729
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.0684879794716835
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.0416610948741436
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.039737556129693985
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.0355050228536129
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.0339655801653862
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.604,
-          "base_prior": -3.4152757930107533,
-          "top": [
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.12923655658960342
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.12054799497127533
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.08855578303337097
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.05400240048766136
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.05248408205807209
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.05071393772959709
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.7879458629846572,
-          "base_prior": 0.38077249551779285,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.09062159061431885
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.04686480388045311
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.02444593608379364
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.018572941422462463
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.0166481826454401
-            },
-            {
-              "feature": "prior_team_gf_pg",
-              "contrib": -0.015621588565409184
             }
           ]
         }
@@ -5327,133 +5327,6 @@
         }
       }
     },
-    "8484873": {
-      "name": "Cole Hutson",
-      "team": "WSH",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.1179082495458424,
-          "base_prior": -1.540445040947149,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.8241834044456482
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.37281322479248047
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": 0.07967861741781235
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.07105589658021927
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": 0.0564352385699749
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": 0.056429192423820496
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.5964610245108604,
-          "base_prior": -0.6931471805599453,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.3555653989315033
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.11802620440721512
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": 0.07378118485212326
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": 0.07224684953689575
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.06258120387792587
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.052358318120241165
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.714,
-          "base_prior": -2.2335922215070942,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.7786879800260067
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.33386923745274544
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.284509502351284
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": 0.1534598022699356
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": 0.12868208810687065
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.11801988667866681
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.7992578125596046,
-          "base_prior": 0.4519851237430572,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.26689544320106506
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": 0.12056485563516617
-            },
-            {
-              "feature": "prior_opp_save_pct",
-              "contrib": -0.05040663108229637
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": 0.03849133849143982
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.035795167088508606
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": 0.030357826501131058
-            }
-          ]
-        }
-      }
-    },
     "8478414": {
       "name": "Timo Meier",
       "team": "NJD",
@@ -5576,6 +5449,133 @@
             {
               "feature": "is_home",
               "contrib": 0.024866221472620964
+            }
+          ]
+        }
+      }
+    },
+    "8484873": {
+      "name": "Cole Hutson",
+      "team": "WSH",
+      "position": "D",
+      "stats": {
+        "goals": {
+          "pred": 0.1179082495458424,
+          "base_prior": -1.540445040947149,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.8241834044456482
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.37281322479248047
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": 0.07967861741781235
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.07105589658021927
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": 0.0564352385699749
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": 0.056429192423820496
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.5964610245108604,
+          "base_prior": -0.6931471805599453,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.3555653989315033
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.11802620440721512
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": 0.07378118485212326
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": 0.07224684953689575
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.06258120387792587
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.052358318120241165
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.714,
+          "base_prior": -2.2335922215070942,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.7786879800260067
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.33386923745274544
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.284509502351284
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": 0.1534598022699356
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": 0.12868208810687065
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.11801988667866681
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.7992578125596046,
+          "base_prior": 0.4519851237430572,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.26689544320106506
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": 0.12056485563516617
+            },
+            {
+              "feature": "prior_opp_save_pct",
+              "contrib": -0.05040663108229637
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": 0.03849133849143982
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.035795167088508606
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": 0.030357826501131058
             }
           ]
         }
@@ -6089,133 +6089,6 @@
         }
       }
     },
-    "8478445": {
-      "name": "Mathew Barzal",
-      "team": "NYI",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.3150048567354679,
-          "base_prior": -1.4500101755059984,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.1050979495048523
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.08044449985027313
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": 0.05150209739804268
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.04674229025840759
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.03203925862908363
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.023849746212363243
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.5917150553226471,
-          "base_prior": -0.4241572411203169,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.45457297563552856
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.09177463501691818
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.049820393323898315
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.03618699312210083
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.032025549560785294
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.02694600261747837
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.907,
-          "base_prior": -1.8741674166263154,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.45934942504391074
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.17221913486719131
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.10197436879388988
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.08185965195298195
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.07368829287588596
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": 0.06575175188481808
-            }
-          ]
-        },
-        "sog": {
-          "pred": 2.3581242448091504,
-          "base_prior": 0.8204866029365468,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.2623807489871979
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": 0.0583411380648613
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.056819189339876175
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.04105914756655693
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.020910460501909256
-            },
-            {
-              "feature": "prior_opp_save_pct",
-              "contrib": -0.019223429262638092
-            }
-          ]
-        }
-      }
-    },
     "8476399": {
       "name": "Blake Coleman",
       "team": "MIN",
@@ -6338,6 +6211,133 @@
             {
               "feature": "roll5_toi_min",
               "contrib": 0.017770977690815926
+            }
+          ]
+        }
+      }
+    },
+    "8478445": {
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "position": "C",
+      "stats": {
+        "goals": {
+          "pred": 0.3150048567354679,
+          "base_prior": -1.4500101755059984,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.1050979495048523
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.08044449985027313
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": 0.05150209739804268
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.04674229025840759
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.03203925862908363
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.023849746212363243
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.5917150553226471,
+          "base_prior": -0.4241572411203169,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.45457297563552856
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.09177463501691818
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.049820393323898315
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.03618699312210083
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.032025549560785294
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.02694600261747837
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.907,
+          "base_prior": -1.8741674166263154,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.45934942504391074
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.17221913486719131
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.10197436879388988
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.08185965195298195
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.07368829287588596
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": 0.06575175188481808
+            }
+          ]
+        },
+        "sog": {
+          "pred": 2.3581242448091504,
+          "base_prior": 0.8204866029365468,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.2623807489871979
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": 0.0583411380648613
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.056819189339876175
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.04105914756655693
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.020910460501909256
+            },
+            {
+              "feature": "prior_opp_save_pct",
+              "contrib": -0.019223429262638092
             }
           ]
         }
@@ -7613,133 +7613,6 @@
         }
       }
     },
-    "8486103": {
-      "name": "Ivar Stenberg",
-      "team": "SJS",
-      "position": "L",
-      "stats": {
-        "goals": {
-          "pred": 0.30285117216706275,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.8728963136672974
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.34632208943367004
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.09408573061227798
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.09206877648830414
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.06729423254728317
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.06611916422843933
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.9139240663647651,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 1.984601616859436
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.34155774116516113
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.14872652292251587
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.14571793377399445
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.11222962290048599
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.053655292838811874
-            }
-          ]
-        },
-        "points": {
-          "pred": 1.217,
-          "base_prior": -5.991464547107982,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 1.9658772982656956
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.8213436454534531
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.4920400232076645
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.37383562326431274
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.24281225353479385
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.20429839938879013
-            }
-          ]
-        },
-        "sog": {
-          "pred": 3.8686804757833477,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 3.4028701782226562
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.49074873328208923
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.12067864835262299
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.09054084122180939
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.09003787487745285
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.06071330979466438
-            }
-          ]
-        }
-      }
-    },
     "8478401": {
       "name": "Pavel Zacha",
       "team": "BOS",
@@ -7862,6 +7735,133 @@
             {
               "feature": "prior_g_pg",
               "contrib": -0.020574122667312622
+            }
+          ]
+        }
+      }
+    },
+    "8486103": {
+      "name": "Ivar Stenberg",
+      "team": "SJS",
+      "position": "L",
+      "stats": {
+        "goals": {
+          "pred": 0.30285117216706275,
+          "base_prior": -2.995732273553991,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.8728963136672974
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": 0.34632208943367004
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.09408573061227798
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.09206877648830414
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.06729423254728317
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.06611916422843933
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.9139240663647651,
+          "base_prior": -2.995732273553991,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 1.984601616859436
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.34155774116516113
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.14872652292251587
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": 0.14571793377399445
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.11222962290048599
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.053655292838811874
+            }
+          ]
+        },
+        "points": {
+          "pred": 1.217,
+          "base_prior": -5.991464547107982,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 1.9658772982656956
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.8213436454534531
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": 0.4920400232076645
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.37383562326431274
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.24281225353479385
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.20429839938879013
+            }
+          ]
+        },
+        "sog": {
+          "pred": 3.8686804757833477,
+          "base_prior": -2.995732273553991,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": 3.4028701782226562
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.49074873328208923
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.12067864835262299
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.09054084122180939
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.09003787487745285
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.06071330979466438
             }
           ]
         }
@@ -10915,133 +10915,6 @@
         }
       }
     },
-    "8483491": {
-      "name": "Ivan Miroshnichenko",
-      "team": "WSH",
-      "position": "L",
-      "stats": {
-        "goals": {
-          "pred": 0.136859953469038,
-          "base_prior": -1.8718021769015913,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.2510680556297302
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.2194110006093979
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.11676395684480667
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.06221979856491089
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.037708256393671036
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.03463340550661087
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.11777441272437572,
-          "base_prior": -2.5649493574615367,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.606482982635498
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.303433358669281
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.1610020101070404
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.04647519811987877
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.045288193970918655
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.04387914389371872
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.255,
-          "base_prior": -4.436751534363128,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.6039040100295097
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.5545014142990112
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.2777659669518471
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.209041191264987
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.10869499668478966
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.07851254940032959
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.0425999200820921,
-          "base_prior": -0.08004270767353637,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.14638613164424896
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.08092310279607773
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.04960465058684349
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.04848407208919525
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.03646453097462654
-            },
-            {
-              "feature": "prior_opp_save_pct",
-              "contrib": -0.025248492136597633
-            }
-          ]
-        }
-      }
-    },
     "8484860": {
       "name": "Matvei Gridin",
       "team": "CGY",
@@ -11169,128 +11042,128 @@
         }
       }
     },
-    "8475170": {
-      "name": "Brayden Schenn",
-      "team": "NYI",
-      "position": "C",
+    "8483491": {
+      "name": "Ivan Miroshnichenko",
+      "team": "WSH",
+      "position": "L",
       "stats": {
         "goals": {
-          "pred": 0.21561361102014778,
-          "base_prior": -1.491654876777717,
+          "pred": 0.136859953469038,
+          "base_prior": -1.8718021769015913,
           "top": [
             {
+              "feature": "roll5_toi_min",
+              "contrib": -0.2510680556297302
+            },
+            {
               "feature": "prior_sh_pct",
-              "contrib": -0.1513994336128235
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.09010808169841766
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.07044176012277603
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.027585521340370178
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": -0.025991350412368774
+              "contrib": -0.2194110006093979
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": 0.024314630776643753
+              "contrib": -0.11676395684480667
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.06221979856491089
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.037708256393671036
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.03463340550661087
             }
           ]
         },
         "assists": {
-          "pred": 0.27380507708787916,
-          "base_prior": -1.3375041969504586,
+          "pred": 0.11777441272437572,
+          "base_prior": -2.5649493574615367,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.1201096773147583
+              "contrib": 0.606482982635498
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.04194008186459541
+              "contrib": -0.303433358669281
             },
             {
-              "feature": "roll10_sog",
-              "contrib": -0.03625847026705742
+              "feature": "roll10_toi_min",
+              "contrib": -0.1610020101070404
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.028008848428726196
+              "contrib": 0.04647519811987877
             },
             {
-              "feature": "prior_sog_pg",
-              "contrib": -0.027798349037766457
+              "feature": "roll10_sog",
+              "contrib": -0.045288193970918655
             },
             {
-              "feature": "is_home",
-              "contrib": 0.025499442592263222
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.04387914389371872
             }
           ]
         },
         "points": {
-          "pred": 0.49,
-          "base_prior": -2.8291590737281753,
+          "pred": 0.255,
+          "base_prior": -4.436751534363128,
           "top": [
             {
-              "feature": "prior_sh_pct",
-              "contrib": -0.1515244515176164
-            },
-            {
               "feature": "prior_a_pg",
-              "contrib": -0.1244660303927958
+              "contrib": 0.6039040100295097
             },
             {
-              "feature": "roll10_sog",
-              "contrib": -0.10670023038983345
+              "feature": "roll5_toi_min",
+              "contrib": -0.5545014142990112
             },
             {
-              "feature": "prior_g_pg",
-              "contrib": -0.0861476743593812
+              "feature": "roll10_toi_min",
+              "contrib": -0.2777659669518471
             },
             {
-              "feature": "prior_sog_pg",
-              "contrib": -0.055383870378136635
+              "feature": "prior_sh_pct",
+              "contrib": -0.209041191264987
             },
             {
-              "feature": "is_home",
-              "contrib": 0.044814322143793106
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.10869499668478966
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.07851254940032959
             }
           ]
         },
         "sog": {
-          "pred": 1.4590866973996162,
-          "base_prior": 0.3970968584376478,
+          "pred": 1.0425999200820921,
+          "base_prior": -0.08004270767353637,
           "top": [
             {
+              "feature": "roll5_toi_min",
+              "contrib": -0.14638613164424896
+            },
+            {
               "feature": "prior_sog_pg",
-              "contrib": -0.12568849325180054
+              "contrib": 0.08092310279607773
             },
             {
               "feature": "roll10_sog",
-              "contrib": -0.08825372159481049
+              "contrib": -0.04960465058684349
             },
             {
-              "feature": "prior_p_pg",
-              "contrib": -0.027699105441570282
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.04848407208919525
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.03646453097462654
             },
             {
               "feature": "prior_opp_save_pct",
-              "contrib": -0.020379552617669106
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": -0.01765330322086811
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.01742505468428135
+              "contrib": -0.025248492136597633
             }
           ]
         }
@@ -11418,6 +11291,133 @@
             {
               "feature": "prior_opp_gf_pg",
               "contrib": -0.014021728187799454
+            }
+          ]
+        }
+      }
+    },
+    "8475170": {
+      "name": "Brayden Schenn",
+      "team": "NYI",
+      "position": "C",
+      "stats": {
+        "goals": {
+          "pred": 0.21561361102014778,
+          "base_prior": -1.491654876777717,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.1513994336128235
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.09010808169841766
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.07044176012277603
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.027585521340370178
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.025991350412368774
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.024314630776643753
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.27380507708787916,
+          "base_prior": -1.3375041969504586,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.1201096773147583
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.04194008186459541
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.03625847026705742
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.028008848428726196
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.027798349037766457
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.025499442592263222
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.49,
+          "base_prior": -2.8291590737281753,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.1515244515176164
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.1244660303927958
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.10670023038983345
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.0861476743593812
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.055383870378136635
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.044814322143793106
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.4590866973996162,
+          "base_prior": 0.3970968584376478,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.12568849325180054
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.08825372159481049
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.027699105441570282
+            },
+            {
+              "feature": "prior_opp_save_pct",
+              "contrib": -0.020379552617669106
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.01765330322086811
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.01742505468428135
             }
           ]
         }
@@ -11931,6 +11931,133 @@
         }
       }
     },
+    "8479407": {
+      "name": "Jesper Bratt",
+      "team": "NJD",
+      "position": "L",
+      "stats": {
+        "goals": {
+          "pred": 0.2705763896793127,
+          "base_prior": -1.3156767939059373,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.16312341392040253
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.09476574510335922
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.0518062599003315
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.030569277703762054
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.023503167554736137
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.0216700229793787
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.47109543051123615,
+          "base_prior": -0.5148989491536266,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.4732976257801056
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.034176282584667206
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.031139496713876724
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.0261380672454834
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.023603113368153572
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.020417187362909317
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.742,
+          "base_prior": -1.8305757430595637,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.47177603002637625
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.1550753451883793
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.098102408926934
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.0779443271458149
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.06170877441763878
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.04579502437263727
+            }
+          ]
+        },
+        "sog": {
+          "pred": 2.058309704852104,
+          "base_prior": 0.7750643030278321,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.2623623311519623
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.04122646525502205
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.029622968286275864
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.02502887137234211
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.018451929092407227
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.016989851370453835
+            }
+          ]
+        }
+      }
+    },
     "8478975": {
       "name": "Mason Marchment",
       "team": "SJS",
@@ -12180,133 +12307,6 @@
             {
               "feature": "is_home",
               "contrib": 0.013700698502361774
-            }
-          ]
-        }
-      }
-    },
-    "8479407": {
-      "name": "Jesper Bratt",
-      "team": "NJD",
-      "position": "L",
-      "stats": {
-        "goals": {
-          "pred": 0.2705763896793127,
-          "base_prior": -1.3156767939059373,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.16312341392040253
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.09476574510335922
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.0518062599003315
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.030569277703762054
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.023503167554736137
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.0216700229793787
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.47109543051123615,
-          "base_prior": -0.5148989491536266,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.4732976257801056
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.034176282584667206
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.031139496713876724
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.0261380672454834
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.023603113368153572
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.020417187362909317
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.742,
-          "base_prior": -1.8305757430595637,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.47177603002637625
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.1550753451883793
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.098102408926934
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.0779443271458149
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.06170877441763878
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.04579502437263727
-            }
-          ]
-        },
-        "sog": {
-          "pred": 2.058309704852104,
-          "base_prior": 0.7750643030278321,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.2623623311519623
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.04122646525502205
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.029622968286275864
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.02502887137234211
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.018451929092407227
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.016989851370453835
             }
           ]
         }
@@ -13455,133 +13455,6 @@
         }
       }
     },
-    "8480036": {
-      "name": "Miro Heiskanen",
-      "team": "DAL",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.16464185347557067,
-          "base_prior": -2.1465808445174646,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.17009027302265167
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.16371870040893555
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": 0.07927697151899338
-            },
-            {
-              "feature": "season_toi_min_pg",
-              "contrib": 0.07197712361812592
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.05821868032217026
-            },
-            {
-              "feature": "roll10_assists",
-              "contrib": 0.05356304347515106
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.6859028066039085,
-          "base_prior": -0.35482137528940944,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.5048410296440125
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.11259729415178299
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.10840446501970291
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.06876103579998016
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": 0.0547076053917408
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.04726396128535271
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.851,
-          "base_prior": -2.501402219806874,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.4466223493218422
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.1692367301438935
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.1657881662249565
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.16135238809511065
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": 0.13398457691073418
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.1203308068215847
-            }
-          ]
-        },
-        "sog": {
-          "pred": 2.1116857142210006,
-          "base_prior": 0.6534068519104312,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.2989741563796997
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.05651560425758362
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.04622071981430054
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": 0.03630175441503525
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.03505132347345352
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.0307326577603817
-            }
-          ]
-        }
-      }
-    },
     "8486171": {
       "name": "T.J. Hughes",
       "team": "COL",
@@ -13704,6 +13577,133 @@
             {
               "feature": "roll10_toi_min",
               "contrib": 0.08349113911390305
+            }
+          ]
+        }
+      }
+    },
+    "8480036": {
+      "name": "Miro Heiskanen",
+      "team": "DAL",
+      "position": "D",
+      "stats": {
+        "goals": {
+          "pred": 0.16464185347557067,
+          "base_prior": -2.1465808445174646,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.17009027302265167
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.16371870040893555
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": 0.07927697151899338
+            },
+            {
+              "feature": "season_toi_min_pg",
+              "contrib": 0.07197712361812592
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.05821868032217026
+            },
+            {
+              "feature": "roll10_assists",
+              "contrib": 0.05356304347515106
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.6859028066039085,
+          "base_prior": -0.35482137528940944,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.5048410296440125
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.11259729415178299
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.10840446501970291
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.06876103579998016
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": 0.0547076053917408
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.04726396128535271
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.851,
+          "base_prior": -2.501402219806874,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.4466223493218422
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.1692367301438935
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.1657881662249565
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.16135238809511065
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": 0.13398457691073418
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.1203308068215847
+            }
+          ]
+        },
+        "sog": {
+          "pred": 2.1116857142210006,
+          "base_prior": 0.6534068519104312,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.2989741563796997
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.05651560425758362
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.04622071981430054
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": 0.03630175441503525
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.03505132347345352
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.0307326577603817
             }
           ]
         }
@@ -13958,6 +13958,133 @@
             {
               "feature": "prior_a_pg",
               "contrib": -0.015529361553490162
+            }
+          ]
+        }
+      }
+    },
+    "8477511": {
+      "name": "Anthony Mantha",
+      "team": "NJD",
+      "position": "R",
+      "stats": {
+        "goals": {
+          "pred": 0.10701087863072752,
+          "base_prior": -0.8979415932059586,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.4444386959075928
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.4362694323062897
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.31753554940223694
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.1549544632434845
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.07082141935825348
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.06177230924367905
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.15653394684791563,
+          "base_prior": -0.9604619501872925,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.38960081338882446
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.3343248963356018
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.25994691252708435
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.063794806599617
+            },
+            {
+              "feature": "roll10_assists",
+              "contrib": -0.03347673639655113
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.02984512783586979
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.264,
+          "base_prior": -1.858403543393251,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.8340395092964172
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.41490137577056885
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.4082200713455677
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.33112690900452435
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.29636662639677525
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.12151481583714485
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.0293854793667792,
+          "base_prior": 0.6294313661738375,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.23793542385101318
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.23057621717453003
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.08868138492107391
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.07003536820411682
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.05811039358377457
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.05674508586525917
             }
           ]
         }
@@ -15614,133 +15741,6 @@
         }
       }
     },
-    "8481554": {
-      "name": "Kaapo Kakko",
-      "team": "SEA",
-      "position": "R",
-      "stats": {
-        "goals": {
-          "pred": 0.18734211347103116,
-          "base_prior": -1.6094379124341003,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.22809578478336334
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.06248539313673973
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.04091223329305649
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.03547346219420433
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.02420758828520775
-            },
-            {
-              "feature": "roll10_goals",
-              "contrib": 0.022335752844810486
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.35162830783724786,
-          "base_prior": -0.878550403891308,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.27148735523223877
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.042961761355400085
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.0416315495967865
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.03598121181130409
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.02866775169968605
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.025103045627474785
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.539,
-          "base_prior": -2.487988316325408,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.26822978840209544
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.22202451480552554
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.08254378288984299
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.07843522354960442
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.06715633114799857
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.0528753399848938
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.4591544365167617,
-          "base_prior": 0.1823215567939546,
-          "top": [
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.0390593558549881
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.024425020441412926
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.017916694283485413
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.017612595111131668
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.016759656369686127
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.011822975240647793
-            }
-          ]
-        }
-      }
-    },
     "8480028": {
       "name": "Morgan Frost",
       "team": "CGY",
@@ -15863,6 +15863,133 @@
             {
               "feature": "is_home",
               "contrib": -0.016886668279767036
+            }
+          ]
+        }
+      }
+    },
+    "8481554": {
+      "name": "Kaapo Kakko",
+      "team": "SEA",
+      "position": "R",
+      "stats": {
+        "goals": {
+          "pred": 0.18734211347103116,
+          "base_prior": -1.6094379124341003,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.22809578478336334
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.06248539313673973
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.04091223329305649
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.03547346219420433
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.02420758828520775
+            },
+            {
+              "feature": "roll10_goals",
+              "contrib": 0.022335752844810486
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.35162830783724786,
+          "base_prior": -0.878550403891308,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.27148735523223877
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.042961761355400085
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.0416315495967865
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.03598121181130409
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.02866775169968605
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.025103045627474785
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.539,
+          "base_prior": -2.487988316325408,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.26822978840209544
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.22202451480552554
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.08254378288984299
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.07843522354960442
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.06715633114799857
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.0528753399848938
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.4591544365167617,
+          "base_prior": 0.1823215567939546,
+          "top": [
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.0390593558549881
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.024425020441412926
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.017916694283485413
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.017612595111131668
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.016759656369686127
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.011822975240647793
             }
           ]
         }
@@ -17519,260 +17646,6 @@
         }
       }
     },
-    "8484999": {
-      "name": "Ilya Protas",
-      "team": "WSH",
-      "position": "L",
-      "stats": {
-        "goals": {
-          "pred": 0.2355120022803545,
-          "base_prior": -1.3862943611198906,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.14024125039577484
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.1298152357339859
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.06817317008972168
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.05687941983342171
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.051742490381002426
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": -0.03595251962542534
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.45042789264321326,
-          "base_prior": -0.2876820724517809,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.5308804512023926
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.10698435455560684
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.06415483355522156
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.05336010828614235
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.04750063270330429
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.04232437536120415
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.686,
-          "base_prior": -1.6739764335716716,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.5330855757929385
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.15872684493660927
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.1339775575324893
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.12698179972358048
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.11567380279302597
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.11023952811956406
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.5515141266822814,
-          "base_prior": 0.5596157879354227,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.16565902531147003
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.09596454352140427
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.037971049547195435
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.03399747237563133
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": -0.03281314671039581
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.029778333380818367
-            }
-          ]
-        }
-      }
-    },
-    "8482088": {
-      "name": "Justin Sourdif",
-      "team": "WSH",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.17560475675314663,
-          "base_prior": -1.6486586255873816,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.1455041468143463
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.12864428758621216
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.05872766673564911
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.05659264698624611
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.045526012778282166
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.041524093598127365
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.22289654742479323,
-          "base_prior": -1.3609765531356008,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.15209658443927765
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.14388881623744965
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.0744345635175705
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.058267027139663696
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.04109574481844902
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.04007904976606369
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.399,
-          "base_prior": -3.0096351787229825,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.29760073125362396
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.14664273825474083
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.1290646033885423
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.11996057629585266
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.09979112073779106
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.09820181876420975
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.2872469261050223,
-          "base_prior": 0.32542240043462795,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.10051819682121277
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.07849148660898209
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.05962950363755226
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.03180616348981857
-            },
-            {
-              "feature": "prior_opp_save_pct",
-              "contrib": -0.029842689633369446
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.02454449236392975
-            }
-          ]
-        }
-      }
-    },
     "8484136": {
       "name": "Max Sasson",
       "team": "VAN",
@@ -17895,6 +17768,133 @@
             {
               "feature": "roll10_points",
               "contrib": -0.022422386333346367
+            }
+          ]
+        }
+      }
+    },
+    "8484999": {
+      "name": "Ilya Protas",
+      "team": "WSH",
+      "position": "L",
+      "stats": {
+        "goals": {
+          "pred": 0.2355120022803545,
+          "base_prior": -1.3862943611198906,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.14024125039577484
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.1298152357339859
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.06817317008972168
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.05687941983342171
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.051742490381002426
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.03595251962542534
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.45042789264321326,
+          "base_prior": -0.2876820724517809,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.5308804512023926
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.10698435455560684
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.06415483355522156
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.05336010828614235
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.04750063270330429
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.04232437536120415
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.686,
+          "base_prior": -1.6739764335716716,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.5330855757929385
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.15872684493660927
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.1339775575324893
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.12698179972358048
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.11567380279302597
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.11023952811956406
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.5515141266822814,
+          "base_prior": 0.5596157879354227,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.16565902531147003
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.09596454352140427
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.037971049547195435
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.03399747237563133
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.03281314671039581
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.029778333380818367
             }
           ]
         }
@@ -18149,6 +18149,133 @@
             {
               "feature": "prior_opp_gf_pg",
               "contrib": -0.017007825896143913
+            }
+          ]
+        }
+      }
+    },
+    "8482088": {
+      "name": "Justin Sourdif",
+      "team": "WSH",
+      "position": "C",
+      "stats": {
+        "goals": {
+          "pred": 0.17560475675314663,
+          "base_prior": -1.6486586255873816,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.1455041468143463
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.12864428758621216
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.05872766673564911
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.05659264698624611
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.045526012778282166
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.041524093598127365
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.22289654742479323,
+          "base_prior": -1.3609765531356008,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.15209658443927765
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.14388881623744965
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.0744345635175705
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.058267027139663696
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.04109574481844902
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.04007904976606369
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.399,
+          "base_prior": -3.0096351787229825,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.29760073125362396
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.14664273825474083
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.1290646033885423
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.11996057629585266
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.09979112073779106
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.09820181876420975
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.2872469261050223,
+          "base_prior": 0.32542240043462795,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.10051819682121277
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.07849148660898209
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.05962950363755226
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.03180616348981857
+            },
+            {
+              "feature": "prior_opp_save_pct",
+              "contrib": -0.029842689633369446
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.02454449236392975
             }
           ]
         }
@@ -18916,6 +19043,133 @@
         }
       }
     },
+    "8483505": {
+      "name": "Matthew Poitras",
+      "team": "BOS",
+      "position": "C",
+      "stats": {
+        "goals": {
+          "pred": 0.18659605634361504,
+          "base_prior": -1.0986122886681098,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.20955893397331238
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.17988157272338867
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.1331145018339157
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.06891535967588425
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.06860347837209702
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.04004809632897377
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.21520894663631915,
+          "base_prior": -2.995732273553991,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 1.8031095266342163
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.22353693842887878
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.1476147174835205
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.06372854858636856
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.04044761881232262
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.038359325379133224
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.402,
+          "base_prior": -4.0943445622221,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 1.7630614303052425
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.3571736514568329
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.3566514402627945
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.14152224734425545
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.10150029510259628
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.07723331451416016
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.545891900706291,
+          "base_prior": 0.9808292530117262,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.3484954535961151
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.10073865950107574
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.08089479058980942
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.07333579659461975
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.04690609872341156
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.04047393798828125
+            }
+          ]
+        }
+      }
+    },
     "8479591": {
       "name": "Michael Eyssimont",
       "team": "BOS",
@@ -19170,260 +19424,6 @@
         }
       }
     },
-    "8483505": {
-      "name": "Matthew Poitras",
-      "team": "BOS",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.18659605634361504,
-          "base_prior": -1.0986122886681098,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.20955893397331238
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.17988157272338867
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.1331145018339157
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.06891535967588425
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.06860347837209702
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.04004809632897377
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.21520894663631915,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 1.8031095266342163
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.22353693842887878
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.1476147174835205
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.06372854858636856
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.04044761881232262
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.038359325379133224
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.402,
-          "base_prior": -4.0943445622221,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 1.7630614303052425
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.3571736514568329
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.3566514402627945
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.14152224734425545
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.10150029510259628
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.07723331451416016
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.545891900706291,
-          "base_prior": 0.9808292530117262,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.3484954535961151
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.10073865950107574
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.08089479058980942
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.07333579659461975
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.04690609872341156
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.04047393798828125
-            }
-          ]
-        }
-      }
-    },
-    "8471214": {
-      "name": "Alex Ovechkin",
-      "team": "WSH",
-      "position": "L",
-      "stats": {
-        "goals": {
-          "pred": 0.248483948610723,
-          "base_prior": -0.9409833444645266,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.25147876143455505
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.23636168241500854
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.11252139508724213
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.08216006308794022
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.06473442167043686
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.05078208073973656
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.29366777055859566,
-          "base_prior": -0.9409833444645266,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.2707960307598114
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.1617518961429596
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.09791644662618637
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.05765027925372124
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.04280492663383484
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.03641089051961899
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.542,
-          "base_prior": -1.8819666889290532,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.39811357855796814
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.26670545944944024
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.2307652346789837
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.16265086829662323
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.11474797129631042
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.1084323599934578
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.9909847502231597,
-          "base_prior": 1.0904489780289488,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.3648146092891693
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.1322203129529953
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.043302614241838455
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.036119550466537476
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.034169506281614304
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.03222959116101265
-            }
-          ]
-        }
-      }
-    },
     "8474189": {
       "name": "Lars Eller",
       "team": "FLA",
@@ -19673,6 +19673,133 @@
             {
               "feature": "roll10_sog",
               "contrib": -0.01945246197283268
+            }
+          ]
+        }
+      }
+    },
+    "8471214": {
+      "name": "Alex Ovechkin",
+      "team": "WSH",
+      "position": "L",
+      "stats": {
+        "goals": {
+          "pred": 0.248483948610723,
+          "base_prior": -0.9409833444645266,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.25147876143455505
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.23636168241500854
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.11252139508724213
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.08216006308794022
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.06473442167043686
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.05078208073973656
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.29366777055859566,
+          "base_prior": -0.9409833444645266,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.2707960307598114
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.1617518961429596
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.09791644662618637
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.05765027925372124
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.04280492663383484
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.03641089051961899
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.542,
+          "base_prior": -1.8819666889290532,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.39811357855796814
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.26670545944944024
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.2307652346789837
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.16265086829662323
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.11474797129631042
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.1084323599934578
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.9909847502231597,
+          "base_prior": 1.0904489780289488,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.3648146092891693
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.1322203129529953
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.043302614241838455
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.036119550466537476
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.034169506281614304
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.03222959116101265
             }
           ]
         }
@@ -22853,133 +22980,6 @@
         }
       }
     },
-    "8485400": {
-      "name": "Roger McQueen",
-      "team": "ANA",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.1672055408924818,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.7943576574325562
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.23896944522857666
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.10026083886623383
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.09782134741544724
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.0799761489033699
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.057600945234298706
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.5275757001399993,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 1.8885700702667236
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.35058724880218506
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.11454829573631287
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.10737503319978714
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.0712815374135971
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.0511200837790966
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.695,
-          "base_prior": -5.991464547107982,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 1.8688366152346134
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.745258305221796
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.3798229433596134
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.3535177409648895
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.18735118210315704
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.17154237627983093
-            }
-          ]
-        },
-        "sog": {
-          "pred": 2.1924377451896664,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 3.3376028537750244
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.39998453855514526
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.12200621515512466
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.06819780170917511
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.06626427173614502
-            },
-            {
-              "feature": "prior_team_gf_pg",
-              "contrib": -0.06302039325237274
-            }
-          ]
-        }
-      }
-    },
     "8484154": {
       "name": "Jonathan Castagna",
       "team": "CGY",
@@ -25139,133 +25139,6 @@
         }
       }
     },
-    "8476905": {
-      "name": "Chandler Stephenson",
-      "team": "SEA",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.17848714696913956,
-          "base_prior": -1.6094379124341003,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.22010330855846405
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.071998730301857
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.06985070556402206
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.06393852829933167
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.03878806531429291
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.03352774679660797
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.3866875986635685,
-          "base_prior": -0.8855190732074014,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.28281643986701965
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.07845967262983322
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.06390000134706497
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.04383525624871254
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.03336174786090851
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.030225716531276703
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.565,
-          "base_prior": -2.494956985641502,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.2792862660717219
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.2150972979143262
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.15045840293169022
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.0970323458313942
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.09135846421122551
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.08262332156300545
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.3058471699953078,
-          "base_prior": 0.1505728584793744,
-          "top": [
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.07275493443012238
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.06487364321947098
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.04051174595952034
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.02144957333803177
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": -0.02097121812403202
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.017939642071723938
-            }
-          ]
-        }
-      }
-    },
     "8483756": {
       "name": "Jared Wright",
       "team": "LAK",
@@ -25515,6 +25388,133 @@
             {
               "feature": "prior_p_pg",
               "contrib": -0.025183631107211113
+            }
+          ]
+        }
+      }
+    },
+    "8476905": {
+      "name": "Chandler Stephenson",
+      "team": "SEA",
+      "position": "C",
+      "stats": {
+        "goals": {
+          "pred": 0.17848714696913956,
+          "base_prior": -1.6094379124341003,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.22010330855846405
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.071998730301857
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.06985070556402206
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.06393852829933167
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.03878806531429291
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.03352774679660797
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.3866875986635685,
+          "base_prior": -0.8855190732074014,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.28281643986701965
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.07845967262983322
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.06390000134706497
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.04383525624871254
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.03336174786090851
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.030225716531276703
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.565,
+          "base_prior": -2.494956985641502,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.2792862660717219
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.2150972979143262
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.15045840293169022
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.0970323458313942
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.09135846421122551
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.08262332156300545
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.3058471699953078,
+          "base_prior": 0.1505728584793744,
+          "top": [
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.07275493443012238
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.06487364321947098
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.04051174595952034
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.02144957333803177
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.02097121812403202
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.017939642071723938
             }
           ]
         }
@@ -26409,6 +26409,133 @@
         }
       }
     },
+    "8475848": {
+      "name": "Brendan Gallagher",
+      "team": "VAN",
+      "position": "R",
+      "stats": {
+        "goals": {
+          "pred": 0.09709786363095044,
+          "base_prior": -2.3978952727983707,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.36885127425193787
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.27870258688926697
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.13082146644592285
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.09683489054441452
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.08821079134941101
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.07124387472867966
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.16269034797549248,
+          "base_prior": -1.5712166996139025,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.3265377879142761
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.20847119390964508
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.12084558606147766
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.045876745134592056
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.028074143454432487
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.025402337312698364
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.26,
+          "base_prior": -3.969111972412273,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.695389062166214
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.2966819852590561
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.270932755433023
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.21768047660589218
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.10541912913322449
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.09347215667366982
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.0488922924041748,
+          "base_prior": 0.4519851237430572,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.21496163308620453
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.1607373058795929
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.08042850345373154
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.04745985567569733
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.045370277017354965
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.022296935319900513
+            }
+          ]
+        }
+      }
+    },
     "8474102": {
       "name": "David Perron",
       "team": "DAL",
@@ -26536,133 +26663,6 @@
         }
       }
     },
-    "8481641": {
-      "name": "Joel Kiviranta",
-      "team": "DAL",
-      "position": "L",
-      "stats": {
-        "goals": {
-          "pred": 0.07657176975980401,
-          "base_prior": -2.833213344056216,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.23736068606376648
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.237102210521698
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.23139125108718872
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.10453584045171738
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.06129452586174011
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": -0.048675697296857834
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.11220763821154832,
-          "base_prior": -2.1400661634962708,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.2902460992336273
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.24752496182918549
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.16044043004512787
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.04746793210506439
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": -0.0442359633743763
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.037425339221954346
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.189,
-          "base_prior": -4.973279507552487,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.4846271723508835
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.2857107184827328
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.26497627049684525
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.2295574275776744
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.20626759342849255
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.1087624579668045
-            }
-          ]
-        },
-        "sog": {
-          "pred": 0.897951125472784,
-          "base_prior": -0.019802627296179754,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.14070174098014832
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.11569827795028687
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": -0.04049030691385269
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.02923072688281536
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.028794925659894943
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.02442723512649536
-            }
-          ]
-        }
-      }
-    },
     "8475753": {
       "name": "Justin Faulk",
       "team": "DET",
@@ -26785,6 +26785,133 @@
             {
               "feature": "opp_gf_pg",
               "contrib": 0.023749032989144325
+            }
+          ]
+        }
+      }
+    },
+    "8481641": {
+      "name": "Joel Kiviranta",
+      "team": "DAL",
+      "position": "L",
+      "stats": {
+        "goals": {
+          "pred": 0.07657176975980401,
+          "base_prior": -2.833213344056216,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.23736068606376648
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.237102210521698
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.23139125108718872
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.10453584045171738
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.06129452586174011
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.048675697296857834
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.11220763821154832,
+          "base_prior": -2.1400661634962708,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.2902460992336273
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.24752496182918549
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.16044043004512787
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.04746793210506439
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.0442359633743763
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.037425339221954346
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.189,
+          "base_prior": -4.973279507552487,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.4846271723508835
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.2857107184827328
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.26497627049684525
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.2295574275776744
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.20626759342849255
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.1087624579668045
+            }
+          ]
+        },
+        "sog": {
+          "pred": 0.897951125472784,
+          "base_prior": -0.019802627296179754,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.14070174098014832
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.11569827795028687
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.04049030691385269
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.02923072688281536
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": 0.028794925659894943
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.02442723512649536
             }
           ]
         }
@@ -29203,133 +29330,6 @@
         }
       }
     },
-    "8483570": {
-      "name": "Ben Meyers",
-      "team": "SEA",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.10914237197265028,
-          "base_prior": -2.005333569526114,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.21348677575588226
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.0823163315653801
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.0611850768327713
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.04295910522341728
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.04022185876965523
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.03855155408382416
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.13513407692313192,
-          "base_prior": -1.8718021769015913,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.21958841383457184
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.1358373612165451
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.12996411323547363
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.053545065224170685
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.04262666404247284
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.029178356751799583
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.244,
-          "base_prior": -3.8771357464277054,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.4330751895904541
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.21228044480085373
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.1281491257250309
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.10381174087524414
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.09650417044758797
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.05954919010400772
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.0551340716958044,
-          "base_prior": 0.15963014559188393,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.13013875484466553
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.08873715996742249
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.033876750618219376
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.021526752039790154
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.018251320347189903
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": -0.01738021895289421
-            }
-          ]
-        }
-      }
-    },
     "8475218": {
       "name": "Mattias Ekholm",
       "team": "EDM",
@@ -29706,6 +29706,133 @@
             {
               "feature": "roll10_toi_min",
               "contrib": -0.031771741807460785
+            }
+          ]
+        }
+      }
+    },
+    "8483570": {
+      "name": "Ben Meyers",
+      "team": "SEA",
+      "position": "C",
+      "stats": {
+        "goals": {
+          "pred": 0.10914237197265028,
+          "base_prior": -2.005333569526114,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.21348677575588226
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.0823163315653801
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.0611850768327713
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.04295910522341728
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.04022185876965523
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.03855155408382416
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.13513407692313192,
+          "base_prior": -1.8718021769015913,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.21958841383457184
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.1358373612165451
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.12996411323547363
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.053545065224170685
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.04262666404247284
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.029178356751799583
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.244,
+          "base_prior": -3.8771357464277054,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.4330751895904541
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.21228044480085373
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.1281491257250309
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.10381174087524414
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.09650417044758797
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.05954919010400772
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.0551340716958044,
+          "base_prior": 0.15963014559188393,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.13013875484466553
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.08873715996742249
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.033876750618219376
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.021526752039790154
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.018251320347189903
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.01738021895289421
             }
           ]
         }
@@ -30727,133 +30854,6 @@
         }
       }
     },
-    "8478055": {
-      "name": "Gustav Forsling",
-      "team": "FLA",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.08614915850982069,
-          "base_prior": -3.6888794541139363,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.6697784066200256
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.25751158595085144
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.10322780907154083
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": 0.0621551051735878
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.057504333555698395
-            },
-            {
-              "feature": "opp_ga_pg",
-              "contrib": -0.056998591870069504
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.2875933716416359,
-          "base_prior": -1.1239300966523995,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.24275580048561096
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.043738726526498795
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.04284374788403511
-            },
-            {
-              "feature": "opp_ga_pg",
-              "contrib": -0.03907560929656029
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.03711656853556633
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.03610549494624138
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.374,
-          "base_prior": -4.812809550766335,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.6427127588540316
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.21377285942435265
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.18525146692991257
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.1393333040177822
-            },
-            {
-              "feature": "opp_ga_pg",
-              "contrib": -0.09607420116662979
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": 0.0744097139686346
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.359636617398262,
-          "base_prior": 0.3364722366212129,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.17039695382118225
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": 0.03696303069591522
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.033255934715270996
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.023571234196424484
-            },
-            {
-              "feature": "prior_team_gf_pg",
-              "contrib": -0.018861642107367516
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.017664264887571335
-            }
-          ]
-        }
-      }
-    },
     "8475220": {
       "name": "Marcus Foligno",
       "team": "MIN",
@@ -30976,6 +30976,133 @@
             {
               "feature": "roll10_points",
               "contrib": -0.018897946923971176
+            }
+          ]
+        }
+      }
+    },
+    "8478055": {
+      "name": "Gustav Forsling",
+      "team": "FLA",
+      "position": "D",
+      "stats": {
+        "goals": {
+          "pred": 0.08614915850982069,
+          "base_prior": -3.6888794541139363,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.6697784066200256
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.25751158595085144
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.10322780907154083
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": 0.0621551051735878
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.057504333555698395
+            },
+            {
+              "feature": "opp_ga_pg",
+              "contrib": -0.056998591870069504
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.2875933716416359,
+          "base_prior": -1.1239300966523995,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.24275580048561096
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.043738726526498795
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.04284374788403511
+            },
+            {
+              "feature": "opp_ga_pg",
+              "contrib": -0.03907560929656029
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.03711656853556633
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.03610549494624138
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.374,
+          "base_prior": -4.812809550766335,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.6427127588540316
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.21377285942435265
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.18525146692991257
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.1393333040177822
+            },
+            {
+              "feature": "opp_ga_pg",
+              "contrib": -0.09607420116662979
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": 0.0744097139686346
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.359636617398262,
+          "base_prior": 0.3364722366212129,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.17039695382118225
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": 0.03696303069591522
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.033255934715270996
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.023571234196424484
+            },
+            {
+              "feature": "prior_team_gf_pg",
+              "contrib": -0.018861642107367516
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.017664264887571335
             }
           ]
         }
@@ -33521,6 +33648,133 @@
         }
       }
     },
+    "8476854": {
+      "name": "Hampus Lindholm",
+      "team": "BOS",
+      "position": "D",
+      "stats": {
+        "goals": {
+          "pred": 0.06120998315811157,
+          "base_prior": -2.5952547069568657,
+          "top": [
+            {
+              "feature": "opp_win_pct",
+              "contrib": -0.06621056795120239
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.058789607137441635
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.049683645367622375
+            },
+            {
+              "feature": "prior_opp_save_pct",
+              "contrib": -0.04963662847876549
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.045868899673223495
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.03667416423559189
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.22867005358636378,
+          "base_prior": -1.160170181667543,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.2272573709487915
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.05806124582886696
+            },
+            {
+              "feature": "opp_ga_pg",
+              "contrib": -0.05490947887301445
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.05452071502804756
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.04877252131700516
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": -0.031196780502796173
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.29,
+          "base_prior": -3.7554248886244084,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.19088763743638992
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.1133103221654892
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.09473541006445885
+            },
+            {
+              "feature": "opp_win_pct",
+              "contrib": -0.08156054653227329
+            },
+            {
+              "feature": "opp_ga_pg",
+              "contrib": -0.07417800836265087
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": -0.0595293752849102
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.3311520167708395,
+          "base_prior": 0.40047756659712536,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.1779782474040985
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.04157889634370804
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.036114297807216644
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.0314582884311676
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.021950501948595047
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": -0.01410913746803999
+            }
+          ]
+        }
+      }
+    },
     "8473422": {
       "name": "Nick Foligno",
       "team": "MIN",
@@ -33775,128 +34029,128 @@
         }
       }
     },
-    "8476854": {
-      "name": "Hampus Lindholm",
-      "team": "BOS",
-      "position": "D",
+    "8478508": {
+      "name": "Yakov Trenin",
+      "team": "MIN",
+      "position": "C",
       "stats": {
         "goals": {
-          "pred": 0.06120998315811157,
-          "base_prior": -2.5952547069568657,
+          "pred": 0.1004463418111205,
+          "base_prior": -2.6149597780361984,
           "top": [
             {
-              "feature": "opp_win_pct",
-              "contrib": -0.06621056795120239
+              "feature": "prior_sh_pct",
+              "contrib": 0.23758643865585327
             },
             {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.058789607137441635
+              "feature": "prior_g_pg",
+              "contrib": 0.15944534540176392
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.049683645367622375
+              "contrib": -0.1202925592660904
             },
             {
-              "feature": "prior_opp_save_pct",
-              "contrib": -0.04963662847876549
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.045868899673223495
+              "feature": "roll10_toi_min",
+              "contrib": -0.06574025005102158
             },
             {
               "feature": "roll10_sog",
-              "contrib": -0.03667416423559189
+              "contrib": -0.0621187686920166
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.04751960188150406
             }
           ]
         },
         "assists": {
-          "pred": 0.22867005358636378,
-          "base_prior": -1.160170181667543,
+          "pred": 0.17956417340934275,
+          "base_prior": -1.5735059032080372,
           "top": [
             {
-              "feature": "prior_a_pg",
-              "contrib": -0.2272573709487915
+              "feature": "roll5_toi_min",
+              "contrib": -0.1343042403459549
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.09404917806386948
             },
             {
               "feature": "roll10_sog",
-              "contrib": -0.05806124582886696
+              "contrib": -0.04413282498717308
             },
             {
-              "feature": "opp_ga_pg",
-              "contrib": -0.05490947887301445
+              "feature": "prior_a_pg",
+              "contrib": 0.03833049163222313
             },
             {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.05452071502804756
+              "feature": "prior_opp_save_pct",
+              "contrib": -0.035427093505859375
             },
             {
-              "feature": "prior_p_pg",
-              "contrib": -0.04877252131700516
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": -0.031196780502796173
+              "feature": "roll10_points",
+              "contrib": -0.035143252462148666
             }
           ]
         },
         "points": {
-          "pred": 0.29,
-          "base_prior": -3.7554248886244084,
+          "pred": 0.28,
+          "base_prior": -4.188465681244235,
           "top": [
             {
-              "feature": "prior_a_pg",
-              "contrib": -0.19088763743638992
+              "feature": "roll5_toi_min",
+              "contrib": -0.2545967996120453
             },
             {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.1133103221654892
+              "feature": "prior_sh_pct",
+              "contrib": 0.2265756707638502
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.15978942811489105
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.13283491507172585
             },
             {
               "feature": "roll10_sog",
-              "contrib": -0.09473541006445885
+              "contrib": -0.10625159367918968
             },
             {
-              "feature": "opp_win_pct",
-              "contrib": -0.08156054653227329
-            },
-            {
-              "feature": "opp_ga_pg",
-              "contrib": -0.07417800836265087
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": -0.0595293752849102
+              "feature": "roll5_sog",
+              "contrib": -0.08054176345467567
             }
           ]
         },
         "sog": {
-          "pred": 1.3311520167708395,
-          "base_prior": 0.40047756659712536,
+          "pred": 1.0411177495598791,
+          "base_prior": 0.17824823140631876,
           "top": [
             {
-              "feature": "prior_sog_pg",
-              "contrib": -0.1779782474040985
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.04157889634370804
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.036114297807216644
-            },
-            {
               "feature": "roll10_sog",
-              "contrib": -0.0314582884311676
+              "contrib": -0.10395443439483643
             },
             {
-              "feature": "prior_p_pg",
-              "contrib": -0.021950501948595047
+              "feature": "roll5_toi_min",
+              "contrib": -0.0999944880604744
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.04590068385004997
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.03780151903629303
             },
             {
               "feature": "prior_opp_ga_pg",
-              "contrib": -0.01410913746803999
+              "contrib": 0.02496766485273838
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.022705771028995514
             }
           ]
         }
@@ -34024,260 +34278,6 @@
             {
               "feature": "prior_opp_gf_pg",
               "contrib": -0.0721905380487442
-            }
-          ]
-        }
-      }
-    },
-    "8478891": {
-      "name": "Mason Appleton",
-      "team": "DET",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.11288430276066064,
-          "base_prior": -2.382627800667582,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.14746807515621185
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.1399083435535431
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.0907994881272316
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.06774179637432098
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.05943138897418976
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.050257738679647446
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.13774441472589968,
-          "base_prior": -2.094945728215801,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.23681797087192535
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.1457415670156479
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.13148349523544312
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.053695231676101685
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.04378008469939232
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.0341939739882946
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.251,
-          "base_prior": -4.477573528883383,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.29320964217185974
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.23274847073480487
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.2222829833626747
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.11551878601312637
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.10321147367358208
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.08800102397799492
-            }
-          ]
-        },
-        "sog": {
-          "pred": 0.9960776966273783,
-          "base_prior": -0.031252543504104426,
-          "top": [
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.08774683624505997
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.08759669214487076
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.028394630178809166
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.027724867686629295
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.02621803991496563
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.02172868698835373
-            }
-          ]
-        }
-      }
-    },
-    "8478508": {
-      "name": "Yakov Trenin",
-      "team": "MIN",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.1004463418111205,
-          "base_prior": -2.6149597780361984,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.23758643865585327
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.15944534540176392
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.1202925592660904
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.06574025005102158
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.0621187686920166
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": -0.04751960188150406
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.17956417340934275,
-          "base_prior": -1.5735059032080372,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.1343042403459549
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.09404917806386948
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.04413282498717308
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.03833049163222313
-            },
-            {
-              "feature": "prior_opp_save_pct",
-              "contrib": -0.035427093505859375
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.035143252462148666
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.28,
-          "base_prior": -4.188465681244235,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.2545967996120453
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.2265756707638502
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.15978942811489105
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.13283491507172585
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.10625159367918968
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": -0.08054176345467567
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.0411177495598791,
-          "base_prior": 0.17824823140631876,
-          "top": [
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.10395443439483643
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.0999944880604744
-            },
-            {
-              "feature": "roll5_sog",
-              "contrib": -0.04590068385004997
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.03780151903629303
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.02496766485273838
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.022705771028995514
             }
           ]
         }
@@ -36691,6 +36691,133 @@
             {
               "feature": "roll10_toi_min",
               "contrib": 0.033355314284563065
+            }
+          ]
+        }
+      }
+    },
+    "8476312": {
+      "name": "Josh Manson",
+      "team": "COL",
+      "position": "D",
+      "stats": {
+        "goals": {
+          "pred": 0.048110382636263965,
+          "base_prior": -2.760009940032921,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.2174227088689804
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.10848040133714676
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.09826664626598358
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.07299945503473282
+            },
+            {
+              "feature": "prior_team_gf_pg",
+              "contrib": -0.058246511965990067
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.0531901977956295
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.1288582159727812,
+          "base_prior": -1.1113513144455396,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.3125404715538025
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.30333712697029114
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.2549009323120117
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.04963028430938721
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.04062348231673241
+            },
+            {
+              "feature": "is_home",
+              "contrib": -0.03746584802865982
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.177,
+          "base_prior": -3.871361254478461,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.5299631804227829
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.3531675785779953
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.19485672563314438
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.0837256982922554
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.08196340966969728
+            },
+            {
+              "feature": "prior_team_gf_pg",
+              "contrib": -0.0789086427539587
+            }
+          ]
+        },
+        "sog": {
+          "pred": 0.9172369109630584,
+          "base_prior": 0.48258241145259567,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.28102433681488037
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.17492841184139252
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.10421954095363617
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.09499065577983856
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.031108910217881203
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.02987723983824253
             }
           ]
         }
@@ -40374,6 +40501,133 @@
             {
               "feature": "roll5_sog",
               "contrib": -0.03974296525120735
+            }
+          ]
+        }
+      }
+    },
+    "8480192": {
+      "name": "Johnathan Kovacevic",
+      "team": "NJD",
+      "position": "D",
+      "stats": {
+        "goals": {
+          "pred": 0.13348076090961694,
+          "base_prior": -2.995732273553991,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.6127331852912903
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.36317890882492065
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.11658833920955658
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.07960104197263718
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.071519635617733
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.06839794665575027
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.15207754036188126,
+          "base_prior": -1.4469189829363254,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.25722169876098633
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.1989458203315735
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.1692131608724594
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": 0.04110337048768997
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.03390805050730705
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.032634563744068146
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.285,
+          "base_prior": -4.442651256490317,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.5943896304816008
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.3738100379705429
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.331166286021471
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.27854686230421066
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.158487344160676
+            },
+            {
+              "feature": "opp_ga_pg",
+              "contrib": 0.09793479926884174
+            }
+          ]
+        },
+        "sog": {
+          "pred": 0.6616851145505904,
+          "base_prior": -0.12516314295400605,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.1546594351530075
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.10159097611904144
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.0889861136674881
+            },
+            {
+              "feature": "prior_opp_save_pct",
+              "contrib": -0.03845587000250816
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.037346094846725464
+            },
+            {
+              "feature": "roll5_sog",
+              "contrib": -0.03094521351158619
             }
           ]
         }
@@ -44443,6 +44697,133 @@
         }
       }
     },
+    "8483766": {
+      "name": "David Spacek",
+      "team": "MIN",
+      "position": "D",
+      "stats": {
+        "goals": {
+          "pred": 0.04766598347201943,
+          "base_prior": -2.995732273553991,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.35341838002204895
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.22907240688800812
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.16362711787223816
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.12389581650495529
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": 0.09141765534877777
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.08127173036336899
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.35287151123285293,
+          "base_prior": -2.995732273553991,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 1.7748286724090576
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.4398360848426819
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.23736679553985596
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.1737109273672104
+            },
+            {
+              "feature": "opp_ga_pg",
+              "contrib": 0.0810789093375206
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.07900048792362213
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.401,
+          "base_prior": -5.991464547107982,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 1.7348999343812466
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.47097926773130894
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.4009939134120941
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.3345178905874491
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.30807289481163025
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.2549826577305794
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.2567699985027312,
+          "base_prior": -2.995732273553991,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": 3.1199448108673096
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.30474919080734253
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.23316358029842377
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.1509924978017807
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.1333429366350174
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.10178689658641815
+            }
+          ]
+        }
+      }
+    },
     "8476624": {
       "name": "Barclay Goodrow",
       "team": "SJS",
@@ -44692,133 +45073,6 @@
             {
               "feature": "roll10_sog",
               "contrib": -0.026469344273209572
-            }
-          ]
-        }
-      }
-    },
-    "8483766": {
-      "name": "David Spacek",
-      "team": "MIN",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.04766598347201943,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.35341838002204895
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.22907240688800812
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.16362711787223816
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.12389581650495529
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.09141765534877777
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.08127173036336899
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.35287151123285293,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 1.7748286724090576
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.4398360848426819
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.23736679553985596
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.1737109273672104
-            },
-            {
-              "feature": "opp_ga_pg",
-              "contrib": 0.0810789093375206
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.07900048792362213
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.401,
-          "base_prior": -5.991464547107982,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 1.7348999343812466
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.47097926773130894
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.4009939134120941
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.3345178905874491
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.30807289481163025
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.2549826577305794
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.2567699985027312,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 3.1199448108673096
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.30474919080734253
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.23316358029842377
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.1509924978017807
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.1333429366350174
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.10178689658641815
             }
           ]
         }
@@ -45205,133 +45459,6 @@
         }
       }
     },
-    "8476457": {
-      "name": "Adam Larsson",
-      "team": "SEA",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.059921921393275256,
-          "base_prior": -2.46080909820894,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.1562584787607193
-            },
-            {
-              "feature": "opp_win_pct",
-              "contrib": -0.05975456163287163
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.05974222347140312
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.048139557242393494
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.045705538243055344
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.041856519877910614
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.20373722974061964,
-          "base_prior": -1.5163474893680884,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.07377111911773682
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.05585932731628418
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.05330205708742142
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.04815942794084549
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.02665468491613865
-            },
-            {
-              "feature": "opp_ga_pg",
-              "contrib": -0.024193476885557175
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.264,
-          "base_prior": -3.9771565875770283,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.13529393076896667
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.11947665736079216
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.11304428055882454
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.09368264675140381
-            },
-            {
-              "feature": "opp_win_pct",
-              "contrib": -0.0809730552136898
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.055165790021419525
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.1575900297403334,
-          "base_prior": 0.25671984684781407,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.12792238593101501
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": -0.0648900642991066
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.04487700015306473
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.03945743292570114
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.026860684156417847
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": -0.016647683456540108
-            }
-          ]
-        }
-      }
-    },
     "8482641": {
       "name": "Matt Kiersted",
       "team": "MIN",
@@ -45454,6 +45581,133 @@
             {
               "feature": "prior_opp_save_pct",
               "contrib": -0.03294851630926132
+            }
+          ]
+        }
+      }
+    },
+    "8476457": {
+      "name": "Adam Larsson",
+      "team": "SEA",
+      "position": "D",
+      "stats": {
+        "goals": {
+          "pred": 0.059921921393275256,
+          "base_prior": -2.46080909820894,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.1562584787607193
+            },
+            {
+              "feature": "opp_win_pct",
+              "contrib": -0.05975456163287163
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.05974222347140312
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.048139557242393494
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.045705538243055344
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.041856519877910614
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.20373722974061964,
+          "base_prior": -1.5163474893680884,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.07377111911773682
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.05585932731628418
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.05330205708742142
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.04815942794084549
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.02665468491613865
+            },
+            {
+              "feature": "opp_ga_pg",
+              "contrib": -0.024193476885557175
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.264,
+          "base_prior": -3.9771565875770283,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.13529393076896667
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.11947665736079216
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.11304428055882454
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.09368264675140381
+            },
+            {
+              "feature": "opp_win_pct",
+              "contrib": -0.0809730552136898
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.055165790021419525
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.1575900297403334,
+          "base_prior": 0.25671984684781407,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.12792238593101501
+            },
+            {
+              "feature": "roll10_sog",
+              "contrib": -0.0648900642991066
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.04487700015306473
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.03945743292570114
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.026860684156417847
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": -0.016647683456540108
             }
           ]
         }
