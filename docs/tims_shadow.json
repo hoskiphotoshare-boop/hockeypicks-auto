@@ -1,56 +1,56 @@
 {
-  "generated_utc": "2026-11-28 17:44 UTC",
+  "generated_utc": "2026-12-01 04:18 UTC",
   "window_days_requested": 30,
-  "eligible_days": 1,
+  "eligible_days": 3,
   "window": {
     "start": "2026-11-27",
-    "end": "2026-11-27",
-    "days": 1
+    "end": "2026-11-29",
+    "days": 3
   },
   "ready": false,
-  "remaining_days": 29,
+  "remaining_days": 27,
   "instrumentation_start": "2026-11-27",
   "note": "Eligible days are counted from 2026-11-27, the first capture with frozen prior-season inputs. Earlier settled days predate that instrumentation and cannot be reconstructed without post-lock information.",
   "summary": {
     "model": {
-      "days": 1,
-      "hit_1plus_pct": 100.0,
-      "hit_2plus_pct": 0.0,
+      "days": 3,
+      "hit_1plus_pct": 66.67,
+      "hit_2plus_pct": 33.33,
       "sweep_3_pct": 0.0,
       "mean_hits": 1.0,
-      "expected_points_per_day": 10.0
+      "expected_points_per_day": 11.67
     },
     "blend_50": {
-      "days": 1,
-      "hit_1plus_pct": 100.0,
-      "hit_2plus_pct": 100.0,
-      "sweep_3_pct": 0.0,
-      "mean_hits": 2.0,
-      "expected_points_per_day": 25.0
-    },
-    "emp_blend": {
-      "days": 1,
-      "hit_1plus_pct": 100.0,
-      "hit_2plus_pct": 100.0,
-      "sweep_3_pct": 0.0,
-      "mean_hits": 2.0,
-      "expected_points_per_day": 25.0
-    },
-    "prior_gp": {
-      "days": 1,
-      "hit_1plus_pct": 100.0,
-      "hit_2plus_pct": 100.0,
-      "sweep_3_pct": 0.0,
-      "mean_hits": 2.0,
-      "expected_points_per_day": 25.0
-    },
-    "shipped_actual": {
-      "days": 1,
-      "hit_1plus_pct": 100.0,
-      "hit_2plus_pct": 0.0,
+      "days": 3,
+      "hit_1plus_pct": 66.67,
+      "hit_2plus_pct": 33.33,
       "sweep_3_pct": 0.0,
       "mean_hits": 1.0,
-      "expected_points_per_day": 10.0
+      "expected_points_per_day": 11.67
+    },
+    "emp_blend": {
+      "days": 3,
+      "hit_1plus_pct": 66.67,
+      "hit_2plus_pct": 33.33,
+      "sweep_3_pct": 0.0,
+      "mean_hits": 1.0,
+      "expected_points_per_day": 11.67
+    },
+    "prior_gp": {
+      "days": 3,
+      "hit_1plus_pct": 33.33,
+      "hit_2plus_pct": 33.33,
+      "sweep_3_pct": 0.0,
+      "mean_hits": 0.667,
+      "expected_points_per_day": 8.33
+    },
+    "shipped_actual": {
+      "days": 3,
+      "hit_1plus_pct": 66.67,
+      "hit_2plus_pct": 33.33,
+      "sweep_3_pct": 0.0,
+      "mean_hits": 1.0,
+      "expected_points_per_day": 11.67
     }
   },
   "days": [
@@ -85,6 +85,70 @@
         ]
       },
       "shipped_hits": 1
+    },
+    {
+      "date": "2026-11-28",
+      "hits": {
+        "model": 2,
+        "blend_50": 1,
+        "emp_blend": 1,
+        "prior_gp": 0
+      },
+      "picks": {
+        "model": [
+          "Leon Draisaitl",
+          "Jake Guentzel",
+          "Nikita Nesterenko"
+        ],
+        "blend_50": [
+          "Leon Draisaitl",
+          "Jake Guentzel",
+          "Collin Graf"
+        ],
+        "emp_blend": [
+          "Leon Draisaitl",
+          "Jake Guentzel",
+          "Collin Graf"
+        ],
+        "prior_gp": [
+          "Cole Caufield",
+          "Alex DeBrincat",
+          "Cody Glass"
+        ]
+      },
+      "shipped_hits": 2
+    },
+    {
+      "date": "2026-11-29",
+      "hits": {
+        "model": 0,
+        "blend_50": 0,
+        "emp_blend": 0,
+        "prior_gp": 0
+      },
+      "picks": {
+        "model": [
+          "Kirill Kaprizov",
+          "Blake Coleman",
+          "Mason Lohrei"
+        ],
+        "blend_50": [
+          "Kirill Kaprizov",
+          "Blake Coleman",
+          "Mark Kastelic"
+        ],
+        "emp_blend": [
+          "Kirill Kaprizov",
+          "Blake Coleman",
+          "Marcus Foligno"
+        ],
+        "prior_gp": [
+          "Matt Boldy",
+          "Matthew Poitras",
+          "Ty Mueller"
+        ]
+      },
+      "shipped_hits": 0
     }
   ]
 }
