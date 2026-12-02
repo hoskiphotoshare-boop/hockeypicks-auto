@@ -1,22 +1,22 @@
 {
   "calls": 50,
-  "graded": 38,
-  "open": 12,
-  "wins": 21,
-  "losses": 17,
-  "win_rate": 0.5526315789473685,
-  "brier": 0.2532517368421052,
+  "graded": 41,
+  "open": 9,
+  "wins": 23,
+  "losses": 18,
+  "win_rate": 0.5609756097560976,
+  "brier": 0.25057678048780485,
   "current_streak": {
     "type": "W",
-    "n": 1
+    "n": 2
   },
   "by_confidence": {
     "50-55": {
-      "calls": 14,
-      "n": 14,
-      "wins": 8,
+      "calls": 15,
+      "n": 15,
+      "wins": 9,
       "losses": 6,
-      "win_rate": 0.5714285714285714
+      "win_rate": 0.6
     },
     "55-60": {
       "calls": 9,
@@ -26,18 +26,18 @@
       "win_rate": 0.5555555555555556
     },
     "60-65": {
-      "calls": 7,
-      "n": 7,
-      "wins": 3,
-      "losses": 4,
-      "win_rate": 0.42857142857142855
-    },
-    "65+": {
       "calls": 8,
       "n": 8,
-      "wins": 5,
+      "wins": 3,
+      "losses": 5,
+      "win_rate": 0.375
+    },
+    "65+": {
+      "calls": 9,
+      "n": 9,
+      "wins": 6,
       "losses": 3,
-      "win_rate": 0.625
+      "win_rate": 0.6666666666666666
     }
   },
   "recent": [
@@ -53,11 +53,11 @@
       "home_prob": 0.608,
       "kickoff": "2026-12-02T00:00:00Z",
       "snapshot_at": "2026-11-30T05:02:49.792201+00:00",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.599,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "loss",
+      "final_score": "3-1",
+      "graded_at": "2026-12-02T02:44:28.249367+00:00",
       "closing_at": "2026-12-01T23:41:31.685348+00:00"
     },
     {
@@ -72,11 +72,11 @@
       "home_prob": 0.46299999999999997,
       "kickoff": "2026-12-02T00:00:00Z",
       "snapshot_at": "2026-11-30T05:02:49.792201+00:00",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.531,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "win",
+      "final_score": "6-3",
+      "graded_at": "2026-12-02T02:44:28.249367+00:00",
       "closing_at": "2026-12-01T23:41:31.685348+00:00"
     },
     {
@@ -91,11 +91,11 @@
       "home_prob": 0.743,
       "kickoff": "2026-12-02T00:00:00Z",
       "snapshot_at": "2026-11-30T05:02:49.792201+00:00",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.7290000000000001,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "win",
+      "final_score": "0-3",
+      "graded_at": "2026-12-02T02:44:28.249367+00:00",
       "closing_at": "2026-12-01T23:41:31.685348+00:00"
     },
     {
@@ -191,7 +191,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-02T02:21:37.454362+00:00"
+      "closing_at": "2026-12-02T02:44:28.249367+00:00"
     },
     {
       "id": 2026020444,
@@ -210,7 +210,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-02T02:21:37.454362+00:00"
+      "closing_at": "2026-12-02T02:44:28.249367+00:00"
     },
     {
       "id": 2026020445,
@@ -225,11 +225,11 @@
       "kickoff": "2026-12-03T00:30:00Z",
       "snapshot_at": "2026-12-01T05:02:56.308762+00:00",
       "status": "open",
-      "closing_prob": 0.54,
+      "closing_prob": 0.545,
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-02T02:21:37.454362+00:00"
+      "closing_at": "2026-12-02T02:44:28.249367+00:00"
     },
     {
       "id": 2026020446,
@@ -248,7 +248,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-02T02:21:37.454362+00:00"
+      "closing_at": "2026-12-02T02:44:28.249367+00:00"
     },
     {
       "id": 2026020447,
@@ -263,11 +263,11 @@
       "kickoff": "2026-12-03T02:30:00Z",
       "snapshot_at": "2026-12-01T05:02:56.308762+00:00",
       "status": "open",
-      "closing_prob": 0.544,
+      "closing_prob": 0.546,
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-02T02:21:37.454362+00:00"
+      "closing_at": "2026-12-02T02:44:28.249367+00:00"
     }
   ]
 }
