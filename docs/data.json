@@ -2,8 +2,8 @@
   "meta": {
     "status": "live",
     "run_mode": "infer",
-    "updated_utc": "2026-12-02 01:04:35 UTC",
-    "updated_et": "2026-12-01 08:04 PM ET",
+    "updated_utc": "2026-12-02 01:40:44 UTC",
+    "updated_et": "2026-12-01 08:40 PM ET",
     "today_date": "2026-12-01",
     "nhl_season": "20262027",
     "nhl_season_label": "2026-27",
@@ -1475,14 +1475,24 @@
       "wave_et": "7:30 PM ET",
       "goals": 1,
       "game_state": "LIVE"
+    },
+    {
+      "player": "Gabriel Landeskog",
+      "team": "COL",
+      "opponent": "BOS",
+      "group": "2",
+      "wave": 3,
+      "wave_et": "8:00 PM ET",
+      "goals": 1,
+      "game_state": "LIVE"
     }
   ],
   "tims_scoreboard_meta": {
     "date": "2026-12-01",
     "previous_day": false,
     "all_final": false,
-    "scorers": 2,
-    "goals": 2
+    "scorers": 3,
+    "goals": 3
   },
   "slate_top_scorers": [
     {
@@ -2446,12 +2456,12 @@
       "away_goalie": {
         "name": "Devin Cooley",
         "confirmation": "Confirmed",
-        "sv_pct": 0.906
+        "sv_pct": 0.907
       },
       "home_goalie": {
         "name": "Daniil Tarasov",
         "confirmation": "Confirmed",
-        "sv_pct": 0.927
+        "sv_pct": 0.926
       },
       "away_injuries": [
         "Jonathan Huberdeau (IR)",
@@ -2474,8 +2484,8 @@
       "game_type": 2,
       "away": "FLA",
       "home": "NYI",
-      "away_score": 3,
-      "home_score": 1,
+      "away_score": 5,
+      "home_score": 2,
       "away_prob": 53.1,
       "home_prob": 46.9,
       "home_roster_churn": 0.0,
@@ -2503,12 +2513,12 @@
       "away_goalie": {
         "name": "Jacob Markstrom",
         "confirmation": "Confirmed",
-        "sv_pct": 0.896
+        "sv_pct": 0.894
       },
       "home_goalie": {
         "name": "Ilya Sorokin",
         "confirmation": "Confirmed",
-        "sv_pct": 0.918
+        "sv_pct": 0.915
       },
       "away_injuries": [
         "Garnet Hathaway (Out)",
@@ -2532,7 +2542,7 @@
       "away": "VAN",
       "home": "WSH",
       "away_score": 0,
-      "home_score": 0,
+      "home_score": 1,
       "away_prob": 27.1,
       "home_prob": 72.9,
       "home_roster_churn": 0.0,
@@ -2560,12 +2570,12 @@
       "away_goalie": {
         "name": "Kevin Lankinen",
         "confirmation": "Confirmed",
-        "sv_pct": 0.811
+        "sv_pct": 0.818
       },
       "home_goalie": {
         "name": "Logan Thompson",
         "confirmation": "Confirmed",
-        "sv_pct": 0.879
+        "sv_pct": 0.882
       },
       "away_injuries": [
         "Elias N. Pettersson (Out)",
@@ -2618,12 +2628,12 @@
       "away_goalie": {
         "name": "Yaroslav Askarov",
         "confirmation": "Confirmed",
-        "sv_pct": 0.893
+        "sv_pct": 0.89
       },
       "home_goalie": {
         "name": "Connor Hellebuyck",
         "confirmation": "Confirmed",
-        "sv_pct": 0.907
+        "sv_pct": 0.906
       },
       "away_injuries": [
         "Kiefer Sherwood (IR)",
@@ -2642,12 +2652,12 @@
       "is_today": true,
       "start_time_utc": "2026-12-02T01:00:00Z",
       "start_time_et": "8:00 PM ET",
-      "game_state": "PRE",
+      "game_state": "LIVE",
       "game_type": 2,
       "away": "COL",
       "home": "BOS",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 1,
+      "home_score": 1,
       "away_prob": 54.8,
       "home_prob": 45.2,
       "home_roster_churn": 0.0,
@@ -2680,7 +2690,7 @@
       "home_goalie": {
         "name": "Jeremy Swayman",
         "confirmation": "Confirmed",
-        "sv_pct": 0.899
+        "sv_pct": 0.898
       },
       "away_injuries": [
         "Zachary L'Heureux (IR)",
@@ -2699,12 +2709,12 @@
       "is_today": true,
       "start_time_utc": "2026-12-02T01:00:00Z",
       "start_time_et": "8:00 PM ET",
-      "game_state": "PRE",
+      "game_state": "LIVE",
       "game_type": 2,
       "away": "BUF",
       "home": "EDM",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 1,
+      "home_score": 0,
       "away_prob": 40.0,
       "home_prob": 60.0,
       "home_roster_churn": 0.0,
@@ -3794,7 +3804,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-02T01:04:24.358574+00:00"
+        "closing_at": "2026-12-02T01:40:31.438940+00:00"
       },
       {
         "id": 2026020443,
@@ -3813,7 +3823,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-02T01:04:24.358574+00:00"
+        "closing_at": "2026-12-02T01:40:31.438940+00:00"
       },
       {
         "id": 2026020444,
@@ -3832,7 +3842,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-02T01:04:24.358574+00:00"
+        "closing_at": "2026-12-02T01:40:31.438940+00:00"
       },
       {
         "id": 2026020445,
@@ -3851,7 +3861,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-02T01:04:24.358574+00:00"
+        "closing_at": "2026-12-02T01:40:31.438940+00:00"
       },
       {
         "id": 2026020446,
@@ -3870,7 +3880,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-02T01:04:24.358574+00:00"
+        "closing_at": "2026-12-02T01:40:31.438940+00:00"
       },
       {
         "id": 2026020447,
@@ -3889,7 +3899,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-02T01:04:24.358574+00:00"
+        "closing_at": "2026-12-02T01:40:31.438940+00:00"
       }
     ]
   },
@@ -4025,7 +4035,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-02T01:04:24.358574+00:00"
+      "closing_at": "2026-12-02T01:40:31.438940+00:00"
     },
     {
       "id": 2026020443,
@@ -4044,7 +4054,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-02T01:04:24.358574+00:00"
+      "closing_at": "2026-12-02T01:40:31.438940+00:00"
     },
     {
       "id": 2026020444,
@@ -4063,7 +4073,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-02T01:04:24.358574+00:00"
+      "closing_at": "2026-12-02T01:40:31.438940+00:00"
     },
     {
       "id": 2026020445,
@@ -4082,7 +4092,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-02T01:04:24.358574+00:00"
+      "closing_at": "2026-12-02T01:40:31.438940+00:00"
     },
     {
       "id": 2026020446,
@@ -4101,7 +4111,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-02T01:04:24.358574+00:00"
+      "closing_at": "2026-12-02T01:40:31.438940+00:00"
     },
     {
       "id": 2026020447,
@@ -4120,7 +4130,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-02T01:04:24.358574+00:00"
+      "closing_at": "2026-12-02T01:40:31.438940+00:00"
     }
   ],
   "tims_board_players": [
