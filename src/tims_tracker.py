@@ -544,6 +544,36 @@ def settle_pending_tims_days(
     return settled_count
 
 
+def _tims_history_day_entry(d: dict[str, Any]) -> dict[str, Any]:
+    """Compact one logged Tims night for the public payload / tracker table."""
+    results = d.get("results") if d.get("settled") else None
+    group_hits = (results or {}).get("group_hits") or {}
+    timing = d.get("timing") or {}
+    return {
+        "date": d.get("date"),
+        "mode": d.get("mode"),
+        "settled": bool(d.get("settled")),
+        "timing": timing,
+        "picks_locked": bool(d.get("picks_locked")),
+        "captured_et": d.get("captured_et"),
+        "locked_et": d.get("locked_et"),
+        "lock_et": d.get("lock_et") or timing.get("lock_et"),
+        "lock_wave": d.get("lock_wave") or timing.get("selection_wave"),
+        "locked_before_first_game": d.get("locked_before_first_game"),
+        "ticket_revisions": d.get("ticket_revisions") or [],
+        "hits_of_3": (results or {}).get("hits_of_3"),
+        "picks": {
+            g_key: {
+                "player": p.get("player"),
+                "team": p.get("team"),
+                "score": p.get("final_score"),
+                "scored": group_hits.get(g_key, {}).get("scored") if results else None,
+            }
+            for g_key, p in sorted((d.get("ai_picks") or {}).items(), key=lambda kv: int(kv[0]))
+        },
+    }
+
+
 def recompute_tims_summary(history: dict[str, Any]) -> dict[str, Any]:
     """Compute aggregate live forward-tracking stats across logged Tim Hortons days."""
     days = sorted(history.get("days", []), key=lambda d: str(d.get("date", "")), reverse=True)
@@ -597,36 +627,11 @@ def recompute_tims_summary(history: dict[str, Any]) -> dict[str, Any]:
             g_key: round((sum(vals) / len(vals)) * 100.0, 1) if vals else 0.0
             for g_key, vals in grp_totals.items()
         },
-        "recent_days": [
-            {
-                "date": d.get("date"),
-                "mode": d.get("mode"),
-                "settled": bool(d.get("settled")),
-                "timing": d.get("timing") or {},
-                "picks_locked": bool(d.get("picks_locked")),
-                "captured_et": d.get("captured_et"),
-                "locked_et": d.get("locked_et"),
-                "lock_et": d.get("lock_et") or (d.get("timing") or {}).get("lock_et"),
-                "lock_wave": d.get("lock_wave") or (d.get("timing") or {}).get("selection_wave"),
-                "locked_before_first_game": d.get("locked_before_first_game"),
-                "ticket_revisions": d.get("ticket_revisions") or [],
-                "hits_of_3": d["results"]["hits_of_3"] if d.get("settled") and d.get("results") else None,
-                "picks": {
-                    g_key: {
-                        "player": p.get("player"),
-                        "team": p.get("team"),
-                        "score": p.get("final_score"),
-                        "scored": (
-                            d["results"]["group_hits"].get(g_key, {}).get("scored")
-                            if d.get("settled") and d.get("results")
-                            else None
-                        ),
-                    }
-                    for g_key, p in sorted((d.get("ai_picks") or {}).items(), key=lambda kv: int(kv[0]))
-                },
-            }
-            for d in days[:7]
-        ],
+        # Every tracked night, newest first. The webapp shows the last 7 by
+        # default and expands to the full list on demand.
+        "days": [_tims_history_day_entry(d) for d in days],
+        # Kept for older payload consumers; same shape, newest 7 nights only.
+        "recent_days": [_tims_history_day_entry(d) for d in days[:7]],
     }
     history["summary"] = summary
     return summary

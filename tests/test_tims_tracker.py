@@ -200,6 +200,24 @@ class TestTimsTracker(unittest.TestCase):
         self.assertEqual(rd["timing"]["basis"], "deferred")
         self.assertIs(rd["picks_locked"], False)
 
+    def test_summary_exposes_every_tracked_night(self):
+        history = {"days": [], "summary": {}}
+        for i in range(10):
+            history["days"].append({
+                "date": f"2026-11-{10 + i:02d}",
+                "settled": True,
+                "results": {"hits_of_3": i % 4, "group_hits": {"1": {"scored": True}}},
+                "ai_picks": {"1": {"player": f"P{i}", "team": "AAA", "final_score": 0.4}},
+                "timing": {"lock_et": "4:17 PM ET", "selection_wave": 1},
+            })
+        summary = recompute_tims_summary(history)
+        self.assertEqual(len(summary["days"]), 10)
+        self.assertEqual(len(summary["recent_days"]), 7)
+        self.assertEqual(summary["days"][0]["date"], "2026-11-19")
+        self.assertEqual(summary["days"][-1]["date"], "2026-11-10")
+        self.assertEqual(summary["days"][0]["hits_of_3"], 1)
+        self.assertTrue(summary["days"][0]["picks"]["1"]["scored"])
+
     def test_preserves_deferred_basis_when_wave_one_starts_and_advisor_switches_to_now(self):
         history = {"days": [], "summary": {}}
         early = self._advice(
