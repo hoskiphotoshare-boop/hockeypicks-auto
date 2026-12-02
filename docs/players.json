@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-02T15:18:59.161330+00:00",
+  "updated_utc": "2026-12-02T21:18:53.738499+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-11-26T04:15:27.584591+00:00",
@@ -83,15 +83,15 @@
         "state": "FUT",
         "goal_rate": 0.602,
         "goal_prob": 0.4522848902862725,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -199,10 +199,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -223,6 +223,117 @@
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 1.007,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8483516,
+      "name": "Jimmy Snuggerud",
+      "team": "STL",
+      "position": "R",
+      "gp": 24,
+      "goals": 14,
+      "assists": 6,
+      "points": 20,
+      "sog": 53,
+      "toi_pg": 17.727,
+      "pp_points": 5,
+      "gpg": 0.5833333333333334,
+      "ppg": 0.8333333333333334,
+      "sog_pg": 2.2083333333333335,
+      "last6": [
+        {
+          "date": "2026-11-12",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "19:33"
+        },
+        {
+          "date": "2026-11-14",
+          "opp": "FLA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "15:19"
+        },
+        {
+          "date": "2026-11-17",
+          "opp": "ANA",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 3,
+          "toi": "15:06"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "PIT",
+          "g": 2,
+          "a": 0,
+          "p": 2,
+          "sog": 4,
+          "toi": "18:51"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "NJD",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 2,
+          "toi": "14:20"
+        },
+        {
+          "date": "2026-11-22",
+          "opp": "EDM",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 1,
+          "toi": "19:16"
+        }
+      ],
+      "tonight": {
+        "opp": "PIT",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.469,
+        "goal_prob": 0.37437241684368927,
+        "def_multiplier": 1.05,
+        "goalie": {
+          "team": "PIT",
+          "goalie_name": "Arturs Silovs",
+          "name_clean": "arturs silovs",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.874,
+          "gaa": 3.28,
+          "details": "Silovs will start in St. Louis on Wednesday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.297,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.416,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 2.271,
+        "sog_lo": 0.0,
+        "sog_hi": 5.0,
+        "points": 0.713,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -305,15 +416,15 @@
         "state": "FUT",
         "goal_rate": 0.461,
         "goal_prob": 0.3693473226019458,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -421,10 +532,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -532,10 +643,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -636,17 +747,17 @@
         "opp": "STL",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.399,
-        "goal_prob": 0.32900929864655415,
-        "def_multiplier": 1.022,
+        "goal_rate": 0.4,
+        "goal_prob": 0.3296799539643607,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -747,17 +858,17 @@
         "opp": "VGK",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.383,
-        "goal_prob": 0.31818710071400946,
-        "def_multiplier": 1.0,
+        "goal_rate": 0.382,
+        "goal_prob": 0.31750494679460994,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -860,15 +971,15 @@
         "state": "FUT",
         "goal_rate": 0.369,
         "goal_prob": 0.3085745895496915,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -971,15 +1082,15 @@
         "state": "FUT",
         "goal_rate": 0.368,
         "goal_prob": 0.3078828183112696,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -1082,15 +1193,15 @@
         "state": "FUT",
         "goal_rate": 0.36,
         "goal_prob": 0.302323673928969,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -1198,10 +1309,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -1309,10 +1420,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -1420,10 +1531,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -1526,15 +1637,15 @@
         "state": "FUT",
         "goal_rate": 0.314,
         "goal_prob": 0.26948097184057507,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -1642,10 +1753,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -1748,15 +1859,15 @@
         "state": "FUT",
         "goal_rate": 0.308,
         "goal_prob": 0.26508468199093127,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -1859,15 +1970,15 @@
         "state": "FUT",
         "goal_rate": 0.305,
         "goal_prob": 0.2628766256083722,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -1970,15 +2081,15 @@
         "state": "FUT",
         "goal_rate": 0.292,
         "goal_prob": 0.25323146402664287,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -2081,15 +2192,15 @@
         "state": "FUT",
         "goal_rate": 0.29,
         "goal_prob": 0.25173643242143473,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -2192,15 +2303,15 @@
         "state": "FUT",
         "goal_rate": 0.288,
         "goal_prob": 0.25023840776095874,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -2281,10 +2392,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -2387,15 +2498,15 @@
         "state": "FUT",
         "goal_rate": 0.268,
         "goal_prob": 0.23509221889713605,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -2422,36 +2533,91 @@
       }
     },
     {
-      "id": 8481582,
-      "name": "Nick Robertson",
-      "team": "PIT",
-      "position": "L",
-      "gp": 20,
-      "goals": 7,
-      "assists": 0,
-      "points": 7,
-      "sog": 34,
-      "toi_pg": 13.042,
+      "id": 8476981,
+      "name": "Josh Anderson",
+      "team": "MTL",
+      "position": "R",
+      "gp": 19,
+      "goals": 8,
+      "assists": 4,
+      "points": 12,
+      "sog": 35,
+      "toi_pg": 14.077,
       "pp_points": 0,
-      "gpg": 0.35,
-      "ppg": 0.35,
-      "sog_pg": 1.7,
-      "last6": [],
+      "gpg": 0.42105263157894735,
+      "ppg": 0.631578947368421,
+      "sog_pg": 1.8421052631578947,
+      "last6": [
+        {
+          "date": "2026-10-31",
+          "opp": "PIT",
+          "g": 2,
+          "a": 1,
+          "p": 3,
+          "sog": 2,
+          "toi": "14:58"
+        },
+        {
+          "date": "2026-11-03",
+          "opp": "WPG",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 2,
+          "toi": "17:45"
+        },
+        {
+          "date": "2026-11-05",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "12:22"
+        },
+        {
+          "date": "2026-11-10",
+          "opp": "MIN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "12:39"
+        },
+        {
+          "date": "2026-11-12",
+          "opp": "BOS",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 1,
+          "toi": "12:43"
+        },
+        {
+          "date": "2026-11-14",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "10:46"
+        }
+      ],
       "tonight": {
-        "opp": "STL",
-        "home": false,
+        "opp": "TBL",
+        "home": true,
         "state": "FUT",
         "goal_rate": 0.263,
         "goal_prob": 0.23125810268883973,
-        "def_multiplier": 1.022,
+        "def_multiplier": 0.962,
         "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.919,
-          "gaa": 2.35,
-          "details": ""
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Likely",
+          "sv_pct": 0.899,
+          "gaa": 2.48,
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -2462,16 +2628,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.117,
+        "goals": 0.171,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.292,
+        "assists": 0.185,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.826,
+        "sog": 1.239,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.409,
+        "points": 0.356,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -2559,17 +2725,17 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
-        "status": null,
+        "status": "DTD",
         "out": false,
-        "dtd": false,
-        "note": ""
+        "dtd": true,
+        "note": "day-to-day"
       },
       "tims_group": null,
       "expected": {
@@ -2670,10 +2836,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -2781,10 +2947,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -2887,15 +3053,15 @@
         "state": "FUT",
         "goal_rate": 0.246,
         "goal_prob": 0.21807777507452275,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -3003,17 +3169,17 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
-        "status": null,
+        "status": "DTD",
         "out": false,
-        "dtd": false,
-        "note": ""
+        "dtd": true,
+        "note": "Cirelli (undisclosed) is expected to be a game-time decision Wednesday versus Montreal, per Renaud Lavoie of TVA Sports."
       },
       "tims_group": null,
       "expected": {
@@ -3109,15 +3275,15 @@
         "state": "FUT",
         "goal_rate": 0.239,
         "goal_prob": 0.21258511762731203,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -3225,10 +3391,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -3336,10 +3502,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -3447,10 +3613,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -3558,10 +3724,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -3584,117 +3750,6 @@
         "points": 0.555,
         "points_lo": 0.0,
         "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8482737,
-      "name": "Zachary Bolduc",
-      "team": "MTL",
-      "position": "R",
-      "gp": 26,
-      "goals": 7,
-      "assists": 3,
-      "points": 10,
-      "sog": 41,
-      "toi_pg": 14.401,
-      "pp_points": 4,
-      "gpg": 0.2692307692307692,
-      "ppg": 0.38461538461538464,
-      "sog_pg": 1.5769230769230769,
-      "last6": [
-        {
-          "date": "2026-11-16",
-          "opp": "NYR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "18:43"
-        },
-        {
-          "date": "2026-11-18",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "12:34"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "PHI",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "13:59"
-        },
-        {
-          "date": "2026-11-23",
-          "opp": "LAK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "15:37"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:26"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "VGK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:20"
-        }
-      ],
-      "tonight": {
-        "opp": "TBL",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.209,
-        "goal_prob": 0.18860476435658857,
-        "def_multiplier": 0.962,
-        "goalie": {
-          "team": "TBL",
-          "goalie_name": "Andrei Vasilevskiy",
-          "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.48,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.151,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.211,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.261,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.362,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -3780,10 +3835,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -3891,10 +3946,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -3997,15 +4052,15 @@
         "state": "FUT",
         "goal_rate": 0.196,
         "goal_prob": 0.17798776532181348,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -4113,10 +4168,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -4219,15 +4274,15 @@
         "state": "FUT",
         "goal_rate": 0.19,
         "goal_prob": 0.1730408660566377,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -4330,15 +4385,15 @@
         "state": "FUT",
         "goal_rate": 0.187,
         "goal_prob": 0.17055626361459608,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -4446,10 +4501,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -4552,15 +4607,15 @@
         "state": "FUT",
         "goal_rate": 0.183,
         "goal_prob": 0.16723184426290905,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -4654,7 +4709,7 @@
           "a": 0,
           "p": 0,
           "sog": 1,
-          "toi": "15:11"
+          "toi": "15:09"
         }
       ],
       "tonight": {
@@ -4663,15 +4718,15 @@
         "state": "FUT",
         "goal_rate": 0.179,
         "goal_prob": 0.1638941006029645,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -4779,10 +4834,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -4890,10 +4945,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -4996,15 +5051,15 @@
         "state": "FUT",
         "goal_rate": 0.173,
         "goal_prob": 0.15886238515537676,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -5112,10 +5167,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -5223,10 +5278,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -5307,10 +5362,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -5331,62 +5386,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.197,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8475184,
-      "name": "Chris Kreider",
-      "team": "MTL",
-      "position": "L",
-      "gp": 19,
-      "goals": 3,
-      "assists": 6,
-      "points": 9,
-      "sog": 22,
-      "toi_pg": 13.346,
-      "pp_points": 0,
-      "gpg": 0.15789473684210525,
-      "ppg": 0.47368421052631576,
-      "sog_pg": 1.1578947368421053,
-      "last6": [],
-      "tonight": {
-        "opp": "TBL",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.167,
-        "goal_prob": 0.15380038866281176,
-        "def_multiplier": 0.962,
-        "goalie": {
-          "team": "TBL",
-          "goalie_name": "Andrei Vasilevskiy",
-          "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.48,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.122,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.139,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 1.06,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.261,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -5474,10 +5473,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -5580,15 +5579,15 @@
         "state": "FUT",
         "goal_rate": 0.163,
         "goal_prob": 0.15040881158540975,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -5691,15 +5690,15 @@
         "state": "FUT",
         "goal_rate": 0.161,
         "goal_prob": 0.1487079288928489,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -5802,15 +5801,15 @@
         "state": "FUT",
         "goal_rate": 0.158,
         "goal_prob": 0.1461502180315183,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -5913,15 +5912,15 @@
         "state": "FUT",
         "goal_rate": 0.157,
         "goal_prob": 0.14529594118231492,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -6024,15 +6023,15 @@
         "state": "FUT",
         "goal_rate": 0.149,
         "goal_prob": 0.13843088510104173,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -6126,7 +6125,7 @@
           "a": 0,
           "p": 0,
           "sog": 1,
-          "toi": "25:19"
+          "toi": "25:22"
         }
       ],
       "tonight": {
@@ -6135,15 +6134,15 @@
         "state": "FUT",
         "goal_rate": 0.147,
         "goal_prob": 0.1367060225836806,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -6251,10 +6250,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -6357,15 +6356,15 @@
         "state": "FUT",
         "goal_rate": 0.142,
         "goal_prob": 0.13237874351408596,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -6473,10 +6472,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -6579,15 +6578,15 @@
         "state": "FUT",
         "goal_rate": 0.139,
         "goal_prob": 0.12977197154174847,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -6690,15 +6689,15 @@
         "state": "FUT",
         "goal_rate": 0.138,
         "goal_prob": 0.12890130825420165,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -6806,10 +6805,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -6917,10 +6916,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -7023,15 +7022,15 @@
         "state": "FUT",
         "goal_rate": 0.133,
         "goal_prob": 0.1245349078912289,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -7134,15 +7133,15 @@
         "state": "FUT",
         "goal_rate": 0.133,
         "goal_prob": 0.1245349078912289,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -7250,10 +7249,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -7361,10 +7360,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -7472,10 +7471,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -7578,15 +7577,15 @@
         "state": "FUT",
         "goal_rate": 0.13,
         "goal_prob": 0.1219045690794387,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -7689,15 +7688,15 @@
         "state": "FUT",
         "goal_rate": 0.127,
         "goal_prob": 0.11926632740284304,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -7800,15 +7799,15 @@
         "state": "FUT",
         "goal_rate": 0.127,
         "goal_prob": 0.11926632740284304,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -7911,15 +7910,15 @@
         "state": "FUT",
         "goal_rate": 0.125,
         "goal_prob": 0.11750309741540454,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -8027,10 +8026,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -8138,10 +8137,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -8244,15 +8243,15 @@
         "state": "FUT",
         "goal_rate": 0.123,
         "goal_prob": 0.1157363374391791,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -8360,10 +8359,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -8457,7 +8456,7 @@
           "a": 0,
           "p": 0,
           "sog": 1,
-          "toi": "9:17"
+          "toi": "9:20"
         }
       ],
       "tonight": {
@@ -8466,15 +8465,15 @@
         "state": "FUT",
         "goal_rate": 0.119,
         "goal_prob": 0.1121921992380499,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -8577,15 +8576,15 @@
         "state": "FUT",
         "goal_rate": 0.117,
         "goal_prob": 0.11041480683658866,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -8693,10 +8692,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -8799,15 +8798,15 @@
         "state": "FUT",
         "goal_rate": 0.113,
         "goal_prob": 0.10684933988398448,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -8915,10 +8914,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -9021,15 +9020,15 @@
         "state": "FUT",
         "goal_rate": 0.109,
         "goal_prob": 0.10326958250176455,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -9137,10 +9136,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -9248,10 +9247,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -9354,15 +9353,15 @@
         "state": "FUT",
         "goal_rate": 0.105,
         "goal_prob": 0.09967547741373439,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -9465,15 +9464,15 @@
         "state": "FUT",
         "goal_rate": 0.104,
         "goal_prob": 0.09877470257879517,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -9576,15 +9575,15 @@
         "state": "FUT",
         "goal_rate": 0.101,
         "goal_prob": 0.09606696711413587,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -9687,15 +9686,15 @@
         "state": "FUT",
         "goal_rate": 0.098,
         "goal_prob": 0.09335109624607907,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -9803,10 +9802,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -9900,7 +9899,7 @@
           "a": 0,
           "p": 0,
           "sog": 1,
-          "toi": "22:08"
+          "toi": "22:07"
         }
       ],
       "tonight": {
@@ -9909,15 +9908,15 @@
         "state": "FUT",
         "goal_rate": 0.095,
         "goal_prob": 0.09062706553176858,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -9938,62 +9937,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.327,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8476480,
-      "name": "Vladislav Namestnikov",
-      "team": "WPG",
-      "position": "C",
-      "gp": 6,
-      "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "sog": 7,
-      "toi_pg": 12.092,
-      "pp_points": 0,
-      "gpg": 0.0,
-      "ppg": 0.16666666666666666,
-      "sog_pg": 1.1666666666666667,
-      "last6": [],
-      "tonight": {
-        "opp": "UTA",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.095,
-        "goal_prob": 0.09062706553176858,
-        "def_multiplier": 0.978,
-        "goalie": {
-          "team": "UTA",
-          "goalie_name": "Karel Vejmelka",
-          "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
-          "sv_pct": 0.874,
-          "gaa": 3.04,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.084,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.089,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 0.884,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.173,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -10076,15 +10019,15 @@
         "state": "FUT",
         "goal_rate": 0.089,
         "goal_prob": 0.08515442642554805,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -10192,10 +10135,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -10298,15 +10241,15 @@
         "state": "FUT",
         "goal_rate": 0.085,
         "goal_prob": 0.08148771559854262,
-        "def_multiplier": 1.0,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -10414,10 +10357,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -10520,15 +10463,15 @@
         "state": "FUT",
         "goal_rate": 0.082,
         "goal_prob": 0.0787280413036513,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -10631,15 +10574,15 @@
         "state": "FUT",
         "goal_rate": 0.08,
         "goal_prob": 0.07688365361336424,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -10747,10 +10690,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -10858,10 +10801,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -10882,62 +10825,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.26,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8477220,
-      "name": "Nate Schmidt",
-      "team": "UTA",
-      "position": "D",
-      "gp": 17,
-      "goals": 1,
-      "assists": 3,
-      "points": 4,
-      "sog": 17,
-      "toi_pg": 19.079,
-      "pp_points": 0,
-      "gpg": 0.058823529411764705,
-      "ppg": 0.23529411764705882,
-      "sog_pg": 1.0,
-      "last6": [],
-      "tonight": {
-        "opp": "VGK",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.072,
-        "goal_prob": 0.06946910418879426,
-        "def_multiplier": 1.0,
-        "goalie": {
-          "team": "UTA",
-          "goalie_name": "Karel Vejmelka",
-          "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
-          "sv_pct": 0.874,
-          "gaa": 3.04,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.034,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.141,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 0.627,
-        "sog_lo": 0.0,
-        "sog_hi": 2.0,
-        "points": 0.175,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -11025,10 +10912,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -11136,10 +11023,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -11215,15 +11102,15 @@
         "state": "FUT",
         "goal_rate": 0.07,
         "goal_prob": 0.06760618009405173,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -11244,117 +11131,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.206,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8482087,
-      "name": "Kaiden Guhle",
-      "team": "MTL",
-      "position": "D",
-      "gp": 22,
-      "goals": 2,
-      "assists": 4,
-      "points": 6,
-      "sog": 25,
-      "toi_pg": 21.745,
-      "pp_points": 0,
-      "gpg": 0.09090909090909091,
-      "ppg": 0.2727272727272727,
-      "sog_pg": 1.1363636363636365,
-      "last6": [
-        {
-          "date": "2026-11-16",
-          "opp": "NYR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "19:37"
-        },
-        {
-          "date": "2026-11-18",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "21:51"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "20:40"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "20:52"
-        },
-        {
-          "date": "2026-11-23",
-          "opp": "LAK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "18:51"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "10:53"
-        }
-      ],
-      "tonight": {
-        "opp": "TBL",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.07,
-        "goal_prob": 0.06760618009405173,
-        "def_multiplier": 0.962,
-        "goalie": {
-          "team": "TBL",
-          "goalie_name": "Andrei Vasilevskiy",
-          "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.48,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.053,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.191,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.055,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.244,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -11442,10 +11218,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -11553,10 +11329,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -11664,10 +11440,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -11775,10 +11551,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -11886,10 +11662,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -11983,7 +11759,7 @@
           "a": 0,
           "p": 0,
           "sog": 0,
-          "toi": "16:13"
+          "toi": "16:10"
         }
       ],
       "tonight": {
@@ -11992,15 +11768,15 @@
         "state": "FUT",
         "goal_rate": 0.056,
         "goal_prob": 0.05446086410960371,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -12021,62 +11797,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.271,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8476331,
-      "name": "Dylan DeMelo",
-      "team": "WPG",
-      "position": "D",
-      "gp": 20,
-      "goals": 1,
-      "assists": 7,
-      "points": 8,
-      "sog": 17,
-      "toi_pg": 19.37,
-      "pp_points": 0,
-      "gpg": 0.05,
-      "ppg": 0.4,
-      "sog_pg": 0.85,
-      "last6": [],
-      "tonight": {
-        "opp": "UTA",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.055,
-        "goal_prob": 0.05351485204651618,
-        "def_multiplier": 0.978,
-        "goalie": {
-          "team": "UTA",
-          "goalie_name": "Karel Vejmelka",
-          "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
-          "sv_pct": 0.874,
-          "gaa": 3.04,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.024,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.136,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 0.656,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.16,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -12159,15 +11879,15 @@
         "state": "FUT",
         "goal_rate": 0.053,
         "goal_prob": 0.051619987517701804,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -12268,17 +11988,17 @@
         "opp": "VGK",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.053,
-        "goal_prob": 0.051619987517701804,
-        "def_multiplier": 1.0,
+        "goal_rate": 0.052,
+        "goal_prob": 0.05067113315711047,
+        "def_multiplier": 0.999,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -12299,6 +12019,117 @@
         "sog_lo": 0.0,
         "sog_hi": 2.0,
         "points": 0.171,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8478443,
+      "name": "Brandon Carlo",
+      "team": "STL",
+      "position": "D",
+      "gp": 24,
+      "goals": 1,
+      "assists": 3,
+      "points": 4,
+      "sog": 23,
+      "toi_pg": 17.719,
+      "pp_points": 0,
+      "gpg": 0.041666666666666664,
+      "ppg": 0.16666666666666666,
+      "sog_pg": 0.9583333333333334,
+      "last6": [
+        {
+          "date": "2026-11-12",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "15:05"
+        },
+        {
+          "date": "2026-11-14",
+          "opp": "FLA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "17:18"
+        },
+        {
+          "date": "2026-11-17",
+          "opp": "ANA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "20:30"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "PIT",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "17:44"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "NJD",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 3,
+          "toi": "22:36"
+        },
+        {
+          "date": "2026-11-22",
+          "opp": "EDM",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "13:55"
+        }
+      ],
+      "tonight": {
+        "opp": "PIT",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.049,
+        "goal_prob": 0.04781887030149512,
+        "def_multiplier": 1.05,
+        "goalie": {
+          "team": "PIT",
+          "goalie_name": "Arturs Silovs",
+          "name_clean": "arturs silovs",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.874,
+          "gaa": 3.28,
+          "details": "Silovs will start in St. Louis on Wednesday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.127,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.178,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.21,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.305,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -12386,10 +12217,10 @@
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
           "name_clean": "jacob fowler",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.913,
           "gaa": 2.44,
-          "details": ""
+          "details": "Fowler will start vs. Tampa Bay on Wednesday. "
         }
       },
       "injury": {
@@ -12492,15 +12323,15 @@
         "state": "FUT",
         "goal_rate": 0.048,
         "goal_prob": 0.046866212922495265,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -12608,10 +12439,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -12714,15 +12545,15 @@
         "state": "FUT",
         "goal_rate": 0.045,
         "goal_prob": 0.04400251816690004,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -12825,15 +12656,15 @@
         "state": "FUT",
         "goal_rate": 0.044,
         "goal_prob": 0.04304604252695332,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -12941,10 +12772,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -13047,15 +12878,15 @@
         "state": "FUT",
         "goal_rate": 0.043,
         "goal_prob": 0.04208860993296937,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -13163,10 +12994,10 @@
           "team": "PIT",
           "goalie_name": "Arturs Silovs",
           "name_clean": "arturs silovs",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.874,
           "gaa": 3.28,
-          "details": ""
+          "details": "Silovs will start in St. Louis on Wednesday. "
         }
       },
       "injury": {
@@ -13274,10 +13105,10 @@
           "team": "TBL",
           "goalie_name": "Andrei Vasilevskiy",
           "name_clean": "andrei vasilevskiy",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.899,
           "gaa": 2.48,
-          "details": ""
+          "details": "Vasilevskiy is expected to start in Montreal on Wednesday. "
         }
       },
       "injury": {
@@ -13380,15 +13211,15 @@
         "state": "FUT",
         "goal_rate": 0.04,
         "goal_prob": 0.03921056084767682,
-        "def_multiplier": 0.978,
+        "def_multiplier": 0.977,
         "goalie": {
           "team": "UTA",
           "goalie_name": "Karel Vejmelka",
           "name_clean": "karel vejmelka",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.874,
           "gaa": 3.04,
-          "details": ""
+          "details": "Vejmelka was the first goalie off the ice at Utah's morning skate on Wednesday. "
         }
       },
       "injury": {
@@ -13491,15 +13322,15 @@
         "state": "FUT",
         "goal_rate": 0.04,
         "goal_prob": 0.03921056084767682,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
@@ -13602,15 +13433,15 @@
         "state": "FUT",
         "goal_rate": 0.04,
         "goal_prob": 0.03921056084767682,
-        "def_multiplier": 1.022,
+        "def_multiplier": 1.023,
         "goalie": {
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.919,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. Pittsburgh on Wednesday. "
         }
       },
       "injury": {
