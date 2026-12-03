@@ -2,8 +2,8 @@
   "meta": {
     "status": "live",
     "run_mode": "infer",
-    "updated_utc": "2026-12-03 02:11:58 UTC",
-    "updated_et": "2026-12-02 09:11 PM ET",
+    "updated_utc": "2026-12-03 02:34:44 UTC",
+    "updated_et": "2026-12-02 09:34 PM ET",
     "today_date": "2026-12-02",
     "nhl_season": "20262027",
     "nhl_season_label": "2026-27",
@@ -11,11 +11,11 @@
     "active_mode": "Regular Season",
     "active_game_type": 2,
     "skater_baseline_source": "2026 Regular + 2025 Playoffs",
-    "tims_status": "ok",
+    "tims_status": "empty_404",
     "odds_enabled": false,
     "availability": {
       "injury_source": "espn",
-      "injury_count": 97,
+      "injury_count": 96,
       "goalie_source": "dailyfaceoff",
       "goalie_count": 6
     },
@@ -59,511 +59,24 @@
       }
     }
   },
-  "tims_picks": {
-    "1": [
-      {
-        "player": "Kyle Connor",
-        "team": "WPG",
-        "position": "F",
-        "opponent": "UTA",
-        "base_pred": 0.488,
-        "prior_goals_per_game": 0.476,
-        "prior_gp": 82.0,
-        "prior_goals": 39.0,
-        "model_score": 0.602,
-        "live_gp": 29,
-        "live_goals": 22,
-        "live_shots": 121,
-        "live_g_gp": 0.759,
-        "eb_live_weight_pct": 48.7,
-        "def_multiplier": 0.978,
-        "final_score": 0.602,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 1
-      },
-      {
-        "player": "Dylan Guenther",
-        "team": "UTA",
-        "position": "F",
-        "opponent": "WPG",
-        "base_pred": 0.443,
-        "prior_goals_per_game": 0.506,
-        "prior_gp": 85.0,
-        "prior_goals": 43.0,
-        "model_score": 0.382,
-        "live_gp": 23,
-        "live_goals": 7,
-        "live_shots": 58,
-        "live_g_gp": 0.304,
-        "eb_live_weight_pct": 43.0,
-        "def_multiplier": 0.998,
-        "final_score": 0.382,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 1
-      },
-      {
-        "player": "Mark Scheifele",
-        "team": "WPG",
-        "position": "F",
-        "opponent": "UTA",
-        "base_pred": 0.428,
-        "prior_goals_per_game": 0.439,
-        "prior_gp": 82.0,
-        "prior_goals": 36.0,
-        "model_score": 0.369,
-        "live_gp": 29,
-        "live_goals": 9,
-        "live_shots": 63,
-        "live_g_gp": 0.31,
-        "eb_live_weight_pct": 48.7,
-        "def_multiplier": 0.978,
-        "final_score": 0.369,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 1
-      },
-      {
-        "player": "Clayton Keller",
-        "team": "UTA",
-        "position": "F",
-        "opponent": "WPG",
-        "base_pred": 0.348,
-        "prior_goals_per_game": 0.307,
-        "prior_gp": 88.0,
-        "prior_goals": 27.0,
-        "model_score": 0.288,
-        "live_gp": 28,
-        "live_goals": 6,
-        "live_shots": 71,
-        "live_g_gp": 0.214,
-        "eb_live_weight_pct": 47.8,
-        "def_multiplier": 0.998,
-        "final_score": 0.288,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 1
-      },
-      {
-        "player": "Anders Lee",
-        "team": "UTA",
-        "position": "F",
-        "opponent": "WPG",
-        "base_pred": 0.302,
-        "prior_goals_per_game": 0.232,
-        "prior_gp": 82.0,
-        "prior_goals": 19.0,
-        "model_score": 0.246,
-        "live_gp": 29,
-        "live_goals": 5,
-        "live_shots": 62,
-        "live_g_gp": 0.172,
-        "eb_live_weight_pct": 48.7,
-        "def_multiplier": 0.998,
-        "final_score": 0.246,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 1
-      }
-    ],
-    "2": [
-      {
-        "player": "Cole Perfetti",
-        "team": "WPG",
-        "position": "F",
-        "opponent": "UTA",
-        "base_pred": 0.401,
-        "prior_goals_per_game": 0.176,
-        "prior_gp": 68.0,
-        "prior_goals": 12.0,
-        "model_score": 0.368,
-        "live_gp": 29,
-        "live_goals": 10,
-        "live_shots": 73,
-        "live_g_gp": 0.345,
-        "eb_live_weight_pct": 48.7,
-        "def_multiplier": 0.978,
-        "final_score": 0.368,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 2
-      },
-      {
-        "player": "Gabriel Vilardi",
-        "team": "WPG",
-        "position": "F",
-        "opponent": "UTA",
-        "base_pred": 0.381,
-        "prior_goals_per_game": 0.366,
-        "prior_gp": 82.0,
-        "prior_goals": 30.0,
-        "model_score": 0.314,
-        "live_gp": 29,
-        "live_goals": 7,
-        "live_shots": 59,
-        "live_g_gp": 0.241,
-        "eb_live_weight_pct": 48.7,
-        "def_multiplier": 0.978,
-        "final_score": 0.314,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 2
-      },
-      {
-        "player": "Vincent Trocheck",
-        "team": "UTA",
-        "position": "F",
-        "opponent": "WPG",
-        "base_pred": 0.326,
-        "prior_goals_per_game": 0.239,
-        "prior_gp": 67.0,
-        "prior_goals": 16.0,
-        "model_score": 0.29,
-        "live_gp": 29,
-        "live_goals": 7,
-        "live_shots": 59,
-        "live_g_gp": 0.241,
-        "eb_live_weight_pct": 48.7,
-        "def_multiplier": 0.998,
-        "final_score": 0.29,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 2
-      },
-      {
-        "player": "Kailer Yamamoto",
-        "team": "UTA",
-        "position": "F",
-        "opponent": "WPG",
-        "base_pred": 0.204,
-        "prior_goals_per_game": 0.215,
-        "prior_gp": 65.0,
-        "prior_goals": 14.0,
-        "model_score": 0.19,
-        "live_gp": 20,
-        "live_goals": 3,
-        "live_shots": 32,
-        "live_g_gp": 0.15,
-        "eb_live_weight_pct": 39.6,
-        "def_multiplier": 0.998,
-        "final_score": 0.19,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 2
-      },
-      {
-        "player": "Jack McBain",
-        "team": "UTA",
-        "position": "F",
-        "opponent": "WPG",
-        "base_pred": 0.119,
-        "prior_goals_per_game": 0.117,
-        "prior_gp": 77.0,
-        "prior_goals": 9.0,
-        "model_score": 0.127,
-        "live_gp": 29,
-        "live_goals": 4,
-        "live_shots": 27,
-        "live_g_gp": 0.138,
-        "eb_live_weight_pct": 48.7,
-        "def_multiplier": 0.998,
-        "final_score": 0.127,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 2
-      }
-    ],
-    "3": [
-      {
-        "player": "Alex Iafallo",
-        "team": "WPG",
-        "position": "F",
-        "opponent": "UTA",
-        "base_pred": 0.144,
-        "prior_goals_per_game": 0.165,
-        "prior_gp": 79.0,
-        "prior_goals": 13.0,
-        "model_score": 0.139,
-        "live_gp": 29,
-        "live_goals": 4,
-        "live_shots": 31,
-        "live_g_gp": 0.138,
-        "eb_live_weight_pct": 48.7,
-        "def_multiplier": 0.978,
-        "final_score": 0.139,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 3
-      },
-      {
-        "player": "Viggo Bj\u00f6rck",
-        "team": "WPG",
-        "position": "F",
-        "opponent": "UTA",
-        "base_pred": 0.178,
-        "prior_goals_per_game": null,
-        "prior_gp": 0.0,
-        "prior_goals": 0.0,
-        "model_score": 0.133,
-        "live_gp": 29,
-        "live_goals": 2,
-        "live_shots": 26,
-        "live_g_gp": 0.069,
-        "eb_live_weight_pct": 48.7,
-        "def_multiplier": 0.978,
-        "final_score": 0.133,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 3
-      },
-      {
-        "player": "Adam Lowry",
-        "team": "WPG",
-        "position": "F",
-        "opponent": "UTA",
-        "base_pred": 0.14,
-        "prior_goals_per_game": 0.071,
-        "prior_gp": 70.0,
-        "prior_goals": 5.0,
-        "model_score": 0.123,
-        "live_gp": 29,
-        "live_goals": 3,
-        "live_shots": 29,
-        "live_g_gp": 0.103,
-        "eb_live_weight_pct": 48.7,
-        "def_multiplier": 0.978,
-        "final_score": 0.123,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 3
-      },
-      {
-        "player": "Cole Koepke",
-        "team": "WPG",
-        "position": "F",
-        "opponent": "UTA",
-        "base_pred": 0.102,
-        "prior_goals_per_game": 0.121,
-        "prior_gp": 66.0,
-        "prior_goals": 8.0,
-        "model_score": 0.109,
-        "live_gp": 23,
-        "live_goals": 3,
-        "live_shots": 23,
-        "live_g_gp": 0.13,
-        "eb_live_weight_pct": 43.0,
-        "def_multiplier": 0.978,
-        "final_score": 0.109,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 3
-      },
-      {
-        "player": "Kevin Stenlund",
-        "team": "UTA",
-        "position": "F",
-        "opponent": "WPG",
-        "base_pred": 0.118,
-        "prior_goals_per_game": 0.058,
-        "prior_gp": 86.0,
-        "prior_goals": 5.0,
-        "model_score": 0.098,
-        "live_gp": 29,
-        "live_goals": 2,
-        "live_shots": 28,
-        "live_g_gp": 0.069,
-        "eb_live_weight_pct": 48.7,
-        "def_multiplier": 0.998,
-        "final_score": 0.098,
-        "mode": "Regular Season",
-        "injury_status": null,
-        "injury_out": false,
-        "injury_dtd": false,
-        "injury_note": "",
-        "group": 3
-      }
-    ]
-  },
+  "tims_picks": {},
   "tims_timing": {
-    "status": "single_wave",
-    "decision": "SELECT_NOW",
-    "headline": "Select Current Best Now (Single Wave at 9:30 PM ET)",
-    "detail": "All remaining games start together; waiting adds no new players.",
-    "current_best": {
-      "1": {
-        "player": "Kyle Connor",
-        "team": "WPG",
-        "opponent": "UTA",
-        "position": "F",
-        "final_score": 0.602,
-        "p_goal_pct": 45.2,
-        "wave_idx": 3,
-        "wave_et": "9:30 PM ET",
-        "injury_status": null,
-        "injury_dtd": false
-      },
-      "2": {
-        "player": "Cole Perfetti",
-        "team": "WPG",
-        "opponent": "UTA",
-        "position": "F",
-        "final_score": 0.368,
-        "p_goal_pct": 30.8,
-        "wave_idx": 3,
-        "wave_et": "9:30 PM ET",
-        "injury_status": null,
-        "injury_dtd": false
-      },
-      "3": {
-        "player": "Alex Iafallo",
-        "team": "WPG",
-        "opponent": "UTA",
-        "position": "F",
-        "final_score": 0.139,
-        "p_goal_pct": 13.0,
-        "wave_idx": 3,
-        "wave_et": "9:30 PM ET",
-        "injury_status": null,
-        "injury_dtd": false
-      }
-    },
-    "selection": {
-      "1": {
-        "player": "Kyle Connor",
-        "team": "WPG",
-        "opponent": "UTA",
-        "position": "F",
-        "final_score": 0.602,
-        "p_goal_pct": 45.2,
-        "wave_idx": 3,
-        "wave_et": "9:30 PM ET",
-        "injury_status": null,
-        "injury_dtd": false
-      },
-      "2": {
-        "player": "Cole Perfetti",
-        "team": "WPG",
-        "opponent": "UTA",
-        "position": "F",
-        "final_score": 0.368,
-        "p_goal_pct": 30.8,
-        "wave_idx": 3,
-        "wave_et": "9:30 PM ET",
-        "injury_status": null,
-        "injury_dtd": false
-      },
-      "3": {
-        "player": "Alex Iafallo",
-        "team": "WPG",
-        "opponent": "UTA",
-        "position": "F",
-        "final_score": 0.139,
-        "p_goal_pct": 13.0,
-        "wave_idx": 3,
-        "wave_et": "9:30 PM ET",
-        "injury_status": null,
-        "injury_dtd": false
-      }
-    },
-    "lock_basis": "now",
-    "first_wave_utc": "2026-12-03T02:30:00Z",
-    "selection_lock_et": "9:30 PM ET",
-    "selection_lock_utc": "2026-12-03T02:30:00Z",
-    "selection_wave": 3,
-    "v_now": 0.8899,
-    "v_defer_best": 0.8899,
+    "status": "no_tims_pool",
+    "decision": "UNAVAILABLE",
+    "headline": "Awaiting Tim Hortons Player Lists",
+    "detail": "Upstream Tim Hortons groups are not posted yet.",
+    "current_best": {},
+    "selection": {},
+    "lock_basis": "unavailable",
+    "first_wave_utc": "",
+    "selection_lock_utc": "",
+    "selection_lock_et": "",
+    "selection_wave": 0,
+    "v_now": 0.0,
+    "v_defer_best": 0.0,
     "ev_delta": 0.0,
     "hidden_upside_players": [],
-    "waves": [
-      {
-        "wave": 1,
-        "start_time_et": "7:30 PM ET",
-        "matchups": [
-          "TBL @ MTL"
-        ],
-        "est_ev": 0.0,
-        "ev_delta": 0.0,
-        "beat_now_pct": 0.0,
-        "visible_carried": 0,
-        "hidden_available": 0,
-        "unlisted_scorers": [],
-        "is_current": false,
-        "is_past": true
-      },
-      {
-        "wave": 2,
-        "start_time_et": "8:00 PM ET",
-        "matchups": [
-          "PIT @ STL"
-        ],
-        "est_ev": 0.0,
-        "ev_delta": 0.0,
-        "beat_now_pct": 0.0,
-        "visible_carried": 0,
-        "hidden_available": 0,
-        "unlisted_scorers": [],
-        "is_current": false,
-        "is_past": true
-      },
-      {
-        "wave": 3,
-        "start_time_et": "9:30 PM ET",
-        "matchups": [
-          "WPG @ UTA"
-        ],
-        "est_ev": 0.8899,
-        "ev_delta": 0.0,
-        "beat_now_pct": 0.0,
-        "visible_carried": 15,
-        "hidden_available": 0,
-        "unlisted_scorers": [],
-        "is_current": true,
-        "is_past": false
-      }
-    ]
+    "waves": []
   },
   "tims_history": {
     "total_days_logged": 15,
@@ -2432,10 +1945,30 @@
   },
   "tims_scoreboard": [
     {
+      "player": "Lucas Mercuri",
+      "team": "TBL",
+      "opponent": "MTL",
+      "group": "2",
+      "wave": 1,
+      "wave_et": "7:30 PM ET",
+      "goals": 1,
+      "game_state": "LIVE"
+    },
+    {
       "player": "Colton Parayko",
       "team": "STL",
       "opponent": "PIT",
       "group": "3",
+      "wave": 2,
+      "wave_et": "8:00 PM ET",
+      "goals": 1,
+      "game_state": "LIVE"
+    },
+    {
+      "player": "Jake Neighbours",
+      "team": "STL",
+      "opponent": "PIT",
+      "group": "1",
       "wave": 2,
       "wave_et": "8:00 PM ET",
       "goals": 1,
@@ -2446,8 +1979,8 @@
     "date": "2026-12-02",
     "previous_day": false,
     "all_final": false,
-    "scorers": 1,
-    "goals": 1
+    "scorers": 3,
+    "goals": 3
   },
   "slate_top_scorers": [
     {
@@ -2465,7 +1998,7 @@
       "live_shots": 121,
       "live_g_gp": 0.759,
       "eb_live_weight_pct": 48.7,
-      "def_multiplier": 0.978,
+      "def_multiplier": 0.977,
       "final_score": 0.602,
       "mode": "Regular Season",
       "injury_status": null,
@@ -2537,10 +2070,10 @@
       "def_multiplier": 0.998,
       "final_score": 0.46,
       "mode": "Regular Season",
-      "injury_status": "DTD",
+      "injury_status": null,
       "injury_out": false,
-      "injury_dtd": true,
-      "injury_note": "day-to-day"
+      "injury_dtd": false,
+      "injury_note": ""
     },
     {
       "player": "Nick Suzuki",
@@ -2649,7 +2182,7 @@
       "live_shots": 63,
       "live_g_gp": 0.31,
       "eb_live_weight_pct": 48.7,
-      "def_multiplier": 0.978,
+      "def_multiplier": 0.977,
       "final_score": 0.369,
       "mode": "Regular Season",
       "injury_status": null,
@@ -2672,7 +2205,7 @@
       "live_shots": 73,
       "live_g_gp": 0.345,
       "eb_live_weight_pct": 48.7,
-      "def_multiplier": 0.978,
+      "def_multiplier": 0.977,
       "final_score": 0.368,
       "mode": "Regular Season",
       "injury_status": null,
@@ -2787,7 +2320,7 @@
       "live_shots": 59,
       "live_g_gp": 0.241,
       "eb_live_weight_pct": 48.7,
-      "def_multiplier": 0.978,
+      "def_multiplier": 0.977,
       "final_score": 0.314,
       "mode": "Regular Season",
       "injury_status": null,
@@ -3132,7 +2665,7 @@
       "live_shots": 29,
       "live_g_gp": 0.316,
       "eb_live_weight_pct": 38.3,
-      "def_multiplier": 0.978,
+      "def_multiplier": 0.977,
       "final_score": 0.239,
       "mode": "Regular Season",
       "injury_status": null,
@@ -3382,7 +2915,7 @@
       "game_type": 2,
       "away": "TBL",
       "home": "MTL",
-      "away_score": 0,
+      "away_score": 1,
       "home_score": 0,
       "away_prob": 53.2,
       "home_prob": 46.8,
@@ -3411,12 +2944,12 @@
       "away_goalie": {
         "name": "Andrei Vasilevskiy",
         "confirmation": "Confirmed",
-        "sv_pct": 0.9
+        "sv_pct": 0.901
       },
       "home_goalie": {
         "name": "Jacob Fowler",
         "confirmation": "Confirmed",
-        "sv_pct": 0.914
+        "sv_pct": 0.915
       },
       "away_injuries": [
         "Anthony Cirelli (Out)",
@@ -3441,7 +2974,7 @@
       "away": "PIT",
       "home": "STL",
       "away_score": 2,
-      "home_score": 3,
+      "home_score": 2,
       "away_prob": 45.5,
       "home_prob": 54.5,
       "home_roster_churn": 0.0,
@@ -3469,12 +3002,12 @@
       "away_goalie": {
         "name": "Arturs Silovs",
         "confirmation": "Confirmed",
-        "sv_pct": 0.874
+        "sv_pct": 0.873
       },
       "home_goalie": {
         "name": "Joel Hofer",
         "confirmation": "Confirmed",
-        "sv_pct": 0.919
+        "sv_pct": 0.917
       },
       "away_injuries": [
         "Egor Chinakhov (IR)",
@@ -3526,7 +3059,7 @@
       },
       "home_goalie": {
         "name": "Karel Vejmelka",
-        "confirmation": "Likely",
+        "confirmation": "Confirmed",
         "sv_pct": 0.874
       },
       "away_injuries": [
@@ -4046,7 +3579,7 @@
       "home_top3_pts": 98,
       "away_goalie": {
         "name": "Karel Vejmelka",
-        "confirmation": "Likely",
+        "confirmation": "Confirmed",
         "sv_pct": 0.874
       },
       "home_goalie": null,
@@ -4348,7 +3881,7 @@
     },
     {
       "team": "UTA",
-      "ai_power": 9.02,
+      "ai_power": 9.03,
       "elo": 1502.3,
       "avg_win_prob": 50.2,
       "gp": 29,
@@ -4360,7 +3893,7 @@
       "top3_xgoals": 28.6,
       "ga_gp": 3.38,
       "xga_gp": 2.88,
-      "def_multiplier": 0.978,
+      "def_multiplier": 0.977,
       "rank": 15
     },
     {
@@ -4714,7 +4247,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T02:11:41.674176+00:00"
+        "closing_at": "2026-12-03T02:34:31.412877+00:00"
       },
       {
         "id": 2026020449,
@@ -4733,7 +4266,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T02:11:41.674176+00:00"
+        "closing_at": "2026-12-03T02:34:31.412877+00:00"
       },
       {
         "id": 2026020450,
@@ -4752,7 +4285,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T02:11:41.674176+00:00"
+        "closing_at": "2026-12-03T02:34:31.412877+00:00"
       },
       {
         "id": 2026020451,
@@ -4771,7 +4304,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T02:11:41.674176+00:00"
+        "closing_at": "2026-12-03T02:34:31.412877+00:00"
       },
       {
         "id": 2026020453,
@@ -4790,7 +4323,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T02:11:41.674176+00:00"
+        "closing_at": "2026-12-03T02:34:31.412877+00:00"
       },
       {
         "id": 2026020452,
@@ -4809,7 +4342,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T02:11:41.674176+00:00"
+        "closing_at": "2026-12-03T02:34:31.412877+00:00"
       },
       {
         "id": 2026020454,
@@ -4828,7 +4361,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T02:11:41.674176+00:00"
+        "closing_at": "2026-12-03T02:34:31.412877+00:00"
       },
       {
         "id": 2026020455,
@@ -4847,7 +4380,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T02:11:41.674176+00:00"
+        "closing_at": "2026-12-03T02:34:31.412877+00:00"
       },
       {
         "id": 2026020456,
@@ -4866,7 +4399,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T02:11:41.674176+00:00"
+        "closing_at": "2026-12-03T02:34:31.412877+00:00"
       },
       {
         "id": 2026020457,
@@ -4885,7 +4418,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T02:11:41.674176+00:00"
+        "closing_at": "2026-12-03T02:34:31.412877+00:00"
       },
       {
         "id": 2026020458,
@@ -4904,7 +4437,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T02:11:41.674176+00:00"
+        "closing_at": "2026-12-03T02:34:31.412877+00:00"
       },
       {
         "id": 2026020459,
@@ -4923,7 +4456,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T02:11:41.674176+00:00"
+        "closing_at": "2026-12-03T02:34:31.412877+00:00"
       }
     ]
   },
@@ -4945,7 +4478,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T02:11:41.674176+00:00"
+      "closing_at": "2026-12-03T02:34:31.412877+00:00"
     },
     {
       "id": 2026020449,
@@ -4964,7 +4497,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T02:11:41.674176+00:00"
+      "closing_at": "2026-12-03T02:34:31.412877+00:00"
     },
     {
       "id": 2026020450,
@@ -4983,7 +4516,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T02:11:41.674176+00:00"
+      "closing_at": "2026-12-03T02:34:31.412877+00:00"
     },
     {
       "id": 2026020451,
@@ -5002,7 +4535,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T02:11:41.674176+00:00"
+      "closing_at": "2026-12-03T02:34:31.412877+00:00"
     },
     {
       "id": 2026020453,
@@ -5021,7 +4554,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T02:11:41.674176+00:00"
+      "closing_at": "2026-12-03T02:34:31.412877+00:00"
     },
     {
       "id": 2026020452,
@@ -5040,7 +4573,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T02:11:41.674176+00:00"
+      "closing_at": "2026-12-03T02:34:31.412877+00:00"
     },
     {
       "id": 2026020454,
@@ -5059,7 +4592,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T02:11:41.674176+00:00"
+      "closing_at": "2026-12-03T02:34:31.412877+00:00"
     },
     {
       "id": 2026020455,
@@ -5078,7 +4611,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T02:11:41.674176+00:00"
+      "closing_at": "2026-12-03T02:34:31.412877+00:00"
     },
     {
       "id": 2026020456,
@@ -5097,7 +4630,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T02:11:41.674176+00:00"
+      "closing_at": "2026-12-03T02:34:31.412877+00:00"
     },
     {
       "id": 2026020457,
@@ -5116,7 +4649,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T02:11:41.674176+00:00"
+      "closing_at": "2026-12-03T02:34:31.412877+00:00"
     },
     {
       "id": 2026020458,
@@ -5135,7 +4668,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T02:11:41.674176+00:00"
+      "closing_at": "2026-12-03T02:34:31.412877+00:00"
     },
     {
       "id": 2026020459,
@@ -5154,7 +4687,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T02:11:41.674176+00:00"
+      "closing_at": "2026-12-03T02:34:31.412877+00:00"
     }
   ],
   "tims_board_players": [
