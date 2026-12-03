@@ -2,8 +2,8 @@
   "meta": {
     "status": "live",
     "run_mode": "infer",
-    "updated_utc": "2026-12-03 21:31:43 UTC",
-    "updated_et": "2026-12-03 04:31 PM ET",
+    "updated_utc": "2026-12-03 23:41:39 UTC",
+    "updated_et": "2026-12-03 06:41 PM ET",
     "today_date": "2026-12-03",
     "nhl_season": "20262027",
     "nhl_season_label": "2026-27",
@@ -15,7 +15,7 @@
     "odds_enabled": false,
     "availability": {
       "injury_source": "espn",
-      "injury_count": 121,
+      "injury_count": 122,
       "goalie_source": "dailyfaceoff",
       "goalie_count": 24
     },
@@ -230,30 +230,6 @@
         "group": 1
       },
       {
-        "player": "Andrei Svechnikov",
-        "team": "CAR",
-        "position": "F",
-        "opponent": "CBJ",
-        "base_pred": 0.397,
-        "prior_goals_per_game": 0.378,
-        "prior_gp": 98.0,
-        "prior_goals": 37.0,
-        "model_score": 0.448,
-        "live_gp": 27,
-        "live_goals": 13,
-        "live_shots": 75,
-        "live_g_gp": 0.481,
-        "eb_live_weight_pct": 46.9,
-        "def_multiplier": 1.034,
-        "final_score": 0.448,
-        "mode": "Regular Season",
-        "injury_status": "DTD",
-        "injury_out": false,
-        "injury_dtd": true,
-        "injury_note": "day-to-day",
-        "group": 1
-      },
-      {
         "player": "Wyatt Johnston",
         "team": "DAL",
         "position": "F",
@@ -347,6 +323,30 @@
         "injury_out": false,
         "injury_dtd": false,
         "injury_note": "",
+        "group": 1
+      },
+      {
+        "player": "Andrei Svechnikov",
+        "team": "CAR",
+        "position": "F",
+        "opponent": "CBJ",
+        "base_pred": 0.397,
+        "prior_goals_per_game": 0.378,
+        "prior_gp": 98.0,
+        "prior_goals": 37.0,
+        "model_score": 0.448,
+        "live_gp": 27,
+        "live_goals": 13,
+        "live_shots": 75,
+        "live_g_gp": 0.481,
+        "eb_live_weight_pct": 46.9,
+        "def_multiplier": 1.034,
+        "final_score": 0.448,
+        "mode": "Regular Season",
+        "injury_status": "Out",
+        "injury_out": true,
+        "injury_dtd": false,
+        "injury_note": "out",
         "group": 1
       }
     ],
@@ -1257,8 +1257,8 @@
         "est_ev": 1.0333,
         "ev_delta": 0.0,
         "beat_now_pct": 0.0,
-        "visible_carried": 42,
-        "hidden_available": 465,
+        "visible_carried": 41,
+        "hidden_available": 464,
         "unlisted_scorers": [
           {
             "player": "Artturi Lehkonen",
@@ -1524,7 +1524,7 @@
           "ev_delta": 0.0178
         },
         "picks_locked": false,
-        "captured_et": "2026-12-03 04:31 PM ET",
+        "captured_et": "2026-12-03 06:41 PM ET",
         "locked_et": "",
         "lock_et": "7:00 PM ET",
         "lock_wave": 1,
@@ -2743,7 +2743,7 @@
           "ev_delta": 0.0178
         },
         "picks_locked": false,
-        "captured_et": "2026-12-03 04:31 PM ET",
+        "captured_et": "2026-12-03 06:41 PM ET",
         "locked_et": "",
         "lock_et": "7:00 PM ET",
         "lock_wave": 1,
@@ -3924,29 +3924,6 @@
       "injury_note": ""
     },
     {
-      "player": "Andrei Svechnikov",
-      "team": "CAR",
-      "position": "R",
-      "opponent": "CBJ",
-      "base_pred": 0.397,
-      "prior_goals_per_game": 0.378,
-      "prior_gp": 98.0,
-      "prior_goals": 37.0,
-      "model_score": 0.448,
-      "live_gp": 27,
-      "live_goals": 13,
-      "live_shots": 75,
-      "live_g_gp": 0.481,
-      "eb_live_weight_pct": 46.9,
-      "def_multiplier": 1.034,
-      "final_score": 0.448,
-      "mode": "Regular Season",
-      "injury_status": "DTD",
-      "injury_out": false,
-      "injury_dtd": true,
-      "injury_note": "day-to-day"
-    },
-    {
       "player": "Steven Stamkos",
       "team": "NSH",
       "position": "C",
@@ -4522,22 +4499,45 @@
       "injury_note": ""
     },
     {
-      "player": "Pavel Dorofeyev",
-      "team": "NYR",
+      "player": "Jordan Eberle",
+      "team": "SEA",
       "position": "R",
-      "opponent": "SJS",
-      "base_pred": 0.388,
-      "prior_goals_per_game": 0.471,
-      "prior_gp": 104.0,
-      "prior_goals": 49.0,
-      "model_score": 0.363,
-      "live_gp": 22,
-      "live_goals": 6,
-      "live_shots": 66,
-      "live_g_gp": 0.273,
-      "eb_live_weight_pct": 41.9,
-      "def_multiplier": 1.048,
-      "final_score": 0.363,
+      "opponent": "DAL",
+      "base_pred": 0.378,
+      "prior_goals_per_game": 0.325,
+      "prior_gp": 80.0,
+      "prior_goals": 26.0,
+      "model_score": 0.362,
+      "live_gp": 25,
+      "live_goals": 9,
+      "live_shots": 52,
+      "live_g_gp": 0.36,
+      "eb_live_weight_pct": 45.0,
+      "def_multiplier": 0.974,
+      "final_score": 0.362,
+      "mode": "Regular Season",
+      "injury_status": null,
+      "injury_out": false,
+      "injury_dtd": false,
+      "injury_note": ""
+    },
+    {
+      "player": "Matthew Schaefer",
+      "team": "NYI",
+      "position": "D",
+      "opponent": "PHI",
+      "base_pred": 0.368,
+      "prior_goals_per_game": 0.28,
+      "prior_gp": 82.0,
+      "prior_goals": 23.0,
+      "model_score": 0.359,
+      "live_gp": 27,
+      "live_goals": 9,
+      "live_shots": 91,
+      "live_g_gp": 0.333,
+      "eb_live_weight_pct": 46.9,
+      "def_multiplier": 1.016,
+      "final_score": 0.359,
       "mode": "Regular Season",
       "injury_status": null,
       "injury_out": false,
@@ -4552,7 +4552,7 @@
       "is_today": true,
       "start_time_utc": "2026-12-04T00:00:00Z",
       "start_time_et": "7:00 PM ET",
-      "game_state": "FUT",
+      "game_state": "PRE",
       "game_type": 2,
       "away": "FLA",
       "home": "TOR",
@@ -4609,7 +4609,7 @@
       "is_today": true,
       "start_time_utc": "2026-12-04T00:00:00Z",
       "start_time_et": "7:00 PM ET",
-      "game_state": "FUT",
+      "game_state": "PRE",
       "game_type": 2,
       "away": "NJD",
       "home": "OTT",
@@ -4641,7 +4641,7 @@
       "home_top3_pts": 66,
       "away_goalie": {
         "name": "Connor Hellebuyck",
-        "confirmation": "Likely",
+        "confirmation": "Confirmed",
         "sv_pct": 0.907
       },
       "home_goalie": {
@@ -4665,7 +4665,7 @@
       "is_today": true,
       "start_time_utc": "2026-12-04T00:00:00Z",
       "start_time_et": "7:00 PM ET",
-      "game_state": "FUT",
+      "game_state": "PRE",
       "game_type": 2,
       "away": "COL",
       "home": "DET",
@@ -4723,14 +4723,14 @@
       "is_today": true,
       "start_time_utc": "2026-12-04T00:00:00Z",
       "start_time_et": "7:00 PM ET",
-      "game_state": "FUT",
+      "game_state": "PRE",
       "game_type": 2,
       "away": "SJS",
       "home": "NYR",
       "away_score": null,
       "home_score": null,
-      "away_prob": 40.2,
-      "home_prob": 59.8,
+      "away_prob": 40.3,
+      "home_prob": 59.7,
       "home_roster_churn": 0.0,
       "away_roster_churn": 0.0,
       "home_roster_in": [],
@@ -4738,7 +4738,7 @@
       "away_roster_in": [],
       "away_roster_out": [],
       "favored": "NYR",
-      "fav_prob": 59.8,
+      "fav_prob": 59.7,
       "away_streak": -2,
       "home_streak": -1,
       "away_b2b": false,
@@ -4769,10 +4769,10 @@
         "Quentin Musty (IR)"
       ],
       "home_injuries": [
+        "Pavel Dorofeyev (Out)",
         "Gabe Perreault (IR)",
         "Oliver Bjorkstrand (IR)",
-        "Alberts Smits (IR)",
-        "Joe Veleno (IR)"
+        "Alberts Smits (IR)"
       ]
     },
     {
@@ -4781,7 +4781,7 @@
       "is_today": true,
       "start_time_utc": "2026-12-04T00:00:00Z",
       "start_time_et": "7:00 PM ET",
-      "game_state": "FUT",
+      "game_state": "PRE",
       "game_type": 2,
       "away": "CBJ",
       "home": "CAR",
@@ -4818,13 +4818,14 @@
       },
       "home_goalie": {
         "name": "Pyotr Kochetkov",
-        "confirmation": "Likely",
+        "confirmation": "Confirmed",
         "sv_pct": 0.911
       },
       "away_injuries": [
         "Denton Mateychuk (Out)"
       ],
       "home_injuries": [
+        "Andrei Svechnikov (Out)",
         "Nikolaj Ehlers (Out)"
       ]
     },
@@ -6045,7 +6046,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T21:31:33.612247+00:00"
+        "closing_at": "2026-12-03T23:41:27.147110+00:00"
       },
       {
         "id": 2026020452,
@@ -6064,7 +6065,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T21:31:33.612247+00:00"
+        "closing_at": "2026-12-03T23:41:27.147110+00:00"
       },
       {
         "id": 2026020454,
@@ -6083,7 +6084,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T21:31:33.612247+00:00"
+        "closing_at": "2026-12-03T23:41:27.147110+00:00"
       },
       {
         "id": 2026020455,
@@ -6102,7 +6103,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T21:31:33.612247+00:00"
+        "closing_at": "2026-12-03T23:41:27.147110+00:00"
       },
       {
         "id": 2026020456,
@@ -6121,7 +6122,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T21:31:33.612247+00:00"
+        "closing_at": "2026-12-03T23:41:27.147110+00:00"
       },
       {
         "id": 2026020457,
@@ -6140,7 +6141,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T21:31:33.612247+00:00"
+        "closing_at": "2026-12-03T23:41:27.147110+00:00"
       },
       {
         "id": 2026020458,
@@ -6159,7 +6160,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T21:31:33.612247+00:00"
+        "closing_at": "2026-12-03T23:41:27.147110+00:00"
       },
       {
         "id": 2026020459,
@@ -6178,7 +6179,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T21:31:33.612247+00:00"
+        "closing_at": "2026-12-03T23:41:27.147110+00:00"
       },
       {
         "id": 2026020460,
@@ -6197,7 +6198,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T21:31:33.612247+00:00"
+        "closing_at": "2026-12-03T23:41:27.147110+00:00"
       },
       {
         "id": 2026020461,
@@ -6216,7 +6217,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T21:31:33.612247+00:00"
+        "closing_at": "2026-12-03T23:41:27.147110+00:00"
       },
       {
         "id": 2026020462,
@@ -6235,7 +6236,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T21:31:33.612247+00:00"
+        "closing_at": "2026-12-03T23:41:27.147110+00:00"
       },
       {
         "id": 2026020463,
@@ -6254,7 +6255,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T21:31:33.612247+00:00"
+        "closing_at": "2026-12-03T23:41:27.147110+00:00"
       }
     ]
   },
@@ -6276,7 +6277,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T21:31:33.612247+00:00"
+      "closing_at": "2026-12-03T23:41:27.147110+00:00"
     },
     {
       "id": 2026020452,
@@ -6295,7 +6296,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T21:31:33.612247+00:00"
+      "closing_at": "2026-12-03T23:41:27.147110+00:00"
     },
     {
       "id": 2026020454,
@@ -6314,7 +6315,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T21:31:33.612247+00:00"
+      "closing_at": "2026-12-03T23:41:27.147110+00:00"
     },
     {
       "id": 2026020455,
@@ -6333,7 +6334,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T21:31:33.612247+00:00"
+      "closing_at": "2026-12-03T23:41:27.147110+00:00"
     },
     {
       "id": 2026020456,
@@ -6352,7 +6353,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T21:31:33.612247+00:00"
+      "closing_at": "2026-12-03T23:41:27.147110+00:00"
     },
     {
       "id": 2026020457,
@@ -6371,7 +6372,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T21:31:33.612247+00:00"
+      "closing_at": "2026-12-03T23:41:27.147110+00:00"
     },
     {
       "id": 2026020458,
@@ -6390,7 +6391,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T21:31:33.612247+00:00"
+      "closing_at": "2026-12-03T23:41:27.147110+00:00"
     },
     {
       "id": 2026020459,
@@ -6409,7 +6410,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T21:31:33.612247+00:00"
+      "closing_at": "2026-12-03T23:41:27.147110+00:00"
     },
     {
       "id": 2026020460,
@@ -6428,7 +6429,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T21:31:33.612247+00:00"
+      "closing_at": "2026-12-03T23:41:27.147110+00:00"
     },
     {
       "id": 2026020461,
@@ -6447,7 +6448,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T21:31:33.612247+00:00"
+      "closing_at": "2026-12-03T23:41:27.147110+00:00"
     },
     {
       "id": 2026020462,
@@ -6466,7 +6467,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T21:31:33.612247+00:00"
+      "closing_at": "2026-12-03T23:41:27.147110+00:00"
     },
     {
       "id": 2026020463,
@@ -6485,7 +6486,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T21:31:33.612247+00:00"
+      "closing_at": "2026-12-03T23:41:27.147110+00:00"
     }
   ],
   "tims_board_players": [
