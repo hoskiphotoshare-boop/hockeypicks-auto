@@ -2,8 +2,8 @@
   "meta": {
     "status": "live",
     "run_mode": "infer",
-    "updated_utc": "2026-12-03 03:01:47 UTC",
-    "updated_et": "2026-12-02 10:01 PM ET",
+    "updated_utc": "2026-12-03 03:37:52 UTC",
+    "updated_et": "2026-12-02 10:37 PM ET",
     "today_date": "2026-12-02",
     "nhl_season": "20262027",
     "nhl_season_label": "2026-27",
@@ -15,7 +15,7 @@
     "odds_enabled": false,
     "availability": {
       "injury_source": "espn",
-      "injury_count": 120,
+      "injury_count": 121,
       "goalie_source": "dailyfaceoff",
       "goalie_count": 6
     },
@@ -1952,7 +1952,7 @@
       "wave": 1,
       "wave_et": "7:30 PM ET",
       "goals": 1,
-      "game_state": "LIVE"
+      "game_state": "FINAL"
     },
     {
       "player": "Colton Parayko",
@@ -1962,7 +1962,7 @@
       "wave": 2,
       "wave_et": "8:00 PM ET",
       "goals": 1,
-      "game_state": "LIVE"
+      "game_state": "FINAL"
     },
     {
       "player": "Jake Neighbours",
@@ -1972,7 +1972,7 @@
       "wave": 2,
       "wave_et": "8:00 PM ET",
       "goals": 1,
-      "game_state": "LIVE"
+      "game_state": "FINAL"
     },
     {
       "player": "Adam Lowry",
@@ -1993,14 +1993,24 @@
       "wave_et": "9:30 PM ET",
       "goals": 1,
       "game_state": "LIVE"
+    },
+    {
+      "player": "Vincent Trocheck",
+      "team": "UTA",
+      "opponent": "WPG",
+      "group": "2",
+      "wave": 3,
+      "wave_et": "9:30 PM ET",
+      "goals": 1,
+      "game_state": "LIVE"
     }
   ],
   "tims_scoreboard_meta": {
     "date": "2026-12-02",
     "previous_day": false,
     "all_final": false,
-    "scorers": 5,
-    "goals": 5
+    "scorers": 6,
+    "goals": 6
   },
   "slate_top_scorers": [
     {
@@ -2931,14 +2941,14 @@
       "is_today": true,
       "start_time_utc": "2026-12-03T00:30:00Z",
       "start_time_et": "7:30 PM ET",
-      "game_state": "LIVE",
+      "game_state": "FINAL",
       "game_type": 2,
       "away": "TBL",
       "home": "MTL",
-      "away_score": 1,
+      "away_score": 2,
       "home_score": 1,
-      "away_prob": 53.8,
-      "home_prob": 46.2,
+      "away_prob": 52.6,
+      "home_prob": 47.4,
       "home_roster_churn": 0.0,
       "away_roster_churn": 0.0,
       "home_roster_in": [],
@@ -2946,9 +2956,9 @@
       "away_roster_in": [],
       "away_roster_out": [],
       "favored": "TBL",
-      "fav_prob": 53.8,
-      "away_streak": 1,
-      "home_streak": -5,
+      "fav_prob": 52.6,
+      "away_streak": 2,
+      "home_streak": -6,
       "away_b2b": false,
       "home_b2b": false,
       "away_3in4": false,
@@ -2969,7 +2979,7 @@
       "home_goalie": {
         "name": "Jacob Fowler",
         "confirmation": "Confirmed",
-        "sv_pct": 0.915
+        "sv_pct": 0.913
       },
       "away_injuries": [
         "Anthony Cirelli (Out)",
@@ -2990,14 +3000,14 @@
       "is_today": true,
       "start_time_utc": "2026-12-03T01:00:00Z",
       "start_time_et": "8:00 PM ET",
-      "game_state": "LIVE",
+      "game_state": "FINAL",
       "game_type": 2,
       "away": "PIT",
       "home": "STL",
-      "away_score": 2,
+      "away_score": 3,
       "home_score": 2,
-      "away_prob": 45.3,
-      "home_prob": 54.7,
+      "away_prob": 44.0,
+      "home_prob": 56.0,
       "home_roster_churn": 0.0,
       "away_roster_churn": 0.0,
       "home_roster_in": [],
@@ -3005,9 +3015,9 @@
       "away_roster_in": [],
       "away_roster_out": [],
       "favored": "STL",
-      "fav_prob": 54.7,
-      "away_streak": -1,
-      "home_streak": -1,
+      "fav_prob": 56.0,
+      "away_streak": 1,
+      "home_streak": -2,
       "away_b2b": false,
       "home_b2b": false,
       "away_3in4": false,
@@ -3023,12 +3033,12 @@
       "away_goalie": {
         "name": "Arturs Silovs",
         "confirmation": "Confirmed",
-        "sv_pct": 0.873
+        "sv_pct": 0.875
       },
       "home_goalie": {
         "name": "Joel Hofer",
         "confirmation": "Confirmed",
-        "sv_pct": 0.917
+        "sv_pct": 0.919
       },
       "away_injuries": [
         "Egor Chinakhov (IR)",
@@ -3053,7 +3063,7 @@
       "away": "WPG",
       "home": "UTA",
       "away_score": 1,
-      "home_score": 1,
+      "home_score": 2,
       "away_prob": 45.5,
       "home_prob": 54.5,
       "home_roster_churn": 0.0,
@@ -3750,23 +3760,6 @@
       "rank": 4
     },
     {
-      "team": "TBL",
-      "ai_power": 9.83,
-      "elo": 1550.2,
-      "avg_win_prob": 56.9,
-      "gp": 26,
-      "streak": 1,
-      "last_won": 1,
-      "gsax": -1.7,
-      "starter_sv_pct": 0.9,
-      "top3_pts": 97,
-      "top3_xgoals": 35.6,
-      "ga_gp": 2.96,
-      "xga_gp": 2.85,
-      "def_multiplier": 0.962,
-      "rank": 5
-    },
-    {
       "team": "VGK",
       "ai_power": 9.81,
       "elo": 1530.7,
@@ -3781,6 +3774,23 @@
       "ga_gp": 2.9,
       "xga_gp": 2.89,
       "def_multiplier": 0.965,
+      "rank": 5
+    },
+    {
+      "team": "TBL",
+      "ai_power": 9.77,
+      "elo": 1550.2,
+      "avg_win_prob": 56.5,
+      "gp": 26,
+      "streak": 2,
+      "last_won": 1,
+      "gsax": -1.7,
+      "starter_sv_pct": 0.9,
+      "top3_pts": 97,
+      "top3_xgoals": 35.6,
+      "ga_gp": 2.96,
+      "xga_gp": 2.85,
+      "def_multiplier": 0.962,
       "rank": 6
     },
     {
@@ -3804,7 +3814,7 @@
       "team": "DAL",
       "ai_power": 9.63,
       "elo": 1541.3,
-      "avg_win_prob": 55.2,
+      "avg_win_prob": 55.3,
       "gp": 27,
       "streak": 2,
       "last_won": 1,
@@ -3853,11 +3863,11 @@
     },
     {
       "team": "MTL",
-      "ai_power": 9.2,
+      "ai_power": 9.28,
       "elo": 1516.3,
-      "avg_win_prob": 51.7,
+      "avg_win_prob": 52.4,
       "gp": 28,
-      "streak": -5,
+      "streak": -6,
       "last_won": 0,
       "gsax": 4.9,
       "starter_sv_pct": 0.91,
@@ -3865,7 +3875,7 @@
       "top3_xgoals": 25.8,
       "ga_gp": 3.07,
       "xga_gp": 3.34,
-      "def_multiplier": 1.012,
+      "def_multiplier": 1.011,
       "rank": 11
     },
     {
@@ -3887,7 +3897,7 @@
     },
     {
       "team": "WSH",
-      "ai_power": 9.11,
+      "ai_power": 9.12,
       "elo": 1511.8,
       "avg_win_prob": 51.0,
       "gp": 25,
@@ -4005,6 +4015,23 @@
       "rank": 19
     },
     {
+      "team": "STL",
+      "ai_power": 8.77,
+      "elo": 1506.6,
+      "avg_win_prob": 48.1,
+      "gp": 27,
+      "streak": -2,
+      "last_won": 0,
+      "gsax": 0.7,
+      "starter_sv_pct": 0.914,
+      "top3_pts": 71,
+      "top3_xgoals": 23.4,
+      "ga_gp": 3.19,
+      "xga_gp": 3.24,
+      "def_multiplier": 1.021,
+      "rank": 20
+    },
+    {
       "team": "NYI",
       "ai_power": 8.71,
       "elo": 1486.4,
@@ -4019,23 +4046,6 @@
       "ga_gp": 2.85,
       "xga_gp": 3.39,
       "def_multiplier": 1.024,
-      "rank": 20
-    },
-    {
-      "team": "STL",
-      "ai_power": 8.7,
-      "elo": 1506.6,
-      "avg_win_prob": 47.5,
-      "gp": 27,
-      "streak": -1,
-      "last_won": 0,
-      "gsax": 0.7,
-      "starter_sv_pct": 0.914,
-      "top3_pts": 71,
-      "top3_xgoals": 23.4,
-      "ga_gp": 3.19,
-      "xga_gp": 3.24,
-      "def_multiplier": 1.022,
       "rank": 21
     },
     {
@@ -4073,27 +4083,10 @@
       "rank": 23
     },
     {
-      "team": "PIT",
-      "ai_power": 8.53,
-      "elo": 1475.4,
-      "avg_win_prob": 46.1,
-      "gp": 27,
-      "streak": -1,
-      "last_won": 0,
-      "gsax": -7.4,
-      "starter_sv_pct": 0.882,
-      "top3_pts": 73,
-      "top3_xgoals": 21.0,
-      "ga_gp": 3.56,
-      "xga_gp": 3.4,
-      "def_multiplier": 1.05,
-      "rank": 24
-    },
-    {
       "team": "NYR",
       "ai_power": 8.53,
       "elo": 1491.0,
-      "avg_win_prob": 46.0,
+      "avg_win_prob": 46.1,
       "gp": 27,
       "streak": -1,
       "last_won": 0,
@@ -4104,7 +4097,7 @@
       "ga_gp": 2.78,
       "xga_gp": 2.99,
       "def_multiplier": 0.985,
-      "rank": 25
+      "rank": 24
     },
     {
       "team": "TOR",
@@ -4121,6 +4114,23 @@
       "ga_gp": 3.31,
       "xga_gp": 3.25,
       "def_multiplier": 1.015,
+      "rank": 25
+    },
+    {
+      "team": "PIT",
+      "ai_power": 8.42,
+      "elo": 1475.4,
+      "avg_win_prob": 45.2,
+      "gp": 27,
+      "streak": 1,
+      "last_won": 1,
+      "gsax": -7.4,
+      "starter_sv_pct": 0.882,
+      "top3_pts": 73,
+      "top3_xgoals": 21.0,
+      "ga_gp": 3.56,
+      "xga_gp": 3.4,
+      "def_multiplier": 1.052,
       "rank": 26
     },
     {
@@ -4229,23 +4239,23 @@
   "playoff_series": [],
   "calls_summary": {
     "calls": 62,
-    "graded": 47,
-    "open": 15,
-    "wins": 28,
-    "losses": 19,
-    "win_rate": 0.5957446808510638,
-    "brier": 0.24359565957446802,
+    "graded": 49,
+    "open": 13,
+    "wins": 29,
+    "losses": 20,
+    "win_rate": 0.5918367346938775,
+    "brier": 0.243490387755102,
     "current_streak": {
       "type": "L",
       "n": 1
     },
     "by_confidence": {
       "50-55": {
-        "calls": 16,
-        "n": 16,
-        "wins": 10,
-        "losses": 6,
-        "win_rate": 0.625
+        "calls": 18,
+        "n": 18,
+        "wins": 11,
+        "losses": 7,
+        "win_rate": 0.6111111111111112
       },
       "55-60": {
         "calls": 12,
@@ -4287,7 +4297,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T03:01:29.637261+00:00"
+        "closing_at": "2026-12-03T03:37:38.600004+00:00"
       },
       {
         "id": 2026020449,
@@ -4306,7 +4316,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T03:01:29.637261+00:00"
+        "closing_at": "2026-12-03T03:37:38.600004+00:00"
       },
       {
         "id": 2026020450,
@@ -4325,7 +4335,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T03:01:29.637261+00:00"
+        "closing_at": "2026-12-03T03:37:38.600004+00:00"
       },
       {
         "id": 2026020451,
@@ -4344,7 +4354,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T03:01:29.637261+00:00"
+        "closing_at": "2026-12-03T03:37:38.600004+00:00"
       },
       {
         "id": 2026020453,
@@ -4363,7 +4373,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T03:01:29.637261+00:00"
+        "closing_at": "2026-12-03T03:37:38.600004+00:00"
       },
       {
         "id": 2026020452,
@@ -4382,7 +4392,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T03:01:29.637261+00:00"
+        "closing_at": "2026-12-03T03:37:38.600004+00:00"
       },
       {
         "id": 2026020454,
@@ -4401,7 +4411,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T03:01:29.637261+00:00"
+        "closing_at": "2026-12-03T03:37:38.600004+00:00"
       },
       {
         "id": 2026020455,
@@ -4420,7 +4430,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T03:01:29.637261+00:00"
+        "closing_at": "2026-12-03T03:37:38.600004+00:00"
       },
       {
         "id": 2026020456,
@@ -4439,7 +4449,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T03:01:29.637261+00:00"
+        "closing_at": "2026-12-03T03:37:38.600004+00:00"
       },
       {
         "id": 2026020457,
@@ -4458,7 +4468,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T03:01:29.637261+00:00"
+        "closing_at": "2026-12-03T03:37:38.600004+00:00"
       },
       {
         "id": 2026020458,
@@ -4477,7 +4487,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T03:01:29.637261+00:00"
+        "closing_at": "2026-12-03T03:37:38.600004+00:00"
       },
       {
         "id": 2026020459,
@@ -4496,7 +4506,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-03T03:01:29.637261+00:00"
+        "closing_at": "2026-12-03T03:37:38.600004+00:00"
       }
     ]
   },
@@ -4518,7 +4528,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T03:01:29.637261+00:00"
+      "closing_at": "2026-12-03T03:37:38.600004+00:00"
     },
     {
       "id": 2026020449,
@@ -4537,7 +4547,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T03:01:29.637261+00:00"
+      "closing_at": "2026-12-03T03:37:38.600004+00:00"
     },
     {
       "id": 2026020450,
@@ -4556,7 +4566,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T03:01:29.637261+00:00"
+      "closing_at": "2026-12-03T03:37:38.600004+00:00"
     },
     {
       "id": 2026020451,
@@ -4575,7 +4585,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T03:01:29.637261+00:00"
+      "closing_at": "2026-12-03T03:37:38.600004+00:00"
     },
     {
       "id": 2026020453,
@@ -4594,7 +4604,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T03:01:29.637261+00:00"
+      "closing_at": "2026-12-03T03:37:38.600004+00:00"
     },
     {
       "id": 2026020452,
@@ -4613,7 +4623,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T03:01:29.637261+00:00"
+      "closing_at": "2026-12-03T03:37:38.600004+00:00"
     },
     {
       "id": 2026020454,
@@ -4632,7 +4642,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T03:01:29.637261+00:00"
+      "closing_at": "2026-12-03T03:37:38.600004+00:00"
     },
     {
       "id": 2026020455,
@@ -4651,7 +4661,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T03:01:29.637261+00:00"
+      "closing_at": "2026-12-03T03:37:38.600004+00:00"
     },
     {
       "id": 2026020456,
@@ -4670,7 +4680,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T03:01:29.637261+00:00"
+      "closing_at": "2026-12-03T03:37:38.600004+00:00"
     },
     {
       "id": 2026020457,
@@ -4689,7 +4699,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T03:01:29.637261+00:00"
+      "closing_at": "2026-12-03T03:37:38.600004+00:00"
     },
     {
       "id": 2026020458,
@@ -4708,7 +4718,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T03:01:29.637261+00:00"
+      "closing_at": "2026-12-03T03:37:38.600004+00:00"
     },
     {
       "id": 2026020459,
@@ -4727,7 +4737,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-03T03:01:29.637261+00:00"
+      "closing_at": "2026-12-03T03:37:38.600004+00:00"
     }
   ],
   "tims_board_players": [
