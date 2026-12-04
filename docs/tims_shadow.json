@@ -1,56 +1,56 @@
 {
-  "generated_utc": "2026-12-01 04:18 UTC",
+  "generated_utc": "2026-12-04 06:44 UTC",
   "window_days_requested": 30,
-  "eligible_days": 3,
+  "eligible_days": 6,
   "window": {
     "start": "2026-11-27",
-    "end": "2026-11-29",
-    "days": 3
+    "end": "2026-12-02",
+    "days": 6
   },
   "ready": false,
-  "remaining_days": 27,
+  "remaining_days": 24,
   "instrumentation_start": "2026-11-27",
   "note": "Eligible days are counted from 2026-11-27, the first capture with frozen prior-season inputs. Earlier settled days predate that instrumentation and cannot be reconstructed without post-lock information.",
   "summary": {
     "model": {
-      "days": 3,
-      "hit_1plus_pct": 66.67,
-      "hit_2plus_pct": 33.33,
-      "sweep_3_pct": 0.0,
-      "mean_hits": 1.0,
-      "expected_points_per_day": 11.67
-    },
-    "blend_50": {
-      "days": 3,
-      "hit_1plus_pct": 66.67,
-      "hit_2plus_pct": 33.33,
-      "sweep_3_pct": 0.0,
-      "mean_hits": 1.0,
-      "expected_points_per_day": 11.67
-    },
-    "emp_blend": {
-      "days": 3,
-      "hit_1plus_pct": 66.67,
-      "hit_2plus_pct": 33.33,
-      "sweep_3_pct": 0.0,
-      "mean_hits": 1.0,
-      "expected_points_per_day": 11.67
-    },
-    "prior_gp": {
-      "days": 3,
-      "hit_1plus_pct": 33.33,
-      "hit_2plus_pct": 33.33,
+      "days": 6,
+      "hit_1plus_pct": 50.0,
+      "hit_2plus_pct": 16.67,
       "sweep_3_pct": 0.0,
       "mean_hits": 0.667,
-      "expected_points_per_day": 8.33
+      "expected_points_per_day": 7.5
     },
-    "shipped_actual": {
-      "days": 3,
+    "blend_50": {
+      "days": 6,
       "hit_1plus_pct": 66.67,
       "hit_2plus_pct": 33.33,
+      "sweep_3_pct": 16.67,
+      "mean_hits": 1.167,
+      "expected_points_per_day": 24.17
+    },
+    "emp_blend": {
+      "days": 6,
+      "hit_1plus_pct": 66.67,
+      "hit_2plus_pct": 33.33,
+      "sweep_3_pct": 16.67,
+      "mean_hits": 1.167,
+      "expected_points_per_day": 24.17
+    },
+    "prior_gp": {
+      "days": 6,
+      "hit_1plus_pct": 50.0,
+      "hit_2plus_pct": 33.33,
       "sweep_3_pct": 0.0,
-      "mean_hits": 1.0,
-      "expected_points_per_day": 11.67
+      "mean_hits": 0.833,
+      "expected_points_per_day": 10.0
+    },
+    "shipped_actual": {
+      "days": 6,
+      "hit_1plus_pct": 50.0,
+      "hit_2plus_pct": 16.67,
+      "sweep_3_pct": 0.0,
+      "mean_hits": 0.667,
+      "expected_points_per_day": 7.5
     }
   },
   "days": [
@@ -146,6 +146,102 @@
           "Matt Boldy",
           "Matthew Poitras",
           "Ty Mueller"
+        ]
+      },
+      "shipped_hits": 0
+    },
+    {
+      "date": "2026-11-30",
+      "hits": {
+        "model": 0,
+        "blend_50": 1,
+        "emp_blend": 1,
+        "prior_gp": 1
+      },
+      "picks": {
+        "model": [
+          "Kyle Connor",
+          "Frank Nazar",
+          "Damon Severson"
+        ],
+        "blend_50": [
+          "Kyle Connor",
+          "Steven Stamkos",
+          "Teddy Blueger"
+        ],
+        "emp_blend": [
+          "Kyle Connor",
+          "Steven Stamkos",
+          "Teddy Blueger"
+        ],
+        "prior_gp": [
+          "Cole Caufield",
+          "Steven Stamkos",
+          "Teddy Blueger"
+        ]
+      },
+      "shipped_hits": 0
+    },
+    {
+      "date": "2026-12-01",
+      "hits": {
+        "model": 1,
+        "blend_50": 3,
+        "emp_blend": 3,
+        "prior_gp": 2
+      },
+      "picks": {
+        "model": [
+          "Leon Draisaitl",
+          "Beckett Sennecke",
+          "Nikita Nesterenko"
+        ],
+        "blend_50": [
+          "Leon Draisaitl",
+          "Macklin Celebrini",
+          "Cody Glass"
+        ],
+        "emp_blend": [
+          "Leon Draisaitl",
+          "Macklin Celebrini",
+          "Cody Glass"
+        ],
+        "prior_gp": [
+          "Jason Robertson",
+          "Macklin Celebrini",
+          "Cody Glass"
+        ]
+      },
+      "shipped_hits": 1
+    },
+    {
+      "date": "2026-12-02",
+      "hits": {
+        "model": 0,
+        "blend_50": 0,
+        "emp_blend": 0,
+        "prior_gp": 0
+      },
+      "picks": {
+        "model": [
+          "Kyle Connor",
+          "Rickard Rakell",
+          "Hendrix Lapierre"
+        ],
+        "blend_50": [
+          "Kyle Connor",
+          "Rickard Rakell",
+          "Connor Dewar"
+        ],
+        "emp_blend": [
+          "Kyle Connor",
+          "Bryan Rust",
+          "Connor Dewar"
+        ],
+        "prior_gp": [
+          "Cole Caufield",
+          "Sidney Crosby",
+          "Connor Dewar"
         ]
       },
       "shipped_hits": 0
