@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04T15:18:50.549030+00:00",
+  "updated_utc": "2026-12-04T21:18:50.315069+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-11-26T04:15:27.584591+00:00",
@@ -84,15 +84,7 @@
         "goal_rate": 0.654,
         "goal_prob": 0.48003823554273817,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -194,16 +186,8 @@
         "state": "FUT",
         "goal_rate": 0.584,
         "goal_prob": 0.44233675368020875,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -305,16 +289,8 @@
         "state": "FUT",
         "goal_rate": 0.508,
         "goal_prob": 0.39830222823789063,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -414,18 +390,10 @@
         "opp": "NYI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.503,
-        "goal_prob": 0.3952862056058779,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "goal_rate": 0.504,
+        "goal_prob": 0.3958906171441353,
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -528,15 +496,7 @@
         "goal_rate": 0.498,
         "goal_prob": 0.39225506509750985,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -636,18 +596,10 @@
         "opp": "CHI",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.471,
-        "goal_prob": 0.3756224215885887,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "goal_rate": 0.472,
+        "goal_prob": 0.37624648708224784,
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -747,18 +699,10 @@
         "opp": "STL",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.393,
-        "goal_prob": 0.3249712524138668,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "goal_rate": 0.394,
+        "goal_prob": 0.3256459437595558,
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -778,117 +722,6 @@
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 0.674,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8474586,
-      "name": "Jordan Eberle",
-      "team": "SEA",
-      "position": "R",
-      "gp": 26,
-      "goals": 10,
-      "assists": 8,
-      "points": 18,
-      "sog": 55,
-      "toi_pg": 16.533,
-      "pp_points": 7,
-      "gpg": 0.38461538461538464,
-      "ppg": 0.6923076923076923,
-      "sog_pg": 2.1153846153846154,
-      "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "18:16"
-        },
-        {
-          "date": "2026-11-23",
-          "opp": "ANA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "16:32"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "CHI",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "16:35"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "EDM",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "13:50"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "EDM",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "18:23"
-        },
-        {
-          "date": "2026-12-01",
-          "opp": "DAL",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "16:35"
-        }
-      ],
-      "tonight": {
-        "opp": "ANA",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.39,
-        "goal_prob": 0.32294312550183535,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": "2",
-      "expected": {
-        "goals": 0.265,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.339,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.92,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.604,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -971,16 +804,8 @@
         "state": "FUT",
         "goal_rate": 0.389,
         "goal_prob": 0.32226572998602887,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -1000,6 +825,109 @@
         "sog_lo": 0.0,
         "sog_hi": 6.0,
         "points": 0.911,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8474586,
+      "name": "Jordan Eberle",
+      "team": "SEA",
+      "position": "R",
+      "gp": 26,
+      "goals": 10,
+      "assists": 8,
+      "points": 18,
+      "sog": 55,
+      "toi_pg": 16.533,
+      "pp_points": 7,
+      "gpg": 0.38461538461538464,
+      "ppg": 0.6923076923076923,
+      "sog_pg": 2.1153846153846154,
+      "last6": [
+        {
+          "date": "2026-11-23",
+          "opp": "ANA",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "16:32"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "CHI",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 2,
+          "toi": "16:35"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "EDM",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 3,
+          "toi": "13:50"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "EDM",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "18:23"
+        },
+        {
+          "date": "2026-12-01",
+          "opp": "DAL",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 1,
+          "toi": "16:35"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 3,
+          "toi": "17:16"
+        }
+      ],
+      "tonight": {
+        "opp": "ANA",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.389,
+        "goal_prob": 0.32226572998602887,
+        "def_multiplier": 1.019,
+        "goalie": null
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": "2",
+      "expected": {
+        "goals": 0.267,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.35,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.965,
+        "sog_lo": 0.0,
+        "sog_hi": 5.0,
+        "points": 0.617,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -1080,18 +1008,10 @@
         "opp": "STL",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.373,
-        "goal_prob": 0.31133476715604425,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "goal_rate": 0.374,
+        "goal_prob": 0.31202308817102054,
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -1191,18 +1111,10 @@
         "opp": "DAL",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.365,
-        "goal_prob": 0.3058033491220211,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "goal_rate": 0.364,
+        "goal_prob": 0.3051088052570894,
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -1302,18 +1214,10 @@
         "opp": "NYI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.358,
-        "goal_prob": 0.3009269249934743,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "goal_rate": 0.359,
+        "goal_prob": 0.30162564864842645,
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -1413,18 +1317,10 @@
         "opp": "SJS",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.355,
-        "goal_prob": 0.29882655679142756,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "goal_rate": 0.354,
+        "goal_prob": 0.298125032644606,
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -1524,18 +1420,10 @@
         "opp": "VAN",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.353,
-        "goal_prob": 0.29742280662275844,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "goal_rate": 0.352,
+        "goal_prob": 0.29671987802365907,
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -1635,18 +1523,10 @@
         "opp": "CHI",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.349,
-        "goal_prob": 0.2946068697300456,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "goal_rate": 0.35,
+        "goal_prob": 0.29531191028128656,
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -1748,16 +1628,8 @@
         "state": "FUT",
         "goal_rate": 0.336,
         "goal_prob": 0.28537689418394274,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -1857,18 +1729,10 @@
         "opp": "CHI",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.335,
-        "goal_prob": 0.2846619136474401,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "goal_rate": 0.336,
+        "goal_prob": 0.28537689418394274,
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -1968,18 +1832,10 @@
         "opp": "SJS",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.332,
-        "goal_prob": 0.2825126771455567,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "goal_rate": 0.331,
+        "goal_prob": 0.2817948309594297,
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -2081,16 +1937,8 @@
         "state": "FUT",
         "goal_rate": 0.325,
         "goal_prob": 0.2774726463579278,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -2110,6 +1958,109 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.616,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8484153,
+      "name": "Leo Carlsson",
+      "team": "ANA",
+      "position": "C",
+      "gp": 24,
+      "goals": 7,
+      "assists": 22,
+      "points": 29,
+      "sog": 41,
+      "toi_pg": 19.822,
+      "pp_points": 15,
+      "gpg": 0.2916666666666667,
+      "ppg": 1.2083333333333333,
+      "sog_pg": 1.7083333333333333,
+      "last6": [
+        {
+          "date": "2026-11-11",
+          "opp": "NSH",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "20:40"
+        },
+        {
+          "date": "2026-11-14",
+          "opp": "NYI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "16:59"
+        },
+        {
+          "date": "2026-11-15",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "21:10"
+        },
+        {
+          "date": "2026-11-17",
+          "opp": "STL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "26:16"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "20:04"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "UTA",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 1,
+          "toi": "6:04"
+        }
+      ],
+      "tonight": {
+        "opp": "SEA",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.322,
+        "goal_prob": 0.2753018096700971,
+        "def_multiplier": 1.022,
+        "goalie": null
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.444,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.653,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 2.633,
+        "sog_lo": 0.0,
+        "sog_hi": 5.0,
+        "points": 1.097,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -2193,15 +2144,7 @@
         "goal_rate": 0.316,
         "goal_prob": 0.27094054983237625,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -2301,18 +2244,10 @@
         "opp": "NYI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.314,
-        "goal_prob": 0.26948097184057507,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "goal_rate": 0.315,
+        "goal_prob": 0.2702111257309432,
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -2412,18 +2347,10 @@
         "opp": "VAN",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.292,
-        "goal_prob": 0.25323146402664287,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "goal_rate": 0.291,
+        "goal_prob": 0.25248432198190895,
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -2525,16 +2452,8 @@
         "state": "FUT",
         "goal_rate": 0.28,
         "goal_prob": 0.24421625854427453,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -2575,15 +2494,6 @@
       "ppg": 0.6923076923076923,
       "sog_pg": 1.9230769230769231,
       "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "18:54"
-        },
         {
           "date": "2026-11-23",
           "opp": "ANA",
@@ -2628,24 +2538,25 @@
           "p": 1,
           "sog": 5,
           "toi": "22:42"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "16:17"
         }
       ],
       "tonight": {
         "opp": "ANA",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.275,
-        "goal_prob": 0.24042787677503152,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "goal_rate": 0.274,
+        "goal_prob": 0.2396679247391179,
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -2655,16 +2566,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.303,
+        "goals": 0.297,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.444,
+        "assists": 0.441,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.194,
+        "sog": 2.184,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.747,
+        "points": 0.738,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -2745,18 +2656,10 @@
         "opp": "NYI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.268,
-        "goal_prob": 0.23509221889713605,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "goal_rate": 0.269,
+        "goal_prob": 0.23585674435180104,
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -2856,18 +2759,10 @@
         "opp": "STL",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.265,
-        "goal_prob": 0.23279405002414433,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "goal_rate": 0.266,
+        "goal_prob": 0.23356087249898083,
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -2969,16 +2864,8 @@
         "state": "FUT",
         "goal_rate": 0.263,
         "goal_prob": 0.23125810268883973,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -3078,18 +2965,10 @@
         "opp": "NYI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.261,
-        "goal_prob": 0.22971908038492084,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "goal_rate": 0.262,
+        "goal_prob": 0.23048897629242415,
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -3191,16 +3070,8 @@
         "state": "FUT",
         "goal_rate": 0.259,
         "goal_prob": 0.22817697695629657,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -3241,15 +3112,6 @@
       "ppg": 0.68,
       "sog_pg": 1.76,
       "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 4,
-          "toi": "16:55"
-        },
         {
           "date": "2026-11-23",
           "opp": "ANA",
@@ -3294,6 +3156,15 @@
           "p": 0,
           "sog": 0,
           "toi": "16:19"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 1,
+          "toi": "14:24"
         }
       ],
       "tonight": {
@@ -3302,16 +3173,8 @@
         "state": "FUT",
         "goal_rate": 0.254,
         "goal_prob": 0.22430819795352397,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -3321,16 +3184,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.224,
+        "goals": 0.23,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.277,
+        "assists": 0.298,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.971,
+        "sog": 1.922,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.501,
+        "points": 0.528,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -3413,16 +3276,8 @@
         "state": "FUT",
         "goal_rate": 0.254,
         "goal_prob": 0.22430819795352397,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -3522,18 +3377,10 @@
         "opp": "CHI",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.252,
-        "goal_prob": 0.22275526193105388,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "goal_rate": 0.253,
+        "goal_prob": 0.22353211817626217,
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -3635,16 +3482,8 @@
         "state": "FUT",
         "goal_rate": 0.241,
         "goal_prob": 0.21415837361165446,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -3746,16 +3585,8 @@
         "state": "FUT",
         "goal_rate": 0.241,
         "goal_prob": 0.21415837361165446,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -3777,117 +3608,6 @@
         "points": 0.57,
         "points_lo": 0.0,
         "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8483476,
-      "name": "Jonathan Lekkerimki",
-      "team": "VAN",
-      "position": "R",
-      "gp": 30,
-      "goals": 7,
-      "assists": 12,
-      "points": 19,
-      "sog": 50,
-      "toi_pg": 15.472,
-      "pp_points": 8,
-      "gpg": 0.23333333333333334,
-      "ppg": 0.6333333333333333,
-      "sog_pg": 1.6666666666666667,
-      "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "MIN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "15:25"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "CHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "18:22"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "12:54"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "PHI",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "14:34"
-        },
-        {
-          "date": "2026-11-29",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "18:25"
-        },
-        {
-          "date": "2026-12-01",
-          "opp": "WSH",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "15:31"
-        }
-      ],
-      "tonight": {
-        "opp": "DAL",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.24,
-        "goal_prob": 0.21337213893344653,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.164,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.22,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 1.069,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.384,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -3968,16 +3688,8 @@
         "state": "FUT",
         "goal_rate": 0.24,
         "goal_prob": 0.21337213893344653,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -3997,6 +3709,109 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.333,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8483476,
+      "name": "Jonathan Lekkerimki",
+      "team": "VAN",
+      "position": "R",
+      "gp": 30,
+      "goals": 7,
+      "assists": 12,
+      "points": 19,
+      "sog": 50,
+      "toi_pg": 15.472,
+      "pp_points": 8,
+      "gpg": 0.23333333333333334,
+      "ppg": 0.6333333333333333,
+      "sog_pg": 1.6666666666666667,
+      "last6": [
+        {
+          "date": "2026-11-21",
+          "opp": "MIN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "15:25"
+        },
+        {
+          "date": "2026-11-22",
+          "opp": "CHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "18:22"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "DET",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "12:54"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PHI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "14:34"
+        },
+        {
+          "date": "2026-11-29",
+          "opp": "BOS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "18:25"
+        },
+        {
+          "date": "2026-12-01",
+          "opp": "WSH",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "15:31"
+        }
+      ],
+      "tonight": {
+        "opp": "DAL",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.239,
+        "goal_prob": 0.21258511762731203,
+        "def_multiplier": 1.023,
+        "goalie": null
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.164,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.22,
+        "assists_lo": 0.0,
+        "assists_hi": 1.0,
+        "sog": 1.069,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.384,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -4079,16 +3894,8 @@
         "state": "FUT",
         "goal_rate": 0.239,
         "goal_prob": 0.21258511762731203,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -4191,15 +3998,7 @@
         "goal_rate": 0.233,
         "goal_prob": 0.20784642647568596,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -4301,16 +4100,8 @@
         "state": "FUT",
         "goal_rate": 0.232,
         "goal_prob": 0.20705387669331632,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -4410,18 +4201,10 @@
         "opp": "NYI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.231,
-        "goal_prob": 0.2062605339647573,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "goal_rate": 0.232,
+        "goal_prob": 0.20705387669331632,
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -4523,16 +4306,8 @@
         "state": "FUT",
         "goal_rate": 0.225,
         "goal_prob": 0.20148378124062294,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -4632,18 +4407,10 @@
         "opp": "DAL",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.219,
-        "goal_prob": 0.19667828184637348,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "goal_rate": 0.218,
+        "goal_prob": 0.19587455833344036,
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -4684,15 +4451,6 @@
       "ppg": 0.5769230769230769,
       "sog_pg": 2.0384615384615383,
       "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "21:07"
-        },
         {
           "date": "2026-11-23",
           "opp": "ANA",
@@ -4737,6 +4495,15 @@
           "p": 0,
           "sog": 2,
           "toi": "23:25"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 0,
+          "a": 2,
+          "p": 2,
+          "sog": 1,
+          "toi": "21:08"
         }
       ],
       "tonight": {
@@ -4745,16 +4512,8 @@
         "state": "FUT",
         "goal_rate": 0.216,
         "goal_prob": 0.19426469812652036,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -4764,16 +4523,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.121,
+        "goals": 0.116,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.349,
+        "assists": 0.356,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.922,
+        "sog": 1.879,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.47,
+        "points": 0.472,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -4854,18 +4613,10 @@
         "opp": "NYI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.207,
-        "goal_prob": 0.18698035001242896,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "goal_rate": 0.208,
+        "goal_prob": 0.18779296328806094,
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -4906,15 +4657,6 @@
       "ppg": 0.5384615384615384,
       "sog_pg": 1.0384615384615385,
       "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "12:32"
-        },
         {
           "date": "2026-11-23",
           "opp": "ANA",
@@ -4959,24 +4701,25 @@
           "p": 0,
           "sog": 0,
           "toi": "20:23"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "20:16"
         }
       ],
       "tonight": {
         "opp": "ANA",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.206,
-        "goal_prob": 0.18616692371707932,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "goal_rate": 0.205,
+        "goal_prob": 0.18535268358858548,
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -4986,16 +4729,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.153,
+        "goals": 0.154,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.261,
+        "assists": 0.263,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.218,
+        "sog": 1.239,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.414,
+        "points": 0.417,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -5078,16 +4821,8 @@
         "state": "FUT",
         "goal_rate": 0.202,
         "goal_prob": 0.1829050720577634,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -5189,16 +4924,8 @@
         "state": "FUT",
         "goal_rate": 0.202,
         "goal_prob": 0.1829050720577634,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -5301,15 +5028,7 @@
         "goal_rate": 0.201,
         "goal_prob": 0.1820875684461406,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -5411,16 +5130,8 @@
         "state": "FUT",
         "goal_rate": 0.201,
         "goal_prob": 0.1820875684461406,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -5523,15 +5234,7 @@
         "goal_rate": 0.201,
         "goal_prob": 0.1820875684461406,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -5572,15 +5275,6 @@
       "ppg": 0.6923076923076923,
       "sog_pg": 1.2307692307692308,
       "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 3,
-          "toi": "16:07"
-        },
         {
           "date": "2026-11-23",
           "opp": "ANA",
@@ -5625,6 +5319,15 @@
           "p": 0,
           "sog": 1,
           "toi": "17:24"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "16:20"
         }
       ],
       "tonight": {
@@ -5633,16 +5336,8 @@
         "state": "FUT",
         "goal_rate": 0.195,
         "goal_prob": 0.1771653419439816,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -5652,16 +5347,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.174,
+        "goals": 0.176,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.324,
+        "assists": 0.344,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.414,
+        "sog": 1.385,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.498,
+        "points": 0.52,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -5744,16 +5439,8 @@
         "state": "FUT",
         "goal_rate": 0.194,
         "goal_prob": 0.17634209573142312,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -5853,18 +5540,10 @@
         "opp": "CHI",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.189,
-        "goal_prob": 0.17221349330526636,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "goal_rate": 0.19,
+        "goal_prob": 0.1730408660566377,
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -5966,16 +5645,8 @@
         "state": "FUT",
         "goal_rate": 0.183,
         "goal_prob": 0.16723184426290905,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -6077,16 +5748,8 @@
         "state": "FUT",
         "goal_rate": 0.181,
         "goal_prob": 0.16556464130421045,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -6189,15 +5852,7 @@
         "goal_rate": 0.179,
         "goal_prob": 0.1638941006029645,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -6300,15 +5955,7 @@
         "goal_rate": 0.179,
         "goal_prob": 0.1638941006029645,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -6328,117 +5975,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.337,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8482751,
-      "name": "Ryan Winterton",
-      "team": "SEA",
-      "position": "C",
-      "gp": 26,
-      "goals": 4,
-      "assists": 4,
-      "points": 8,
-      "sog": 36,
-      "toi_pg": 13.449,
-      "pp_points": 0,
-      "gpg": 0.15384615384615385,
-      "ppg": 0.3076923076923077,
-      "sog_pg": 1.3846153846153846,
-      "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "13:09"
-        },
-        {
-          "date": "2026-11-23",
-          "opp": "ANA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "13:42"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "CHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "12:54"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "EDM",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "13:09"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "EDM",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:28"
-        },
-        {
-          "date": "2026-12-01",
-          "opp": "DAL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "14:45"
-        }
-      ],
-      "tonight": {
-        "opp": "ANA",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.174,
-        "goal_prob": 0.1597031023415686,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.137,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.19,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.23,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.327,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -6519,18 +6055,10 @@
         "opp": "STL",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.173,
-        "goal_prob": 0.15886238515537676,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "goal_rate": 0.174,
+        "goal_prob": 0.1597031023415686,
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -6550,6 +6078,109 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.362,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8482751,
+      "name": "Ryan Winterton",
+      "team": "SEA",
+      "position": "C",
+      "gp": 26,
+      "goals": 4,
+      "assists": 4,
+      "points": 8,
+      "sog": 36,
+      "toi_pg": 13.449,
+      "pp_points": 0,
+      "gpg": 0.15384615384615385,
+      "ppg": 0.3076923076923077,
+      "sog_pg": 1.3846153846153846,
+      "last6": [
+        {
+          "date": "2026-11-23",
+          "opp": "ANA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "13:42"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "CHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "12:54"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "EDM",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "13:09"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "EDM",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "13:28"
+        },
+        {
+          "date": "2026-12-01",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "14:45"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 1,
+          "toi": "16:35"
+        }
+      ],
+      "tonight": {
+        "opp": "ANA",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.174,
+        "goal_prob": 0.1597031023415686,
+        "def_multiplier": 1.019,
+        "goalie": null
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.138,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.211,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.196,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.349,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -6632,16 +6263,8 @@
         "state": "FUT",
         "goal_rate": 0.17,
         "goal_prob": 0.1563351834036163,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -6743,16 +6366,8 @@
         "state": "FUT",
         "goal_rate": 0.169,
         "goal_prob": 0.15549109661396565,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -6854,16 +6469,8 @@
         "state": "FUT",
         "goal_rate": 0.169,
         "goal_prob": 0.15549109661396565,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -6965,16 +6572,8 @@
         "state": "FUT",
         "goal_rate": 0.168,
         "goal_prob": 0.15464616531534126,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -6996,117 +6595,6 @@
         "points": 0.296,
         "points_lo": 0.0,
         "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8477986,
-      "name": "Brandon Montour",
-      "team": "SEA",
-      "position": "D",
-      "gp": 25,
-      "goals": 5,
-      "assists": 14,
-      "points": 19,
-      "sog": 47,
-      "toi_pg": 24.362,
-      "pp_points": 1,
-      "gpg": 0.2,
-      "ppg": 0.76,
-      "sog_pg": 1.88,
-      "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "27:30"
-        },
-        {
-          "date": "2026-11-23",
-          "opp": "ANA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "22:54"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "CHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "26:59"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "EDM",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "25:10"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "EDM",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "25:01"
-        },
-        {
-          "date": "2026-12-01",
-          "opp": "DAL",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 2,
-          "toi": "25:33"
-        }
-      ],
-      "tonight": {
-        "opp": "ANA",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.166,
-        "goal_prob": 0.15295376581060038,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.177,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.454,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.381,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.631,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -7188,15 +6676,7 @@
         "goal_rate": 0.166,
         "goal_prob": 0.15295376581060038,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -7298,16 +6778,8 @@
         "state": "FUT",
         "goal_rate": 0.165,
         "goal_prob": 0.15210629591208413,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -7327,6 +6799,109 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.941,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8477986,
+      "name": "Brandon Montour",
+      "team": "SEA",
+      "position": "D",
+      "gp": 25,
+      "goals": 5,
+      "assists": 14,
+      "points": 19,
+      "sog": 47,
+      "toi_pg": 24.362,
+      "pp_points": 1,
+      "gpg": 0.2,
+      "ppg": 0.76,
+      "sog_pg": 1.88,
+      "last6": [
+        {
+          "date": "2026-11-23",
+          "opp": "ANA",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "22:54"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "CHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "26:59"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "EDM",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "25:10"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "EDM",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "25:01"
+        },
+        {
+          "date": "2026-12-01",
+          "opp": "DAL",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 2,
+          "toi": "25:33"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 1,
+          "toi": "22:16"
+        }
+      ],
+      "tonight": {
+        "opp": "ANA",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.165,
+        "goal_prob": 0.15210629591208413,
+        "def_multiplier": 1.019,
+        "goalie": null
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.175,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.423,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 2.408,
+        "sog_lo": 0.0,
+        "sog_hi": 5.0,
+        "points": 0.598,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -7410,15 +6985,7 @@
         "goal_rate": 0.163,
         "goal_prob": 0.15040881158540975,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -7520,16 +7087,8 @@
         "state": "FUT",
         "goal_rate": 0.163,
         "goal_prob": 0.15040881158540975,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -7549,6 +7108,109 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.367,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8484241,
+      "name": "Matthew Wood",
+      "team": "SEA",
+      "position": "R",
+      "gp": 26,
+      "goals": 2,
+      "assists": 6,
+      "points": 8,
+      "sog": 36,
+      "toi_pg": 13.54,
+      "pp_points": 4,
+      "gpg": 0.07692307692307693,
+      "ppg": 0.3076923076923077,
+      "sog_pg": 1.3846153846153846,
+      "last6": [
+        {
+          "date": "2026-11-23",
+          "opp": "ANA",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 3,
+          "toi": "10:31"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "CHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "14:13"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "EDM",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "13:17"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "EDM",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 1,
+          "toi": "14:07"
+        },
+        {
+          "date": "2026-12-01",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "14:24"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "12:40"
+        }
+      ],
+      "tonight": {
+        "opp": "ANA",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.161,
+        "goal_prob": 0.1487079288928489,
+        "def_multiplier": 1.019,
+        "goalie": null
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.164,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.174,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.36,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.338,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -7629,18 +7291,10 @@
         "opp": "SJS",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.162,
-        "goal_prob": 0.14955879545976702,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "goal_rate": 0.161,
+        "goal_prob": 0.1487079288928489,
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -7660,117 +7314,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.251,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8484241,
-      "name": "Matthew Wood",
-      "team": "SEA",
-      "position": "R",
-      "gp": 26,
-      "goals": 2,
-      "assists": 6,
-      "points": 8,
-      "sog": 36,
-      "toi_pg": 13.54,
-      "pp_points": 4,
-      "gpg": 0.07692307692307693,
-      "ppg": 0.3076923076923077,
-      "sog_pg": 1.3846153846153846,
-      "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 3,
-          "toi": "11:26"
-        },
-        {
-          "date": "2026-11-23",
-          "opp": "ANA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 3,
-          "toi": "10:31"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "CHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "14:13"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "EDM",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:17"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "EDM",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "14:07"
-        },
-        {
-          "date": "2026-12-01",
-          "opp": "DAL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "14:24"
-        }
-      ],
-      "tonight": {
-        "opp": "ANA",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.161,
-        "goal_prob": 0.1487079288928489,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.166,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.174,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.371,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.34,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -7854,15 +7397,7 @@
         "goal_rate": 0.16,
         "goal_prob": 0.14785621103378865,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -7964,16 +7499,8 @@
         "state": "FUT",
         "goal_rate": 0.159,
         "goal_prob": 0.1470036410308685,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -8075,16 +7602,8 @@
         "state": "FUT",
         "goal_rate": 0.157,
         "goal_prob": 0.14529594118231492,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -8184,18 +7703,10 @@
         "opp": "NYI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.152,
-        "goal_prob": 0.14101171925887657,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "goal_rate": 0.153,
+        "goal_prob": 0.1418702781886062,
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -8298,15 +7809,7 @@
         "goal_rate": 0.152,
         "goal_prob": 0.14101171925887657,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -8409,15 +7912,7 @@
         "goal_rate": 0.151,
         "goal_prob": 0.14015230134079448,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": "DTD",
@@ -8519,16 +8014,8 @@
         "state": "FUT",
         "goal_rate": 0.149,
         "goal_prob": 0.13843088510104173,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -8548,6 +8035,109 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.258,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8480748,
+      "name": "Kiefer Sherwood",
+      "team": "SJS",
+      "position": "L",
+      "gp": 23,
+      "goals": 2,
+      "assists": 6,
+      "points": 8,
+      "sog": 40,
+      "toi_pg": 15.654,
+      "pp_points": 1,
+      "gpg": 0.08695652173913043,
+      "ppg": 0.34782608695652173,
+      "sog_pg": 1.7391304347826086,
+      "last6": [
+        {
+          "date": "2026-11-06",
+          "opp": "MIN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "17:13"
+        },
+        {
+          "date": "2026-11-07",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "17:16"
+        },
+        {
+          "date": "2026-11-09",
+          "opp": "NYI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "15:14"
+        },
+        {
+          "date": "2026-11-11",
+          "opp": "PIT",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "14:55"
+        },
+        {
+          "date": "2026-11-14",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "16:54"
+        },
+        {
+          "date": "2026-11-15",
+          "opp": "NSH",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "10:55"
+        }
+      ],
+      "tonight": {
+        "opp": "NYI",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.147,
+        "goal_prob": 0.1367060225836806,
+        "def_multiplier": 1.025,
+        "goalie": null
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.252,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.236,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 2.026,
+        "sog_lo": 0.0,
+        "sog_hi": 5.0,
+        "points": 0.488,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -8630,16 +8220,8 @@
         "state": "FUT",
         "goal_rate": 0.147,
         "goal_prob": 0.1367060225836806,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -8659,6 +8241,109 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.523,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8476882,
+      "name": "Teuvo Teravainen",
+      "team": "CHI",
+      "position": "C",
+      "gp": 25,
+      "goals": 4,
+      "assists": 8,
+      "points": 12,
+      "sog": 20,
+      "toi_pg": 14.966,
+      "pp_points": 2,
+      "gpg": 0.16,
+      "ppg": 0.48,
+      "sog_pg": 0.8,
+      "last6": [
+        {
+          "date": "2026-11-22",
+          "opp": "VAN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "16:35"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "SEA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "13:03"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "17:08"
+        },
+        {
+          "date": "2026-11-29",
+          "opp": "MIN",
+          "g": 2,
+          "a": 1,
+          "p": 3,
+          "sog": 2,
+          "toi": "18:53"
+        },
+        {
+          "date": "2026-11-30",
+          "opp": "WPG",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "16:15"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "NSH",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "14:49"
+        }
+      ],
+      "tonight": {
+        "opp": "STL",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.146,
+        "goal_prob": 0.1358422968153572,
+        "def_multiplier": 1.02,
+        "goalie": null
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.175,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.284,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.284,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.459,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -8742,15 +8427,7 @@
         "goal_rate": 0.145,
         "goal_prob": 0.1349777068892587,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -8770,117 +8447,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.257,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8476882,
-      "name": "Teuvo Teravainen",
-      "team": "CHI",
-      "position": "C",
-      "gp": 25,
-      "goals": 4,
-      "assists": 8,
-      "points": 12,
-      "sog": 20,
-      "toi_pg": 14.966,
-      "pp_points": 2,
-      "gpg": 0.16,
-      "ppg": 0.48,
-      "sog_pg": 0.8,
-      "last6": [
-        {
-          "date": "2026-11-22",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "16:35"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "SEA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:03"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "NYR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "17:08"
-        },
-        {
-          "date": "2026-11-29",
-          "opp": "MIN",
-          "g": 2,
-          "a": 1,
-          "p": 3,
-          "sog": 2,
-          "toi": "18:53"
-        },
-        {
-          "date": "2026-11-30",
-          "opp": "WPG",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "16:15"
-        },
-        {
-          "date": "2026-12-03",
-          "opp": "NSH",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "14:49"
-        }
-      ],
-      "tonight": {
-        "opp": "STL",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.145,
-        "goal_prob": 0.1349777068892587,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.175,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.284,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.284,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.459,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -8963,16 +8529,8 @@
         "state": "FUT",
         "goal_rate": 0.144,
         "goal_prob": 0.134112251940795,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -9074,16 +8632,8 @@
         "state": "FUT",
         "goal_rate": 0.143,
         "goal_prob": 0.133245931104511,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -9185,16 +8735,8 @@
         "state": "FUT",
         "goal_rate": 0.143,
         "goal_prob": 0.133245931104511,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -9297,15 +8839,7 @@
         "goal_rate": 0.141,
         "goal_prob": 0.13151068830233215,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -9407,16 +8941,8 @@
         "state": "FUT",
         "goal_rate": 0.138,
         "goal_prob": 0.12890130825420165,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -9518,16 +9044,8 @@
         "state": "FUT",
         "goal_rate": 0.137,
         "goal_prob": 0.1280297738678906,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -9620,16 +9138,8 @@
         "state": "FUT",
         "goal_rate": 0.134,
         "goal_prob": 0.125409935396666,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -9731,16 +9241,8 @@
         "state": "FUT",
         "goal_rate": 0.134,
         "goal_prob": 0.125409935396666,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -9842,16 +9344,8 @@
         "state": "FUT",
         "goal_rate": 0.133,
         "goal_prob": 0.1245349078912289,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -9871,6 +9365,109 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.26,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8484230,
+      "name": "Otto Stenberg",
+      "team": "STL",
+      "position": "C",
+      "gp": 6,
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "sog": 5,
+      "toi_pg": 11.272,
+      "pp_points": 0,
+      "gpg": 0.0,
+      "ppg": 0.3333333333333333,
+      "sog_pg": 0.8333333333333334,
+      "last6": [
+        {
+          "date": "2026-10-20",
+          "opp": "WPG",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "9:08"
+        },
+        {
+          "date": "2026-10-22",
+          "opp": "VGK",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "11:36"
+        },
+        {
+          "date": "2026-10-24",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "10:50"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "NYI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 3,
+          "toi": "11:55"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "11:12"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "WSH",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "12:57"
+        }
+      ],
+      "tonight": {
+        "opp": "CHI",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.132,
+        "goal_prob": 0.12365900492062676,
+        "def_multiplier": 1.046,
+        "goalie": null
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.103,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.181,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.017,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.284,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -9953,16 +9550,8 @@
         "state": "FUT",
         "goal_rate": 0.132,
         "goal_prob": 0.12365900492062676,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -9982,117 +9571,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.422,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8484230,
-      "name": "Otto Stenberg",
-      "team": "STL",
-      "position": "C",
-      "gp": 6,
-      "goals": 0,
-      "assists": 2,
-      "points": 2,
-      "sog": 5,
-      "toi_pg": 11.272,
-      "pp_points": 0,
-      "gpg": 0.0,
-      "ppg": 0.3333333333333333,
-      "sog_pg": 0.8333333333333334,
-      "last6": [
-        {
-          "date": "2026-10-20",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "9:08"
-        },
-        {
-          "date": "2026-10-22",
-          "opp": "VGK",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "11:36"
-        },
-        {
-          "date": "2026-10-24",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "10:50"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "NYI",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 3,
-          "toi": "11:55"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "DAL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "11:12"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "WSH",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "12:57"
-        }
-      ],
-      "tonight": {
-        "opp": "CHI",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.131,
-        "goal_prob": 0.12278222560895646,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.103,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.181,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.017,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.284,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -10175,16 +9653,8 @@
         "state": "FUT",
         "goal_rate": 0.13,
         "goal_prob": 0.1219045690794387,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -10286,16 +9756,8 @@
         "state": "FUT",
         "goal_rate": 0.124,
         "goal_prob": 0.1166201591172491,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -10336,15 +9798,6 @@
       "ppg": 0.5384615384615384,
       "sog_pg": 0.8076923076923077,
       "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "16:50"
-        },
         {
           "date": "2026-11-23",
           "opp": "ANA",
@@ -10389,6 +9842,15 @@
           "p": 0,
           "sog": 0,
           "toi": "18:56"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "22:14"
         }
       ],
       "tonight": {
@@ -10397,16 +9859,8 @@
         "state": "FUT",
         "goal_rate": 0.123,
         "goal_prob": 0.1157363374391791,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -10416,16 +9870,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.172,
+        "goals": 0.175,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.355,
+        "assists": 0.342,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.258,
+        "sog": 1.26,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.527,
+        "points": 0.517,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -10509,15 +9963,7 @@
         "goal_rate": 0.122,
         "goal_prob": 0.11485163149737287,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -10619,16 +10065,8 @@
         "state": "FUT",
         "goal_rate": 0.121,
         "goal_prob": 0.11396604040712444,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -10721,16 +10159,8 @@
         "state": "FUT",
         "goal_rate": 0.121,
         "goal_prob": 0.11396604040712444,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -10771,15 +10201,6 @@
       "ppg": 0.34615384615384615,
       "sog_pg": 0.7692307692307693,
       "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "22:12"
-        },
         {
           "date": "2026-11-23",
           "opp": "ANA",
@@ -10824,6 +10245,15 @@
           "p": 0,
           "sog": 0,
           "toi": "19:08"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "24:11"
         }
       ],
       "tonight": {
@@ -10832,16 +10262,8 @@
         "state": "FUT",
         "goal_rate": 0.118,
         "goal_prob": 0.11130394738538263,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -10851,13 +10273,13 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.041,
+        "goals": 0.042,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.264,
+        "assists": 0.263,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 0.977,
+        "sog": 0.979,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.305,
@@ -10943,16 +10365,8 @@
         "state": "FUT",
         "goal_rate": 0.116,
         "goal_prob": 0.10952477670252736,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -11054,16 +10468,8 @@
         "state": "FUT",
         "goal_rate": 0.116,
         "goal_prob": 0.10952477670252736,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -11163,18 +10569,10 @@
         "opp": "SJS",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.115,
-        "goal_prob": 0.10863385609316867,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "goal_rate": 0.114,
+        "goal_prob": 0.1077420441175917,
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -11276,16 +10674,8 @@
         "state": "FUT",
         "goal_rate": 0.113,
         "goal_prob": 0.10684933988398448,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -11387,16 +10777,8 @@
         "state": "FUT",
         "goal_rate": 0.111,
         "goal_prob": 0.10506125107096898,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -11498,16 +10880,8 @@
         "state": "FUT",
         "goal_rate": 0.109,
         "goal_prob": 0.10326958250176455,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -11599,7 +10973,7 @@
           "g": 0,
           "a": 0,
           "p": 0,
-          "sog": 1,
+          "sog": 2,
           "toi": "18:38"
         }
       ],
@@ -11607,18 +10981,10 @@
         "opp": "NYI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.106,
-        "goal_prob": 0.10057535192407596,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "goal_rate": 0.107,
+        "goal_prob": 0.1014743270096945,
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -11628,16 +10994,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.05,
+        "goals": 0.051,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.393,
+        "assists": 0.395,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.065,
+        "sog": 2.08,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.443,
+        "points": 0.446,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -11718,18 +11084,10 @@
         "opp": "NYI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.102,
-        "goal_prob": 0.09697044833112323,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "goal_rate": 0.103,
+        "goal_prob": 0.09787302651848351,
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -11831,16 +11189,8 @@
         "state": "FUT",
         "goal_rate": 0.1,
         "goal_prob": 0.09516258196404048,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -11942,16 +11292,8 @@
         "state": "FUT",
         "goal_rate": 0.1,
         "goal_prob": 0.09516258196404048,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -12053,16 +11395,8 @@
         "state": "FUT",
         "goal_rate": 0.098,
         "goal_prob": 0.09335109624607907,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -12165,15 +11499,7 @@
         "goal_rate": 0.098,
         "goal_prob": 0.09335109624607907,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -12275,16 +11601,8 @@
         "state": "FUT",
         "goal_rate": 0.098,
         "goal_prob": 0.09335109624607907,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -12386,16 +11704,8 @@
         "state": "FUT",
         "goal_rate": 0.097,
         "goal_prob": 0.0924439938667273,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -12436,15 +11746,6 @@
       "ppg": 0.3333333333333333,
       "sog_pg": 0.8333333333333334,
       "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "9:09"
-        },
         {
           "date": "2026-11-23",
           "opp": "ANA",
@@ -12489,6 +11790,15 @@
           "p": 1,
           "sog": 0,
           "toi": "13:16"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "15:26"
         }
       ],
       "tonight": {
@@ -12497,16 +11807,8 @@
         "state": "FUT",
         "goal_rate": 0.096,
         "goal_prob": 0.09153598393129381,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -12516,16 +11818,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.114,
+        "goals": 0.115,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
         "assists": 0.132,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.061,
+        "sog": 1.077,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.246,
+        "points": 0.247,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -12547,15 +11849,6 @@
       "ppg": 0.1111111111111111,
       "sog_pg": 0.7777777777777778,
       "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "9:31"
-        },
         {
           "date": "2026-11-23",
           "opp": "ANA",
@@ -12600,6 +11893,15 @@
           "p": 0,
           "sog": 0,
           "toi": "10:40"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "11:22"
         }
       ],
       "tonight": {
@@ -12608,16 +11910,8 @@
         "state": "FUT",
         "goal_rate": 0.096,
         "goal_prob": 0.09153598393129381,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -12627,10 +11921,10 @@
       },
       "tims_group": "3",
       "expected": {
-        "goals": 0.058,
+        "goals": 0.056,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.078,
+        "assists": 0.08,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
         "sog": 0.798,
@@ -12719,16 +12013,8 @@
         "state": "FUT",
         "goal_rate": 0.096,
         "goal_prob": 0.09153598393129381,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -12830,16 +12116,8 @@
         "state": "FUT",
         "goal_rate": 0.095,
         "goal_prob": 0.09062706553176858,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -12941,16 +12219,8 @@
         "state": "FUT",
         "goal_rate": 0.095,
         "goal_prob": 0.09062706553176858,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -13053,15 +12323,7 @@
         "goal_rate": 0.093,
         "goal_prob": 0.08880649970385945,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -13163,16 +12425,8 @@
         "state": "FUT",
         "goal_rate": 0.092,
         "goal_prob": 0.08789485045490963,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -13275,15 +12529,7 @@
         "goal_rate": 0.088,
         "goal_prob": 0.08423912327667438,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -13385,16 +12631,8 @@
         "state": "FUT",
         "goal_rate": 0.088,
         "goal_prob": 0.08423912327667438,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -13496,16 +12734,8 @@
         "state": "FUT",
         "goal_rate": 0.088,
         "goal_prob": 0.08423912327667438,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -13607,16 +12837,8 @@
         "state": "FUT",
         "goal_rate": 0.087,
         "goal_prob": 0.08332290436684775,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -13716,18 +12938,10 @@
         "opp": "CHI",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.084,
-        "goal_prob": 0.08056874390487534,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "goal_rate": 0.085,
+        "goal_prob": 0.08148771559854262,
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -13829,16 +13043,8 @@
         "state": "FUT",
         "goal_rate": 0.083,
         "goal_prob": 0.07964885277987532,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -13940,16 +13146,8 @@
         "state": "FUT",
         "goal_rate": 0.08,
         "goal_prob": 0.07688365361336424,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": "DTD",
@@ -14051,16 +13249,8 @@
         "state": "FUT",
         "goal_rate": 0.08,
         "goal_prob": 0.07688365361336424,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -14162,16 +13352,8 @@
         "state": "FUT",
         "goal_rate": 0.079,
         "goal_prob": 0.07596007555491324,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -14264,16 +13446,8 @@
         "state": "FUT",
         "goal_rate": 0.075,
         "goal_prob": 0.07225651367144714,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -14375,16 +13549,8 @@
         "state": "FUT",
         "goal_rate": 0.07,
         "goal_prob": 0.06760618009405173,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -14404,6 +13570,109 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.434,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8476917,
+      "name": "Adam Pelech",
+      "team": "NYI",
+      "position": "D",
+      "gp": 28,
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "sog": 35,
+      "toi_pg": 20.205,
+      "pp_points": 0,
+      "gpg": 0.07142857142857142,
+      "ppg": 0.14285714285714285,
+      "sog_pg": 1.25,
+      "last6": [
+        {
+          "date": "2026-11-23",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "18:10"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "STL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "19:37"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "WPG",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "16:54"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "21:42"
+        },
+        {
+          "date": "2026-12-01",
+          "opp": "FLA",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 1,
+          "toi": "17:35"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "21:41"
+        }
+      ],
+      "tonight": {
+        "opp": "SJS",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.065,
+        "goal_prob": 0.06293253662259657,
+        "def_multiplier": 1.053,
+        "goalie": null
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.071,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.199,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.536,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.27,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -14486,16 +13755,8 @@
         "state": "FUT",
         "goal_rate": 0.065,
         "goal_prob": 0.06293253662259657,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -14515,117 +13776,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.276,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8476917,
-      "name": "Adam Pelech",
-      "team": "NYI",
-      "position": "D",
-      "gp": 28,
-      "goals": 2,
-      "assists": 2,
-      "points": 4,
-      "sog": 35,
-      "toi_pg": 20.205,
-      "pp_points": 0,
-      "gpg": 0.07142857142857142,
-      "ppg": 0.14285714285714285,
-      "sog_pg": 1.25,
-      "last6": [
-        {
-          "date": "2026-11-23",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "18:10"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "STL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "19:37"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "16:54"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "21:42"
-        },
-        {
-          "date": "2026-12-01",
-          "opp": "FLA",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "17:35"
-        },
-        {
-          "date": "2026-12-03",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "21:41"
-        }
-      ],
-      "tonight": {
-        "opp": "SJS",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.064,
-        "goal_prob": 0.061995000469270534,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.069,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.199,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.46,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.268,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -14708,16 +13858,8 @@
         "state": "FUT",
         "goal_rate": 0.063,
         "goal_prob": 0.06105652631086678,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -14819,16 +13961,8 @@
         "state": "FUT",
         "goal_rate": 0.063,
         "goal_prob": 0.06105652631086678,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -14930,16 +14064,8 @@
         "state": "FUT",
         "goal_rate": 0.061,
         "goal_prob": 0.05917676022399032,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -15041,16 +14167,8 @@
         "state": "FUT",
         "goal_rate": 0.06,
         "goal_prob": 0.05823546641575128,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -15152,16 +14270,8 @@
         "state": "FUT",
         "goal_rate": 0.059,
         "goal_prob": 0.05729323084290028,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -15263,16 +14373,8 @@
         "state": "FUT",
         "goal_rate": 0.059,
         "goal_prob": 0.05729323084290028,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -15374,16 +14476,8 @@
         "state": "FUT",
         "goal_rate": 0.057,
         "goal_prob": 0.05540593063347665,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -15485,16 +14579,8 @@
         "state": "FUT",
         "goal_rate": 0.056,
         "goal_prob": 0.05446086410960371,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -15597,15 +14683,7 @@
         "goal_rate": 0.056,
         "goal_prob": 0.05446086410960371,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -15707,16 +14785,8 @@
         "state": "FUT",
         "goal_rate": 0.055,
         "goal_prob": 0.05351485204651618,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -15736,6 +14806,109 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.206,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8480848,
+      "name": "Ty Dellandrea",
+      "team": "SJS",
+      "position": "C",
+      "gp": 23,
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "sog": 22,
+      "toi_pg": 13.186,
+      "pp_points": 0,
+      "gpg": 0.0,
+      "ppg": 0.13043478260869565,
+      "sog_pg": 0.9565217391304348,
+      "last6": [
+        {
+          "date": "2026-11-23",
+          "opp": "MIN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "12:25"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "ANA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "16:55"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "VGK",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "13:18"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "COL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "12:27"
+        },
+        {
+          "date": "2026-12-01",
+          "opp": "NJD",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "14:33"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "NYR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "15:57"
+        }
+      ],
+      "tonight": {
+        "opp": "NYI",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.054,
+        "goal_prob": 0.05256789349820168,
+        "def_multiplier": 1.025,
+        "goalie": null
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": "3",
+      "expected": {
+        "goals": 0.129,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.221,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.177,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.35,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -15818,16 +14991,8 @@
         "state": "FUT",
         "goal_rate": 0.054,
         "goal_prob": 0.05256789349820168,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -15929,16 +15094,8 @@
         "state": "FUT",
         "goal_rate": 0.053,
         "goal_prob": 0.051619987517701804,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -16040,16 +15197,8 @@
         "state": "FUT",
         "goal_rate": 0.053,
         "goal_prob": 0.051619987517701804,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -16075,92 +15224,84 @@
       }
     },
     {
-      "id": 8480848,
-      "name": "Ty Dellandrea",
-      "team": "SJS",
-      "position": "C",
-      "gp": 23,
+      "id": 8479985,
+      "name": "Cale Fleury",
+      "team": "SEA",
+      "position": "D",
+      "gp": 8,
       "goals": 0,
-      "assists": 3,
-      "points": 3,
-      "sog": 22,
-      "toi_pg": 13.186,
+      "assists": 1,
+      "points": 1,
+      "sog": 7,
+      "toi_pg": 12.758,
       "pp_points": 0,
       "gpg": 0.0,
-      "ppg": 0.13043478260869565,
-      "sog_pg": 0.9565217391304348,
+      "ppg": 0.125,
+      "sog_pg": 0.875,
       "last6": [
         {
-          "date": "2026-11-23",
+          "date": "2026-10-17",
+          "opp": "FLA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "15:39"
+        },
+        {
+          "date": "2026-10-24",
           "opp": "MIN",
           "g": 0,
           "a": 0,
           "p": 0,
-          "sog": 1,
-          "toi": "12:25"
+          "sog": 0,
+          "toi": "13:41"
         },
         {
-          "date": "2026-11-25",
-          "opp": "ANA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:55"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "VGK",
+          "date": "2026-10-28",
+          "opp": "TOR",
           "g": 0,
           "a": 0,
           "p": 0,
           "sog": 0,
-          "toi": "13:18"
+          "toi": "8:18"
         },
         {
-          "date": "2026-11-28",
-          "opp": "COL",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "12:27"
-        },
-        {
-          "date": "2026-12-01",
-          "opp": "NJD",
+          "date": "2026-10-30",
+          "opp": "CGY",
           "g": 0,
           "a": 0,
           "p": 0,
           "sog": 2,
-          "toi": "14:33"
+          "toi": "14:41"
+        },
+        {
+          "date": "2026-11-14",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "14:01"
         },
         {
           "date": "2026-12-03",
-          "opp": "NYR",
+          "opp": "DAL",
           "g": 0,
           "a": 0,
           "p": 0,
-          "sog": 2,
-          "toi": "15:57"
+          "sog": 1,
+          "toi": "5:54"
         }
       ],
       "tonight": {
-        "opp": "NYI",
+        "opp": "ANA",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.053,
-        "goal_prob": 0.051619987517701804,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "goal_rate": 0.051,
+        "goal_prob": 0.04972132946757302,
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -16168,18 +15309,18 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
-        "goals": 0.129,
+        "goals": 0.038,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.221,
+        "assists": 0.108,
         "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.177,
+        "assists_hi": 1.0,
+        "sog": 0.718,
         "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.35,
+        "sog_hi": 2.0,
+        "points": 0.146,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -16260,18 +15401,10 @@
         "opp": "SJS",
         "home": true,
         "state": "FUT",
-        "goal_rate": 0.052,
-        "goal_prob": 0.05067113315711047,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "goal_rate": 0.051,
+        "goal_prob": 0.04972132946757302,
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -16297,117 +15430,6 @@
       }
     },
     {
-      "id": 8479985,
-      "name": "Cale Fleury",
-      "team": "SEA",
-      "position": "D",
-      "gp": 8,
-      "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "sog": 7,
-      "toi_pg": 12.758,
-      "pp_points": 0,
-      "gpg": 0.0,
-      "ppg": 0.125,
-      "sog_pg": 0.875,
-      "last6": [
-        {
-          "date": "2026-10-06",
-          "opp": "VGK",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "16:03"
-        },
-        {
-          "date": "2026-10-17",
-          "opp": "FLA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "15:39"
-        },
-        {
-          "date": "2026-10-24",
-          "opp": "MIN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:41"
-        },
-        {
-          "date": "2026-10-28",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "8:18"
-        },
-        {
-          "date": "2026-10-30",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "14:41"
-        },
-        {
-          "date": "2026-11-14",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "14:01"
-        }
-      ],
-      "tonight": {
-        "opp": "ANA",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.051,
-        "goal_prob": 0.04972132946757302,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.036,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.112,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 0.787,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.148,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
       "id": 8479324,
       "name": "Ryan Lindgren",
       "team": "SEA",
@@ -16423,15 +15445,6 @@
       "ppg": 0.0,
       "sog_pg": 0.7692307692307693,
       "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "14:38"
-        },
         {
           "date": "2026-11-23",
           "opp": "ANA",
@@ -16476,6 +15489,15 @@
           "p": 0,
           "sog": 1,
           "toi": "15:37"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "13:01"
         }
       ],
       "tonight": {
@@ -16484,16 +15506,8 @@
         "state": "FUT",
         "goal_rate": 0.051,
         "goal_prob": 0.04972132946757302,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -16503,16 +15517,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.029,
+        "goals": 0.03,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.109,
+        "assists": 0.105,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
-        "sog": 0.642,
+        "sog": 0.639,
         "sog_lo": 0.0,
         "sog_hi": 2.0,
-        "points": 0.138,
+        "points": 0.135,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -16534,15 +15548,6 @@
       "ppg": 0.18181818181818182,
       "sog_pg": 0.7272727272727273,
       "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:06"
-        },
         {
           "date": "2026-11-23",
           "opp": "ANA",
@@ -16587,6 +15592,15 @@
           "p": 0,
           "sog": 1,
           "toi": "12:42"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "9:51"
         }
       ],
       "tonight": {
@@ -16595,16 +15609,8 @@
         "state": "FUT",
         "goal_rate": 0.05,
         "goal_prob": 0.048770575499285984,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -16614,16 +15620,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.064,
+        "goals": 0.062,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.356,
+        "assists": 0.354,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.452,
+        "sog": 1.429,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.42,
+        "points": 0.416,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -16706,16 +15712,8 @@
         "state": "FUT",
         "goal_rate": 0.05,
         "goal_prob": 0.048770575499285984,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -16818,15 +15816,7 @@
         "goal_rate": 0.049,
         "goal_prob": 0.04781887030149512,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -16928,16 +15918,8 @@
         "state": "FUT",
         "goal_rate": 0.049,
         "goal_prob": 0.04781887030149512,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -17039,16 +16021,8 @@
         "state": "FUT",
         "goal_rate": 0.048,
         "goal_prob": 0.046866212922495265,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -17141,16 +16115,8 @@
         "state": "FUT",
         "goal_rate": 0.046,
         "goal_prob": 0.04495803780928531,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -17252,16 +16218,8 @@
         "state": "FUT",
         "goal_rate": 0.046,
         "goal_prob": 0.04495803780928531,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -17363,16 +16321,8 @@
         "state": "FUT",
         "goal_rate": 0.046,
         "goal_prob": 0.04495803780928531,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -17474,16 +16424,8 @@
         "state": "FUT",
         "goal_rate": 0.045,
         "goal_prob": 0.04400251816690004,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -17583,18 +16525,10 @@
         "opp": "NYI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.044,
-        "goal_prob": 0.04304604252695332,
-        "def_multiplier": 1.022,
-        "goalie": {
-          "team": "NYI",
-          "goalie_name": "Semyon Varlamov",
-          "name_clean": "semyon varlamov",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.893,
-          "gaa": 2.83,
-          "details": "Varlamov will start vs. San Jose on Friday. "
-        }
+        "goal_rate": 0.045,
+        "goal_prob": 0.04400251816690004,
+        "def_multiplier": 1.025,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -17697,15 +16631,7 @@
         "goal_rate": 0.044,
         "goal_prob": 0.04304604252695332,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -17807,16 +16733,8 @@
         "state": "FUT",
         "goal_rate": 0.043,
         "goal_prob": 0.04208860993296937,
-        "def_multiplier": 1.044,
-        "goalie": {
-          "team": "CHI",
-          "goalie_name": "Drew Commesso",
-          "name_clean": "drew commesso",
-          "confirmation": "Likely",
-          "sv_pct": 0.912,
-          "gaa": 2.4,
-          "details": "Commesso is expected to start Friday in St. Louis. "
-        }
+        "def_multiplier": 1.046,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -17918,16 +16836,8 @@
         "state": "FUT",
         "goal_rate": 0.038,
         "goal_prob": 0.03728705910880048,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -18029,16 +16939,8 @@
         "state": "FUT",
         "goal_rate": 0.038,
         "goal_prob": 0.03728705910880048,
-        "def_multiplier": 1.054,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.888,
-          "gaa": 3.29,
-          "details": ""
-        }
+        "def_multiplier": 1.053,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -18140,16 +17042,8 @@
         "state": "FUT",
         "goal_rate": 0.036,
         "goal_prob": 0.03535970651687692,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -18251,16 +17145,8 @@
         "state": "FUT",
         "goal_rate": 0.034,
         "goal_prob": 0.03342849536249337,
-        "def_multiplier": 1.116,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.115,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -18362,16 +17248,8 @@
         "state": "FUT",
         "goal_rate": 0.034,
         "goal_prob": 0.03342849536249337,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -18412,15 +17290,6 @@
       "ppg": 0.11538461538461539,
       "sog_pg": 0.9230769230769231,
       "last6": [
-        {
-          "date": "2026-11-21",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "17:56"
-        },
         {
           "date": "2026-11-23",
           "opp": "ANA",
@@ -18465,6 +17334,15 @@
           "p": 0,
           "sog": 1,
           "toi": "19:14"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "DAL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "22:20"
         }
       ],
       "tonight": {
@@ -18473,16 +17351,8 @@
         "state": "FUT",
         "goal_rate": 0.031,
         "goal_prob": 0.030524426923974057,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.856,
-          "gaa": 3.96,
-          "details": ""
-        }
+        "def_multiplier": 1.019,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -18492,16 +17362,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.065,
+        "goals": 0.066,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.216,
+        "assists": 0.209,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.153,
+        "sog": 1.11,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.281,
+        "points": 0.275,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -18584,16 +17454,8 @@
         "state": "FUT",
         "goal_rate": 0.031,
         "goal_prob": 0.030524426923974057,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "VAN",
-          "goalie_name": "Leevi Merilainen",
-          "name_clean": "leevi merilainen",
-          "confirmation": "Expected",
-          "sv_pct": 0.884,
-          "gaa": 3.61,
-          "details": ""
-        }
+        "def_multiplier": 1.023,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -18695,16 +17557,8 @@
         "state": "FUT",
         "goal_rate": 0.029,
         "goal_prob": 0.02858353553339521,
-        "def_multiplier": 1.018,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.918,
-          "gaa": 2.39,
-          "details": ""
-        }
+        "def_multiplier": 1.02,
+        "goalie": null
       },
       "injury": {
         "status": null,
@@ -18807,15 +17661,7 @@
         "goal_rate": 0.028,
         "goal_prob": 0.02761163319875315,
         "def_multiplier": 1.022,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Likely",
-          "sv_pct": 0.886,
-          "gaa": 3.43,
-          "details": "Daccord is expected to start in Anaheim on Friday. "
-        }
+        "goalie": null
       },
       "injury": {
         "status": null,
