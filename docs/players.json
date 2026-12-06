@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06T15:18:51.782676+00:00",
+  "updated_utc": "2026-12-06T21:18:52.332122+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-11-26T04:15:27.584591+00:00",
@@ -303,9 +303,9 @@
         "opp": "ANA",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.614,
-        "goal_prob": 0.4588181933847971,
-        "def_multiplier": 1.017,
+        "goal_rate": 0.613,
+        "goal_prob": 0.45827674089705905,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -524,18 +524,18 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
-        "goal_rate": 0.531,
-        "goal_prob": 0.4119833410869146,
+        "state": "LIVE",
+        "goal_rate": 0.532,
+        "goal_prob": 0.4125710638354766,
         "def_multiplier": 1.051,
         "goalie": {
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -544,7 +544,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.497,
         "goals_lo": 0.0,
@@ -1082,15 +1082,15 @@
         "state": "FUT",
         "goal_rate": 0.453,
         "goal_prob": 0.3642818663735857,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -1198,10 +1198,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -1413,17 +1413,17 @@
         "opp": "STL",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.434,
-        "goal_prob": 0.3520877445146494,
-        "def_multiplier": 1.016,
+        "goal_rate": 0.435,
+        "goal_prob": 0.35273533292196535,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -1531,10 +1531,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -1634,18 +1634,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
-        "goal_rate": 0.41,
-        "goal_prob": 0.3363497498636806,
-        "def_multiplier": 1.047,
+        "state": "LIVE",
+        "goal_rate": 0.411,
+        "goal_prob": 0.3370130683992726,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -1654,7 +1654,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.448,
         "goals_lo": 0.0,
@@ -1753,10 +1753,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -1777,6 +1777,117 @@
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 0.763,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8471215,
+      "name": "Evgeni Malkin",
+      "team": "PIT",
+      "position": "C",
+      "gp": 25,
+      "goals": 10,
+      "assists": 16,
+      "points": 26,
+      "sog": 55,
+      "toi_pg": 17.955,
+      "pp_points": 5,
+      "gpg": 0.4,
+      "ppg": 1.04,
+      "sog_pg": 2.2,
+      "last6": [
+        {
+          "date": "2026-11-25",
+          "opp": "CGY",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 2,
+          "toi": "20:29"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "BUF",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 3,
+          "toi": "17:21"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 6,
+          "toi": "19:02"
+        },
+        {
+          "date": "2026-11-30",
+          "opp": "CBJ",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 3,
+          "toi": "20:52"
+        },
+        {
+          "date": "2026-12-02",
+          "opp": "STL",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 1,
+          "toi": "15:54"
+        },
+        {
+          "date": "2026-12-05",
+          "opp": "NJD",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "18:40"
+        }
+      ],
+      "tonight": {
+        "opp": "SJS",
+        "home": true,
+        "state": "LIVE",
+        "goal_rate": 0.386,
+        "goal_prob": 0.32022947431967896,
+        "def_multiplier": 1.049,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.41,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.692,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 2.637,
+        "sog_lo": 0.0,
+        "sog_hi": 5.0,
+        "points": 1.102,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -1857,9 +1968,9 @@
         "opp": "ANA",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.387,
-        "goal_prob": 0.3209089050733632,
-        "def_multiplier": 1.017,
+        "goal_rate": 0.386,
+        "goal_prob": 0.32022947431967896,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -1885,117 +1996,6 @@
         "assists_lo": 0.0,
         "assists_hi": 3.0,
         "sog": 2.087,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 1.102,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8471215,
-      "name": "Evgeni Malkin",
-      "team": "PIT",
-      "position": "C",
-      "gp": 25,
-      "goals": 10,
-      "assists": 16,
-      "points": 26,
-      "sog": 55,
-      "toi_pg": 17.955,
-      "pp_points": 5,
-      "gpg": 0.4,
-      "ppg": 1.04,
-      "sog_pg": 2.2,
-      "last6": [
-        {
-          "date": "2026-11-25",
-          "opp": "CGY",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 2,
-          "toi": "20:29"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "BUF",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 3,
-          "toi": "17:21"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 6,
-          "toi": "19:02"
-        },
-        {
-          "date": "2026-11-30",
-          "opp": "CBJ",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "20:52"
-        },
-        {
-          "date": "2026-12-02",
-          "opp": "STL",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 1,
-          "toi": "15:54"
-        },
-        {
-          "date": "2026-12-05",
-          "opp": "NJD",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "18:40"
-        }
-      ],
-      "tonight": {
-        "opp": "SJS",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.385,
-        "goal_prob": 0.3195493637954123,
-        "def_multiplier": 1.047,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": "2",
-      "expected": {
-        "goals": 0.41,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.692,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.637,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 1.102,
@@ -2190,9 +2190,9 @@
         "opp": "ANA",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.377,
-        "goal_prob": 0.31408392610397984,
-        "def_multiplier": 1.017,
+        "goal_rate": 0.376,
+        "goal_prob": 0.313397666957699,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -2308,10 +2308,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -2419,10 +2419,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -2530,10 +2530,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -2633,7 +2633,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.357,
         "goal_prob": 0.30022750226538897,
         "def_multiplier": 1.051,
@@ -2641,10 +2641,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -2974,10 +2974,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -3188,18 +3188,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
-        "goal_rate": 0.327,
-        "goal_prob": 0.27891625697339295,
-        "def_multiplier": 1.047,
+        "state": "LIVE",
+        "goal_rate": 0.328,
+        "goal_prob": 0.27963698029469863,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -3299,18 +3299,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
-        "goal_rate": 0.323,
-        "goal_prob": 0.2760261456320847,
-        "def_multiplier": 1.047,
+        "state": "LIVE",
+        "goal_rate": 0.324,
+        "goal_prob": 0.27674975762015763,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -3413,7 +3413,7 @@
         "state": "FUT",
         "goal_rate": 0.321,
         "goal_prob": 0.27457674900985884,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -3862,10 +3862,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -4187,7 +4187,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.3,
         "goal_prob": 0.2591817793182821,
         "def_multiplier": 1.051,
@@ -4195,10 +4195,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -4219,117 +4219,6 @@
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 1.097,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8478975,
-      "name": "Mason Marchment",
-      "team": "SJS",
-      "position": "L",
-      "gp": 32,
-      "goals": 9,
-      "assists": 8,
-      "points": 17,
-      "sog": 60,
-      "toi_pg": 16.205,
-      "pp_points": 3,
-      "gpg": 0.28125,
-      "ppg": 0.53125,
-      "sog_pg": 1.875,
-      "last6": [
-        {
-          "date": "2026-11-25",
-          "opp": "ANA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "15:07"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "VGK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 4,
-          "toi": "15:46"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "COL",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "14:26"
-        },
-        {
-          "date": "2026-12-01",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "11:10"
-        },
-        {
-          "date": "2026-12-03",
-          "opp": "NYR",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "18:31"
-        },
-        {
-          "date": "2026-12-04",
-          "opp": "NYI",
-          "g": 2,
-          "a": 0,
-          "p": 2,
-          "sog": 4,
-          "toi": "14:42"
-        }
-      ],
-      "tonight": {
-        "opp": "PIT",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.3,
-        "goal_prob": 0.2591817793182821,
-        "def_multiplier": 1.051,
-        "goalie": {
-          "team": "PIT",
-          "goalie_name": "Sergei Murashov",
-          "name_clean": "sergei murashov",
-          "confirmation": "Expected",
-          "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.237,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.329,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.716,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.566,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -4409,18 +4298,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
-        "goal_rate": 0.296,
-        "goal_prob": 0.2562125719798204,
-        "def_multiplier": 1.047,
+        "state": "LIVE",
+        "goal_rate": 0.297,
+        "goal_prob": 0.25695598763806016,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -4429,7 +4318,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "1",
+      "tims_group": null,
       "expected": {
         "goals": 0.401,
         "goals_lo": 0.0,
@@ -4520,18 +4409,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
-        "goal_rate": 0.294,
-        "goal_prob": 0.25472350855671133,
-        "def_multiplier": 1.047,
+        "state": "LIVE",
+        "goal_rate": 0.295,
+        "goal_prob": 0.2554684125340906,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -4639,10 +4528,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -4745,15 +4634,15 @@
         "state": "FUT",
         "goal_rate": 0.293,
         "goal_prob": 0.2539778593027785,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -4965,17 +4854,17 @@
         "opp": "STL",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.273,
-        "goal_prob": 0.2389072123710657,
-        "def_multiplier": 1.016,
+        "goal_rate": 0.274,
+        "goal_prob": 0.2396679247391179,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -5185,10 +5074,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -5288,7 +5177,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.262,
         "goal_prob": 0.23048897629242415,
         "def_multiplier": 1.051,
@@ -5296,10 +5185,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -5407,10 +5296,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -5518,10 +5407,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -5624,15 +5513,15 @@
         "state": "FUT",
         "goal_rate": 0.244,
         "goal_prob": 0.2165123657371375,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -5740,10 +5629,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -5875,117 +5764,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.654,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8482659,
-      "name": "Josh Doan",
-      "team": "BUF",
-      "position": "R",
-      "gp": 29,
-      "goals": 5,
-      "assists": 5,
-      "points": 10,
-      "sog": 50,
-      "toi_pg": 15.09,
-      "pp_points": 2,
-      "gpg": 0.1724137931034483,
-      "ppg": 0.3448275862068966,
-      "sog_pg": 1.7241379310344827,
-      "last6": [
-        {
-          "date": "2026-11-22",
-          "opp": "TBL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:07"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "NYR",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "13:54"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "PIT",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "17:23"
-        },
-        {
-          "date": "2026-12-01",
-          "opp": "EDM",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 5,
-          "toi": "14:47"
-        },
-        {
-          "date": "2026-12-03",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "16:06"
-        },
-        {
-          "date": "2026-12-04",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "15:42"
-        }
-      ],
-      "tonight": {
-        "opp": "SEA",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.238,
-        "goal_prob": 0.2117973089062296,
-        "def_multiplier": 1.026,
-        "goalie": {
-          "team": "SEA",
-          "goalie_name": "Joey Daccord",
-          "name_clean": "joey daccord",
-          "confirmation": "Expected",
-          "sv_pct": 0.876,
-          "gaa": 3.7,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.26,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.333,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.893,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.593,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -6179,7 +5957,7 @@
         "state": "FUT",
         "goal_rate": 0.237,
         "goal_prob": 0.21100871198239024,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -6210,6 +5988,117 @@
         "points": 0.469,
         "points_lo": 0.0,
         "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8482659,
+      "name": "Josh Doan",
+      "team": "BUF",
+      "position": "R",
+      "gp": 29,
+      "goals": 5,
+      "assists": 5,
+      "points": 10,
+      "sog": 50,
+      "toi_pg": 15.09,
+      "pp_points": 2,
+      "gpg": 0.1724137931034483,
+      "ppg": 0.3448275862068966,
+      "sog_pg": 1.7241379310344827,
+      "last6": [
+        {
+          "date": "2026-11-22",
+          "opp": "TBL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "16:07"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "NYR",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "13:54"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "PIT",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "17:23"
+        },
+        {
+          "date": "2026-12-01",
+          "opp": "EDM",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 5,
+          "toi": "14:47"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "16:06"
+        },
+        {
+          "date": "2026-12-04",
+          "opp": "VAN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "15:42"
+        }
+      ],
+      "tonight": {
+        "opp": "SEA",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.237,
+        "goal_prob": 0.21100871198239024,
+        "def_multiplier": 1.026,
+        "goalie": {
+          "team": "SEA",
+          "goalie_name": "Joey Daccord",
+          "name_clean": "joey daccord",
+          "confirmation": "Expected",
+          "sv_pct": 0.876,
+          "gaa": 3.7,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.26,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.333,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.893,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.593,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -6406,10 +6295,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -6547,117 +6436,6 @@
       }
     },
     {
-      "id": 8477402,
-      "name": "Pavel Buchnevich",
-      "team": "STL",
-      "position": "L",
-      "gp": 26,
-      "goals": 7,
-      "assists": 8,
-      "points": 15,
-      "sog": 39,
-      "toi_pg": 17.203,
-      "pp_points": 2,
-      "gpg": 0.2692307692307692,
-      "ppg": 0.5769230769230769,
-      "sog_pg": 1.5,
-      "last6": [
-        {
-          "date": "2026-11-19",
-          "opp": "PIT",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "18:27"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "NJD",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "17:34"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "EDM",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "19:00"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "DAL",
-          "g": 0,
-          "a": 2,
-          "p": 2,
-          "sog": 0,
-          "toi": "15:47"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "WSH",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "14:43"
-        },
-        {
-          "date": "2026-12-02",
-          "opp": "PIT",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "12:55"
-        }
-      ],
-      "tonight": {
-        "opp": "NSH",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.235,
-        "goal_prob": 0.20942915037126442,
-        "def_multiplier": 0.96,
-        "goalie": {
-          "team": "NSH",
-          "goalie_name": "Justus Annunen",
-          "name_clean": "justus annunen",
-          "confirmation": "Expected",
-          "sv_pct": 0.878,
-          "gaa": 3.66,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.243,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.331,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.638,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.574,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
       "id": 8475726,
       "name": "Tyler Toffoli",
       "team": "SJS",
@@ -6731,18 +6509,18 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
-        "goal_rate": 0.233,
-        "goal_prob": 0.20784642647568596,
+        "state": "LIVE",
+        "goal_rate": 0.234,
+        "goal_prob": 0.20863818410441615,
         "def_multiplier": 1.051,
         "goalie": {
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -6763,6 +6541,117 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.465,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8478421,
+      "name": "A.J. Greer",
+      "team": "ANA",
+      "position": "L",
+      "gp": 13,
+      "goals": 4,
+      "assists": 2,
+      "points": 6,
+      "sog": 23,
+      "toi_pg": 12.427,
+      "pp_points": 0,
+      "gpg": 0.3076923076923077,
+      "ppg": 0.46153846153846156,
+      "sog_pg": 1.7692307692307692,
+      "last6": [
+        {
+          "date": "2026-10-20",
+          "opp": "NYI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "12:09"
+        },
+        {
+          "date": "2026-10-22",
+          "opp": "NJD",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "13:20"
+        },
+        {
+          "date": "2026-10-24",
+          "opp": "PHI",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 2,
+          "toi": "11:00"
+        },
+        {
+          "date": "2026-10-27",
+          "opp": "VAN",
+          "g": 2,
+          "a": 0,
+          "p": 2,
+          "sog": 2,
+          "toi": "15:02"
+        },
+        {
+          "date": "2026-10-29",
+          "opp": "BUF",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "13:33"
+        },
+        {
+          "date": "2026-11-01",
+          "opp": "OTT",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "10:30"
+        }
+      ],
+      "tonight": {
+        "opp": "WPG",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.231,
+        "goal_prob": 0.2062605339647573,
+        "def_multiplier": 0.998,
+        "goalie": {
+          "team": "WPG",
+          "goalie_name": "Stuart Skinner",
+          "name_clean": "stuart skinner",
+          "confirmation": "Expected",
+          "sv_pct": 0.888,
+          "gaa": 3.2,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.213,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.211,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.321,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.424,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -6961,10 +6850,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -7178,15 +7067,15 @@
         "state": "FUT",
         "goal_rate": 0.223,
         "goal_prob": 0.19988515070544588,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -7405,10 +7294,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -7508,7 +7397,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.21,
         "goal_prob": 0.18941575402981292,
         "def_multiplier": 1.051,
@@ -7516,10 +7405,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -7622,15 +7511,15 @@
         "state": "FUT",
         "goal_rate": 0.21,
         "goal_prob": 0.18941575402981292,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -7738,10 +7627,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -7849,10 +7738,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -8305,7 +8194,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.231,
         "goals_lo": 0.0,
@@ -8510,7 +8399,7 @@
         "state": "FUT",
         "goal_rate": 0.2,
         "goal_prob": 0.18126924692201818,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -8737,10 +8626,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -9065,15 +8954,15 @@
         "state": "FUT",
         "goal_rate": 0.186,
         "goal_prob": 0.16972640501806735,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -9403,10 +9292,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -9842,15 +9731,15 @@
         "state": "FUT",
         "goal_rate": 0.176,
         "goal_prob": 0.16138201666292595,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -9950,18 +9839,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
-        "goal_rate": 0.174,
-        "goal_prob": 0.1597031023415686,
-        "def_multiplier": 1.047,
+        "state": "LIVE",
+        "goal_rate": 0.175,
+        "goal_prob": 0.16054297923079264,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -10286,15 +10175,15 @@
         "state": "FUT",
         "goal_rate": 0.171,
         "goal_prob": 0.1571784265283801,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -10402,10 +10291,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -10513,10 +10402,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -10735,10 +10624,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -10838,18 +10727,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.166,
         "goal_prob": 0.15295376581060038,
-        "def_multiplier": 1.047,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -10957,10 +10846,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -10983,117 +10872,6 @@
         "points": 0.588,
         "points_lo": 0.0,
         "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8482148,
-      "name": "Hendrix Lapierre",
-      "team": "PIT",
-      "position": "C",
-      "gp": 24,
-      "goals": 4,
-      "assists": 6,
-      "points": 10,
-      "sog": 27,
-      "toi_pg": 12.581,
-      "pp_points": 2,
-      "gpg": 0.16666666666666666,
-      "ppg": 0.4166666666666667,
-      "sog_pg": 1.125,
-      "last6": [
-        {
-          "date": "2026-11-25",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "14:29"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "BUF",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:49"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "TOR",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 4,
-          "toi": "13:01"
-        },
-        {
-          "date": "2026-11-30",
-          "opp": "CBJ",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "14:04"
-        },
-        {
-          "date": "2026-12-02",
-          "opp": "STL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:07"
-        },
-        {
-          "date": "2026-12-05",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "11:53"
-        }
-      ],
-      "tonight": {
-        "opp": "SJS",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.164,
-        "goal_prob": 0.15125797811979325,
-        "def_multiplier": 1.047,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.104,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.171,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 0.972,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.275,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -11191,7 +10969,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.154,
         "goals_lo": 0.0,
@@ -11734,10 +11512,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -11758,6 +11536,117 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.383,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8483487,
+      "name": "Rutger McGroarty",
+      "team": "PIT",
+      "position": "R",
+      "gp": 13,
+      "goals": 2,
+      "assists": 3,
+      "points": 5,
+      "sog": 16,
+      "toi_pg": 12.512,
+      "pp_points": 0,
+      "gpg": 0.15384615384615385,
+      "ppg": 0.38461538461538464,
+      "sog_pg": 1.2307692307692308,
+      "last6": [
+        {
+          "date": "2026-11-25",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "13:07"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "BUF",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 2,
+          "toi": "12:45"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "TOR",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "13:56"
+        },
+        {
+          "date": "2026-11-30",
+          "opp": "CBJ",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "12:24"
+        },
+        {
+          "date": "2026-12-02",
+          "opp": "STL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "11:55"
+        },
+        {
+          "date": "2026-12-05",
+          "opp": "NJD",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 3,
+          "toi": "10:29"
+        }
+      ],
+      "tonight": {
+        "opp": "SJS",
+        "home": true,
+        "state": "LIVE",
+        "goal_rate": 0.156,
+        "goal_prob": 0.14444080962898154,
+        "def_multiplier": 1.049,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.168,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.15,
+        "assists_lo": 0.0,
+        "assists_hi": 1.0,
+        "sog": 1.369,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.318,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -11840,7 +11729,7 @@
         "state": "FUT",
         "goal_rate": 0.155,
         "goal_prob": 0.1435848225163865,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -12062,7 +11951,7 @@
         "state": "FUT",
         "goal_rate": 0.155,
         "goal_prob": 0.1435848225163865,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -12091,117 +11980,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.298,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8483487,
-      "name": "Rutger McGroarty",
-      "team": "PIT",
-      "position": "R",
-      "gp": 13,
-      "goals": 2,
-      "assists": 3,
-      "points": 5,
-      "sog": 16,
-      "toi_pg": 12.512,
-      "pp_points": 0,
-      "gpg": 0.15384615384615385,
-      "ppg": 0.38461538461538464,
-      "sog_pg": 1.2307692307692308,
-      "last6": [
-        {
-          "date": "2026-11-25",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:07"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "BUF",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 2,
-          "toi": "12:45"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "TOR",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "13:56"
-        },
-        {
-          "date": "2026-11-30",
-          "opp": "CBJ",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "12:24"
-        },
-        {
-          "date": "2026-12-02",
-          "opp": "STL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "11:55"
-        },
-        {
-          "date": "2026-12-05",
-          "opp": "NJD",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "10:29"
-        }
-      ],
-      "tonight": {
-        "opp": "SJS",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.155,
-        "goal_prob": 0.1435848225163865,
-        "def_multiplier": 1.047,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.168,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.15,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 1.369,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.318,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -12392,18 +12170,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.155,
         "goal_prob": 0.1435848225163865,
-        "def_multiplier": 1.047,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -12412,7 +12190,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.115,
         "goals_lo": 0.0,
@@ -12506,7 +12284,7 @@
         "state": "FUT",
         "goal_rate": 0.154,
         "goal_prob": 0.1427279789885425,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -12614,18 +12392,18 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
-        "goal_rate": 0.15,
-        "goal_prob": 0.1392920235749422,
+        "state": "LIVE",
+        "goal_rate": 0.151,
+        "goal_prob": 0.14015230134079448,
         "def_multiplier": 1.051,
         "goalie": {
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -12725,7 +12503,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.149,
         "goal_prob": 0.13843088510104173,
         "def_multiplier": 1.051,
@@ -12733,10 +12511,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -12836,7 +12614,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.148,
         "goal_prob": 0.1375688850579545,
         "def_multiplier": 1.051,
@@ -12844,10 +12622,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -13066,10 +12844,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -13189,7 +12967,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.19,
         "goals_lo": 0.0,
@@ -13283,7 +13061,7 @@
         "state": "FUT",
         "goal_rate": 0.145,
         "goal_prob": 0.1349777068892587,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -13604,7 +13382,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.14,
         "goal_prob": 0.13064176460119414,
         "def_multiplier": 1.051,
@@ -13612,10 +13390,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -13715,7 +13493,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.138,
         "goal_prob": 0.12890130825420165,
         "def_multiplier": 1.051,
@@ -13723,10 +13501,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -13937,18 +13715,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.138,
         "goal_prob": 0.12890130825420165,
-        "def_multiplier": 1.047,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -14048,18 +13826,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.137,
         "goal_prob": 0.1280297738678906,
-        "def_multiplier": 1.047,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -14308,6 +14086,117 @@
       }
     },
     {
+      "id": 8479638,
+      "name": "Justin Brazeau",
+      "team": "PIT",
+      "position": "R",
+      "gp": 10,
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "sog": 10,
+      "toi_pg": 10.282,
+      "pp_points": 0,
+      "gpg": 0.1,
+      "ppg": 0.1,
+      "sog_pg": 1.0,
+      "last6": [
+        {
+          "date": "2026-11-11",
+          "opp": "SJS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "10:28"
+        },
+        {
+          "date": "2026-11-14",
+          "opp": "OTT",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "10:48"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "STL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "9:19"
+        },
+        {
+          "date": "2026-11-22",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "8:44"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "10:14"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "10:26"
+        }
+      ],
+      "tonight": {
+        "opp": "SJS",
+        "home": true,
+        "state": "LIVE",
+        "goal_rate": 0.134,
+        "goal_prob": 0.125409935396666,
+        "def_multiplier": 1.049,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.138,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.133,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.145,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.271,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
       "id": 8484759,
       "name": "Carter Yakemchuk",
       "team": "OTT",
@@ -14389,10 +14278,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -14413,117 +14302,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.252,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8479638,
-      "name": "Justin Brazeau",
-      "team": "PIT",
-      "position": "R",
-      "gp": 10,
-      "goals": 1,
-      "assists": 0,
-      "points": 1,
-      "sog": 10,
-      "toi_pg": 10.282,
-      "pp_points": 0,
-      "gpg": 0.1,
-      "ppg": 0.1,
-      "sog_pg": 1.0,
-      "last6": [
-        {
-          "date": "2026-11-11",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "10:28"
-        },
-        {
-          "date": "2026-11-14",
-          "opp": "OTT",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "10:48"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "STL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "9:19"
-        },
-        {
-          "date": "2026-11-22",
-          "opp": "DAL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "8:44"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "10:14"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "10:26"
-        }
-      ],
-      "tonight": {
-        "opp": "SJS",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.133,
-        "goal_prob": 0.1245349078912289,
-        "def_multiplier": 1.047,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.138,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.133,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.145,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.271,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -14611,10 +14389,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -14715,9 +14493,9 @@
         "opp": "ANA",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.132,
-        "goal_prob": 0.12365900492062676,
-        "def_multiplier": 1.017,
+        "goal_rate": 0.131,
+        "goal_prob": 0.12278222560895646,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -14833,10 +14611,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -14944,10 +14722,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -15050,7 +14828,7 @@
         "state": "FUT",
         "goal_rate": 0.131,
         "goal_prob": 0.12278222560895646,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -15166,10 +14944,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -15499,10 +15277,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -15610,10 +15388,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -15713,18 +15491,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.122,
         "goal_prob": 0.11485163149737287,
-        "def_multiplier": 1.047,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -15943,10 +15721,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -16054,10 +15832,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -16370,18 +16148,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.119,
         "goal_prob": 0.1121921992380499,
-        "def_multiplier": 1.047,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -16484,15 +16262,15 @@
         "state": "FUT",
         "goal_rate": 0.117,
         "goal_prob": 0.11041480683658866,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -16595,7 +16373,7 @@
         "state": "FUT",
         "goal_rate": 0.116,
         "goal_prob": 0.10952477670252736,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -16624,6 +16402,117 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.389,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8480835,
+      "name": "Jack Drury",
+      "team": "NSH",
+      "position": "C",
+      "gp": 29,
+      "goals": 3,
+      "assists": 4,
+      "points": 7,
+      "sog": 32,
+      "toi_pg": 16.671,
+      "pp_points": 0,
+      "gpg": 0.10344827586206896,
+      "ppg": 0.2413793103448276,
+      "sog_pg": 1.103448275862069,
+      "last6": [
+        {
+          "date": "2026-11-25",
+          "opp": "DAL",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 3,
+          "toi": "17:25"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "UTA",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "16:35"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "DET",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "16:15"
+        },
+        {
+          "date": "2026-11-30",
+          "opp": "OTT",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "12:03"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "CHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "14:59"
+        },
+        {
+          "date": "2026-12-05",
+          "opp": "CBJ",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "16:10"
+        }
+      ],
+      "tonight": {
+        "opp": "STL",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.116,
+        "goal_prob": 0.10952477670252736,
+        "def_multiplier": 1.017,
+        "goalie": {
+          "team": "STL",
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": "3",
+      "expected": {
+        "goals": 0.152,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.234,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.341,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.386,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -16703,18 +16592,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.116,
         "goal_prob": 0.10952477670252736,
-        "def_multiplier": 1.047,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -16723,7 +16612,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.112,
         "goals_lo": 0.0,
@@ -16834,7 +16723,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "3",
       "expected": {
         "goals": 0.096,
         "goals_lo": 0.0,
@@ -16846,117 +16735,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.287,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8480835,
-      "name": "Jack Drury",
-      "team": "NSH",
-      "position": "C",
-      "gp": 29,
-      "goals": 3,
-      "assists": 4,
-      "points": 7,
-      "sog": 32,
-      "toi_pg": 16.671,
-      "pp_points": 0,
-      "gpg": 0.10344827586206896,
-      "ppg": 0.2413793103448276,
-      "sog_pg": 1.103448275862069,
-      "last6": [
-        {
-          "date": "2026-11-25",
-          "opp": "DAL",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "17:25"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "UTA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "16:35"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:15"
-        },
-        {
-          "date": "2026-11-30",
-          "opp": "OTT",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "12:03"
-        },
-        {
-          "date": "2026-12-03",
-          "opp": "CHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "14:59"
-        },
-        {
-          "date": "2026-12-05",
-          "opp": "CBJ",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:10"
-        }
-      ],
-      "tonight": {
-        "opp": "STL",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.115,
-        "goal_prob": 0.10863385609316867,
-        "def_multiplier": 1.016,
-        "goalie": {
-          "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.152,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.234,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.341,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.386,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -17044,10 +16822,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -17155,10 +16933,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -17372,15 +17150,15 @@
         "state": "FUT",
         "goal_rate": 0.112,
         "goal_prob": 0.10595574249964279,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -17488,10 +17266,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -17599,10 +17377,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -17705,7 +17483,7 @@
         "state": "FUT",
         "goal_rate": 0.111,
         "goal_prob": 0.10506125107096898,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -17813,7 +17591,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.111,
         "goal_prob": 0.10506125107096898,
         "def_multiplier": 1.051,
@@ -17821,10 +17599,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -17932,10 +17710,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -18035,7 +17813,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.109,
         "goal_prob": 0.10326958250176455,
         "def_multiplier": 1.051,
@@ -18043,10 +17821,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -18248,18 +18026,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.106,
         "goal_prob": 0.10057535192407596,
-        "def_multiplier": 1.047,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -18268,7 +18046,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.12,
         "goals_lo": 0.0,
@@ -18362,7 +18140,7 @@
         "state": "FUT",
         "goal_rate": 0.106,
         "goal_prob": 0.10057535192407596,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -18478,10 +18256,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -18584,7 +18362,7 @@
         "state": "FUT",
         "goal_rate": 0.103,
         "goal_prob": 0.09787302651848351,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -18803,7 +18581,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.1,
         "goal_prob": 0.09516258196404048,
         "def_multiplier": 1.051,
@@ -18811,10 +18589,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -18922,10 +18700,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -19057,117 +18835,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.209,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8483450,
-      "name": "Ryan Greene",
-      "team": "CHI",
-      "position": "C",
-      "gp": 29,
-      "goals": 2,
-      "assists": 3,
-      "points": 5,
-      "sog": 27,
-      "toi_pg": 14.505,
-      "pp_points": 1,
-      "gpg": 0.06896551724137931,
-      "ppg": 0.1724137931034483,
-      "sog_pg": 0.9310344827586207,
-      "last6": [
-        {
-          "date": "2026-11-22",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:25"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "SEA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:05"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "NYR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "12:23"
-        },
-        {
-          "date": "2026-11-29",
-          "opp": "MIN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "11:49"
-        },
-        {
-          "date": "2026-11-30",
-          "opp": "WPG",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "13:47"
-        },
-        {
-          "date": "2026-12-03",
-          "opp": "NSH",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "15:43"
-        }
-      ],
-      "tonight": {
-        "opp": "EDM",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.097,
-        "goal_prob": 0.0924439938667273,
-        "def_multiplier": 0.968,
-        "goalie": {
-          "team": "EDM",
-          "goalie_name": "Devon Levi",
-          "name_clean": "devon levi",
-          "confirmation": "Expected",
-          "sv_pct": 0.897,
-          "gaa": 2.75,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.144,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.2,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.198,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.344,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -19358,7 +19025,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.095,
         "goal_prob": 0.09062706553176858,
         "def_multiplier": 1.051,
@@ -19366,10 +19033,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -19489,7 +19156,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "3",
       "expected": {
         "goals": 0.071,
         "goals_lo": 0.0,
@@ -19916,15 +19583,15 @@
         "state": "FUT",
         "goal_rate": 0.092,
         "goal_prob": 0.08789485045490963,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -20143,10 +19810,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -20357,7 +20024,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.087,
         "goal_prob": 0.08332290436684775,
         "def_multiplier": 1.051,
@@ -20365,10 +20032,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -20391,6 +20058,117 @@
         "points": 0.566,
         "points_lo": 0.0,
         "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8481481,
+      "name": "Blake Lizotte",
+      "team": "PIT",
+      "position": "C",
+      "gp": 29,
+      "goals": 1,
+      "assists": 6,
+      "points": 7,
+      "sog": 34,
+      "toi_pg": 13.531,
+      "pp_points": 0,
+      "gpg": 0.034482758620689655,
+      "ppg": 0.2413793103448276,
+      "sog_pg": 1.1724137931034482,
+      "last6": [
+        {
+          "date": "2026-11-25",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "13:19"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "BUF",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 2,
+          "toi": "15:00"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "15:22"
+        },
+        {
+          "date": "2026-11-30",
+          "opp": "CBJ",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "11:54"
+        },
+        {
+          "date": "2026-12-02",
+          "opp": "STL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "12:31"
+        },
+        {
+          "date": "2026-12-05",
+          "opp": "NJD",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "13:13"
+        }
+      ],
+      "tonight": {
+        "opp": "SJS",
+        "home": true,
+        "state": "LIVE",
+        "goal_rate": 0.086,
+        "goal_prob": 0.08240576877984906,
+        "def_multiplier": 1.049,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.135,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.203,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.104,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.338,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -20506,117 +20284,6 @@
       }
     },
     {
-      "id": 8481481,
-      "name": "Blake Lizotte",
-      "team": "PIT",
-      "position": "C",
-      "gp": 29,
-      "goals": 1,
-      "assists": 6,
-      "points": 7,
-      "sog": 34,
-      "toi_pg": 13.531,
-      "pp_points": 0,
-      "gpg": 0.034482758620689655,
-      "ppg": 0.2413793103448276,
-      "sog_pg": 1.1724137931034482,
-      "last6": [
-        {
-          "date": "2026-11-25",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:19"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "BUF",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "15:00"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "15:22"
-        },
-        {
-          "date": "2026-11-30",
-          "opp": "CBJ",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "11:54"
-        },
-        {
-          "date": "2026-12-02",
-          "opp": "STL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "12:31"
-        },
-        {
-          "date": "2026-12-05",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "13:13"
-        }
-      ],
-      "tonight": {
-        "opp": "SJS",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.085,
-        "goal_prob": 0.08148771559854262,
-        "def_multiplier": 1.047,
-        "goalie": {
-          "team": "SJS",
-          "goalie_name": "Yaroslav Askarov",
-          "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
-          "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.135,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.203,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.104,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.338,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
       "id": 8478413,
       "name": "Jordan Greenway",
       "team": "CHI",
@@ -20698,10 +20365,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -20809,10 +20476,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -20920,10 +20587,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -21031,10 +20698,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -21142,10 +20809,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -21359,15 +21026,15 @@
         "state": "FUT",
         "goal_rate": 0.076,
         "goal_prob": 0.07318379344061776,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -21470,15 +21137,15 @@
         "state": "FUT",
         "goal_rate": 0.074,
         "goal_prob": 0.07132830615871277,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -22030,10 +21697,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -22245,9 +21912,9 @@
         "opp": "ANA",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.072,
-        "goal_prob": 0.06946910418879426,
-        "def_multiplier": 1.017,
+        "goal_rate": 0.071,
+        "goal_prob": 0.06853810787240788,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -22363,10 +22030,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -22550,18 +22217,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.069,
         "goal_prob": 0.06667331992179804,
-        "def_multiplier": 1.047,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -22699,117 +22366,6 @@
       }
     },
     {
-      "id": 8482087,
-      "name": "Kaiden Guhle",
-      "team": "MTL",
-      "position": "D",
-      "gp": 22,
-      "goals": 2,
-      "assists": 4,
-      "points": 6,
-      "sog": 25,
-      "toi_pg": 21.745,
-      "pp_points": 0,
-      "gpg": 0.09090909090909091,
-      "ppg": 0.2727272727272727,
-      "sog_pg": 1.1363636363636365,
-      "last6": [
-        {
-          "date": "2026-11-16",
-          "opp": "NYR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "19:37"
-        },
-        {
-          "date": "2026-11-18",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "21:51"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "20:40"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "20:52"
-        },
-        {
-          "date": "2026-11-23",
-          "opp": "LAK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "18:51"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "10:53"
-        }
-      ],
-      "tonight": {
-        "opp": "OTT",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.067,
-        "goal_prob": 0.06480479866322342,
-        "def_multiplier": 0.965,
-        "goalie": {
-          "team": "OTT",
-          "goalie_name": "Samuel Ersson",
-          "name_clean": "samuel ersson",
-          "confirmation": "Expected",
-          "sv_pct": 0.876,
-          "gaa": 3.39,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.045,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.183,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.029,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.228,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
       "id": 8482964,
       "name": "Arber Xhekaj",
       "team": "MTL",
@@ -22891,10 +22447,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -22994,7 +22550,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.066,
         "goal_prob": 0.06386913570838115,
         "def_multiplier": 1.051,
@@ -23002,10 +22558,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -23113,10 +22669,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -23429,7 +22985,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.062,
         "goal_prob": 0.06011711320891111,
         "def_multiplier": 1.051,
@@ -23437,10 +22993,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -23659,10 +23215,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -23770,10 +23326,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -23873,7 +23429,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.059,
         "goal_prob": 0.05729323084290028,
         "def_multiplier": 1.051,
@@ -23881,10 +23437,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -23984,18 +23540,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.058,
         "goal_prob": 0.05635005256320147,
-        "def_multiplier": 1.047,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -24004,7 +23560,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.039,
         "goals_lo": 0.0,
@@ -24098,15 +23654,15 @@
         "state": "FUT",
         "goal_rate": 0.057,
         "goal_prob": 0.05540593063347665,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -24320,7 +23876,7 @@
         "state": "FUT",
         "goal_rate": 0.056,
         "goal_prob": 0.05446086410960371,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -24658,10 +24214,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -24737,15 +24293,15 @@
         "state": "FUT",
         "goal_rate": 0.052,
         "goal_prob": 0.05067113315711047,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -24964,10 +24520,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -25297,10 +24853,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -25403,15 +24959,15 @@
         "state": "FUT",
         "goal_rate": 0.049,
         "goal_prob": 0.04781887030149512,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -25514,7 +25070,7 @@
         "state": "FUT",
         "goal_rate": 0.049,
         "goal_prob": 0.04781887030149512,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -25625,15 +25181,15 @@
         "state": "FUT",
         "goal_rate": 0.048,
         "goal_prob": 0.046866212922495265,
-        "def_multiplier": 1.016,
+        "def_multiplier": 1.017,
         "goalie": {
           "team": "STL",
-          "goalie_name": "Joel Hofer",
-          "name_clean": "joel hofer",
-          "confirmation": "Expected",
-          "sv_pct": 0.92,
-          "gaa": 2.28,
-          "details": ""
+          "goalie_name": "Jordan Binnington",
+          "name_clean": "jordan binnington",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.851,
+          "gaa": 4.67,
+          "details": "Binnington will start Sunday vs. the Predators. "
         }
       },
       "injury": {
@@ -25958,7 +25514,7 @@
         "state": "FUT",
         "goal_rate": 0.046,
         "goal_prob": 0.04495803780928531,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -26288,7 +25844,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.045,
         "goal_prob": 0.04400251816690004,
         "def_multiplier": 1.051,
@@ -26296,10 +25852,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -26407,10 +25963,10 @@
           "team": "MTL",
           "goalie_name": "Jakub Dobes",
           "name_clean": "jakub dobes",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.859,
           "gaa": 3.59,
-          "details": ""
+          "details": "Dobes will start vs. Ottawa on Sunday. "
         }
       },
       "injury": {
@@ -26735,7 +26291,7 @@
         "state": "FUT",
         "goal_rate": 0.045,
         "goal_prob": 0.04400251816690004,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -26843,7 +26399,7 @@
       "tonight": {
         "opp": "PIT",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.044,
         "goal_prob": 0.04304604252695332,
         "def_multiplier": 1.051,
@@ -26851,10 +26407,10 @@
           "team": "PIT",
           "goalie_name": "Sergei Murashov",
           "name_clean": "sergei murashov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.887,
-          "gaa": 3.38,
-          "details": ""
+          "gaa": 3.37,
+          "details": "Murashov will start Sunday vs. the Sharks. "
         }
       },
       "injury": {
@@ -26957,7 +26513,7 @@
         "state": "FUT",
         "goal_rate": 0.044,
         "goal_prob": 0.04304604252695332,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -27065,18 +26621,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.044,
         "goal_prob": 0.04304604252695332,
-        "def_multiplier": 1.047,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -27179,7 +26735,7 @@
         "state": "FUT",
         "goal_rate": 0.042,
         "goal_prob": 0.04113021942751549,
-        "def_multiplier": 1.017,
+        "def_multiplier": 1.015,
         "goalie": {
           "team": "ANA",
           "goalie_name": "Lukas Dostal",
@@ -27619,10 +27175,10 @@
           "team": "OTT",
           "goalie_name": "Samuel Ersson",
           "name_clean": "samuel ersson",
-          "confirmation": "Expected",
+          "confirmation": "Likely",
           "sv_pct": 0.876,
           "gaa": 3.39,
-          "details": ""
+          "details": "Ersson is expected to start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -27722,18 +27278,18 @@
       "tonight": {
         "opp": "SJS",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.039,
         "goal_prob": 0.038249290853633267,
-        "def_multiplier": 1.047,
+        "def_multiplier": 1.049,
         "goalie": {
           "team": "SJS",
           "goalie_name": "Yaroslav Askarov",
           "name_clean": "yaroslav askarov",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.89,
-          "gaa": 3.23,
-          "details": ""
+          "gaa": 3.22,
+          "details": "Askarov will start Sunday in Pittsburgh. "
         }
       },
       "injury": {
@@ -27841,10 +27397,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -27952,10 +27508,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
@@ -28729,10 +28285,10 @@
           "team": "EDM",
           "goalie_name": "Devon Levi",
           "name_clean": "devon levi",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.897,
           "gaa": 2.75,
-          "details": ""
+          "details": "Levi will start Sunday in Chicago. "
         }
       },
       "injury": {
