@@ -721,8 +721,79 @@
           "injury_out": false
         }
       },
-      "settled": false,
-      "results": null,
+      "settled": true,
+      "results": {
+        "hits_of_3": 1,
+        "total_picks": 3,
+        "group_hits": {
+          "1": {
+            "player": "Leon Draisaitl",
+            "team": "EDM",
+            "goals": 1,
+            "scored": true
+          },
+          "2": {
+            "player": "Macklin Celebrini",
+            "team": "SJS",
+            "goals": 0,
+            "scored": false
+          },
+          "3": {
+            "player": "Stian Solberg",
+            "team": "ANA",
+            "goals": 0,
+            "scored": false
+          }
+        },
+        "group_random_probs": {
+          "1": 0.1818,
+          "2": 0.1333,
+          "3": 0.1333
+        },
+        "player_goals": {
+          "Leon Draisaitl": 1,
+          "Cutter Gauthier": 0,
+          "Kyle Connor": 0,
+          "Connor McDavid": 0,
+          "Tage Thompson": 0,
+          "Beckett Sennecke": 0,
+          "Jimmy Snuggerud": 0,
+          "Steven Stamkos": 1,
+          "Cole Caufield": 0,
+          "Roman Kantserov": 0,
+          "Bryan Rust": 0,
+          "Macklin Celebrini": 0,
+          "Jack Quinn": 2,
+          "Nicholas Suzuki": 1,
+          "Filip Forsberg": 0,
+          "Rickard Rakell": 0,
+          "Mark Scheifele": 0,
+          "Evgeni Malkin": 0,
+          "Tyler Bertuzzi": 0,
+          "Judd Caulfield": 0,
+          "Nils Hoglander": 0,
+          "Mavrik Bourque": 0,
+          "Ville Koivunen": 0,
+          "Jake Sanderson": 0,
+          "Viggo Bj\u00f6rck": 0,
+          "Jake Evans": 0,
+          "Stian Solberg": 0,
+          "Ryan Winterton": 2,
+          "Aleksanteri Kaskimaki": 0,
+          "Adam Lowry": 0,
+          "Owen Power": 0,
+          "Oliver Moore": 0,
+          "Phillip Danault": 0,
+          "Kris Letang": 0,
+          "Jason Dickinson": 0,
+          "Atley Calvert": 0,
+          "Jackson LaCombe": 1,
+          "Cam Lund": 0,
+          "Beck Malenstyn": 0,
+          "Artyom Levshunov": 0,
+          "Spencer Stastney": 0
+        }
+      },
       "timing": {
         "decision": "SELECT_NOW",
         "basis": "now",
@@ -808,7 +879,8 @@
           "lock_et": "3:00 PM ET",
           "selection_wave": 1
         }
-      ]
+      ],
+      "settled_et": "2026-12-06 11:13 PM ET"
     },
     {
       "date": "2026-12-05",
@@ -13265,25 +13337,25 @@
   ],
   "summary": {
     "total_days_logged": 19,
-    "settled_days": 18,
-    "pending_days": 1,
-    "ai_hits": 18,
-    "ai_possible": 54,
+    "settled_days": 19,
+    "pending_days": 0,
+    "ai_hits": 19,
+    "ai_possible": 57,
     "ai_hit_rate_pct": 33.3,
-    "random_expected_pct": 22.7,
-    "hit_1plus_days": 11,
+    "random_expected_pct": 22.3,
+    "hit_1plus_days": 12,
     "hit_2plus_days": 5,
     "sweep_3_days": 2,
     "group_hit_rates": {
-      "1": 44.4,
-      "2": 27.8,
-      "3": 27.8
+      "1": 47.4,
+      "2": 26.3,
+      "3": 26.3
     },
     "days": [
       {
         "date": "2026-12-06",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "SELECT_NOW",
           "basis": "now",
@@ -13370,25 +13442,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 1,
         "picks": {
           "1": {
             "player": "Leon Draisaitl",
             "team": "EDM",
             "score": 0.725,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Macklin Celebrini",
             "team": "SJS",
             "score": 0.53,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Stian Solberg",
             "team": "ANA",
             "score": 0.208,
-            "scored": null
+            "scored": false
           }
         }
       },
@@ -14860,7 +14932,7 @@
       {
         "date": "2026-12-06",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "SELECT_NOW",
           "basis": "now",
@@ -14947,25 +15019,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 1,
         "picks": {
           "1": {
             "player": "Leon Draisaitl",
             "team": "EDM",
             "score": 0.725,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Macklin Celebrini",
             "team": "SJS",
             "score": 0.53,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Stian Solberg",
             "team": "ANA",
             "score": 0.208,
-            "scored": null
+            "scored": false
           }
         }
       },
