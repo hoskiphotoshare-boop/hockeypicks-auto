@@ -2,8 +2,8 @@
   "meta": {
     "status": "live",
     "run_mode": "infer",
-    "updated_utc": "2026-12-07 18:04:36 UTC",
-    "updated_et": "2026-12-07 01:04 PM ET",
+    "updated_utc": "2026-12-07 18:40:42 UTC",
+    "updated_et": "2026-12-07 01:40 PM ET",
     "today_date": "2026-12-07",
     "nhl_season": "20262027",
     "nhl_season_label": "2026-27",
@@ -142,14 +142,14 @@
         "prior_goals_per_game": 0.267,
         "prior_gp": 75.0,
         "prior_goals": 20.0,
-        "model_score": 0.388,
+        "model_score": 0.389,
         "live_gp": 27,
         "live_goals": 11,
         "live_shots": 77,
         "live_g_gp": 0.407,
         "eb_live_weight_pct": 47.2,
         "def_multiplier": 1.117,
-        "final_score": 0.388,
+        "final_score": 0.389,
         "mode": "Regular Season",
         "injury_status": null,
         "injury_out": false,
@@ -983,12 +983,12 @@
     "status": "evaluated",
     "decision": "SELECT_NOW",
     "headline": "Select Current Best Now (Before 7:00 PM ET)",
-    "detail": "Deferring past 7:00 PM ET loses 0.025 xG by shrinking the top-tier pool",
+    "detail": "Deferring past 7:00 PM ET loses 0.026 xG by shrinking the top-tier pool",
     "defer_threshold": 0.02,
     "recommended_wave_et": "9:00 PM ET",
     "v_now": 0.888,
-    "v_defer_best": 0.8632,
-    "ev_delta": -0.0248,
+    "v_defer_best": 0.8618,
+    "ev_delta": -0.0262,
     "locked_picks_if_defer_1": 2,
     "current_best": {
       "1": {
@@ -1085,18 +1085,6 @@
         "injury_dtd": false
       },
       {
-        "player": "Jake DeBrusk",
-        "team": "VAN",
-        "opponent": "WSH",
-        "position": "L",
-        "final_score": 0.345,
-        "p_goal_pct": 29.2,
-        "wave_idx": 2,
-        "wave_et": "9:00 PM ET",
-        "injury_status": "DTD",
-        "injury_dtd": true
-      },
-      {
         "player": "Arseny Gritsyuk",
         "team": "NJD",
         "opponent": "NYR",
@@ -1150,7 +1138,7 @@
         "ev_delta": 0.0,
         "beat_now_pct": 0.0,
         "visible_carried": 38,
-        "hidden_available": 83,
+        "hidden_available": 82,
         "unlisted_scorers": [
           {
             "player": "Connor Brown",
@@ -1190,11 +1178,11 @@
         "matchups": [
           "WSH @ VAN"
         ],
-        "est_ev": 0.8632,
-        "ev_delta": -0.0248,
-        "beat_now_pct": 16.3,
+        "est_ev": 0.8618,
+        "ev_delta": -0.0262,
+        "beat_now_pct": 13.7,
         "visible_carried": 12,
-        "hidden_available": 28,
+        "hidden_available": 27,
         "projected_ticket": {
           "1": {
             "player": "Alex Tuch",
@@ -1217,13 +1205,6 @@
         },
         "unlisted_scorers": [
           {
-            "player": "Jake DeBrusk",
-            "team": "VAN",
-            "final_score": 0.345,
-            "p_goal_pct": 29.2,
-            "injury_status": "DTD"
-          },
-          {
             "player": "Jonathan Lekkerimki",
             "team": "VAN",
             "final_score": 0.275,
@@ -1242,6 +1223,13 @@
             "team": "VAN",
             "final_score": 0.222,
             "p_goal_pct": 19.9,
+            "injury_status": null
+          },
+          {
+            "player": "Ivan Miroshnichenko",
+            "team": "WSH",
+            "final_score": 0.215,
+            "p_goal_pct": 19.3,
             "injury_status": null
           }
         ],
@@ -3720,94 +3708,13 @@
       }
     ]
   },
-  "tims_scoreboard": [
-    {
-      "player": "Jack Quinn",
-      "team": "BUF",
-      "opponent": "SEA",
-      "group": "2",
-      "wave": 4,
-      "wave_et": "8:00 PM ET",
-      "goals": 2,
-      "game_state": "OFF"
-    },
-    {
-      "player": "Ryan Winterton",
-      "team": "SEA",
-      "opponent": "BUF",
-      "group": "3",
-      "wave": 4,
-      "wave_et": "8:00 PM ET",
-      "goals": 2,
-      "game_state": "OFF"
-    },
-    {
-      "player": "Jake Neighbours",
-      "team": "STL",
-      "opponent": "NSH",
-      "group": "2",
-      "wave": 2,
-      "wave_et": "5:00 PM ET",
-      "goals": 1,
-      "game_state": "OFF"
-    },
-    {
-      "player": "Steven Stamkos",
-      "team": "NSH",
-      "opponent": "STL",
-      "group": "1",
-      "wave": 2,
-      "wave_et": "5:00 PM ET",
-      "goals": 1,
-      "game_state": "OFF"
-    },
-    {
-      "player": "Leon Draisaitl",
-      "team": "EDM",
-      "opponent": "CHI",
-      "group": "1",
-      "wave": 3,
-      "wave_et": "7:00 PM ET",
-      "goals": 1,
-      "game_state": "OFF"
-    },
-    {
-      "player": "Nicholas Suzuki",
-      "team": "MTL",
-      "opponent": "OTT",
-      "group": "2",
-      "wave": 3,
-      "wave_et": "7:00 PM ET",
-      "goals": 1,
-      "game_state": "OFF"
-    },
-    {
-      "player": "Jackson LaCombe",
-      "team": "ANA",
-      "opponent": "WPG",
-      "group": "3",
-      "wave": 4,
-      "wave_et": "8:00 PM ET",
-      "goals": 1,
-      "game_state": "OFF"
-    },
-    {
-      "player": "Konsta Helenius",
-      "team": "BUF",
-      "opponent": "SEA",
-      "group": "2",
-      "wave": 4,
-      "wave_et": "8:00 PM ET",
-      "goals": 1,
-      "game_state": "OFF"
-    }
-  ],
+  "tims_scoreboard": [],
   "tims_scoreboard_meta": {
-    "date": "2026-12-06",
-    "previous_day": true,
-    "all_final": true,
-    "scorers": 8,
-    "goals": 10
+    "date": "2026-12-07",
+    "previous_day": false,
+    "all_final": false,
+    "scorers": 0,
+    "goals": 0
   },
   "slate_top_scorers": [
     {
@@ -3911,14 +3818,14 @@
       "prior_goals_per_game": 0.267,
       "prior_gp": 75.0,
       "prior_goals": 20.0,
-      "model_score": 0.388,
+      "model_score": 0.389,
       "live_gp": 27,
       "live_goals": 11,
       "live_shots": 77,
       "live_g_gp": 0.407,
       "eb_live_weight_pct": 47.2,
       "def_multiplier": 1.117,
-      "final_score": 0.388,
+      "final_score": 0.389,
       "mode": "Regular Season",
       "injury_status": null,
       "injury_out": false,
@@ -4131,29 +4038,6 @@
       "injury_out": false,
       "injury_dtd": false,
       "injury_note": ""
-    },
-    {
-      "player": "Jake DeBrusk",
-      "team": "VAN",
-      "position": "L",
-      "opponent": "WSH",
-      "base_pred": 0.356,
-      "prior_goals_per_game": 0.284,
-      "prior_gp": 81.0,
-      "prior_goals": 23.0,
-      "model_score": 0.345,
-      "live_gp": 29,
-      "live_goals": 9,
-      "live_shots": 68,
-      "live_g_gp": 0.31,
-      "eb_live_weight_pct": 49.0,
-      "def_multiplier": 1.026,
-      "final_score": 0.345,
-      "mode": "Regular Season",
-      "injury_status": "DTD",
-      "injury_out": false,
-      "injury_dtd": true,
-      "injury_note": "day-to-day"
     },
     {
       "player": "Arseny Gritsyuk",
@@ -4601,14 +4485,14 @@
       "prior_goals_per_game": 0.22,
       "prior_gp": 50.0,
       "prior_goals": 11.0,
-      "model_score": 0.262,
+      "model_score": 0.261,
       "live_gp": 29,
       "live_goals": 9,
-      "live_shots": 52,
+      "live_shots": 51,
       "live_g_gp": 0.31,
       "eb_live_weight_pct": 49.0,
       "def_multiplier": 1.028,
-      "final_score": 0.262,
+      "final_score": 0.261,
       "mode": "Regular Season",
       "injury_status": null,
       "injury_out": false,
@@ -4729,6 +4613,29 @@
       "injury_out": false,
       "injury_dtd": false,
       "injury_note": ""
+    },
+    {
+      "player": "Charlie Coyle",
+      "team": "CBJ",
+      "position": "C",
+      "opponent": "TBL",
+      "base_pred": 0.288,
+      "prior_goals_per_game": 0.244,
+      "prior_gp": 82.0,
+      "prior_goals": 20.0,
+      "model_score": 0.25,
+      "live_gp": 27,
+      "live_goals": 6,
+      "live_shots": 60,
+      "live_g_gp": 0.222,
+      "eb_live_weight_pct": 47.2,
+      "def_multiplier": 0.961,
+      "final_score": 0.25,
+      "mode": "Regular Season",
+      "injury_status": null,
+      "injury_out": false,
+      "injury_dtd": false,
+      "injury_note": ""
     }
   ],
   "games": [
@@ -4738,12 +4645,12 @@
       "is_today": true,
       "start_time_utc": "2026-12-07T18:00:00Z",
       "start_time_et": "1:00 PM ET",
-      "game_state": "PRE",
+      "game_state": "LIVE",
       "game_type": 2,
       "away": "COL",
       "home": "NYI",
-      "away_score": null,
-      "home_score": null,
+      "away_score": 0,
+      "home_score": 0,
       "away_prob": 63.3,
       "home_prob": 36.7,
       "home_roster_churn": 0.0,
@@ -4947,7 +4854,7 @@
       },
       "home_goalie": {
         "name": "Leevi Merilainen",
-        "confirmation": "Likely",
+        "confirmation": "Confirmed",
         "sv_pct": 0.88
       },
       "away_injuries": [
@@ -4956,10 +4863,10 @@
         "Jordan Kyrou (IR)"
       ],
       "home_injuries": [
+        "Jake DeBrusk (Out)",
         "Zeev Buium (IR)",
         "Filip Chytil (IR)",
-        "Elias Pettersson (IR)",
-        "Brendan Gallagher (IR)"
+        "Elias Pettersson (IR)"
       ]
     },
     {
@@ -5235,10 +5142,10 @@
       "away_goalie": null,
       "home_goalie": null,
       "away_injuries": [
+        "Bowen Byram (IR)",
         "Patrick Kane (IR)",
         "Kevin Korchinski (Out)",
-        "Connor Bedard (IR)",
-        "Bowen Byram (IR)"
+        "Connor Bedard (IR)"
       ],
       "home_injuries": [
         "Elmer Soderblom (IR)",
@@ -5296,9 +5203,9 @@
         "Josh Manson (IR)"
       ],
       "home_injuries": [
-        "Torey Krug (IR)",
+        "Tyler Tucker (IR)",
         "Dillon Dube (IR)",
-        "Tyler Tucker (IR)"
+        "Torey Krug (IR)"
       ]
     },
     {
@@ -5450,7 +5357,7 @@
       "team": "CAR",
       "ai_power": 11.15,
       "elo": 1609.1,
-      "avg_win_prob": 67.9,
+      "avg_win_prob": 68.0,
       "gp": 29,
       "streak": 1,
       "last_won": 1,
@@ -5975,9 +5882,9 @@
     },
     {
       "team": "VAN",
-      "ai_power": 6.54,
+      "ai_power": 6.53,
       "elo": 1381.8,
-      "avg_win_prob": 29.5,
+      "avg_win_prob": 29.4,
       "gp": 32,
       "streak": -7,
       "last_won": 0,
@@ -6052,7 +5959,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-07T18:04:25.113895+00:00"
+        "closing_at": "2026-12-07T18:40:32.457059+00:00"
       },
       {
         "id": 2026020485,
@@ -6071,7 +5978,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-07T18:04:25.113895+00:00"
+        "closing_at": "2026-12-07T18:40:32.457059+00:00"
       },
       {
         "id": 2026020486,
@@ -6090,7 +5997,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-07T18:04:25.113895+00:00"
+        "closing_at": "2026-12-07T18:40:32.457059+00:00"
       },
       {
         "id": 2026020487,
@@ -6109,7 +6016,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-07T18:04:25.113895+00:00"
+        "closing_at": "2026-12-07T18:40:32.457059+00:00"
       },
       {
         "id": 2026020488,
@@ -6128,7 +6035,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-07T18:04:25.113895+00:00"
+        "closing_at": "2026-12-07T18:40:32.457059+00:00"
       },
       {
         "id": 2026020490,
@@ -6147,7 +6054,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-07T18:04:25.113895+00:00"
+        "closing_at": "2026-12-07T18:40:32.457059+00:00"
       },
       {
         "id": 2026020492,
@@ -6166,7 +6073,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-07T18:04:25.113895+00:00"
+        "closing_at": "2026-12-07T18:40:32.457059+00:00"
       },
       {
         "id": 2026020489,
@@ -6185,7 +6092,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-07T18:04:25.113895+00:00"
+        "closing_at": "2026-12-07T18:40:32.457059+00:00"
       },
       {
         "id": 2026020491,
@@ -6204,7 +6111,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-07T18:04:25.113895+00:00"
+        "closing_at": "2026-12-07T18:40:32.457059+00:00"
       },
       {
         "id": 2026020493,
@@ -6223,7 +6130,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-07T18:04:25.113895+00:00"
+        "closing_at": "2026-12-07T18:40:32.457059+00:00"
       },
       {
         "id": 2026020494,
@@ -6242,7 +6149,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-07T18:04:25.113895+00:00"
+        "closing_at": "2026-12-07T18:40:32.457059+00:00"
       },
       {
         "id": 2026020495,
@@ -6261,7 +6168,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-07T18:04:25.113895+00:00"
+        "closing_at": "2026-12-07T18:40:32.457059+00:00"
       }
     ]
   },
@@ -6283,7 +6190,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-07T18:04:25.113895+00:00"
+      "closing_at": "2026-12-07T18:40:32.457059+00:00"
     },
     {
       "id": 2026020485,
@@ -6302,7 +6209,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-07T18:04:25.113895+00:00"
+      "closing_at": "2026-12-07T18:40:32.457059+00:00"
     },
     {
       "id": 2026020486,
@@ -6321,7 +6228,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-07T18:04:25.113895+00:00"
+      "closing_at": "2026-12-07T18:40:32.457059+00:00"
     },
     {
       "id": 2026020487,
@@ -6340,7 +6247,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-07T18:04:25.113895+00:00"
+      "closing_at": "2026-12-07T18:40:32.457059+00:00"
     },
     {
       "id": 2026020488,
@@ -6359,7 +6266,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-07T18:04:25.113895+00:00"
+      "closing_at": "2026-12-07T18:40:32.457059+00:00"
     },
     {
       "id": 2026020490,
@@ -6378,7 +6285,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-07T18:04:25.113895+00:00"
+      "closing_at": "2026-12-07T18:40:32.457059+00:00"
     },
     {
       "id": 2026020492,
@@ -6397,7 +6304,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-07T18:04:25.113895+00:00"
+      "closing_at": "2026-12-07T18:40:32.457059+00:00"
     },
     {
       "id": 2026020489,
@@ -6416,7 +6323,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-07T18:04:25.113895+00:00"
+      "closing_at": "2026-12-07T18:40:32.457059+00:00"
     },
     {
       "id": 2026020491,
@@ -6435,7 +6342,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-07T18:04:25.113895+00:00"
+      "closing_at": "2026-12-07T18:40:32.457059+00:00"
     },
     {
       "id": 2026020493,
@@ -6454,7 +6361,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-07T18:04:25.113895+00:00"
+      "closing_at": "2026-12-07T18:40:32.457059+00:00"
     },
     {
       "id": 2026020494,
@@ -6473,7 +6380,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-07T18:04:25.113895+00:00"
+      "closing_at": "2026-12-07T18:40:32.457059+00:00"
     },
     {
       "id": 2026020495,
@@ -6492,7 +6399,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-07T18:04:25.113895+00:00"
+      "closing_at": "2026-12-07T18:40:32.457059+00:00"
     }
   ],
   "tims_board_players": [
