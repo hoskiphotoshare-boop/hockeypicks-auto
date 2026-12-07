@@ -1,67 +1,17 @@
 {
   "calibration": {
-    "goals": 1.0387,
-    "assists": 1.0169,
-    "points": 1.0257,
-    "sog": 1.0114
+    "goals": 1.066499351687067,
+    "assists": 1.01606554145558,
+    "points": 1.0303060613862796,
+    "sog": 1.0149050535926898
   },
   "interval_scale": {
-    "goals": 1.075,
+    "goals": 1.1,
     "assists": 1.05,
     "points": 1.05,
     "sog": 1.05
   },
-  "evaluated_utc": "2026-12-07T14:03:21.491019+00:00",
-  "source": "weekly_recalibration",
-  "window": {
-    "from": "2026-11-06",
-    "to": "2026-12-06",
-    "rows": 7105
-  },
-  "metrics": {
-    "goals": {
-      "rows": 7105,
-      "raw_mean": 0.16962927054183888,
-      "actual_mean": 0.1741027445460943,
-      "ratio": 1.0264,
-      "calibration": 1.0387,
-      "interval_scale": 1.075,
-      "coverage_80": 0.8574,
-      "mae": 0.274,
-      "poisson_deviance": 0.5974
-    },
-    "assists": {
-      "rows": 7105,
-      "raw_mean": 0.29336758402715596,
-      "actual_mean": 0.2972554539057002,
-      "ratio": 1.0133,
-      "calibration": 1.0169,
-      "interval_scale": 1.05,
-      "coverage_80": 0.875,
-      "mae": 0.4063,
-      "poisson_deviance": 0.7766
-    },
-    "points": {
-      "rows": 7105,
-      "raw_mean": 0.46213449141473356,
-      "actual_mean": 0.4713581984517945,
-      "ratio": 1.02,
-      "calibration": 1.0257,
-      "interval_scale": 1.05,
-      "coverage_80": 0.8622,
-      "mae": 0.5309,
-      "poisson_deviance": 0.9171
-    },
-    "sog": {
-      "rows": 7105,
-      "raw_mean": 1.5154605692033614,
-      "actual_mean": 1.5304714989444053,
-      "ratio": 1.0099,
-      "calibration": 1.0114,
-      "interval_scale": 1.05,
-      "coverage_80": 0.8756,
-      "mae": 1.0065,
-      "poisson_deviance": 1.2227
-    }
-  }
+  "evaluated_utc": "2026-12-07T14:17:59.906461+00:00",
+  "source": "monthly_retrain",
+  "train_through": "20252026"
 }
