@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-09T19:35:48.502235+00:00",
+  "updated_utc": "2026-12-09T21:19:05.204038+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-12-07T14:17:59.906461+00:00",
@@ -4219,6 +4219,117 @@
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 0.732,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8477511,
+      "name": "Anthony Mantha",
+      "team": "NJD",
+      "position": "R",
+      "gp": 17,
+      "goals": 5,
+      "assists": 5,
+      "points": 10,
+      "sog": 21,
+      "toi_pg": 13.47,
+      "pp_points": 0,
+      "gpg": 0.29411764705882354,
+      "ppg": 0.5882352941176471,
+      "sog_pg": 1.2352941176470589,
+      "last6": [
+        {
+          "date": "2026-10-27",
+          "opp": "DAL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "16:10"
+        },
+        {
+          "date": "2026-10-28",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "13:52"
+        },
+        {
+          "date": "2026-10-30",
+          "opp": "VGK",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "13:58"
+        },
+        {
+          "date": "2026-11-03",
+          "opp": "EDM",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "13:21"
+        },
+        {
+          "date": "2026-11-05",
+          "opp": "STL",
+          "g": 2,
+          "a": 1,
+          "p": 3,
+          "sog": 3,
+          "toi": "13:37"
+        },
+        {
+          "date": "2026-11-07",
+          "opp": "NYI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "13:27"
+        }
+      ],
+      "tonight": {
+        "opp": "DET",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.205,
+        "goal_prob": 0.18535268358858548,
+        "def_multiplier": 1.011,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Daniil Tarasov",
+          "name_clean": "daniil tarasov",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.921,
+          "gaa": 2.07,
+          "details": "Tarasov will start in New Jersey on Wednesday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.229,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.316,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.602,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.545,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -11728,6 +11839,117 @@
       }
     },
     {
+      "id": 8476278,
+      "name": "Colin Blackwell",
+      "team": "DAL",
+      "position": "C",
+      "gp": 17,
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "sog": 17,
+      "toi_pg": 10.216,
+      "pp_points": 0,
+      "gpg": 0.0,
+      "ppg": 0.058823529411764705,
+      "sog_pg": 1.0,
+      "last6": [
+        {
+          "date": "2026-10-31",
+          "opp": "CBJ",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "9:18"
+        },
+        {
+          "date": "2026-11-05",
+          "opp": "CBJ",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "9:07"
+        },
+        {
+          "date": "2026-11-15",
+          "opp": "FLA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "10:59"
+        },
+        {
+          "date": "2026-11-17",
+          "opp": "VGK",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "11:27"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "12:52"
+        },
+        {
+          "date": "2026-12-05",
+          "opp": "VAN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "9:44"
+        }
+      ],
+      "tonight": {
+        "opp": "TOR",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.051,
+        "goal_prob": 0.04972132946757302,
+        "def_multiplier": 1.013,
+        "goalie": {
+          "team": "TOR",
+          "goalie_name": "Sergei Bobrovsky",
+          "name_clean": "sergei bobrovsky",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.881,
+          "gaa": 3.5,
+          "details": "Bobrovsky will start in Dallas on Wednesday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.085,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.122,
+        "assists_lo": 0.0,
+        "assists_hi": 1.0,
+        "sog": 0.928,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.207,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
       "id": 8480848,
       "name": "Ty Dellandrea",
       "team": "SJS",
@@ -11833,117 +12055,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.301,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8476278,
-      "name": "Colin Blackwell",
-      "team": "DAL",
-      "position": "C",
-      "gp": 17,
-      "goals": 0,
-      "assists": 1,
-      "points": 1,
-      "sog": 17,
-      "toi_pg": 10.216,
-      "pp_points": 0,
-      "gpg": 0.0,
-      "ppg": 0.058823529411764705,
-      "sog_pg": 1.0,
-      "last6": [
-        {
-          "date": "2026-10-31",
-          "opp": "CBJ",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "9:18"
-        },
-        {
-          "date": "2026-11-05",
-          "opp": "CBJ",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "9:07"
-        },
-        {
-          "date": "2026-11-15",
-          "opp": "FLA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "10:59"
-        },
-        {
-          "date": "2026-11-17",
-          "opp": "VGK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "11:27"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "UTA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "12:52"
-        },
-        {
-          "date": "2026-12-05",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "9:44"
-        }
-      ],
-      "tonight": {
-        "opp": "TOR",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.05,
-        "goal_prob": 0.048770575499285984,
-        "def_multiplier": 1.013,
-        "goalie": {
-          "team": "TOR",
-          "goalie_name": "Sergei Bobrovsky",
-          "name_clean": "sergei bobrovsky",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.881,
-          "gaa": 3.5,
-          "details": "Bobrovsky will start in Dallas on Wednesday. "
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.085,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.122,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 0.928,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.207,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
