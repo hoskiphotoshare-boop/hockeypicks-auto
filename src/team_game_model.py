@@ -1727,6 +1727,33 @@ def extract_cached_odds_lookup(
     return cached
 
 
+def _median_price(values: Any) -> float | None:
+    """Median of valid decimal prices (>1.0)."""
+    vals = sorted(float(v) for v in values if v is not None and float(v) > 1.0)
+    if not vals:
+        return None
+    mid = len(vals) // 2
+    return vals[mid] if len(vals) % 2 else (vals[mid - 1] + vals[mid]) / 2.0
+
+
+def _price_within_median(price: Any, median: float | None, max_ratio: float = 2.0) -> bool:
+    """Reject cross-book quotes implausibly far from the consensus median.
+
+    A 4.09 puck line next to 1.69-1.80 books (or a 34.0 moneyline next to
+    ~2.9) is a feed/parsing error, not a price worth betting. Real book-to-book
+    disagreement on the same line is well inside 2x.
+    """
+    if median is None or median <= 1.0:
+        return True
+    try:
+        p = float(price)
+    except (TypeError, ValueError):
+        return False
+    if p <= 1.0:
+        return False
+    return median / max_ratio <= p <= median * max_ratio
+
+
 def _fetch_nhl_odds_lookup(
     odds_api_key: str,
     session: Any,
@@ -1838,6 +1865,23 @@ def _fetch_nhl_odds_lookup(
             continue
 
         default_key = "pinnacle" if "pinnacle" in h2h_books else next(iter(h2h_books))
+        h2h_home_med = _median_price(b["home"] for b in h2h_books.values())
+        h2h_away_med = _median_price(b["away"] for b in h2h_books.values())
+        if not (
+            _price_within_median(h2h_books[default_key]["home"], h2h_home_med)
+            and _price_within_median(h2h_books[default_key]["away"], h2h_away_med)
+        ):
+            sane_h2h = [
+                k for k, v in h2h_books.items()
+                if _price_within_median(v["home"], h2h_home_med)
+                and _price_within_median(v["away"], h2h_away_med)
+            ]
+            if sane_h2h:
+                default_key = "pinnacle" if "pinnacle" in sane_h2h else min(
+                    sane_h2h,
+                    key=lambda k: abs(h2h_books[k]["home"] - h2h_home_med)
+                    + abs(h2h_books[k]["away"] - h2h_away_med),
+                )
         default_line = h2h_books[default_key]
         entry: dict[str, Any] = {
             home_abbr: default_line["home"],
@@ -1871,11 +1915,20 @@ def _fetch_nhl_odds_lookup(
             if not main_spread_books:
                 main_spread_books = spread_books
             # pinnacle
-            pin = main_spread_books.get("pinnacle") or (main_spread_books.get(next(iter(main_spread_books))) if main_spread_books else None)
+            spread_home_med = _median_price(b["home"] for b in main_spread_books.values())
+            spread_away_med = _median_price(b["away"] for b in main_spread_books.values())
+            sane_spread_books = {
+                bk: info for bk, info in main_spread_books.items()
+                if _price_within_median(info["home"], spread_home_med)
+                and _price_within_median(info["away"], spread_away_med)
+            } or main_spread_books
+            pin = sane_spread_books.get("pinnacle") or (
+                sane_spread_books.get(next(iter(sane_spread_books))) if sane_spread_books else None
+            )
             # best prices
             best_home = None
             best_away = None
-            for bk, info in main_spread_books.items():
+            for bk, info in sane_spread_books.items():
                 if best_home is None or info["home"] > best_home["odds"]:
                     best_home = {"odds": info["home"], "book": info["title"]}
                 if best_away is None or info["away"] > best_away["odds"]:
@@ -1913,10 +1966,19 @@ def _fetch_nhl_odds_lookup(
                     main_total_books[bk] = info
             if not main_total_books:
                 main_total_books = total_books
-            pin = main_total_books.get("pinnacle") or (main_total_books.get(next(iter(main_total_books))) if main_total_books else None)
+            total_over_med = _median_price(b["over"] for b in main_total_books.values())
+            total_under_med = _median_price(b["under"] for b in main_total_books.values())
+            sane_total_books = {
+                bk: info for bk, info in main_total_books.items()
+                if _price_within_median(info["over"], total_over_med)
+                and _price_within_median(info["under"], total_under_med)
+            } or main_total_books
+            pin = sane_total_books.get("pinnacle") or (
+                sane_total_books.get(next(iter(sane_total_books))) if sane_total_books else None
+            )
             best_over = None
             best_under = None
-            for bk, info in main_total_books.items():
+            for bk, info in sane_total_books.items():
                 if best_over is None or info["over"] > best_over["odds"]:
                     best_over = {"odds": info["over"], "book": info["title"]}
                 if best_under is None or info["under"] > best_under["odds"]:
@@ -1957,6 +2019,33 @@ def _fetch_nhl_odds_lookup(
     return odds_map
 
 
+def _sanitize_line_block(block: dict[str, Any] | None) -> dict[str, Any] | None:
+    """Re-derive best/pinnacle prices from a cached block, dropping outliers."""
+    if not isinstance(block, dict):
+        return block
+    books = block.get("books")
+    if not isinstance(books, dict) or not books:
+        return block
+    sample = next(iter(books.values()))
+    if not isinstance(sample, dict):
+        return block
+    keys = ("home", "away") if "home" in sample else ("over", "under")
+    medians = {k: _median_price(b.get(k) for b in books.values()) for k in keys}
+    sane = {
+        bk: info for bk, info in books.items()
+        if all(_price_within_median(info.get(k), medians[k]) for k in keys)
+    } or books
+    out = dict(block)
+    for side in keys:
+        best = max(sane.values(), key=lambda b: float(b.get(side) or 0.0))
+        out[f"best_{side}"] = {"odds": best.get(side), "book": best.get("title")}
+    pin = sane.get("pinnacle") or next(iter(sane.values()))
+    out["pinnacle"] = {k: pin.get(k) for k in keys}
+    if "point" in pin:
+        out["pinnacle"]["point"] = pin.get("point")
+    return out
+
+
 def merge_cached_line_markets(
     game_odds: dict[str, Any] | None,
     cached_entry: dict[str, Any] | None,
@@ -1975,7 +2064,7 @@ def merge_cached_line_markets(
     merged = dict(game_odds)
     for key in ("spread", "total"):
         if key not in merged and isinstance(cached_entry.get(key), dict):
-            merged[key] = cached_entry[key]
+            merged[key] = _sanitize_line_block(cached_entry[key])
     if not merged.get("line_markets_as_of") and cached_entry.get("line_markets_as_of"):
         merged["line_markets_as_of"] = cached_entry["line_markets_as_of"]
     return merged

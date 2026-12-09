@@ -217,6 +217,105 @@ class OddsParsingFixtureTests(unittest.TestCase):
         self.assertIn("total_model", PUBLIC_DROP_GAME_KEYS)
 
 
+class OutlierPriceGuardTests(unittest.TestCase):
+    """Consensus-median guard for implausible cross-book quotes."""
+
+    def _session(self, bookmakers):
+        resp = MagicMock()
+        resp.status_code = 200
+        resp.headers = {"x-requests-last": "3", "x-requests-used": "10", "x-requests-remaining": "490"}
+        resp.json.return_value = [{
+            "home_team": "Toronto Maple Leafs",
+            "away_team": "Boston Bruins",
+            "bookmakers": bookmakers,
+        }]
+        session = MagicMock()
+        session.get.return_value = resp
+        return session
+
+    def test_price_within_median(self):
+        from src.team_game_model import _median_price, _price_within_median
+
+        self.assertEqual(_median_price([1.8, 1.9, 2.0]), 1.9)
+        self.assertAlmostEqual(_median_price([1.9, 1.7]), 1.8)
+        self.assertIsNone(_median_price([None, 0.9]))
+        self.assertTrue(_price_within_median(2.1, 1.9))
+        self.assertFalse(_price_within_median(4.09, 1.75))
+        self.assertFalse(_price_within_median(34.0, 2.9))
+
+    def test_spread_best_price_ignores_outlier(self):
+        from src.team_game_model import _fetch_nhl_odds_lookup
+
+        def spread_book(key, title, home, away):
+            return {"key": key, "title": title, "markets": [
+                {"key": "h2h", "outcomes": [
+                    {"name": "Toronto Maple Leafs", "price": 1.9},
+                    {"name": "Boston Bruins", "price": 2.0},
+                ]},
+                {"key": "spreads", "outcomes": [
+                    {"name": "Toronto Maple Leafs", "point": -1.5, "price": home},
+                    {"name": "Boston Bruins", "point": 1.5, "price": away},
+                ]},
+            ]}
+
+        books = [
+            spread_book("pinnacle", "Pinnacle", 4.09, 1.69),
+            spread_book("draftkings", "DraftKings", 1.75, 1.95),
+            spread_book("fanduel", "FanDuel", 1.80, 1.92),
+        ]
+        out = _fetch_nhl_odds_lookup("key", self._session(books), markets="h2h,spreads")
+        entry = list(out.values())[0]
+        self.assertLess(entry["spread"]["best_home"]["odds"], 2.5)
+        self.assertEqual(entry["spread"]["best_home"]["odds"], 1.80)
+        self.assertNotEqual(entry["spread"]["pinnacle"]["home"], 4.09)
+
+    def test_h2h_default_ignores_outlier_book(self):
+        from src.team_game_model import _fetch_nhl_odds_lookup
+
+        def h2h_book(key, title, home, away):
+            return {"key": key, "title": title, "markets": [
+                {"key": "h2h", "outcomes": [
+                    {"name": "Toronto Maple Leafs", "price": home},
+                    {"name": "Boston Bruins", "price": away},
+                ]},
+            ]}
+
+        books = [
+            h2h_book("pinnacle", "Pinnacle", 34.0, 1.02),
+            h2h_book("draftkings", "DraftKings", 2.90, 1.40),
+            h2h_book("fanduel", "FanDuel", 3.00, 1.38),
+        ]
+        out = _fetch_nhl_odds_lookup("key", self._session(books), markets="h2h")
+        entry = list(out.values())[0]
+        self.assertLess(entry["TOR"], 5.0)
+        self.assertNotEqual(entry["bookie"], "Pinnacle")
+
+    def test_legit_best_price_is_kept(self):
+        from src.team_game_model import _fetch_nhl_odds_lookup
+
+        def spread_book(key, title, home, away):
+            return {"key": key, "title": title, "markets": [
+                {"key": "h2h", "outcomes": [
+                    {"name": "Toronto Maple Leafs", "price": 1.9},
+                    {"name": "Boston Bruins", "price": 2.0},
+                ]},
+                {"key": "spreads", "outcomes": [
+                    {"name": "Toronto Maple Leafs", "point": -1.5, "price": home},
+                    {"name": "Boston Bruins", "point": 1.5, "price": away},
+                ]},
+            ]}
+
+        books = [
+            spread_book("pinnacle", "Pinnacle", 1.75, 1.95),
+            spread_book("draftkings", "DraftKings", 1.80, 1.90),
+            spread_book("fanduel", "FanDuel", 1.78, 1.92),
+        ]
+        out = _fetch_nhl_odds_lookup("key", self._session(books), markets="h2h,spreads")
+        entry = list(out.values())[0]
+        self.assertEqual(entry["spread"]["best_home"]["odds"], 1.80)
+
+
+
 class SanitizerTests(unittest.TestCase):
     def test_sanitize_drops_new_keys(self):
         payload = {"games": [{"id": 1, "spread_model": {"x": 1}, "total_model": {"y": 2}, "spread_market": {}, "total_market": {}}]}
@@ -251,6 +350,27 @@ class CachedLineMarketMergeTests(unittest.TestCase):
     def test_carries_line_markets_as_of(self):
         out = merge_cached_line_markets({"pinnacle": {"home": 1.9}}, {"line_markets_as_of": "t0"})
         self.assertEqual(out["line_markets_as_of"], "t0")
+
+    def test_cached_spread_outlier_is_sanitized(self):
+        cached = {"spread": {
+            "line": -1.5,
+            "books": {
+                "pinnacle": {"title": "Pinnacle", "home": 4.09, "away": 1.69},
+                "draftkings": {"title": "DraftKings", "home": 1.75, "away": 1.95},
+                "fanduel": {"title": "FanDuel", "home": 1.80, "away": 1.92},
+            },
+            "pinnacle": {"home": 4.09, "away": 1.69},
+            "best_home": {"odds": 4.09, "book": "Pinnacle"},
+            "best_away": {"odds": 1.95, "book": "DraftKings"},
+        }}
+        out = merge_cached_line_markets({"pinnacle": {"home": 1.9, "away": 2.0}}, cached)
+        self.assertEqual(out["spread"]["best_home"]["odds"], 1.80)
+        self.assertLess(out["spread"]["pinnacle"]["home"], 2.5)
+
+    def test_cached_block_without_books_is_untouched(self):
+        cached = {"spread": {"line": -1.5, "best_home": {"odds": 4.09, "book": "Pinnacle"}}}
+        out = merge_cached_line_markets({"pinnacle": {"home": 1.9, "away": 2.0}}, cached)
+        self.assertEqual(out["spread"]["best_home"]["odds"], 4.09)
 
 
 if __name__ == "__main__":
