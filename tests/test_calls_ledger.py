@@ -224,6 +224,19 @@ class TestCallsLedger(unittest.TestCase):
         self.assertEqual(s["graded"], 1)
         self.assertAlmostEqual(s["roi"], 1.1)
         self.assertAlmostEqual(s["profit"], 1.1)
+        self.assertEqual(s["corrections"], [])
+
+    def test_admin_summary_reports_price_corrections(self):
+        calls = []
+        snapshot_calls([make_game(id=1)], calls, NOW, admin=True)
+        calls[0]["price"] = 2.93
+        calls[0]["price_correction"] = {"from": 34.0, "to": 2.93, "reason": "bad book quote"}
+        s = summarize_admin(calls)
+        self.assertEqual(len(s["corrections"]), 1)
+        c = s["corrections"][0]
+        self.assertEqual(c["team"], "BOS")
+        self.assertEqual(c["from"], 34.0)
+        self.assertEqual(c["to"], 2.93)
 
     def test_public_no_sensitive_keys(self):
         calls = []

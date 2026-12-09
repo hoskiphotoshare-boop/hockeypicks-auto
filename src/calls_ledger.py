@@ -571,6 +571,18 @@ def summarize_admin(admin_calls: list[dict[str, Any]]) -> dict[str, Any]:
     roi = (profit / total_graded) if total_graded else 0.0
     ordered = sorted(calls, key=lambda c: (str(c.get("kickoff") or c.get("date") or ""), str(c.get("call_id") or "")))
     recent = [dict(c) for c in ordered[-12:]]
+    corrections = []
+    for c in ordered:
+        fix = c.get("price_correction")
+        if isinstance(fix, dict) and fix.get("from") is not None:
+            corrections.append({
+                "id": c.get("id") or c.get("call_id"),
+                "date": c.get("date"),
+                "team": c.get("team"),
+                "from": fix.get("from"),
+                "to": c.get("price"),
+                "reason": fix.get("reason") or "",
+            })
     return {
         "calls": len(calls),
         "graded": total_graded,
@@ -581,6 +593,7 @@ def summarize_admin(admin_calls: list[dict[str, Any]]) -> dict[str, Any]:
         "roi": roi,
         "profit": profit,
         "recent": recent,
+        "corrections": corrections,
     }
 
 
