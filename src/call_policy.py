@@ -1,0 +1,180 @@
+"""Shadow evaluators for admin call-selection policies.
+
+The shipped admin ledger takes the side with the larger model-vs-market edge.
+That is a winner's-curse selection: when the model disagrees with the market,
+the disagreement is often the model's error. These pure helpers score the
+current policy against market-anchored alternatives on already-graded calls,
+without changing what the pipeline publishes.
+
+Everything here is descriptive and stdlib-only; no network or model imports.
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import math
+from typing import Any, Callable, Iterable
+
+DEFAULT_BLEND_WEIGHT = 0.5
+DEFAULT_MARKET_WEIGHT = 0.25
+DEFAULT_MIN_EDGE_PCT = 2.0
+
+POLICIES = (
+    "current",
+    "favorite_only",
+    "blend_50",
+    "blend_25",
+    "favorite_blend_50",
+)
+
+
+def _num(value: Any) -> float | None:
+    try:
+        f = float(value)
+    except (TypeError, ValueError):
+        return None
+    return f if math.isfinite(f) else None
+
+
+def implied_prob(price: Any) -> float | None:
+    """Market-implied probability from decimal odds (no de-vig)."""
+    p = _num(price)
+    if p is None or p <= 1.0:
+        return None
+    return 1.0 / p
+
+
+def blend_prob(model_prob: Any, price: Any, weight: float = DEFAULT_BLEND_WEIGHT) -> float | None:
+    """Weighted mix of the model probability and the market-implied probability."""
+    model = _num(model_prob)
+    market = implied_prob(price)
+    if model is None or market is None:
+        return None
+    model = min(1.0, max(0.0, model))
+    w = min(1.0, max(0.0, _num(weight) if _num(weight) is not None else DEFAULT_BLEND_WEIGHT))
+    return w * model + (1.0 - w) * market
+
+
+def _edge_pct(prob: float | None, price: float | None) -> float | None:
+    if prob is None or price is None or price <= 1.0:
+        return None
+    return (prob * price - 1.0) * 100.0
+
+
+def evaluate_call(
+    call: dict[str, Any],
+    *,
+    blend_weight: float = DEFAULT_BLEND_WEIGHT,
+    min_edge_pct: float = DEFAULT_MIN_EDGE_PCT,
+    market_weight: float = DEFAULT_MARKET_WEIGHT,
+) -> dict[str, Any]:
+    """Per-call policy flags and edge metrics."""
+    price = _num(call.get("price"))
+    model_prob = _num(call.get("model_prob"))
+    implied = implied_prob(price)
+    blend = blend_prob(model_prob, price, blend_weight)
+    market_blend = blend_prob(model_prob, price, market_weight)
+    blend_edge = _edge_pct(blend, price)
+    market_edge = _edge_pct(market_blend, price)
+    favorite = price is not None and model_prob is not None and model_prob >= 0.5
+    return {
+        "price": price,
+        "model_prob": model_prob,
+        "implied_prob": implied,
+        "model_edge_pct": _edge_pct(model_prob, price),
+        "blend_prob": blend,
+        "blend_edge_pct": blend_edge,
+        "market_blend_prob": market_blend,
+        "market_blend_edge_pct": market_edge,
+        "bet_current": price is not None and model_prob is not None,
+        "bet_favorite": favorite,
+        "bet_blend_50": blend_edge is not None and blend_edge >= min_edge_pct,
+        "bet_blend_25": market_edge is not None and market_edge >= min_edge_pct,
+        "bet_favorite_blend_50": favorite and blend_edge is not None and blend_edge >= min_edge_pct,
+    }
+
+
+def _profit(call: dict[str, Any]) -> float:
+    stored = _num(call.get("profit"))
+    if stored is not None:
+        return stored
+    price = _num(call.get("price"))
+    if call.get("result") == "win" and price is not None:
+        return price - 1.0
+    return -1.0
+
+
+def _clv_pct(call: dict[str, Any]) -> float | None:
+    price = _num(call.get("price"))
+    closing = _num(call.get("closing_price"))
+    if price is None or closing is None or price <= 1.0 or closing <= 1.0:
+        return None
+    return (price - closing) / closing * 100.0
+
+
+def _stats(rows: list[dict[str, Any]]) -> dict[str, Any]:
+    n = len(rows)
+    wins = sum(1 for c in rows if c.get("result") == "win")
+    losses = sum(1 for c in rows if c.get("result") == "loss")
+    profit = sum(_profit(c) for c in rows)
+    clvs = [v for v in (_clv_pct(c) for c in rows) if v is not None]
+    return {
+        "n": n,
+        "wins": wins,
+        "losses": losses,
+        "win_rate": round(wins / n, 4) if n else 0.0,
+        "profit": round(profit, 4),
+        "roi": round(profit / n, 4) if n else 0.0,
+        "clv_n": len(clvs),
+        "clv_mean_pct": round(sum(clvs) / len(clvs), 4) if clvs else 0.0,
+        "clv_beat_pct": round(sum(1 for v in clvs if v > 0) / len(clvs) * 100.0, 4) if clvs else 0.0,
+    }
+
+
+def summarize_policies(
+    calls: Iterable[dict[str, Any]] | None,
+    *,
+    blend_weight: float = DEFAULT_BLEND_WEIGHT,
+    min_edge_pct: float = DEFAULT_MIN_EDGE_PCT,
+    market_weight: float = DEFAULT_MARKET_WEIGHT,
+) -> dict[str, Any]:
+    """Score each selection policy on graded calls with a usable price/prob."""
+    rows: list[dict[str, Any]] = []
+    evaluated: list[dict[str, Any]] = []
+    for call in calls or []:
+        if not isinstance(call, dict):
+            continue
+        if call.get("result") not in ("win", "loss"):
+            continue
+        metrics = evaluate_call(
+            call,
+            blend_weight=blend_weight,
+            min_edge_pct=min_edge_pct,
+            market_weight=market_weight,
+        )
+        if not metrics["bet_current"]:
+            continue
+        rows.append(call)
+        evaluated.append(metrics)
+
+    selectors: dict[str, Callable[[dict[str, Any]], bool]] = {
+        "current": lambda e: e["bet_current"],
+        "favorite_only": lambda e: e["bet_favorite"],
+        "blend_50": lambda e: e["bet_blend_50"],
+        "blend_25": lambda e: e["bet_blend_25"],
+        "favorite_blend_50": lambda e: e["bet_favorite_blend_50"],
+    }
+    policies: dict[str, Any] = {}
+    for name, fn in selectors.items():
+        policies[name] = _stats(
+            [call for call, metrics in zip(rows, evaluated) if fn(metrics)]
+        )
+    return {
+        "generated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "params": {
+            "blend_weight": blend_weight,
+            "market_weight": market_weight,
+            "min_edge_pct": min_edge_pct,
+        },
+        "policies": policies,
+    }

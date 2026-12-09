@@ -1,0 +1,129 @@
+"""Tests for the admin call-policy shadow evaluator."""
+
+from __future__ import annotations
+
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from src.call_policy import (
+    blend_prob,
+    evaluate_call,
+    implied_prob,
+    summarize_policies,
+)
+
+
+def make_call(**kw):
+    base = {
+        "price": 2.0,
+        "model_prob": 0.55,
+        "closing_price": 1.9,
+        "result": "win",
+        "profit": 1.0,
+    }
+    base.update(kw)
+    return base
+
+
+class TestPolicyMath(unittest.TestCase):
+    def test_implied_prob(self):
+        self.assertAlmostEqual(implied_prob(2.0), 0.5)
+        self.assertAlmostEqual(implied_prob(2.82), 1 / 2.82)
+        self.assertIsNone(implied_prob(1.0))
+        self.assertIsNone(implied_prob(None))
+        self.assertIsNone(implied_prob("nope"))
+
+    def test_blend_prob(self):
+        implied = 1 / 2.82
+        expected = 0.5 * 0.42 + 0.5 * implied
+        self.assertAlmostEqual(blend_prob(0.42, 2.82, 0.5), expected)
+        self.assertAlmostEqual(blend_prob(0.60, 1.80, 1.0), 0.60)
+        self.assertAlmostEqual(blend_prob(0.60, 1.80, 0.0), 1 / 1.80)
+        self.assertIsNone(blend_prob(None, 2.0))
+        self.assertIsNone(blend_prob(0.5, 1.0))
+
+    def test_evaluate_edges(self):
+        m = evaluate_call(make_call(price=2.82, model_prob=0.42))
+        self.assertAlmostEqual(m["model_edge_pct"], (0.42 * 2.82 - 1) * 100)
+        self.assertAlmostEqual(m["implied_prob"], 1 / 2.82)
+        self.assertAlmostEqual(
+            m["blend_edge_pct"],
+            (blend_prob(0.42, 2.82, 0.5) * 2.82 - 1) * 100,
+        )
+
+
+class TestPolicyFlags(unittest.TestCase):
+    def test_dog_is_not_a_favorite(self):
+        m = evaluate_call(make_call(price=2.82, model_prob=0.42))
+        self.assertFalse(m["bet_favorite"])
+        self.assertTrue(m["bet_blend_50"])
+
+    def test_favorite_included(self):
+        m = evaluate_call(make_call(price=1.80, model_prob=0.60))
+        self.assertTrue(m["bet_favorite"])
+        self.assertTrue(m["bet_blend_50"])
+        self.assertTrue(m["bet_favorite_blend_50"])
+
+    def test_boundary_is_favorite(self):
+        self.assertTrue(evaluate_call(make_call(model_prob=0.50))["bet_favorite"])
+
+    def test_blend_threshold(self):
+        m = evaluate_call(make_call(price=2.10, model_prob=0.50), min_edge_pct=3.0)
+        self.assertGreater(m["blend_edge_pct"], 2.0)
+        self.assertFalse(m["bet_blend_50"])
+        self.assertTrue(evaluate_call(make_call(price=2.10, model_prob=0.50), min_edge_pct=2.0)["bet_blend_50"])
+
+    def test_invalid_price_never_bets(self):
+        m = evaluate_call(make_call(price=None))
+        self.assertFalse(m["bet_current"])
+        self.assertFalse(m["bet_favorite"])
+        self.assertFalse(m["bet_blend_50"])
+
+
+class TestPolicySummary(unittest.TestCase):
+    def test_mixed_ledger(self):
+        calls = [
+            make_call(price=1.80, model_prob=0.60, closing_price=1.70, result="win", profit=0.8),
+            make_call(price=2.80, model_prob=0.42, closing_price=2.90, result="loss", profit=-1.0),
+        ]
+        report = summarize_policies(calls)
+        policies = report["policies"]
+        self.assertEqual(policies["current"]["n"], 2)
+        self.assertEqual(policies["current"]["wins"], 1)
+        self.assertAlmostEqual(policies["current"]["profit"], -0.2)
+        self.assertAlmostEqual(policies["current"]["roi"], -0.1)
+        self.assertEqual(policies["favorite_only"]["n"], 1)
+        self.assertAlmostEqual(policies["favorite_only"]["roi"], 0.8)
+        self.assertAlmostEqual(policies["favorite_blend_50"]["n"], 1)
+        # CLV: favorite +5.88%, dog -3.45%
+        self.assertAlmostEqual(policies["current"]["clv_beat_pct"], 50.0)
+        self.assertAlmostEqual(policies["current"]["clv_mean_pct"], ((0.1 / 1.7) - (0.1 / 2.9)) * 100 / 2, places=3)
+
+    def test_dog_only_has_no_favorites(self):
+        report = summarize_policies([make_call(price=3.0, model_prob=0.30)])
+        self.assertEqual(report["policies"]["current"]["n"], 1)
+        self.assertEqual(report["policies"]["favorite_only"]["n"], 0)
+        self.assertEqual(report["policies"]["favorite_only"]["profit"], 0.0)
+
+    def test_empty_ledger(self):
+        report = summarize_policies([])
+        for stats in report["policies"].values():
+            self.assertEqual(stats["n"], 0)
+            self.assertEqual(stats["roi"], 0.0)
+            self.assertEqual(stats["clv_mean_pct"], 0.0)
+
+    def test_file_round_trip(self):
+        calls = [make_call(price=1.8, model_prob=0.6)]
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "ledger.json"
+            path.write_text(json.dumps(calls), encoding="utf-8")
+            loaded = json.loads(path.read_text(encoding="utf-8"))
+        report = summarize_policies(loaded)
+        self.assertEqual(report["policies"]["current"]["n"], 1)
+        self.assertEqual(report["params"]["blend_weight"], 0.5)
+
+
+if __name__ == "__main__":
+    unittest.main()
