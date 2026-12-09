@@ -11,6 +11,7 @@ from src.call_policy import (
     blend_prob,
     evaluate_call,
     implied_prob,
+    summarize_candidates,
     summarize_policies,
 )
 
@@ -124,6 +125,27 @@ class TestPolicySummary(unittest.TestCase):
         self.assertAlmostEqual(cal["<45%"]["actual_pct"], 0.0)
         self.assertEqual(cal["60%+"]["n"], 1)
         self.assertAlmostEqual(cal["60%+"]["actual_pct"], 100.0)
+
+    def test_candidate_policy_replay(self):
+        candidates = [
+            {"id": 1, "side": "home", "team": "MTL", "price": 1.8, "model_prob": 0.60, "closing_price": 1.7},
+            {"id": 1, "side": "away", "team": "BOS", "price": 2.2, "model_prob": 0.40, "closing_price": 2.3},
+            {"id": 2, "side": "home", "team": "CGY", "price": 3.0, "model_prob": 0.42, "closing_price": 3.1},
+            {"id": 2, "side": "away", "team": "VAN", "price": 1.5, "model_prob": 0.58, "closing_price": 1.45},
+        ]
+        calls = [
+            {"id": 1, "result": "win", "final_score": "2-3"},  # home wins
+            {"id": 2, "result": "win", "final_score": "1-0"},  # away wins
+        ]
+        report = summarize_candidates(candidates, calls)
+        p = report["policies"]
+        self.assertEqual(report["candidates"], 4)
+        self.assertEqual(p["favorite_only"]["n"], 2)
+        self.assertEqual(p["favorite_only"]["wins"], 2)
+        self.assertAlmostEqual(p["favorite_only"]["profit"], 1.3)
+        self.assertEqual(p["max_edge"]["n"], 2)
+        self.assertEqual(p["max_edge"]["wins"], 1)
+        self.assertEqual(p["max_edge"]["losses"], 1)
 
     def test_file_round_trip(self):
         calls = [make_call(price=1.8, model_prob=0.6)]

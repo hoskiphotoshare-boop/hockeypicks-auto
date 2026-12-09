@@ -1,0 +1,87 @@
+"""Tests for the private candidate log."""
+
+from __future__ import annotations
+
+import unittest
+from datetime import datetime, timezone
+
+from src.candidate_log import collect_candidates, merge_candidates
+
+NOW = datetime(2026, 12, 9, 15, 0, tzinfo=timezone.utc)
+
+
+def game(**kw):
+    base = {
+        "id": 1,
+        "date": "2026-12-09",
+        "away": "BOS",
+        "home": "MTL",
+        "start_time_utc": "2026-12-09T23:00:00Z",
+        "away_prob": 45.0,
+        "home_prob": 55.0,
+        "away_odds": 2.2,
+        "home_odds": 1.7,
+        "book_odds": {
+            "pinnacle": {"title": "Pinnacle", "home": 1.7, "away": 2.2},
+            "draftkings": {"title": "DraftKings", "home": 1.68, "away": 2.24},
+        },
+        "bookie": "Pinnacle",
+        "game_state": "FUT",
+    }
+    base.update(kw)
+    return base
+
+
+class TestCollectCandidates(unittest.TestCase):
+    def test_both_sides(self):
+        rows = collect_candidates([game()], NOW)
+        self.assertEqual(len(rows), 2)
+        home = next(r for r in rows if r["side"] == "home")
+        self.assertAlmostEqual(home["model_prob"], 0.55)
+        self.assertAlmostEqual(home["price"], 1.7)
+        self.assertAlmostEqual(home["closing_price"], 1.7)
+
+    def test_skips_started_and_missing_prices(self):
+        rows = collect_candidates([
+            game(id=2, start_time_utc="2026-12-09T14:00:00Z"),
+            game(id=3, home_odds=None),
+        ], NOW)
+        self.assertEqual(rows, [])
+
+    def test_best_price_rejects_outlier(self):
+        rows = collect_candidates([game(book_odds={
+            "pinnacle": {"title": "Pinnacle", "home": 34.0, "away": 1.02},
+            "draftkings": {"title": "DraftKings", "home": 2.9, "away": 1.4},
+            "fanduel": {"title": "FanDuel", "home": 3.0, "away": 1.38},
+        })], NOW)
+        home = next(r for r in rows if r["side"] == "home")
+        self.assertLess(home["best_price"], 6.0)
+
+
+class TestMergeCandidates(unittest.TestCase):
+    def test_first_decision_and_latest_close(self):
+        first = collect_candidates([game(id=1, home_odds=1.8)], NOW)
+        later = collect_candidates([game(id=1, home_odds=1.65)], datetime(2026, 12, 9, 22, 0, tzinfo=timezone.utc))
+        merged = merge_candidates(first, later, now_utc=NOW)
+        home = next(r for r in merged if r["side"] == "home")
+        self.assertAlmostEqual(home["price"], 1.8)
+        self.assertAlmostEqual(home["closing_price"], 1.65)
+
+    def test_prunes_old_dates(self):
+        rows = [{
+            "id": 9,
+            "date": "2026-01-01",
+            "side": "home",
+            "price": 1.8,
+            "model_prob": 0.55,
+            "snapshot_at": "2026-01-01T15:00:00+00:00",
+            "first_snapshot_at": "2026-01-01T15:00:00+00:00",
+            "last_snapshot_at": "2026-01-01T15:00:00+00:00",
+            "closing_price": 1.8,
+        }]
+        merged = merge_candidates(rows, [], now_utc=NOW, keep_days=30)
+        self.assertEqual(merged, [])
+
+
+if __name__ == "__main__":
+    unittest.main()

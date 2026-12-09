@@ -44,6 +44,8 @@ def check_docs(root: str | Path = ".") -> list[str]:
         return [f"invalid docs/data.json: {exc}"]
     if "calls_admin" in data:
         errors.append("docs/data.json contains calls_admin")
+    if "candidates" in data:
+        errors.append("docs/data.json contains candidates")
     if "feature_importance" in data:
         errors.append("docs/data.json contains feature_importance")
     meta = data.get("meta")

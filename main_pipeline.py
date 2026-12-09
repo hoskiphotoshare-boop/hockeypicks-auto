@@ -1305,6 +1305,24 @@ def run_inference(
         tims_board_players=tims_board_players,
     )
 
+    # --- private candidate log (both sides, for selection-policy shadow) ---
+    try:
+        from src.candidate_log import collect_candidates, merge_candidates
+
+        _now_utc = (
+            context["now_et"].astimezone(timezone.utc)
+            if hasattr(context.get("now_et"), "astimezone")
+            else datetime.now(timezone.utc)
+        )
+        _prev_candidates = existing_payload.get("candidates") if isinstance(existing_payload, dict) else []
+        payload["candidates"] = merge_candidates(
+            _prev_candidates,
+            collect_candidates(game_predictions, _now_utc),
+            now_utc=_now_utc,
+        )
+    except Exception as exc:
+        print(f"Warning: candidate log skipped: {exc}")
+
     # --- players.json (full runs only) ---
     if run_mode == "full" and mp_years:
         try:

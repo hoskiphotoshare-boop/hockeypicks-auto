@@ -21,10 +21,12 @@ class SanitizationTests(unittest.TestCase):
             "meta": {"odds_usage": {"x": 1}, "odds_enabled": True, "keep": "v"},
             "games": [{"id": 1, "bookie": "X", "bookie_key": "y", "home_team": "A"}],
             "calls_admin": {"secret": 1},
+            "candidates": [{"price": 2.0}],
             "feature_importance": {"skater": [1]},
         }
         out = sanitize_public_payload(payload)
         self.assertNotIn("calls_admin", out)
+        self.assertNotIn("candidates", out)
         self.assertNotIn("odds_usage", out["meta"])
         self.assertFalse(out["meta"]["odds_enabled"])
         self.assertNotIn("feature_importance", out)

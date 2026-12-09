@@ -29,6 +29,7 @@ from src.call_policy import (  # noqa: E402
     DEFAULT_BLEND_WEIGHT,
     DEFAULT_MARKET_WEIGHT,
     DEFAULT_MIN_EDGE_PCT,
+    summarize_candidates,
     summarize_policies,
 )
 
@@ -41,6 +42,7 @@ LABELS = {
     "blend_50": "50/50 blend",
     "blend_25": "25/75 market-weighted",
     "favorite_blend_50": "Favorites + 50/50 blend",
+    "max_edge": "Max-edge (production)",
 }
 
 
@@ -88,7 +90,8 @@ def _print_table(report: dict) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Shadow-evaluate admin call policies.")
     parser.add_argument("--input", default=DEFAULT_INPUT)
-    parser.add_argument("--source", choices=("file", "kv"), default="file")
+    parser.add_argument("--source", choices=("file", "kv", "bundle"), default="file")
+    parser.add_argument("--candidates", default=None, help="candidate JSON (both sides) for gate replay")
     parser.add_argument("--out", default=DEFAULT_OUT)
     parser.add_argument("--blend-weight", type=float, default=DEFAULT_BLEND_WEIGHT)
     parser.add_argument("--market-weight", type=float, default=DEFAULT_MARKET_WEIGHT)
@@ -101,7 +104,20 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    if args.source == "kv":
+    candidates = None
+    if args.source == "bundle":
+        from src.admin_payload import fetch_admin_payload
+
+        bundle = fetch_admin_payload()
+        calls = _load_kv()
+        if bundle is None or calls is None:
+            print(
+                "Error: no bundle/ledger from KV (missing HP_ADMIN_PUBLISH_TOKEN or sync disabled).",
+                file=sys.stderr,
+            )
+            return 1
+        candidates = bundle.get("candidates") or []
+    elif args.source == "kv":
         calls = _load_kv()
         if calls is None:
             print(
@@ -116,12 +132,30 @@ def main() -> int:
             print(f"Error: cannot read {args.input}: {exc}", file=sys.stderr)
             return 1
 
-    report = summarize_policies(
-        calls,
-        blend_weight=args.blend_weight,
-        min_edge_pct=args.min_edge_pct,
-        market_weight=args.market_weight,
-    )
+    if args.candidates:
+        try:
+            candidates = _load_file(args.candidates)
+        except (OSError, json.JSONDecodeError) as exc:
+            print(f"Error: cannot read {args.candidates}: {exc}", file=sys.stderr)
+            return 1
+
+    if candidates is not None:
+        report = summarize_candidates(
+            candidates,
+            calls,
+            blend_weight=args.blend_weight,
+            min_edge_pct=args.min_edge_pct,
+            market_weight=args.market_weight,
+        )
+        report["mode"] = "candidates"
+    else:
+        report = summarize_policies(
+            calls,
+            blend_weight=args.blend_weight,
+            min_edge_pct=args.min_edge_pct,
+            market_weight=args.market_weight,
+        )
+        report["mode"] = "calls"
 
     if args.out:
         out_path = Path(args.out)
@@ -133,7 +167,7 @@ def main() -> int:
     if args.quiet:
         if args.out:
             print(
-                f"Policy shadow updated: {report['policies']['current']['n']} graded calls "
+                f"Policy shadow updated: {report.get('candidates') or report['policies'].get('current', {}).get('n', 0)} candidates/sides "
                 f"-> {args.out}"
             )
     elif args.format == "json":

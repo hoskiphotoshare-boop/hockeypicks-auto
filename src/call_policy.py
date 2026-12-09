@@ -164,6 +164,102 @@ def _calibration(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return out
 
 
+def _final_scores(calls: Iterable[dict[str, Any]] | None) -> dict[Any, tuple[int, int]]:
+    scores: dict[Any, tuple[int, int]] = {}
+    for call in calls or []:
+        if not isinstance(call, dict) or call.get("result") not in ("win", "loss"):
+            continue
+        gid = call.get("id", call.get("call_id"))
+        raw = str(call.get("final_score") or "")
+        away, _, home = raw.partition("-")
+        try:
+            scores[gid] = (int(away), int(home))
+        except ValueError:
+            continue
+    return scores
+
+
+def summarize_candidates(
+    candidates: Iterable[dict[str, Any]] | None,
+    calls: Iterable[dict[str, Any]] | None,
+    *,
+    blend_weight: float = DEFAULT_BLEND_WEIGHT,
+    min_edge_pct: float = DEFAULT_MIN_EDGE_PCT,
+    market_weight: float = DEFAULT_MARKET_WEIGHT,
+) -> dict[str, Any]:
+    """Score policies on both sides of graded games (the gate counterfactual)."""
+    scores = _final_scores(calls)
+    rows: list[dict[str, Any]] = []
+    for c in candidates or []:
+        if not isinstance(c, dict):
+            continue
+        gid = c.get("id")
+        if gid not in scores:
+            continue
+        away, home = scores[gid]
+        side = c.get("side")
+        price = _num(c.get("price"))
+        model_prob = _num(c.get("model_prob"))
+        if side not in ("away", "home") or price is None or model_prob is None or price <= 1.0:
+            continue
+        win = (side == "away" and away > home) or (side == "home" and home > away)
+        rows.append({
+            "id": gid,
+            "side": side,
+            "team": c.get("team"),
+            "price": price,
+            "model_prob": model_prob,
+            "closing_price": _num(c.get("closing_price")),
+            "result": "win" if win else "loss",
+            "profit": round(price - 1.0, 4) if win else -1.0,
+        })
+
+    by_game: dict[Any, list[dict[str, Any]]] = {}
+    for r in rows:
+        by_game.setdefault(r["id"], []).append(r)
+    max_edge: list[dict[str, Any]] = []
+    for sides in by_game.values():
+        best = max(
+            sides,
+            key=lambda r: ((r["model_prob"] * r["price"] - 1.0), r["model_prob"]),
+        )
+        edge_pct = (best["model_prob"] * best["price"] - 1.0) * 100.0
+        if best["price"] > 15.0 or edge_pct > 50.0:
+            continue
+        if edge_pct >= min_edge_pct:
+            max_edge.append(best)
+
+    evaluated = [
+        (r, evaluate_call(
+            r,
+            blend_weight=blend_weight,
+            min_edge_pct=min_edge_pct,
+            market_weight=market_weight,
+        ))
+        for r in rows
+    ]
+    selectors: dict[str, Callable[[dict[str, Any]], bool]] = {
+        "favorite_only": lambda e: e["bet_favorite"],
+        "blend_50": lambda e: e["bet_blend_50"],
+        "blend_25": lambda e: e["bet_blend_25"],
+        "favorite_blend_50": lambda e: e["bet_favorite_blend_50"],
+    }
+    policies = {"max_edge": _stats(max_edge)}
+    for name, fn in selectors.items():
+        policies[name] = _stats([r for r, e in evaluated if fn(e)])
+    return {
+        "generated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "params": {
+            "blend_weight": blend_weight,
+            "market_weight": market_weight,
+            "min_edge_pct": min_edge_pct,
+        },
+        "candidates": len(rows),
+        "policies": policies,
+        "calibration": _calibration(rows),
+    }
+
+
 def summarize_policies(
     calls: Iterable[dict[str, Any]] | None,
     *,

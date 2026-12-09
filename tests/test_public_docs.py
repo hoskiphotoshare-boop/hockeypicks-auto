@@ -19,12 +19,13 @@ class PublicDocsGuardTests(unittest.TestCase):
             docs = Path(tmp) / "docs"
             docs.mkdir()
             (docs / "data.json").write_text(
-                json.dumps({"calls_admin": {}, "games": [{"id": 1, "away_edge": {"edge_pct": 2}}]})
+                json.dumps({"calls_admin": {}, "candidates": [], "games": [{"id": 1, "away_edge": {"edge_pct": 2}}]})
             )
             (docs / "calls_ledger.json").write_text("[]")
             errors = check_docs(tmp)
             self.assertTrue(any("calls_ledger" in e for e in errors))
             self.assertTrue(any("calls_admin" in e for e in errors))
+            self.assertTrue(any("candidates" in e for e in errors))
             self.assertTrue(any("away_edge" in e for e in errors))
 
 

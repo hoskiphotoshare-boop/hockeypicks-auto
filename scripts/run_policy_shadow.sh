@@ -31,7 +31,7 @@ fi
 cd "$REPO"
 mkdir -p data/backtest
 python3 scripts/call_policy_shadow.py \
-  --source kv \
+  --source bundle \
   --quiet \
   --out data/backtest/call_policy_shadow.json
 

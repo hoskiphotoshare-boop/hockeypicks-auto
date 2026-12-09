@@ -39,6 +39,7 @@ def sanitize_public_payload(payload: dict[str, Any]) -> dict[str, Any]:
         return payload
     out = copy.deepcopy(payload)
     out.pop("calls_admin", None)
+    out.pop("candidates", None)
     out.pop("feature_importance", None)
     meta = out.get("meta")
     if isinstance(meta, dict):
