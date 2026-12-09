@@ -114,6 +114,17 @@ class TestPolicySummary(unittest.TestCase):
             self.assertEqual(stats["roi"], 0.0)
             self.assertEqual(stats["clv_mean_pct"], 0.0)
 
+    def test_calibration_buckets(self):
+        report = summarize_policies([
+            make_call(price=2.8, model_prob=0.42, result="loss"),
+            make_call(price=1.6, model_prob=0.65, result="win"),
+        ])
+        cal = {c["bucket"]: c for c in report["calibration"]}
+        self.assertEqual(cal["<45%"]["n"], 1)
+        self.assertAlmostEqual(cal["<45%"]["actual_pct"], 0.0)
+        self.assertEqual(cal["60%+"]["n"], 1)
+        self.assertAlmostEqual(cal["60%+"]["actual_pct"], 100.0)
+
     def test_file_round_trip(self):
         calls = [make_call(price=1.8, model_prob=0.6)]
         with tempfile.TemporaryDirectory() as d:

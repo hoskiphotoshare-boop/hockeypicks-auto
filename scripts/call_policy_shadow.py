@@ -75,6 +75,14 @@ def _print_table(report: dict) -> None:
             f"{s['wins']:>2}-{s['losses']:<2}   {s['win_rate'] * 100:>5.1f}%  "
             f"{s['profit']:>+7.2f}u {roi:>7}  {clv:>6}  {beat:>6}"
         )
+    cal = report.get("calibration") or []
+    if cal:
+        print("\nCalibration (model probability -> actual):")
+        for b in cal:
+            print(
+                f"  {b['bucket']:<7} n={b['n']:<3} "
+                f"{b['predicted_pct']:>5.1f}% -> {b['actual_pct']:>5.1f}%"
+            )
 
 
 def main() -> int:

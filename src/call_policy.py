@@ -131,6 +131,39 @@ def _stats(rows: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
+def _calibration(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    buckets: dict[str, list[tuple[float, bool]]] = {
+        "<45%": [],
+        "45-50%": [],
+        "50-55%": [],
+        "55-60%": [],
+        "60%+": [],
+    }
+    for call in rows:
+        p = _num(call.get("model_prob"))
+        if p is None:
+            continue
+        key = (
+            "<45%" if p < 0.45
+            else "45-50%" if p < 0.50
+            else "50-55%" if p < 0.55
+            else "55-60%" if p < 0.60
+            else "60%+"
+        )
+        buckets[key].append((p, call.get("result") == "win"))
+    out: list[dict[str, Any]] = []
+    for key, vals in buckets.items():
+        if not vals:
+            continue
+        out.append({
+            "bucket": key,
+            "n": len(vals),
+            "predicted_pct": round(sum(p for p, _ in vals) / len(vals) * 100.0, 2),
+            "actual_pct": round(sum(1 for _, win in vals if win) / len(vals) * 100.0, 2),
+        })
+    return out
+
+
 def summarize_policies(
     calls: Iterable[dict[str, Any]] | None,
     *,
@@ -177,4 +210,5 @@ def summarize_policies(
             "min_edge_pct": min_edge_pct,
         },
         "policies": policies,
+        "calibration": _calibration(rows),
     }
