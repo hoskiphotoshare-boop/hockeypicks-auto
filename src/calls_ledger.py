@@ -29,6 +29,12 @@ def _allowed_books() -> tuple[str, ...]:
 MAX_ML_PRICE = 15.0
 MAX_ML_EDGE_PCT = 50.0
 
+EXECUTION_NOTE = (
+    "Calls graded before 2026-12-09 were priced at the pipeline default book "
+    "(often DraftKings/FanDuel), which is not executable for this operator; "
+    "treat that ROI as a model signal. New calls are Pinnacle-only."
+)
+
 
 def _plausible_ml_quote(price: float, edge_pct: float) -> bool:
     """Reject impossible moneyline quotes before they enter the ledger."""
@@ -740,6 +746,7 @@ def summarize_admin(admin_calls: list[dict[str, Any]]) -> dict[str, Any]:
         "recent": recent,
         "corrections": corrections,
         "policy_shadow": policy_shadow,
+        "execution_note": EXECUTION_NOTE,
     }
 
 

@@ -434,6 +434,7 @@ class TestCallsLedger(unittest.TestCase):
         s = summarize_admin(calls)
         self.assertEqual(s["policy_shadow"]["current"]["n"], 1)
         self.assertEqual(s["policy_shadow"]["favorite_only"]["n"], 1)
+        self.assertIn("not executable", s["execution_note"])
 
     def test_public_no_sensitive_keys(self):
         calls = []
