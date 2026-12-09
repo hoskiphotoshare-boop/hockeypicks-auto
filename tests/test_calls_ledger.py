@@ -139,9 +139,63 @@ class TestCallsLedger(unittest.TestCase):
         )
         call = existing[0]
         self.assertEqual(call["side"], "away")
-        self.assertAlmostEqual(call["price"], 2.02)
-        self.assertEqual(call["bookmaker"], "DraftKings")
-        self.assertAlmostEqual(call["edge"], round(0.55 * 2.02 - 1.0, 4))
+        self.assertAlmostEqual(call["price"], 1.9)
+        self.assertEqual(call["bookmaker"], "Pinnacle")
+        self.assertAlmostEqual(call["edge"], round(0.55 * 1.9 - 1.0, 4))
+
+    def test_admin_default_book_not_allowed_falls_back(self):
+        games = [
+            make_game(
+                id=24,
+                away_edge={"odds": 2.02, "edge_pct": 11.1},
+                home_edge={"odds": 2.0, "edge_pct": 1.0},
+                bookie="DraftKings",
+                bookie_key="draftkings",
+                book_odds={
+                    "pinnacle": {"title": "Pinnacle", "home": 2.0, "away": 1.9},
+                    "draftkings": {"title": "DraftKings", "home": 2.02, "away": 2.02},
+                },
+            )
+        ]
+        existing: list = []
+        snapshot_calls(games, existing, NOW, admin=True, best_price_execution=False)
+        self.assertAlmostEqual(existing[0]["price"], 1.9)
+        self.assertEqual(existing[0]["bookmaker"], "Pinnacle")
+
+    def test_admin_skips_when_allowed_book_missing(self):
+        games = [
+            make_game(
+                id=25,
+                bookie="DraftKings",
+                bookie_key="draftkings",
+                book_odds={
+                    "draftkings": {"title": "DraftKings", "home": 2.02, "away": 2.02},
+                },
+            )
+        ]
+        existing: list = []
+        self.assertEqual(snapshot_calls(games, existing, NOW, admin=True), 0)
+        self.assertEqual(existing, [])
+
+    def test_admin_allowed_books_env(self):
+        from unittest.mock import patch
+
+        games = [
+            make_game(
+                id=26,
+                away_edge={"odds": 1.9, "edge_pct": 4.5},
+                home_edge={"odds": 2.0, "edge_pct": 1.0},
+                book_odds={
+                    "pinnacle": {"title": "Pinnacle", "home": 2.0, "away": 1.9},
+                    "bet365": {"title": "bet365", "home": 1.96, "away": 2.05},
+                },
+            )
+        ]
+        existing: list = []
+        with patch.dict(os.environ, {"HP_ALLOWED_BOOKS": "pinnacle,bet365"}):
+            snapshot_calls(games, existing, NOW, admin=True)
+        self.assertAlmostEqual(existing[0]["price"], 2.05)
+        self.assertEqual(existing[0]["bookmaker"], "bet365")
 
     def test_admin_best_price_opt_out(self):
         games = [

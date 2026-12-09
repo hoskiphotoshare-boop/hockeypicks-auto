@@ -13,6 +13,16 @@ from src.infer_gate import parse_utc_timestamp
 
 UTC_TZ = timezone.utc
 
+# Books the operator can actually bet. bet365 Canada is not in The Odds API's
+# CA region (only Pinnacle is fetchable), so the executable default is Pinnacle.
+DEFAULT_ALLOWED_BOOKS = ("pinnacle",)
+
+
+def _allowed_books() -> tuple[str, ...]:
+    raw = os.environ.get("HP_ALLOWED_BOOKS", "")
+    vals = tuple(s.strip().lower() for s in raw.split(",") if s.strip())
+    return vals or DEFAULT_ALLOWED_BOOKS
+
 # Moneyline sanity bounds for admin calls. A best-price quote outside these
 # bounds is a parsing/book-feed error, not edge: on 2026-12-03 SEA ML was
 # recorded at 34.0 (closing 2.93, +1342% edge) and its +33u swamped the ledger.
@@ -137,26 +147,41 @@ def _best_quote(
     side: str,
     fallback_price: float,
     fallback_book: Any,
-) -> tuple[float, Any]:
-    """Best sane h2h price for ``side`` across ``book_odds`` (2x median guard)."""
+    fallback_key: Any = None,
+    allowed: tuple[str, ...] | None = None,
+) -> tuple[float | None, Any, Any]:
+    """Best sane h2h price at an allowed book (2x median guard across all books).
+
+    Returns ``(price, title, key)`` or ``(None, None, None)`` when no allowed
+    book quotes the side. Historical calls priced at DraftKings/FanDuel/etc.
+    are not executable for the operator.
+    """
+    allowed_set = set(allowed or _allowed_books())
     books = game.get("book_odds")
     if not isinstance(books, dict) or not books:
-        return fallback_price, fallback_book
-    quotes: list[tuple[float, Any]] = []
+        key = str(fallback_key or "").lower()
+        if key in allowed_set:
+            return fallback_price, fallback_book, fallback_key
+        return None, None, None
+    quotes: list[tuple[float, Any, str]] = []
     for key, book in books.items():
         if not isinstance(book, dict):
             continue
         price = _num(book.get(side))
         if price is not None and price > 1.0:
-            quotes.append((price, book.get("title") or key))
+            quotes.append((price, book.get("title") or key, str(key).lower()))
     if not quotes:
-        return fallback_price, fallback_book
-    median = _median_price(p for p, _ in quotes)
-    sane = [(p, b) for p, b in quotes if median is None or p <= median * 2.0]
-    best_price, best_book = max(sane or quotes, key=lambda q: q[0])
-    if best_price <= fallback_price:
-        return fallback_price, fallback_book
-    return best_price, best_book
+        return None, None, None
+    median = _median_price(p for p, _, _ in quotes)
+    sane = [q for q in quotes if median is None or q[0] <= median * 2.0]
+    eligible = [q for q in sane if q[2] in allowed_set]
+    if not eligible:
+        return None, None, None
+    best_price, best_book, best_key = max(eligible, key=lambda q: q[0])
+    fallback = str(fallback_key or "").lower()
+    if fallback in allowed_set and fallback_price >= best_price:
+        return fallback_price, fallback_book, fallback_key
+    return best_price, best_book, best_key
 
 
 def snapshot_calls(
@@ -189,6 +214,7 @@ def snapshot_calls(
         favorite_gate = _env_flag("HP_ADMIN_FAVORITE_GATE")
     if best_price_execution is None:
         best_price_execution = _env_flag("HP_BEST_PRICE_EXECUTION", default=True)
+    allowed_books = _allowed_books()
 
     for game in games or []:
         gid = game.get("id")
@@ -225,12 +251,25 @@ def snapshot_calls(
                     continue
                 side_prob = _to_prob(cand["model_prob"])
                 _book = game.get("bookie")
-                if best_price_execution and side_prob is not None:
-                    best_price, best_book = _best_quote(game, cand["side"], _price, _book)
-                    if best_price > _price:
-                        _price = best_price
-                        _book = best_book or _book
-                        _edge_pct = (side_prob * best_price - 1.0) * 100.0
+                _book_key = game.get("bookie_key")
+                if side_prob is None:
+                    continue
+                best_price, best_book, best_key = _best_quote(
+                    game, cand["side"], _price, _book, _book_key, allowed_books
+                )
+                if best_price is None:
+                    continue
+                if best_price_execution and best_price > _price:
+                    _price = best_price
+                    _book = best_book
+                    _book_key = best_key
+                    _edge_pct = (side_prob * best_price - 1.0) * 100.0
+                elif str(_book_key or "").lower() not in allowed_books:
+                    # Default book is not executable; fall back to an allowed one.
+                    _price = best_price
+                    _book = best_book
+                    _book_key = best_key
+                    _edge_pct = (side_prob * best_price - 1.0) * 100.0
                 if _edge_pct < 2:
                     continue
                 if not _plausible_ml_quote(_price, _edge_pct):
@@ -247,6 +286,7 @@ def snapshot_calls(
                         "price": _price,
                         "edge_pct": _edge_pct,
                         "book": _book,
+                        "book_key": _book_key,
                         "model_prob_val": side_prob,
                     }
             if chosen is None:

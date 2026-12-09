@@ -6,7 +6,10 @@ was picked. This module snapshots *both* sides of every upcoming game:
 
 - ``price`` / ``model_prob``: the first pre-game observation (decision point)
 - ``closing_price`` / ``closing_at``: the last pre-game observation
-- ``best_price``: best h2h price across the stored books at decision time
+- ``late_price`` / ``late_at``: the last observation inside 3h of puck drop
+
+Prices come from an allowed execution book (``HP_ALLOWED_BOOKS``, default
+Pinnacle); games without an executable quote are skipped.
 
 Records live in the private admin payload under ``candidates`` and are pruned
 after ``keep_days``. Nothing here is published to ``docs/``.
@@ -54,26 +57,19 @@ def _kickoff(value: Any) -> dt.datetime | None:
     return d.astimezone(dt.timezone.utc)
 
 
-def _best_price(book_odds: Any, side: str, reference: float | None) -> float | None:
-    """Best sane price across books (reject quotes >2x the cross-book median)."""
-    if not isinstance(book_odds, dict):
-        return None
-    prices = []
-    for book in book_odds.values():
-        if not isinstance(book, dict):
-            continue
-        p = _num(book.get(side))
-        if p is not None and p > 1.0:
-            prices.append(p)
-    if not prices:
-        return None
-    vals = sorted(prices)
-    ref = vals[len(vals) // 2] if len(vals) >= 3 else vals[0]
-    sane = [p for p in vals if p <= ref * 2.0]
-    best = max(sane or vals)
-    if reference is not None and best > reference * 2.0:
-        return reference
-    return best
+def _execution_quote(game: dict[str, Any], side: str) -> tuple[float | None, Any, Any]:
+    """Best sane quote at an allowed (executable) book, or None."""
+    from src.calls_ledger import _allowed_books, _best_quote
+
+    fallback = _num(game.get(f"{side}_odds")) or 0.0
+    return _best_quote(
+        game,
+        side,
+        fallback,
+        game.get("bookie"),
+        game.get("bookie_key"),
+        _allowed_books(),
+    )
 
 
 def collect_candidates(games: Iterable[dict[str, Any]] | None, now_utc: Any) -> list[dict[str, Any]]:
@@ -95,7 +91,7 @@ def collect_candidates(games: Iterable[dict[str, Any]] | None, now_utc: Any) -> 
         sides: list[dict[str, Any]] = []
         for side in ("away", "home"):
             prob = _prob(game.get(f"{side}_prob"))
-            price = _num(game.get(f"{side}_odds"))
+            price, book, book_key = _execution_quote(game, side)
             if prob is None or price is None or price <= 1.0:
                 sides = []
                 break
@@ -108,8 +104,8 @@ def collect_candidates(games: Iterable[dict[str, Any]] | None, now_utc: Any) -> 
                 "team": game.get(side),
                 "model_prob": round(prob, 6),
                 "price": round(price, 4),
-                "best_price": _best_price(game.get("book_odds"), side, price),
-                "bookmaker": game.get("bookie"),
+                "bookmaker": book,
+                "book_key": book_key,
                 "kickoff": kickoff.isoformat(),
                 "snapshot_at": stamp,
                 "first_snapshot_at": stamp,
@@ -177,7 +173,7 @@ def merge_candidates(
                 continue
             # earliest pre-game snapshot is the decision point
             if str(c.get("snapshot_at") or "") < str(base.get("first_snapshot_at") or "~"):
-                for field in ("price", "model_prob", "best_price", "bookmaker", "snapshot_at"):
+                for field in ("price", "model_prob", "bookmaker", "book_key", "snapshot_at"):
                     if c.get(field) is not None:
                         base[field] = c[field]
                 base["first_snapshot_at"] = c.get("snapshot_at")

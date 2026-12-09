@@ -29,6 +29,10 @@ def game(**kw):
         "game_state": "FUT",
     }
     base.update(kw)
+    if "book_odds" not in kw:
+        base["book_odds"] = {
+            "pinnacle": {"title": "Pinnacle", "home": base["home_odds"], "away": base["away_odds"]},
+        }
     return base
 
 
@@ -48,14 +52,13 @@ class TestCollectCandidates(unittest.TestCase):
         ], NOW)
         self.assertEqual(rows, [])
 
-    def test_best_price_rejects_outlier(self):
+    def test_skips_when_allowed_book_is_outlier(self):
         rows = collect_candidates([game(book_odds={
             "pinnacle": {"title": "Pinnacle", "home": 34.0, "away": 1.02},
             "draftkings": {"title": "DraftKings", "home": 2.9, "away": 1.4},
             "fanduel": {"title": "FanDuel", "home": 3.0, "away": 1.38},
         })], NOW)
-        home = next(r for r in rows if r["side"] == "home")
-        self.assertLess(home["best_price"], 6.0)
+        self.assertEqual(rows, [])
 
 
 class TestMergeCandidates(unittest.TestCase):
