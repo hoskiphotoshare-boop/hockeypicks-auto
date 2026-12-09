@@ -1736,6 +1736,22 @@ def _median_price(values: Any) -> float | None:
     return vals[mid] if len(vals) % 2 else (vals[mid - 1] + vals[mid]) / 2.0
 
 
+def _consensus_price(values: Any) -> float | None:
+    """Robust cross-book reference price.
+
+    Median with three or more quotes; with only one or two books the median is
+    not robust, so use the lowest valid price as the reference (a bad quote is
+    almost always the highest one).
+    """
+    vals = sorted(float(v) for v in values if v is not None and float(v) > 1.0)
+    if not vals:
+        return None
+    if len(vals) < 3:
+        return vals[0]
+    mid = len(vals) // 2
+    return vals[mid] if len(vals) % 2 else (vals[mid - 1] + vals[mid]) / 2.0
+
+
 def _price_within_median(price: Any, median: float | None, max_ratio: float = 2.0) -> bool:
     """Reject cross-book quotes implausibly far from the consensus median.
 
@@ -1865,8 +1881,8 @@ def _fetch_nhl_odds_lookup(
             continue
 
         default_key = "pinnacle" if "pinnacle" in h2h_books else next(iter(h2h_books))
-        h2h_home_med = _median_price(b["home"] for b in h2h_books.values())
-        h2h_away_med = _median_price(b["away"] for b in h2h_books.values())
+        h2h_home_med = _consensus_price(b["home"] for b in h2h_books.values())
+        h2h_away_med = _consensus_price(b["away"] for b in h2h_books.values())
         if not (
             _price_within_median(h2h_books[default_key]["home"], h2h_home_med)
             and _price_within_median(h2h_books[default_key]["away"], h2h_away_med)
@@ -1915,8 +1931,8 @@ def _fetch_nhl_odds_lookup(
             if not main_spread_books:
                 main_spread_books = spread_books
             # pinnacle
-            spread_home_med = _median_price(b["home"] for b in main_spread_books.values())
-            spread_away_med = _median_price(b["away"] for b in main_spread_books.values())
+            spread_home_med = _consensus_price(b["home"] for b in main_spread_books.values())
+            spread_away_med = _consensus_price(b["away"] for b in main_spread_books.values())
             sane_spread_books = {
                 bk: info for bk, info in main_spread_books.items()
                 if _price_within_median(info["home"], spread_home_med)
@@ -1966,8 +1982,8 @@ def _fetch_nhl_odds_lookup(
                     main_total_books[bk] = info
             if not main_total_books:
                 main_total_books = total_books
-            total_over_med = _median_price(b["over"] for b in main_total_books.values())
-            total_under_med = _median_price(b["under"] for b in main_total_books.values())
+            total_over_med = _consensus_price(b["over"] for b in main_total_books.values())
+            total_under_med = _consensus_price(b["under"] for b in main_total_books.values())
             sane_total_books = {
                 bk: info for bk, info in main_total_books.items()
                 if _price_within_median(info["over"], total_over_med)
@@ -2030,7 +2046,7 @@ def _sanitize_line_block(block: dict[str, Any] | None) -> dict[str, Any] | None:
     if not isinstance(sample, dict):
         return block
     keys = ("home", "away") if "home" in sample else ("over", "under")
-    medians = {k: _median_price(b.get(k) for b in books.values()) for k in keys}
+    medians = {k: _consensus_price(b.get(k) for b in books.values()) for k in keys}
     sane = {
         bk: info for bk, info in books.items()
         if all(_price_within_median(info.get(k), medians[k]) for k in keys)

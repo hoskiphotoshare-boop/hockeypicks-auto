@@ -234,11 +234,13 @@ class OutlierPriceGuardTests(unittest.TestCase):
         return session
 
     def test_price_within_median(self):
-        from src.team_game_model import _median_price, _price_within_median
+        from src.team_game_model import _consensus_price, _median_price, _price_within_median
 
         self.assertEqual(_median_price([1.8, 1.9, 2.0]), 1.9)
         self.assertAlmostEqual(_median_price([1.9, 1.7]), 1.8)
         self.assertIsNone(_median_price([None, 0.9]))
+        self.assertEqual(_consensus_price([1.8, 1.9, 2.0]), 1.9)
+        self.assertEqual(_consensus_price([2.9, 34.0]), 2.9)
         self.assertTrue(_price_within_median(2.1, 1.9))
         self.assertFalse(_price_within_median(4.09, 1.75))
         self.assertFalse(_price_within_median(34.0, 2.9))
@@ -284,6 +286,26 @@ class OutlierPriceGuardTests(unittest.TestCase):
             h2h_book("pinnacle", "Pinnacle", 34.0, 1.02),
             h2h_book("draftkings", "DraftKings", 2.90, 1.40),
             h2h_book("fanduel", "FanDuel", 3.00, 1.38),
+        ]
+        out = _fetch_nhl_odds_lookup("key", self._session(books), markets="h2h")
+        entry = list(out.values())[0]
+        self.assertLess(entry["TOR"], 5.0)
+        self.assertNotEqual(entry["bookie"], "Pinnacle")
+
+    def test_two_book_outlier_is_rejected(self):
+        from src.team_game_model import _fetch_nhl_odds_lookup
+
+        def h2h_book(key, title, home, away):
+            return {"key": key, "title": title, "markets": [
+                {"key": "h2h", "outcomes": [
+                    {"name": "Toronto Maple Leafs", "price": home},
+                    {"name": "Boston Bruins", "price": away},
+                ]},
+            ]}
+
+        books = [
+            h2h_book("pinnacle", "Pinnacle", 34.0, 1.02),
+            h2h_book("draftkings", "DraftKings", 2.90, 1.40),
         ]
         out = _fetch_nhl_odds_lookup("key", self._session(books), markets="h2h")
         entry = list(out.values())[0]
