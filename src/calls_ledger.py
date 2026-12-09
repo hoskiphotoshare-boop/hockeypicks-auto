@@ -13,6 +13,17 @@ from src.infer_gate import parse_utc_timestamp
 
 UTC_TZ = timezone.utc
 
+# Moneyline sanity bounds for admin calls. A best-price quote outside these
+# bounds is a parsing/book-feed error, not edge: on 2026-12-03 SEA ML was
+# recorded at 34.0 (closing 2.93, +1342% edge) and its +33u swamped the ledger.
+MAX_ML_PRICE = 15.0
+MAX_ML_EDGE_PCT = 50.0
+
+
+def _plausible_ml_quote(price: float, edge_pct: float) -> bool:
+    """Reject impossible moneyline quotes before they enter the ledger."""
+    return 1.01 <= price <= MAX_ML_PRICE and edge_pct <= MAX_ML_EDGE_PCT
+
 
 def _now_iso(now_utc: Any) -> str:
     if hasattr(now_utc, "isoformat"):
@@ -146,6 +157,12 @@ def snapshot_calls(
                 if not math.isfinite(_edge_pct) or not math.isfinite(_price):
                     continue
                 if _edge_pct < 2:
+                    continue
+                if not _plausible_ml_quote(_price, _edge_pct):
+                    print(
+                        f"Warning: skipping implausible admin call {gid} "
+                        f"({team} ML {_price:g}, edge {_edge_pct:g}%)"
+                    )
                     continue
                 if chosen is None or _edge_pct > float(chosen[1].get("edge_pct", 0) or 0):
                     chosen = (side, edge, team, model_prob)

@@ -81,6 +81,43 @@ class TestCallsLedger(unittest.TestCase):
         self.assertAlmostEqual(c["edge"], 0.05)
         self.assertAlmostEqual(c["model_prob"], 0.55)
 
+    def test_admin_rejects_implausible_price(self):
+        # 2026-12-03 SEA ML at 34.0 (closing 2.93) was a book-feed error.
+        games = [
+            make_game(
+                id=9,
+                away_edge={"odds": 34.0, "edge_pct": 1342.06},
+                home_edge={"odds": 1.9, "edge_pct": 1.0},
+            )
+        ]
+        existing = []
+        self.assertEqual(snapshot_calls(games, existing, NOW, admin=True), 0)
+        self.assertEqual(existing, [])
+
+    def test_admin_rejects_implausible_edge(self):
+        games = [
+            make_game(
+                id=10,
+                away_edge={"odds": 2.4, "edge_pct": 80.0},
+                home_edge={"odds": 1.9, "edge_pct": 1.0},
+            )
+        ]
+        existing = []
+        self.assertEqual(snapshot_calls(games, existing, NOW, admin=True), 0)
+
+    def test_admin_uses_plausible_side_of_bad_quote(self):
+        games = [
+            make_game(
+                id=11,
+                away_edge={"odds": 34.0, "edge_pct": 1342.06},
+                home_edge={"odds": 1.9, "edge_pct": 6.0},
+            )
+        ]
+        existing = []
+        self.assertEqual(snapshot_calls(games, existing, NOW, admin=True), 1)
+        self.assertEqual(existing[0]["side"], "home")
+        self.assertEqual(existing[0]["price"], 1.9)
+
     def test_no_duplicate_snapshot(self):
         games = [make_game(id=1)]
         existing = []
