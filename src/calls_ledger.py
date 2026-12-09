@@ -109,6 +109,13 @@ def _is_graded(call: dict[str, Any]) -> bool:
     return call.get("result") in ("win", "loss") or call.get("graded_at") is not None
 
 
+def _env_flag(name: str, default: bool = False) -> bool:
+    raw = os.environ.get(name)
+    if raw is None:
+        return default
+    return str(raw).strip().lower() in ("1", "true", "yes", "on")
+
+
 def snapshot_calls(
     games: list[dict[str, Any]],
     existing: list[dict[str, Any]],
@@ -116,13 +123,22 @@ def snapshot_calls(
     *,
     admin: bool = False,
     kind: str | None = None,
+    favorite_gate: bool | None = None,
     **kwargs: Any,
 ) -> int:
-    """Snapshot new open calls. Returns number created."""
+    """Snapshot new open calls. Returns number created.
+
+    ``favorite_gate`` (or ``HP_ADMIN_FAVORITE_GATE=1``) restricts admin calls to
+    the side the model gives at least 50%: the 2026-12-09 audit showed the
+    max-edge rule buying overrated underdogs (3-21 vs 27-11 for favorites).
+    Default off; public calls are unaffected.
+    """
     now = _normalize_now(now_utc)
     now_iso = now.isoformat()
     existing_ids = {_call_id(c) for c in (existing or []) if _call_id(c) is not None}
     created = 0
+    if favorite_gate is None:
+        favorite_gate = _env_flag("HP_ADMIN_FAVORITE_GATE")
 
     for game in games or []:
         gid = game.get("id")
@@ -163,6 +179,9 @@ def snapshot_calls(
                         f"Warning: skipping implausible admin call {gid} "
                         f"({team} ML {_price:g}, edge {_edge_pct:g}%)"
                     )
+                    continue
+                side_prob = _to_prob(model_prob)
+                if favorite_gate and (side_prob is None or side_prob < 0.5):
                     continue
                 if chosen is None or _edge_pct > float(chosen[1].get("edge_pct", 0) or 0):
                     chosen = (side, edge, team, model_prob)
@@ -597,6 +616,12 @@ def summarize_admin(admin_calls: list[dict[str, Any]]) -> dict[str, Any]:
                 "to": c.get("price"),
                 "reason": fix.get("reason") or "",
             })
+    try:
+        from src.call_policy import summarize_policies
+
+        policy_shadow = summarize_policies(calls).get("policies", {})
+    except Exception:
+        policy_shadow = {}
     return {
         "calls": len(calls),
         "graded": total_graded,
@@ -609,6 +634,7 @@ def summarize_admin(admin_calls: list[dict[str, Any]]) -> dict[str, Any]:
         "clv": clv,
         "recent": recent,
         "corrections": corrections,
+        "policy_shadow": policy_shadow,
     }
 
 

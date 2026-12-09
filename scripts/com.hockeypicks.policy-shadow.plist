@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Weekly private policy-shadow run (Sunday 18:00 local).
+
+  Install:
+    cp scripts/com.hockeypicks.policy-shadow.plist ~/Library/LaunchAgents/
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.hockeypicks.policy-shadow.plist
+
+  Remove:
+    launchctl bootout gui/$(id -u)/com.hockeypicks.policy-shadow
+
+  The token is read from ~/.config/hockeypicks/shadow.env by the runner.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.hockeypicks.policy-shadow</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/mike/Downloads/_Sports/hockeypicks-auto/scripts/run_policy_shadow.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Weekday</key>
+    <integer>0</integer>
+    <key>Hour</key>
+    <integer>18</integer>
+    <key>Minute</key>
+    <integer>0</integer>
+  </dict>
+  <key>RunAtLoad</key>
+  <false/>
+  <key>StandardOutPath</key>
+  <string>/Users/mike/Downloads/_Sports/hockeypicks-auto/data/backtest/policy_shadow.out</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/mike/Downloads/_Sports/hockeypicks-auto/data/backtest/policy_shadow.err</string>
+</dict>
+</plist>

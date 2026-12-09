@@ -118,6 +118,56 @@ class TestCallsLedger(unittest.TestCase):
         self.assertEqual(existing[0]["side"], "home")
         self.assertEqual(existing[0]["price"], 1.9)
 
+    def test_admin_favorite_gate_picks_favorite_over_bigger_dog_edge(self):
+        games = [
+            make_game(
+                id=12,
+                away_prob=45.0,
+                home_prob=55.0,
+                away_edge={"odds": 2.5, "edge_pct": 10.0},
+                home_edge={"odds": 1.8, "edge_pct": 4.0},
+            )
+        ]
+        ungated: list = []
+        self.assertEqual(snapshot_calls(games, ungated, NOW, admin=True), 1)
+        self.assertEqual(ungated[0]["side"], "away")
+
+        gated: list = []
+        self.assertEqual(snapshot_calls(games, gated, NOW, admin=True, favorite_gate=True), 1)
+        self.assertEqual(gated[0]["side"], "home")
+        self.assertEqual(gated[0]["price"], 1.8)
+
+    def test_admin_favorite_gate_skips_when_favorite_has_no_edge(self):
+        games = [
+            make_game(
+                id=13,
+                away_prob=45.0,
+                home_prob=55.0,
+                away_edge={"odds": 2.5, "edge_pct": 10.0},
+                home_edge={"odds": 1.8, "edge_pct": 1.0},
+            )
+        ]
+        existing: list = []
+        self.assertEqual(snapshot_calls(games, existing, NOW, admin=True, favorite_gate=True), 0)
+        self.assertEqual(existing, [])
+
+    def test_admin_favorite_gate_env_flag(self):
+        from unittest.mock import patch
+
+        games = [
+            make_game(
+                id=14,
+                away_prob=45.0,
+                home_prob=55.0,
+                away_edge={"odds": 2.5, "edge_pct": 10.0},
+                home_edge={"odds": 1.8, "edge_pct": 4.0},
+            )
+        ]
+        existing: list = []
+        with patch.dict(os.environ, {"HP_ADMIN_FAVORITE_GATE": "1"}):
+            self.assertEqual(snapshot_calls(games, existing, NOW, admin=True), 1)
+        self.assertEqual(existing[0]["side"], "home")
+
     def test_no_duplicate_snapshot(self):
         games = [make_game(id=1)]
         existing = []
@@ -248,6 +298,15 @@ class TestCallsLedger(unittest.TestCase):
         self.assertEqual(s["clv"]["n"], 1)
         self.assertAlmostEqual(s["clv"]["mean_pct"], 5.0)
         self.assertAlmostEqual(s["clv"]["beat_pct"], 100.0)
+
+    def test_admin_summary_includes_policy_shadow(self):
+        calls = []
+        snapshot_calls([make_game(id=1)], calls, NOW, admin=True)
+        g = [make_game(id=1, game_state="FINAL", away_score=3, home_score=2, start_time_utc=PAST)]
+        grade_calls(g, [], calls, NOW)
+        s = summarize_admin(calls)
+        self.assertEqual(s["policy_shadow"]["current"]["n"], 1)
+        self.assertEqual(s["policy_shadow"]["favorite_only"]["n"], 1)
 
     def test_public_no_sensitive_keys(self):
         calls = []

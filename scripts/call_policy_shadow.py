@@ -94,6 +94,11 @@ def main() -> int:
     parser.add_argument("--market-weight", type=float, default=DEFAULT_MARKET_WEIGHT)
     parser.add_argument("--min-edge-pct", type=float, default=DEFAULT_MIN_EDGE_PCT)
     parser.add_argument("--format", choices=("table", "json"), default="table")
+    parser.add_argument(
+        "--quiet",
+        action="store_true",
+        help="suppress the table/JSON output (still writes --out); safe for cron logs",
+    )
     args = parser.parse_args()
 
     if args.source == "kv":
@@ -125,7 +130,13 @@ def main() -> int:
         tmp.write_text(json.dumps(report, indent=2), encoding="utf-8")
         os.replace(tmp, out_path)
 
-    if args.format == "json":
+    if args.quiet:
+        if args.out:
+            print(
+                f"Policy shadow updated: {report['policies']['current']['n']} graded calls "
+                f"-> {args.out}"
+            )
+    elif args.format == "json":
         print(json.dumps(report, indent=2))
     else:
         _print_table(report)
