@@ -67,6 +67,20 @@ class TestMergeCandidates(unittest.TestCase):
         self.assertAlmostEqual(home["price"], 1.8)
         self.assertAlmostEqual(home["closing_price"], 1.65)
 
+    def test_late_price_window(self):
+        rows = collect_candidates([game(start_time_utc="2026-12-09T17:00:00Z")], NOW)
+        self.assertTrue(all(r["late_price"] == r["price"] for r in rows))
+        rows = collect_candidates([game(start_time_utc="2026-12-09T23:00:00Z")], NOW)
+        self.assertTrue(all(r["late_price"] is None for r in rows))
+
+    def test_merge_late_price(self):
+        first = collect_candidates([game(home_odds=1.8, start_time_utc="2026-12-09T23:00:00Z")], NOW)
+        late = collect_candidates([game(home_odds=1.65, start_time_utc="2026-12-09T17:00:00Z")], NOW)
+        merged = merge_candidates(first, late, now_utc=NOW)
+        home = next(r for r in merged if r["side"] == "home")
+        self.assertAlmostEqual(home["price"], 1.8)
+        self.assertAlmostEqual(home["late_price"], 1.65)
+
     def test_apply_results(self):
         rows = collect_candidates([game(id=1)], NOW)
         rows = apply_results(rows, [{

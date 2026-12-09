@@ -19,6 +19,7 @@ import math
 from typing import Any, Iterable
 
 DEFAULT_KEEP_DAYS = 120
+LATE_WINDOW_HOURS = 3.0
 
 
 def _num(value: Any) -> float | None:
@@ -89,6 +90,8 @@ def collect_candidates(games: Iterable[dict[str, Any]] | None, now_utc: Any) -> 
         kickoff = _kickoff(game.get("start_time_utc"))
         if kickoff is None or kickoff <= now:
             continue
+        hours_to_kick = (kickoff - now).total_seconds() / 3600.0
+        in_late_window = 0.0 < hours_to_kick <= LATE_WINDOW_HOURS
         sides: list[dict[str, Any]] = []
         for side in ("away", "home"):
             prob = _prob(game.get(f"{side}_prob"))
@@ -113,6 +116,8 @@ def collect_candidates(games: Iterable[dict[str, Any]] | None, now_utc: Any) -> 
                 "last_snapshot_at": stamp,
                 "closing_price": round(price, 4),
                 "closing_at": stamp,
+                "late_price": round(price, 4) if in_late_window else None,
+                "late_at": stamp if in_late_window else None,
             })
         if len(sides) == 2:
             out.extend(sides)
@@ -181,6 +186,9 @@ def merge_candidates(
                 base["closing_price"] = c.get("price")
                 base["closing_at"] = c.get("snapshot_at")
                 base["last_snapshot_at"] = c.get("snapshot_at")
+            if c.get("late_price") is not None and str(c.get("snapshot_at") or "") >= str(base.get("late_at") or ""):
+                base["late_price"] = c.get("late_price")
+                base["late_at"] = c.get("snapshot_at")
     now = _kickoff(now_utc) or dt.datetime.now(dt.timezone.utc)
     rows = _prune(list(merged.values()), now, keep_days)
     return sorted(rows, key=lambda c: (str(c.get("date") or ""), str(c.get("id")), str(c.get("side"))))

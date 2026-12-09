@@ -116,6 +116,49 @@ def _env_flag(name: str, default: bool = False) -> bool:
     return str(raw).strip().lower() in ("1", "true", "yes", "on")
 
 
+def _num(value: Any) -> float | None:
+    try:
+        f = float(value)
+    except (TypeError, ValueError):
+        return None
+    return f if math.isfinite(f) else None
+
+
+def _median_price(values: Any) -> float | None:
+    vals = sorted(float(v) for v in values if v is not None and float(v) > 1.0)
+    if not vals:
+        return None
+    mid = len(vals) // 2
+    return vals[mid] if len(vals) % 2 else (vals[mid - 1] + vals[mid]) / 2.0
+
+
+def _best_quote(
+    game: dict[str, Any],
+    side: str,
+    fallback_price: float,
+    fallback_book: Any,
+) -> tuple[float, Any]:
+    """Best sane h2h price for ``side`` across ``book_odds`` (2x median guard)."""
+    books = game.get("book_odds")
+    if not isinstance(books, dict) or not books:
+        return fallback_price, fallback_book
+    quotes: list[tuple[float, Any]] = []
+    for key, book in books.items():
+        if not isinstance(book, dict):
+            continue
+        price = _num(book.get(side))
+        if price is not None and price > 1.0:
+            quotes.append((price, book.get("title") or key))
+    if not quotes:
+        return fallback_price, fallback_book
+    median = _median_price(p for p, _ in quotes)
+    sane = [(p, b) for p, b in quotes if median is None or p <= median * 2.0]
+    best_price, best_book = max(sane or quotes, key=lambda q: q[0])
+    if best_price <= fallback_price:
+        return fallback_price, fallback_book
+    return best_price, best_book
+
+
 def snapshot_calls(
     games: list[dict[str, Any]],
     existing: list[dict[str, Any]],
@@ -124,6 +167,7 @@ def snapshot_calls(
     admin: bool = False,
     kind: str | None = None,
     favorite_gate: bool | None = None,
+    best_price_execution: bool | None = None,
     **kwargs: Any,
 ) -> int:
     """Snapshot new open calls. Returns number created.
@@ -132,6 +176,10 @@ def snapshot_calls(
     the side the model gives at least 50%: the 2026-12-09 audit showed the
     max-edge rule buying overrated underdogs (3-21 vs 27-11 for favorites).
     Default off; public calls are unaffected.
+
+    ``best_price_execution`` (default on, opt out with
+    ``HP_BEST_PRICE_EXECUTION=0``) takes the best median-guarded h2h price
+    across books and recomputes the edge at that price.
     """
     now = _normalize_now(now_utc)
     now_iso = now.isoformat()
@@ -139,6 +187,8 @@ def snapshot_calls(
     created = 0
     if favorite_gate is None:
         favorite_gate = _env_flag("HP_ADMIN_FAVORITE_GATE")
+    if best_price_execution is None:
+        best_price_execution = _env_flag("HP_BEST_PRICE_EXECUTION", default=True)
 
     for game in games or []:
         gid = game.get("id")
@@ -158,11 +208,12 @@ def snapshot_calls(
             he = game.get("home_edge")
             candidates = []
             if isinstance(ae, dict) and ae.get("edge_pct") is not None:
-                candidates.append(("away", ae, game.get("away"), game.get("away_prob")))
+                candidates.append({"side": "away", "edge": ae, "team": game.get("away"), "model_prob": game.get("away_prob")})
             if isinstance(he, dict) and he.get("edge_pct") is not None:
-                candidates.append(("home", he, game.get("home"), game.get("home_prob")))
+                candidates.append({"side": "home", "edge": he, "team": game.get("home"), "model_prob": game.get("home_prob")})
             chosen = None
-            for side, edge, team, model_prob in candidates:
+            for cand in candidates:
+                edge = cand["edge"]
                 if edge.get("odds") is None:
                     continue
                 try:
@@ -172,22 +223,36 @@ def snapshot_calls(
                     continue
                 if not math.isfinite(_edge_pct) or not math.isfinite(_price):
                     continue
+                side_prob = _to_prob(cand["model_prob"])
+                _book = game.get("bookie")
+                if best_price_execution and side_prob is not None:
+                    best_price, best_book = _best_quote(game, cand["side"], _price, _book)
+                    if best_price > _price:
+                        _price = best_price
+                        _book = best_book or _book
+                        _edge_pct = (side_prob * best_price - 1.0) * 100.0
                 if _edge_pct < 2:
                     continue
                 if not _plausible_ml_quote(_price, _edge_pct):
                     print(
                         f"Warning: skipping implausible admin call {gid} "
-                        f"({team} ML {_price:g}, edge {_edge_pct:g}%)"
+                        f"({cand['team']} ML {_price:g}, edge {_edge_pct:g}%)"
                     )
                     continue
-                side_prob = _to_prob(model_prob)
                 if favorite_gate and (side_prob is None or side_prob < 0.5):
                     continue
-                if chosen is None or _edge_pct > float(chosen[1].get("edge_pct", 0) or 0):
-                    chosen = (side, edge, team, model_prob)
+                if chosen is None or _edge_pct > chosen["edge_pct"]:
+                    chosen = {
+                        **cand,
+                        "price": _price,
+                        "edge_pct": _edge_pct,
+                        "book": _book,
+                        "model_prob_val": side_prob,
+                    }
             if chosen is None:
                 continue
-            side, edge, team, model_prob = chosen
+            side = chosen["side"]
+            team = chosen["team"]
             call = {
                 "id": gid,
                 "call_id": gid,
@@ -197,10 +262,10 @@ def snapshot_calls(
                 "market": "ml",
                 "side": side,
                 "team": team,
-                "price": float(edge.get("odds")),
-                "bookmaker": game.get("bookie"),
-                "edge": (float(edge.get("edge_pct", 0) or 0) / 100.0),
-                "model_prob": _to_prob(model_prob),
+                "price": float(chosen["price"]),
+                "bookmaker": chosen["book"],
+                "edge": (float(chosen["edge_pct"]) / 100.0),
+                "model_prob": chosen["model_prob_val"],
                 "kickoff": game.get("start_time_utc"),
                 "closing_price": None,
                 "closing_at": None,

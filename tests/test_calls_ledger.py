@@ -118,6 +118,67 @@ class TestCallsLedger(unittest.TestCase):
         self.assertEqual(existing[0]["side"], "home")
         self.assertEqual(existing[0]["price"], 1.9)
 
+    def test_admin_best_price_execution(self):
+        games = [
+            make_game(
+                id=20,
+                away_prob=55.0,
+                home_prob=45.0,
+                away_edge={"odds": 1.9, "edge_pct": 4.5},
+                home_edge={"odds": 2.0, "edge_pct": 1.0},
+                book_odds={
+                    "pinnacle": {"title": "Pinnacle", "home": 2.0, "away": 1.9},
+                    "draftkings": {"title": "DraftKings", "home": 2.02, "away": 2.02},
+                    "fanduel": {"title": "FanDuel", "home": 1.98, "away": 1.98},
+                },
+            )
+        ]
+        existing: list = []
+        self.assertEqual(
+            snapshot_calls(games, existing, NOW, admin=True, best_price_execution=True), 1
+        )
+        call = existing[0]
+        self.assertEqual(call["side"], "away")
+        self.assertAlmostEqual(call["price"], 2.02)
+        self.assertEqual(call["bookmaker"], "DraftKings")
+        self.assertAlmostEqual(call["edge"], round(0.55 * 2.02 - 1.0, 4))
+
+    def test_admin_best_price_opt_out(self):
+        games = [
+            make_game(
+                id=21,
+                away_edge={"odds": 1.9, "edge_pct": 4.5},
+                home_edge={"odds": 2.0, "edge_pct": 1.0},
+                book_odds={
+                    "pinnacle": {"title": "Pinnacle", "home": 2.0, "away": 1.9},
+                    "draftkings": {"title": "DraftKings", "home": 2.02, "away": 2.02},
+                },
+            )
+        ]
+        existing: list = []
+        snapshot_calls(games, existing, NOW, admin=True, best_price_execution=False)
+        self.assertAlmostEqual(existing[0]["price"], 1.9)
+        self.assertEqual(existing[0]["bookmaker"], "Pinnacle")
+
+    def test_admin_best_price_ignores_outlier(self):
+        games = [
+            make_game(
+                id=22,
+                away_prob=40.0,
+                home_prob=60.0,
+                away_edge={"odds": 1.9, "edge_pct": 4.5},
+                home_edge={"odds": 2.0, "edge_pct": 1.0},
+                book_odds={
+                    "betmgm": {"title": "BetMGM", "home": 1.02, "away": 34.0},
+                    "pinnacle": {"title": "Pinnacle", "home": 2.0, "away": 2.9},
+                    "draftkings": {"title": "DraftKings", "home": 2.02, "away": 3.0},
+                },
+            )
+        ]
+        existing: list = []
+        snapshot_calls(games, existing, NOW, admin=True, best_price_execution=True)
+        self.assertLess(existing[0]["price"], 5.0)
+
     def test_admin_favorite_gate_picks_favorite_over_bigger_dog_edge(self):
         games = [
             make_game(

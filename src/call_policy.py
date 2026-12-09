@@ -220,6 +220,7 @@ def summarize_candidates(
             "price": price,
             "model_prob": model_prob,
             "closing_price": _num(c.get("closing_price")),
+            "late_price": _num(c.get("late_price")),
             "result": "win" if win else "loss",
             "profit": round(price - 1.0, 4) if win else -1.0,
         })
@@ -255,6 +256,23 @@ def summarize_candidates(
         "favorite_blend_50": lambda e: e["bet_favorite_blend_50"],
     }
     policies = {"max_edge": _stats(max_edge)}
+
+    def _late_row(row: dict[str, Any]) -> dict[str, Any] | None:
+        late = row.get("late_price")
+        if late is None or late <= 1.0:
+            return None
+        return {
+            **row,
+            "price": late,
+            "profit": round(late - 1.0, 4) if row["result"] == "win" else -1.0,
+        }
+
+    policies["max_edge_late"] = _stats(
+        [r for r in (_late_row(row) for row in max_edge) if r is not None]
+    )
+    policies["favorite_late"] = _stats(
+        [r for r in (_late_row(row) for row in rows if row["model_prob"] >= 0.5) if r is not None]
+    )
     for name, fn in selectors.items():
         policies[name] = _stats([r for r, e in evaluated if fn(e)])
     return {

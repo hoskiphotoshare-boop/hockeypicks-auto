@@ -147,6 +147,18 @@ class TestPolicySummary(unittest.TestCase):
         self.assertEqual(p["max_edge"]["wins"], 1)
         self.assertEqual(p["max_edge"]["losses"], 1)
 
+    def test_late_price_policies(self):
+        candidates = [
+            {"id": 1, "side": "home", "price": 1.8, "model_prob": 0.6, "closing_price": 1.7, "late_price": 2.0},
+            {"id": 1, "side": "away", "price": 2.2, "model_prob": 0.4, "closing_price": 2.3, "late_price": 2.0},
+        ]
+        report = summarize_candidates(candidates, [{"id": 1, "result": "win", "final_score": "2-3"}])
+        p = report["policies"]
+        self.assertEqual(p["max_edge_late"]["n"], 1)
+        self.assertAlmostEqual(p["max_edge_late"]["profit"], 1.0)
+        self.assertEqual(p["favorite_late"]["n"], 1)
+        self.assertAlmostEqual(p["favorite_late"]["profit"], 1.0)
+
     def test_candidates_with_results_without_ledger(self):
         candidates = [
             {"id": 5, "side": "home", "price": 1.8, "model_prob": 0.6, "final_score": "2-3"},

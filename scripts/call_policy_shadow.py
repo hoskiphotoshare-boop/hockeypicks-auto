@@ -43,6 +43,8 @@ LABELS = {
     "blend_25": "25/75 market-weighted",
     "favorite_blend_50": "Favorites + 50/50 blend",
     "max_edge": "Max-edge (production)",
+    "max_edge_late": "Max-edge @ T-3h",
+    "favorite_late": "Favorites @ T-3h",
 }
 
 
