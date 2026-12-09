@@ -569,6 +569,20 @@ def summarize_admin(admin_calls: list[dict[str, Any]]) -> dict[str, Any]:
         except (TypeError, ValueError):
             continue
     roi = (profit / total_graded) if total_graded else 0.0
+    clv_vals: list[float] = []
+    for c in graded:
+        try:
+            price = float(c.get("price"))
+            closing = float(c.get("closing_price"))
+        except (TypeError, ValueError):
+            continue
+        if price > 1.0 and closing > 1.0:
+            clv_vals.append((price - closing) / closing)
+    clv = {
+        "n": len(clv_vals),
+        "mean_pct": round(sum(clv_vals) / len(clv_vals) * 100.0, 2) if clv_vals else 0.0,
+        "beat_pct": round(sum(1 for v in clv_vals if v > 0) / len(clv_vals) * 100.0, 2) if clv_vals else 0.0,
+    }
     ordered = sorted(calls, key=lambda c: (str(c.get("kickoff") or c.get("date") or ""), str(c.get("call_id") or "")))
     recent = [dict(c) for c in ordered[-12:]]
     corrections = []
@@ -592,6 +606,7 @@ def summarize_admin(admin_calls: list[dict[str, Any]]) -> dict[str, Any]:
         "win_rate": win_rate,
         "roi": roi,
         "profit": profit,
+        "clv": clv,
         "recent": recent,
         "corrections": corrections,
     }

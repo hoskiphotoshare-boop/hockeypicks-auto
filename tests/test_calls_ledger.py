@@ -238,6 +238,17 @@ class TestCallsLedger(unittest.TestCase):
         self.assertEqual(c["from"], 34.0)
         self.assertEqual(c["to"], 2.93)
 
+    def test_admin_summary_clv(self):
+        calls = []
+        snapshot_calls([make_game(id=1)], calls, NOW, admin=True)  # price 2.1
+        calls[0]["closing_price"] = 2.0
+        g = [make_game(id=1, game_state="FINAL", away_score=3, home_score=2, start_time_utc=PAST)]
+        grade_calls(g, [], calls, NOW)
+        s = summarize_admin(calls)
+        self.assertEqual(s["clv"]["n"], 1)
+        self.assertAlmostEqual(s["clv"]["mean_pct"], 5.0)
+        self.assertAlmostEqual(s["clv"]["beat_pct"], 100.0)
+
     def test_public_no_sensitive_keys(self):
         calls = []
         snapshot_calls([make_game(id=1)], calls, NOW)
