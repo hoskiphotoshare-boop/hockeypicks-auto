@@ -1307,7 +1307,7 @@ def run_inference(
 
     # --- private candidate log (both sides, for selection-policy shadow) ---
     try:
-        from src.candidate_log import collect_candidates, merge_candidates
+        from src.candidate_log import apply_results, collect_candidates, merge_candidates
 
         _now_utc = (
             context["now_et"].astimezone(timezone.utc)
@@ -1315,10 +1315,13 @@ def run_inference(
             else datetime.now(timezone.utc)
         )
         _prev_candidates = existing_payload.get("candidates") if isinstance(existing_payload, dict) else []
-        payload["candidates"] = merge_candidates(
-            _prev_candidates,
-            collect_candidates(game_predictions, _now_utc),
-            now_utc=_now_utc,
+        payload["candidates"] = apply_results(
+            merge_candidates(
+                _prev_candidates,
+                collect_candidates(game_predictions, _now_utc),
+                now_utc=_now_utc,
+            ),
+            list(schedule_info.get("previous_games") or []) + list(schedule_info.get("games") or []),
         )
     except Exception as exc:
         print(f"Warning: candidate log skipped: {exc}")

@@ -188,7 +188,17 @@ def summarize_candidates(
     market_weight: float = DEFAULT_MARKET_WEIGHT,
 ) -> dict[str, Any]:
     """Score policies on both sides of graded games (the gate counterfactual)."""
-    scores = _final_scores(calls)
+    scores: dict[Any, tuple[int, int]] = {}
+    for c in candidates or []:
+        if not isinstance(c, dict):
+            continue
+        raw = str(c.get("final_score") or "")
+        away, _, home = raw.partition("-")
+        try:
+            scores[c.get("id")] = (int(away), int(home))
+        except ValueError:
+            continue
+    scores.update(_final_scores(calls))
     rows: list[dict[str, Any]] = []
     for c in candidates or []:
         if not isinstance(c, dict):

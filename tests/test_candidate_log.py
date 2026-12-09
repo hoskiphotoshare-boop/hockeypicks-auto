@@ -5,7 +5,7 @@ from __future__ import annotations
 import unittest
 from datetime import datetime, timezone
 
-from src.candidate_log import collect_candidates, merge_candidates
+from src.candidate_log import apply_results, collect_candidates, merge_candidates
 
 NOW = datetime(2026, 12, 9, 15, 0, tzinfo=timezone.utc)
 
@@ -66,6 +66,20 @@ class TestMergeCandidates(unittest.TestCase):
         home = next(r for r in merged if r["side"] == "home")
         self.assertAlmostEqual(home["price"], 1.8)
         self.assertAlmostEqual(home["closing_price"], 1.65)
+
+    def test_apply_results(self):
+        rows = collect_candidates([game(id=1)], NOW)
+        rows = apply_results(rows, [{
+            "id": 1, "game_state": "FINAL", "away_score": 2, "home_score": 3,
+        }])
+        self.assertTrue(all(r["final_score"] == "2-3" for r in rows))
+
+    def test_apply_results_ignores_live(self):
+        rows = collect_candidates([game(id=1)], NOW)
+        rows = apply_results(rows, [{
+            "id": 1, "game_state": "LIVE", "away_score": 1, "home_score": 1,
+        }])
+        self.assertTrue(all("final_score" not in r for r in rows))
 
     def test_prunes_old_dates(self):
         rows = [{

@@ -147,6 +147,16 @@ class TestPolicySummary(unittest.TestCase):
         self.assertEqual(p["max_edge"]["wins"], 1)
         self.assertEqual(p["max_edge"]["losses"], 1)
 
+    def test_candidates_with_results_without_ledger(self):
+        candidates = [
+            {"id": 5, "side": "home", "price": 1.8, "model_prob": 0.6, "final_score": "2-3"},
+            {"id": 5, "side": "away", "price": 2.2, "model_prob": 0.4, "final_score": "2-3"},
+        ]
+        report = summarize_candidates(candidates, [])
+        self.assertEqual(report["candidates"], 2)
+        self.assertEqual(report["policies"]["favorite_only"]["n"], 1)
+        self.assertEqual(report["policies"]["favorite_only"]["wins"], 1)
+
     def test_file_round_trip(self):
         calls = [make_call(price=1.8, model_prob=0.6)]
         with tempfile.TemporaryDirectory() as d:

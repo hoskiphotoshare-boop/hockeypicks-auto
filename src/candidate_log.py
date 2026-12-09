@@ -130,6 +130,28 @@ def _prune(candidates: list[dict[str, Any]], now: dt.datetime, keep_days: int) -
     return kept
 
 
+def apply_results(candidates: Iterable[dict[str, Any]] | None, games: Iterable[dict[str, Any]] | None) -> list[dict[str, Any]]:
+    """Stamp final scores onto candidate records from completed games."""
+    scores: dict[Any, tuple[int, int]] = {}
+    for g in games or []:
+        if not isinstance(g, dict):
+            continue
+        away = _num(g.get("away_score"))
+        home = _num(g.get("home_score"))
+        if away is None or home is None:
+            continue
+        state = str(g.get("game_state") or "").upper()
+        if state and state not in ("FINAL", "OFF", "CRIT"):
+            continue
+        scores[g.get("id")] = (int(away), int(home))
+    rows = [dict(c) for c in (candidates or []) if isinstance(c, dict)]
+    for c in rows:
+        score = scores.get(c.get("id"))
+        if score is not None:
+            c["final_score"] = f"{score[0]}-{score[1]}"
+    return rows
+
+
 def merge_candidates(
     existing: Iterable[dict[str, Any]] | None,
     new: Iterable[dict[str, Any]] | None,
