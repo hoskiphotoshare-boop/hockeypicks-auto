@@ -414,6 +414,18 @@ class TestCallsLedger(unittest.TestCase):
         self.assertAlmostEqual(s["clv"]["mean_pct"], 5.0)
         self.assertAlmostEqual(s["clv"]["beat_pct"], 100.0)
 
+    def test_update_ledger_drops_non_executable_opens(self):
+        d = tempfile.mkdtemp()
+        path = os.path.join(d, "calls_ledger.json")
+        save_calls(path, [
+            {"id": 1, "call_id": 1, "side": "home", "team": "A", "price": 1.9, "bookmaker": "Pinnacle", "status": "open", "result": None},
+            {"id": 2, "call_id": 2, "side": "home", "team": "B", "price": 2.0, "bookmaker": "DraftKings", "status": "open", "result": None},
+            {"id": 3, "call_id": 3, "side": "home", "team": "C", "price": 2.1, "bookmaker": "DraftKings", "status": "graded", "result": "win", "profit": 1.1, "graded_at": "2026-11-24T01:00:00+00:00"},
+        ])
+        update_calls_ledger(d, [], NOW, private_dir=d)
+        out = load_calls(path)
+        self.assertEqual({c["id"] for c in out}, {1, 3})
+
     def test_admin_summary_includes_policy_shadow(self):
         calls = []
         snapshot_calls([make_game(id=1)], calls, NOW, admin=True)

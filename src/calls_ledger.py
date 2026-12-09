@@ -786,6 +786,24 @@ def _push_remote_ledger(calls: list[dict[str, Any]], remote_count: int = 0) -> N
         print(f"Warning: remote ledger sync skipped: {exc}")
 
 
+def _drop_non_executable_opens(calls: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Drop open admin calls priced at a book the operator cannot bet.
+
+    Graded calls stay for history; only ungraded, non-allocated-book calls are
+    removed. This also cleans a stale ``data/`` cache that predates the
+    allowed-book policy.
+    """
+    allowed = set(_allowed_books())
+    kept: list[dict[str, Any]] = []
+    for call in calls or []:
+        if _is_admin_call(call) and not _is_graded(call):
+            book = str(call.get("bookmaker") or "").strip().lower().replace(" ", "")
+            if book and book not in allowed:
+                continue
+        kept.append(call)
+    return kept
+
+
 def update_calls_ledger(
     docs_dir: str,
     games: list[dict[str, Any]],
@@ -803,6 +821,7 @@ def update_calls_ledger(
     public_calls = load_calls(history_path)
     admin_calls = load_calls(ledger_path)
     admin_calls, remote_ok, remote_count = _merge_remote_ledger(admin_calls)
+    admin_calls = _drop_non_executable_opens(admin_calls)
 
     snapshot_calls(games, public_calls, now, admin=False)
     snapshot_calls(games, admin_calls, now, admin=True)
