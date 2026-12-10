@@ -5,7 +5,7 @@
       "season": "20262027",
       "game_type": 2,
       "mode": "Regular Season",
-      "captured_et": "2026-12-10 12:02 AM ET",
+      "captured_et": "2026-12-10 03:04 AM ET",
       "model_n_half": 30.43,
       "groups": {
         "1": [
@@ -1535,8 +1535,78 @@
           "injury_out": false
         }
       },
-      "settled": false,
-      "results": null,
+      "settled": true,
+      "results": {
+        "hits_of_3": 1,
+        "total_picks": 3,
+        "group_hits": {
+          "1": {
+            "player": "Jason Robertson",
+            "team": "DAL",
+            "goals": 1,
+            "scored": true
+          },
+          "2": {
+            "player": "Connor Brown",
+            "team": "NJD",
+            "goals": 0,
+            "scored": false
+          },
+          "3": {
+            "player": "Colton Sissons",
+            "team": "TOR",
+            "goals": 0,
+            "scored": false
+          }
+        },
+        "group_random_probs": {
+          "1": 0.4167,
+          "2": 0.0667,
+          "3": 0.0769
+        },
+        "player_goals": {
+          "Jason Robertson": 1,
+          "Jack Hughes": 0,
+          "Macklin Celebrini": 0,
+          "Artemi Panarin": 1,
+          "Auston Matthews": 0,
+          "Mikko Rantanen": 0,
+          "Wyatt Johnston": 0,
+          "Nico Hischier": 3,
+          "Alex Laferriere": 2,
+          "William Nylander": 0,
+          "Adrian Kempe": 0,
+          "Ivar Stenberg": 1,
+          "Connor Brown": 0,
+          "Timo Meier": 1,
+          "Lucas Raymond": 0,
+          "Alex DeBrincat": 0,
+          "Viktor Arvidsson": 0,
+          "Emmitt Finnie": 0,
+          "Roope Hintz": 0,
+          "John Tavares": 0,
+          "Easton Cowan": 0,
+          "Miro Heiskanen": 0,
+          "Arttu Hyry": 0,
+          "Darren Raddysh": 0,
+          "Collin Graf": 0,
+          "Kirby Dach": 0,
+          "Moritz Seider": 0,
+          "Colton Sissons": 0,
+          "Joel Kiviranta": 0,
+          "Justin Faulk": 0,
+          "Carter Mazur": 0,
+          "Sam Steel": 0,
+          "Jacob Trouba": 0,
+          "Morgan Rielly": 0,
+          "Keegan Kolesar": 0,
+          "Drew Doughty": 0,
+          "Esa Lindell": 0,
+          "Ty Dellandrea": 0,
+          "Oskar Back": 0,
+          "Barclay Goodrow": 1
+        }
+      },
       "timing": {
         "decision": "SELECT_NOW",
         "basis": "now",
@@ -1600,7 +1670,8 @@
           "lock_et": "7:00 PM ET",
           "selection_wave": 1
         }
-      ]
+      ],
+      "settled_et": "2026-12-10 03:04 AM ET"
     },
     {
       "date": "2026-12-08",
@@ -16727,19 +16798,19 @@
   ],
   "summary": {
     "total_days_logged": 23,
-    "settled_days": 21,
-    "pending_days": 2,
-    "ai_hits": 19,
-    "ai_possible": 63,
-    "ai_hit_rate_pct": 30.2,
-    "random_expected_pct": 22.6,
-    "hit_1plus_days": 12,
+    "settled_days": 22,
+    "pending_days": 1,
+    "ai_hits": 20,
+    "ai_possible": 66,
+    "ai_hit_rate_pct": 30.3,
+    "random_expected_pct": 22.4,
+    "hit_1plus_days": 13,
     "hit_2plus_days": 5,
     "sweep_3_days": 2,
     "group_hit_rates": {
-      "1": 42.9,
-      "2": 23.8,
-      "3": 23.8
+      "1": 45.5,
+      "2": 22.7,
+      "3": 22.7
     },
     "days": [
       {
@@ -16759,7 +16830,7 @@
           "ev_delta": -0.2136
         },
         "picks_locked": false,
-        "captured_et": "2026-12-10 12:02 AM ET",
+        "captured_et": "2026-12-10 03:04 AM ET",
         "locked_et": "",
         "lock_et": "7:00 PM ET",
         "lock_wave": 1,
@@ -16813,7 +16884,7 @@
       {
         "date": "2026-12-09",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "SELECT_NOW",
           "basis": "now",
@@ -16878,25 +16949,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 1,
         "picks": {
           "1": {
             "player": "Jason Robertson",
             "team": "DAL",
             "score": 0.5,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Connor Brown",
             "team": "NJD",
             "score": 0.411,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Colton Sissons",
             "team": "TOR",
             "score": 0.132,
-            "scored": null
+            "scored": false
           }
         }
       },
@@ -18674,7 +18745,7 @@
           "ev_delta": -0.2136
         },
         "picks_locked": false,
-        "captured_et": "2026-12-10 12:02 AM ET",
+        "captured_et": "2026-12-10 03:04 AM ET",
         "locked_et": "",
         "lock_et": "7:00 PM ET",
         "lock_wave": 1,
@@ -18728,7 +18799,7 @@
       {
         "date": "2026-12-09",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "SELECT_NOW",
           "basis": "now",
@@ -18793,25 +18864,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 1,
         "picks": {
           "1": {
             "player": "Jason Robertson",
             "team": "DAL",
             "score": 0.5,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Connor Brown",
             "team": "NJD",
             "score": 0.411,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Colton Sissons",
             "team": "TOR",
             "score": 0.132,
-            "scored": null
+            "scored": false
           }
         }
       },
