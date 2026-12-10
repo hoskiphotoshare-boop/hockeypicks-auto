@@ -426,6 +426,28 @@ class TestCallsLedger(unittest.TestCase):
         out = load_calls(path)
         self.assertEqual({c["id"] for c in out}, {1, 3})
 
+    def test_update_ledger_drops_archived_calls(self):
+        d = tempfile.mkdtemp()
+        path = os.path.join(d, "calls_ledger.json")
+        save_calls(path, [
+            {"id": 2025020400, "date": "2026-12-08", "side": "home", "team": "A",
+             "price": 1.9, "bookmaker": "Pinnacle", "status": "graded",
+             "result": "win", "profit": 0.9, "graded_at": "2026-12-09T05:00:00+00:00"},
+            {"id": 2025020500, "date": "2026-12-10", "side": "home", "team": "B",
+             "price": 2.0, "bookmaker": "Pinnacle", "status": "open", "result": None},
+        ])
+        out = update_calls_ledger(d, [], NOW, private_dir=d)
+        self.assertEqual({c["date"] for c in load_calls(path)}, {"2026-12-10"})
+        self.assertEqual(out["admin_summary"]["calls"], 1)
+        self.assertEqual(out["admin_summary"]["graded"], 0)
+
+    def test_admin_summary_includes_archive_block(self):
+        s = summarize_admin([])
+        self.assertEqual(s["calls"], 0)
+        self.assertEqual(s["archive"]["calls"], 65)
+        self.assertEqual(s["archive"]["wins"], 31)
+        self.assertIn("archived", s["execution_note"])
+
     def test_admin_summary_includes_policy_shadow(self):
         calls = []
         snapshot_calls([make_game(id=1)], calls, NOW, admin=True)

@@ -29,11 +29,44 @@ def _allowed_books() -> tuple[str, ...]:
 MAX_ML_PRICE = 15.0
 MAX_ML_EDGE_PCT = 50.0
 
+# The live admin ledger starts here. Earlier calls were priced at the pipeline
+# default book (DraftKings/FanDuel/BetMGM/BetOnline), which the operator cannot
+# bet, so they are frozen in the 2026-12 KV archive instead of counting as a
+# real-money record. This date filter also keeps a stale Actions data/ cache
+# from re-adding archived calls on merge.
+LEDGER_EPOCH_DATE = "2026-12-10"
+
 EXECUTION_NOTE = (
-    "Calls graded before 2026-12-09 were priced at the pipeline default book "
-    "(often DraftKings/FanDuel), which is not executable for this operator; "
-    "treat that ROI as a model signal. New calls are Pinnacle-only."
+    "Live ledger starts 2026-12-10 and is Pinnacle-only. "
+    "The 65 calls graded 2026-11-28 to 2026-12-08 were priced at the pipeline "
+    "default book (DraftKings/FanDuel/BetMGM), not executable for this "
+    "operator; they are archived and excluded from the live record."
 )
+
+# Frozen summary of the archived 2026-11-28 -> 2026-12-08 ledger. Kept in code
+# so the admin card can still show that model signal after the reset without
+# the live ledger carrying non-executable rows.
+ARCHIVED_SUMMARY: dict[str, Any] = {
+    "label": "2026-12 archive",
+    "window": "2026-11-28 -> 2026-12-08",
+    "calls": 65,
+    "graded": 65,
+    "open": 0,
+    "wins": 31,
+    "losses": 34,
+    "win_rate": 0.4769,
+    "profit": -9.75,
+    "roi": -0.15,
+    "clv": {"n": 65, "mean_pct": -0.82, "beat_pct": 35.38},
+    "policy_shadow": {
+        "current": {"n": 65, "roi": -0.15},
+        "favorite_only": {"n": 39, "roi": 0.169},
+        "blend_50": {"n": 31, "roi": -0.1229},
+        "blend_25": {"n": 16, "roi": 0.0312},
+        "favorite_blend_50": {"n": 20, "roi": 0.1025},
+    },
+    "note": "Priced at books the operator cannot bet (non-executable); model signal only.",
+}
 
 
 def _plausible_ml_quote(price: float, edge_pct: float) -> bool:
@@ -746,6 +779,7 @@ def summarize_admin(admin_calls: list[dict[str, Any]]) -> dict[str, Any]:
         "recent": recent,
         "corrections": corrections,
         "policy_shadow": policy_shadow,
+        "archive": ARCHIVED_SUMMARY,
         "execution_note": EXECUTION_NOTE,
     }
 
@@ -811,6 +845,22 @@ def _drop_non_executable_opens(calls: list[dict[str, Any]]) -> list[dict[str, An
     return kept
 
 
+def _drop_archived_calls(calls: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Keep only calls from the live ledger epoch onward.
+
+    Calls dated before :data:`LEDGER_EPOCH_DATE` belong to the frozen
+    non-executable archive. Filtering on date (not id, which is the NHL game
+    id) makes the split deterministic and cache-proof.
+    """
+    kept: list[dict[str, Any]] = []
+    for call in calls or []:
+        date = str(call.get("date") or "")
+        if _is_admin_call(call) and date and date < LEDGER_EPOCH_DATE:
+            continue
+        kept.append(call)
+    return kept
+
+
 def update_calls_ledger(
     docs_dir: str,
     games: list[dict[str, Any]],
@@ -829,6 +879,7 @@ def update_calls_ledger(
     admin_calls = load_calls(ledger_path)
     admin_calls, remote_ok, remote_count = _merge_remote_ledger(admin_calls)
     admin_calls = _drop_non_executable_opens(admin_calls)
+    admin_calls = _drop_archived_calls(admin_calls)
 
     snapshot_calls(games, public_calls, now, admin=False)
     snapshot_calls(games, admin_calls, now, admin=True)
