@@ -10,6 +10,7 @@ from pathlib import Path
 from src.call_policy import (
     blend_prob,
     evaluate_call,
+    evaluate_gate,
     implied_prob,
     summarize_candidates,
     summarize_policies,
@@ -182,3 +183,31 @@ class TestPolicySummary(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GatePolicyTest(unittest.TestCase):
+    def _summary(self, games, fav_roi, clv, me_roi):
+        return {
+            "games": games,
+            "policies": {
+                "favorite_only": {"n": max(1, games), "roi": fav_roi, "clv_n": max(1, games), "clv_mean_pct": clv},
+                "max_edge": {"n": max(1, games), "roi": me_roi},
+            },
+        }
+
+    def test_gate_collecting_below_sample(self):
+        out = evaluate_gate(self._summary(12, 0.2, 1.0, -0.05))
+        self.assertEqual(out["status"], "collecting")
+        self.assertEqual(out["remaining_games"], 138)
+
+    def test_gate_passes_only_when_all_clauses_hold(self):
+        out = evaluate_gate(self._summary(150, 0.08, -0.2, 0.01))
+        self.assertEqual(out["status"], "pass")
+
+    def test_gate_fails_when_roi_gap_too_small(self):
+        out = evaluate_gate(self._summary(200, 0.02, 0.5, 0.01))
+        self.assertEqual(out["status"], "fail")
+
+    def test_gate_fails_on_negative_clv(self):
+        out = evaluate_gate(self._summary(200, 0.10, -1.5, 0.01))
+        self.assertEqual(out["status"], "fail")

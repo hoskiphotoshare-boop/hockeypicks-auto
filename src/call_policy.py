@@ -179,6 +179,88 @@ def _final_scores(calls: Iterable[dict[str, Any]] | None) -> dict[Any, tuple[int
     return scores
 
 
+# Pre-registered favorite-gate rule. The gate stays OFF until the forward
+# candidate log satisfies every clause below; thresholds are frozen so the
+# decision cannot be re-tuned after seeing results.
+GATE_POLICY: dict[str, Any] = {
+    "env": "HP_ADMIN_FAVORITE_GATE",
+    "enabled": False,
+    "min_graded_games": 150,
+    "min_favorite_roi_pct": 0.0,
+    "min_edge_vs_max_edge_pp": 5.0,
+    "min_favorite_clv_pct": -0.5,
+    "decide_by": "2027-01-31",
+    "note": (
+        "Enable the favorite gate only if, on the forward Pinnacle candidate log, "
+        "favorite-only ROI is positive, beats max-edge ROI by >=5pp, and favorite "
+        "CLV is >= -0.5% after >=150 graded games."
+    ),
+}
+
+
+def evaluate_gate(
+    candidate_summary: dict[str, Any] | None,
+    policy: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    """Score the pre-registered gate rule against a candidate-log summary.
+
+    Returns ``collecting`` until the sample is large enough, then ``pass`` or
+    ``fail``. Never enables anything: the caller (a human) flips the env var.
+    """
+    p = policy or GATE_POLICY
+    summary = candidate_summary or {}
+    policies = summary.get("policies") or {}
+    fav = policies.get("favorite_only") or {}
+    max_edge = policies.get("max_edge") or {}
+    games = int(summary.get("games") or 0)
+    fav_n = int(fav.get("n") or 0)
+    fav_roi = float(fav.get("roi") or 0.0) * 100.0
+    me_roi = float(max_edge.get("roi") or 0.0) * 100.0
+    gap = fav_roi - me_roi
+    fav_clv = float(fav.get("clv_mean_pct") or 0.0)
+    checks = [
+        {
+            "id": "sample",
+            "label": f">= {p['min_graded_games']} graded games",
+            "ok": games >= p["min_graded_games"],
+            "detail": f"{games} graded, {fav_n} favorite sides",
+        },
+        {
+            "id": "favorite_roi",
+            "label": f"favorite ROI > {p['min_favorite_roi_pct']:.0f}%",
+            "ok": fav_n > 0 and fav_roi > p["min_favorite_roi_pct"],
+            "detail": f"{fav_roi:+.1f}%",
+        },
+        {
+            "id": "vs_max_edge",
+            "label": f">= {p['min_edge_vs_max_edge_pp']:.0f}pp over max-edge",
+            "ok": gap >= p["min_edge_vs_max_edge_pp"],
+            "detail": f"{gap:+.1f}pp (max-edge {me_roi:+.1f}%)",
+        },
+        {
+            "id": "favorite_clv",
+            "label": f"favorite CLV >= {p['min_favorite_clv_pct']:.1f}%",
+            "ok": int(fav.get("clv_n") or 0) > 0 and fav_clv >= p["min_favorite_clv_pct"],
+            "detail": f"{fav_clv:+.2f}%",
+        },
+    ]
+    ready = games >= p["min_graded_games"]
+    if not ready:
+        status = "collecting"
+    elif all(c["ok"] for c in checks):
+        status = "pass"
+    else:
+        status = "fail"
+    return {
+        "status": status,
+        "ready": ready,
+        "games": games,
+        "remaining_games": max(0, p["min_graded_games"] - games),
+        "checks": checks,
+        "policy": p,
+    }
+
+
 def summarize_candidates(
     candidates: Iterable[dict[str, Any]] | None,
     calls: Iterable[dict[str, Any]] | None,
@@ -283,6 +365,7 @@ def summarize_candidates(
             "min_edge_pct": min_edge_pct,
         },
         "candidates": len(rows),
+        "games": len(by_game),
         "policies": policies,
         "calibration": _calibration(rows),
     }

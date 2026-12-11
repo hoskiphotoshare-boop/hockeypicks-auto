@@ -761,11 +761,13 @@ def summarize_admin(admin_calls: list[dict[str, Any]]) -> dict[str, Any]:
                 "reason": fix.get("reason") or "",
             })
     try:
-        from src.call_policy import summarize_policies
+        from src.call_policy import GATE_POLICY, summarize_policies
 
         policy_shadow = summarize_policies(calls).get("policies", {})
+        gate_policy = GATE_POLICY
     except Exception:
         policy_shadow = {}
+        gate_policy = {}
     return {
         "calls": len(calls),
         "graded": total_graded,
@@ -779,6 +781,7 @@ def summarize_admin(admin_calls: list[dict[str, Any]]) -> dict[str, Any]:
         "recent": recent,
         "corrections": corrections,
         "policy_shadow": policy_shadow,
+        "favorite_gate_policy": gate_policy,
         "archive": ARCHIVED_SUMMARY,
         "execution_note": EXECUTION_NOTE,
     }

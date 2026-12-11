@@ -441,6 +441,13 @@ class TestCallsLedger(unittest.TestCase):
         self.assertEqual(out["admin_summary"]["calls"], 1)
         self.assertEqual(out["admin_summary"]["graded"], 0)
 
+    def test_admin_summary_includes_gate_policy(self):
+        s = summarize_admin([])
+        gate = s["favorite_gate_policy"]
+        self.assertFalse(gate["enabled"])
+        self.assertEqual(gate["min_graded_games"], 150)
+        self.assertEqual(gate["decide_by"], "2027-01-31")
+
     def test_admin_summary_includes_archive_block(self):
         s = summarize_admin([])
         self.assertEqual(s["calls"], 0)

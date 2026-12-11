@@ -29,6 +29,7 @@ from src.call_policy import (  # noqa: E402
     DEFAULT_BLEND_WEIGHT,
     DEFAULT_MARKET_WEIGHT,
     DEFAULT_MIN_EDGE_PCT,
+    evaluate_gate,
     summarize_candidates,
     summarize_policies,
 )
@@ -79,6 +80,15 @@ def _print_table(report: dict) -> None:
             f"{s['wins']:>2}-{s['losses']:<2}   {s['win_rate'] * 100:>5.1f}%  "
             f"{s['profit']:>+7.2f}u {roi:>7}  {clv:>6}  {beat:>6}"
         )
+    gate = report.get("gate")
+    if gate:
+        print(
+            f"\nFavorite gate (pre-registered, off): {gate['status'].upper()} "
+            f"— {gate['games']}/{gate['policy']['min_graded_games']} graded games"
+            f"{', ' + str(gate['remaining_games']) + ' to go' if gate['remaining_games'] else ''}"
+        )
+        for c in gate.get("checks") or []:
+            print(f"  [{'x' if c['ok'] else ' '}] {c['label']} ({c['detail']})")
     cal = report.get("calibration") or []
     if cal:
         print("\nCalibration (model probability -> actual):")
@@ -150,6 +160,7 @@ def main() -> int:
             market_weight=args.market_weight,
         )
         report["mode"] = "candidates"
+        report["gate"] = evaluate_gate(report)
     else:
         report = summarize_policies(
             calls,
