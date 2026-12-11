@@ -179,9 +179,16 @@ def main() -> int:
 
     if args.quiet:
         if args.out:
+            gate = report.get("gate") or {}
+            gate_txt = ""
+            if gate:
+                gate_txt = (
+                    f" | gate {gate.get('status')} "
+                    f"{gate.get('games', 0)}/{gate.get('policy', {}).get('min_graded_games', '?')} games"
+                )
             print(
                 f"Policy shadow updated: {report.get('candidates') or report['policies'].get('current', {}).get('n', 0)} candidates/sides "
-                f"-> {args.out}"
+                f"-> {args.out}{gate_txt}"
             )
     elif args.format == "json":
         print(json.dumps(report, indent=2))
