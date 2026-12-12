@@ -227,6 +227,13 @@ def features(df: pd.DataFrame) -> list[str]:
     cols += ["team_gf_pg", "team_ga_pg", "team_win_pct", "opp_gf_pg", "opp_ga_pg", "opp_win_pct"]
     cols += ["prior_team_gf_pg", "prior_team_ga_pg", "prior_team_save_pct", "prior_opp_gf_pg", "prior_opp_ga_pg", "prior_opp_save_pct"]
     cols += ["gp_season", "rest_days", "is_home", "is_defense", "is_b2b"]
+    # Shot-level xG features, appended when the aggregate is present. They are
+    # point-in-time (shift(1)) and shared with the live path via src.xg_features.
+    try:
+        from src.xg_features import feature_names as _xg_feature_names
+        cols += [c for c in _xg_feature_names() if c in df.columns]
+    except Exception:
+        pass
     return cols
 
 
@@ -334,6 +341,20 @@ def main() -> None:
     prior = season_rates()
     team_prior = team_prior_rates()
     df = build_features(df, team, prior, team_prior)
+    # Merge shot-level xG features when the aggregate exists. add_xg_features
+    # needs playerId/gameId/Date, all of which build_features already produced.
+    xg_path = os.environ.get("HP_XG_PATH", "data/shot_xg_player_game.csv")
+    if os.path.exists(xg_path):
+        try:
+            from src.xg_features import add_xg_features, load_shot_xg
+            xg = load_shot_xg(xg_path)
+            df["Date"] = pd.to_datetime(df["Date"])
+            df["playerId"] = df["playerId"].astype("int64")
+            df["gameId"] = df["gameId"].astype("int64")
+            df = add_xg_features(df, xg)
+            print(f"xG features merged from {xg_path}", flush=True)
+        except Exception as exc:  # keep the 37-feature path working
+            print(f"WARNING: xG features skipped ({exc})", flush=True)
     cols = features(df)
     df = df[df["gp_season"] >= 3].copy()
     print(f"model rows {len(df)} | seasons {sorted(df['Season'].unique())}", flush=True)

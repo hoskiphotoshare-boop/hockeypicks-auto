@@ -1416,6 +1416,32 @@ def run_inference(
             )
             stat_bundle = load_stat_bundle(os.path.join(models_dir, "player_stat_bundles.joblib"))
 
+            # Shot-level xG form for the goal model. Built once per cache and
+            # refreshed for the active season; failures degrade to the
+            # goals/SOG fallbacks inside predict_expected_stats rather than
+            # breaking the players payload.
+            xg_history: dict[int, dict[str, float]] = {}
+            try:
+                from src.xg_features import load_shot_xg, join_history, history_by_player
+
+                xg_csv = os.path.join(data_dir, "shot_xg_player_game.csv")
+                if not os.path.exists(xg_csv):
+                    cache = os.path.join(data_dir, "player_game_logs", "history",
+                                         "player_games.csv.gz")
+                    if not os.path.exists(cache) or not mp_years:
+                        raise RuntimeError("no xG aggregate and no player cache to build one")
+                    from scripts.build_shot_xg import build as build_shot_xg
+
+                    seasons = sorted({int(y) for y in mp_years})
+                    xg_frame = build_shot_xg(data_dir, seasons)
+                    xg_frame.to_csv(xg_csv, index=False)
+                xg_hist = join_history(pd.DataFrame(), load_shot_xg(xg_csv))
+                xg_history = history_by_player(xg_hist)
+                print(f"xG form -> {len(xg_history):,} players "
+                      f"({len(xg_hist):,} player-games)")
+            except Exception as exc:
+                print(f"Warning: xG features unavailable ({exc}); using rate fallbacks")
+
             driver_rows: list[dict[str, Any]] = []
             players_payload = build_players_payload(
                 slate_scorers=all_scorers,
@@ -1430,6 +1456,7 @@ def run_inference(
                 team_context=team_context,
                 prior_team=prior_team,
                 drivers_out=driver_rows,
+                xg_history=xg_history,
             )
             write_json_report(players_payload, os.path.join(docs_dir, "players.json"))
 

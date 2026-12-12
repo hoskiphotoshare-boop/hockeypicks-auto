@@ -495,6 +495,7 @@ def predict_expected_stats(
     is_defense: bool,
     bundle: dict[str, Any] | None,
     explain: bool = False,
+    xg_feats: dict[str, float] | None = None,
 ) -> Any:
     if not bundle:
         return None
@@ -551,6 +552,19 @@ def predict_expected_stats(
         "is_b2b": 1.0 if float(team_ctx.get("rest_days", 3.0) or 3.0) <= 1 else 0.0,
     }
     cols = bundle.get("features") or []
+    # Shot-level xG features. When the bundle expects them but the shot feed
+    # has no history for this player, fill with the goals/SOG fallbacks rather
+    # than zeros — a zero would claim "took no shots", which is a different and
+    # false statement. Missing keys default to 0.0 inside the list comprehension,
+    # so every xG name must be present in `feats` before that runs.
+    try:
+        from src.xg_features import fallback_fill
+        if xg_feats:
+            feats.update({k: float(v) for k, v in xg_feats.items()
+                          if k in feats or k.startswith("roll") or k.startswith("season_")})
+        feats = fallback_fill(feats)
+    except Exception:
+        pass
     try:
         x = [float(feats.get(c, 0.0) or 0.0) for c in cols]
     except Exception:
@@ -630,6 +644,7 @@ def build_players_payload(
     team_context: dict[str, dict[str, float]] | None = None,
     prior_team: dict[str, dict[str, float]] | None = None,
     drivers_out: list[dict[str, Any]] | None = None,
+    xg_history: dict[int, dict[str, float]] | None = None,
 ) -> dict[str, Any]:
     season_stats = season_stats or {}
     prior_stats = prior_stats or {}
@@ -761,6 +776,7 @@ def build_players_payload(
                     is_defense=str(position).upper().startswith("D"),
                     bundle=stat_bundle,
                     explain=drivers_out is not None,
+                    xg_feats=(xg_history or {}).get(int(pid)) if pid else None,
                 )
                 if isinstance(result, tuple):
                     expected, drivers = result

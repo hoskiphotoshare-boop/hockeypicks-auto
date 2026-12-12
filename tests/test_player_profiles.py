@@ -93,6 +93,31 @@ class TestPlayerProfiles(unittest.TestCase):
         self.assertEqual(e["sog"], 2.211)
         self.assertAlmostEqual(e["points"], round(0.449 + 0.301, 3))
 
+    def test_builder_forwards_xg_history(self):
+        """The payload must hand each player's xG form to the model."""
+        from unittest.mock import patch
+
+        scorers = [{
+            "player": "A", "team": "BOS", "position": "C", "opponent": "MTL",
+            "live_gp": 5, "final_score": 0.3, "playerId": 77,
+            "injury_status": None, "injury_out": False, "injury_dtd": False,
+            "injury_note": "",
+        }]
+        seen = {}
+
+        def fake(*args, **kwargs):
+            seen.update(kwargs)
+            return {"goals": 0.3, "goals_lo": 0.0, "goals_hi": 1.0,
+                    "assists": 0.2, "assists_lo": 0.0, "assists_hi": 1.0,
+                    "points": 0.5, "points_lo": 0.0, "points_hi": 2.0,
+                    "sog": 2.0, "sog_lo": 1.0, "sog_hi": 4.0}
+
+        xg = {77: {"roll5_xg_xg": 0.41, "roll10_xg_shots": 3.2}}
+        with patch("src.player_profiles.predict_expected_stats", side_effect=fake):
+            build_players_payload(slate_scorers=scorers, stat_bundle={"features": ["roll5_xg_xg"]},
+                                  xg_history=xg, updated_utc="x")
+        self.assertEqual(seen.get("xg_feats"), xg[77])
+
     def test_filter_gp_and_sort_cap(self):
         scorers = []
         for i in range(5):
