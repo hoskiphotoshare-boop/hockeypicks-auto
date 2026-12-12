@@ -1435,6 +1435,15 @@ def run_inference(
                     seasons = sorted({int(y) for y in mp_years})
                     xg_frame = build_shot_xg(data_dir, seasons)
                     xg_frame.to_csv(xg_csv, index=False)
+                else:
+                    # Keep the active season current without re-downloading history.
+                    age_h = (pd.Timestamp.now().timestamp() - os.path.getmtime(xg_csv)) / 3600.0
+                    if age_h > 12 and mp_years:
+                        from scripts.build_shot_xg import refresh as refresh_shot_xg
+
+                        active = [int(max(mp_years))]
+                        refresh_shot_xg(data_dir, active).to_csv(xg_csv, index=False)
+                        print(f"xG aggregate refreshed for season {active[0]} (age {age_h:.1f}h)")
                 xg_hist = join_history(pd.DataFrame(), load_shot_xg(xg_csv))
                 xg_history = history_by_player(xg_hist)
                 print(f"xG form -> {len(xg_history):,} players "

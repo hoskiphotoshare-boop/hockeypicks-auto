@@ -198,23 +198,49 @@ def build(data_dir: str, seasons: list[int], refresh: bool = False) -> pd.DataFr
     return out
 
 
+def refresh(data_dir: str, seasons: list[int]) -> pd.DataFrame:
+    """Rebuild only ``seasons`` and merge them into the existing aggregate.
+
+    The active season gains games every day; rebuilding all six seasons each
+    run would re-download ~100 MB for no reason. This keeps one season current
+    while leaving history untouched.
+    """
+    out_csv = os.path.join(data_dir, "shot_xg_player_game.csv")
+    new = build(data_dir, seasons)
+    if os.path.exists(out_csv):
+        old = pd.read_csv(out_csv)
+        old = old[~old["season"].isin(seasons)]
+        new = pd.concat([old, new], ignore_index=True)
+    return new.sort_values(["playerId", "gameId"]).reset_index(drop=True)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-dir", default="data")
     ap.add_argument("--seasons", default="2021,2022,2023,2024,2025,2026")
     ap.add_argument("--refresh", action="store_true",
-                    help="rebuild even if the aggregate already exists")
+                    help="rebuild every requested season from scratch")
+    ap.add_argument("--refresh-active", action="store_true",
+                    help="rebuild only the season currently in progress")
     args = ap.parse_args()
 
     out_csv = os.path.join(args.data_dir, "shot_xg_player_game.csv")
-    if os.path.exists(out_csv) and not args.refresh:
-        print(f"{out_csv} exists; use --refresh to rebuild")
-        return 0
+    if args.refresh_active:
+        import datetime as _dt
+        today = _dt.date.today()
+        seasons = [today.year if today.month >= 7 else today.year - 1]
+    else:
+        seasons = [int(s) for s in args.seasons.split(",") if s.strip()]
 
-    seasons = [int(s) for s in args.seasons.split(",") if s.strip()]
-    df = build(args.data_dir, seasons)
+    if os.path.exists(out_csv) and not args.refresh:
+        print(f"{out_csv} exists; refreshing seasons {seasons} only")
+        df = refresh(args.data_dir, seasons)
+    else:
+        if args.refresh:
+            print("full refresh requested; rebuilding every requested season")
+        df = build(args.data_dir, seasons)
     df.to_csv(out_csv, index=False)
-    print(f"wrote {out_csv}")
+    print(f"wrote {out_csv} ({len(df):,} player-games)")
     return 0
 
 

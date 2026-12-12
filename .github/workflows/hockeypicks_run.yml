@@ -49,6 +49,14 @@ jobs:
           restore-keys: |
             hockeypicks-data-
 
+      - name: Build / refresh shot-level xG aggregate
+        run: |
+          if [ -f data/shot_xg_player_game.csv ]; then
+            python scripts/build_shot_xg.py --data-dir data --refresh-active
+          else
+            python scripts/build_shot_xg.py --data-dir data
+          fi
+
       - name: Execute Hockeypicks AI Training & Inference Pipeline
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}

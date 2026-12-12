@@ -52,6 +52,9 @@ jobs:
       - name: Refresh Player Game Logs
         run: python scripts/collect_player_games.py --refresh-hours 6
 
+      - name: Build shot-level xG aggregate
+        run: python scripts/build_shot_xg.py --data-dir data
+
       - name: Evaluate / Retrain
         run: |
           if [ "${{ inputs.mode }}" = "retrain" ]; then
