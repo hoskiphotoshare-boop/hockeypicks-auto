@@ -786,8 +786,19 @@ def build_players_payload(
                 expected = None
                 drivers = None
 
-        if has_tims_rate and isinstance(expected, dict):
-            expected = align_goal_projection(expected, goal_rate_f)
+        # One lambda for both goal displays. Since 2026-12-12 the xG-augmented
+        # stat model is measurably better than the Tims rate on identical rows
+        # (Brier 0.1193 vs 0.1220, CI excludes zero), so it drives the goal
+        # projection AND the probability. The Tims rate remains the fallback
+        # when the stat bundle is unavailable.
+        if isinstance(expected, dict) and expected.get("goals") is not None:
+            try:
+                stat_lam = float(expected["goals"])
+            except (TypeError, ValueError):
+                stat_lam = goal_rate_f
+            if math.isfinite(stat_lam) and stat_lam >= 0.0:
+                goal_rate_f = stat_lam
+                goal_prob = 1.0 - math.exp(-stat_lam)
 
         gp = int(stats.get("gp", 0) or 0) if isinstance(stats, dict) else 0
         goals = int(stats.get("goals", 0) or 0) if isinstance(stats, dict) else 0

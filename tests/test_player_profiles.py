@@ -61,7 +61,7 @@ class TestPlayerProfiles(unittest.TestCase):
             self.assertAlmostEqual(out["goals"], 0.4)
 
     def test_builder_aligns_goal_columns(self):
-        """End-to-end wiring: the payload's Proj G follows the goal rate."""
+        """End-to-end wiring: the goal column and probability share the stat rate."""
         import math
         from unittest.mock import patch
 
@@ -85,13 +85,22 @@ class TestPlayerProfiles(unittest.TestCase):
             )
         p = payload["players"][0]
         e = p["expected"]
-        self.assertAlmostEqual(e["goals"], 0.449)
+        # The better model wins: the stat lambda drives both columns.
+        self.assertAlmostEqual(e["goals"], 0.388)
+        self.assertAlmostEqual(p["tonight"]["goal_rate"], 0.388)
         self.assertAlmostEqual(1 - math.exp(-e["goals"]), p["tonight"]["goal_prob"])
-        self.assertAlmostEqual(p["tonight"]["goal_prob"], 1 - math.exp(-0.449))
-        # untouched columns keep the stat bundle's values
         self.assertEqual(e["assists"], 0.301)
         self.assertEqual(e["sog"], 2.211)
-        self.assertAlmostEqual(e["points"], round(0.449 + 0.301, 3))
+        self.assertAlmostEqual(e["points"], round(0.388 + 0.301, 3))
+
+    def test_builder_falls_back_to_tims_without_bundle(self):
+        scorers = [{
+            "player": "A", "team": "BOS", "position": "C", "opponent": "MTL",
+            "live_gp": 5, "final_score": 0.3, "injury_status": None,
+            "injury_out": False, "injury_dtd": False, "injury_note": "",
+        }]
+        p = build_players_payload(slate_scorers=scorers, updated_utc="x")["players"][0]
+        self.assertAlmostEqual(p["tonight"]["goal_rate"], 0.3)
 
     def test_builder_forwards_xg_history(self):
         """The payload must hand each player's xG form to the model."""
