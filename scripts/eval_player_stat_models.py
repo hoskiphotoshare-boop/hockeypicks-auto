@@ -135,18 +135,23 @@ def build_features(df: pd.DataFrame, team: pd.DataFrame, prior: dict[tuple[int, 
     df["playerId"] = df["playerId"].astype(int)
     df["is_home"] = pd.to_numeric(df["home"], errors="coerce").fillna(0).astype(int)
     df["is_defense"] = (df["position"].astype(str).str.upper().str[:1] == "D").astype(int)
-    df = df.sort_values(["playerId", "Date"])
-    g = df.groupby("playerId", group_keys=False)
+    df = df.sort_values(["playerId", "Date"]).reset_index(drop=True)
+    # Positional index from here on: every rolling assignment below must stay
+    # row-aligned. The previous `g.apply(...).sort_index()` pattern silently
+    # misaligned `gp_season`, which shipped as a countdown (81, 80, ...) while
+    # inference fed the model real games played.
+    g = df.groupby("playerId", group_keys=False, sort=False)
     for col in ROLL_STATS:
         for w in WINDOWS:
             df[f"roll{w}_{col}"] = g[col].apply(lambda s, w=w: s.shift(1).rolling(w, min_periods=1).mean())
     for col in ["goals", "assists", "points", "sog", "toi_min"]:
         df[f"season_{col}_pg"] = (
-            g.apply(lambda x, c=col: x.groupby("Season")[c].transform(lambda s: s.shift(1).expanding().mean()))
-            .reset_index(level=0, drop=True)
-            .sort_index()
+            df.groupby(["playerId", "Season"], group_keys=False, sort=False)[col]
+            .apply(lambda s: s.shift(1).expanding().mean())
         )
-    df["gp_season"] = g.apply(lambda x: x.groupby("Season").cumcount()).reset_index(level=0, drop=True).sort_index()
+    # Games already played this season before the current one — the same
+    # quantity inference passes as ``gp_season``.
+    df["gp_season"] = df.groupby(["playerId", "Season"], sort=False).cumcount()
     df["rest_days"] = g["Date"].apply(lambda s: s.diff().dt.days.clip(0, 10)).fillna(7)
     df["is_b2b"] = (df["rest_days"] <= 1).astype(int)
 
