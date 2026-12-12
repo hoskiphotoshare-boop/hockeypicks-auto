@@ -435,6 +435,52 @@ def _poisson_interval(lam: float) -> tuple[int, int]:
     return lo, hi
 
 
+def align_goal_projection(expected: dict[str, Any], goal_rate: float) -> dict[str, Any]:
+    """Make the goal projection share the rate behind the goal probability.
+
+    ``expected['goals']`` and ``tonight['goal_rate']`` are two estimates of the
+    same quantity, fitted by different models. When they disagree the table
+    ranks a player one way and prints a probability implying the other way, so
+    the goal projection is re-based onto the Tims rate the picker already uses.
+    Assists and shots are untouched; the goal and point intervals keep their
+    fitted width and shift with the goal rate.
+    """
+    try:
+        stat_goals = float(expected.get("goals") or 0.0)
+    except (TypeError, ValueError):
+        return expected
+    if not math.isfinite(stat_goals):
+        return expected
+    lam = float(goal_rate or 0.0)
+    if not math.isfinite(lam) or lam < 0.0:
+        return expected
+    shift = lam - stat_goals
+
+    def _shift(lo_key: str, hi_key: str, point: float) -> None:
+        try:
+            lo = float(expected.get(lo_key))
+            hi = float(expected.get(hi_key))
+        except (TypeError, ValueError):
+            return
+        lo = max(0.0, math.floor(lo + shift))
+        hi = max(lo, math.ceil(hi + shift))
+        point = max(0.0, point)
+        expected[lo_key] = float(min(lo, math.floor(point)))
+        expected[hi_key] = float(max(hi, math.ceil(point)))
+
+    expected["goals"] = round(lam, 3)
+    try:
+        assists = float(expected.get("assists") or 0.0)
+    except (TypeError, ValueError):
+        assists = 0.0
+    if not math.isfinite(assists):
+        assists = 0.0
+    expected["points"] = round(lam + assists, 3)
+    _shift("goals_lo", "goals_hi", lam)
+    _shift("points_lo", "points_hi", lam + assists)
+    return expected
+
+
 def predict_expected_stats(
     rows: list[dict[str, Any]],
     stats: dict[str, Any],
@@ -644,9 +690,11 @@ def build_players_payload(
             opp = s.get("opponent")
             state = None
 
-        goal_rate = s.get("final_score", 0)
+        goal_rate = s.get("final_score")
+        has_tims_rate = False
         try:
             goal_rate_f = float(goal_rate) if goal_rate is not None else 0.0
+            has_tims_rate = math.isfinite(goal_rate_f) and goal_rate_f >= 0.0
         except (TypeError, ValueError):
             goal_rate_f = 0.0
         if not math.isfinite(goal_rate_f):
@@ -721,6 +769,9 @@ def build_players_payload(
             except Exception:
                 expected = None
                 drivers = None
+
+        if has_tims_rate and isinstance(expected, dict):
+            expected = align_goal_projection(expected, goal_rate_f)
 
         gp = int(stats.get("gp", 0) or 0) if isinstance(stats, dict) else 0
         goals = int(stats.get("goals", 0) or 0) if isinstance(stats, dict) else 0

@@ -5,6 +5,7 @@ import tempfile
 import unittest
 
 from src.player_profiles import (
+    align_goal_projection,
     build_players_payload,
     fetch_player_game_logs,
     parse_game_log_payload,
@@ -20,6 +21,77 @@ class TestPlayerProfiles(unittest.TestCase):
         p = payload["players"][0]
         import math
         self.assertAlmostEqual(p["tonight"]["goal_prob"], 1 - math.exp(-0.3))
+
+    def test_goal_projection_matches_goal_prob(self):
+        """Proj G and Goal % must be two views of one rate, not two models."""
+        import math
+
+        expected = {
+            "goals": 0.459,
+            "goals_lo": 0.0,
+            "goals_hi": 2.0,
+            "assists": 0.402,
+            "assists_lo": 0.0,
+            "assists_hi": 2.0,
+            "points": 0.861,
+            "points_lo": 0.0,
+            "points_hi": 3.0,
+            "sog": 2.51,
+        }
+        aligned = align_goal_projection(dict(expected), 0.384)
+
+        self.assertAlmostEqual(aligned["goals"], 0.384)
+        # the goal probability the site prints is 1 - exp(-rate)
+        self.assertAlmostEqual(1 - math.exp(-aligned["goals"]), 1 - math.exp(-0.384))
+        # assists are a different quantity and must not move
+        self.assertEqual(aligned["assists"], expected["assists"])
+        self.assertEqual(aligned["sog"], expected["sog"])
+        # points stay G + A
+        self.assertAlmostEqual(aligned["points"], round(0.384 + 0.402, 3))
+        # intervals still bracket their point estimate
+        self.assertLessEqual(aligned["goals_lo"], aligned["goals"])
+        self.assertGreaterEqual(aligned["goals_hi"], aligned["goals"])
+        self.assertLessEqual(aligned["points_lo"], aligned["points"])
+        self.assertGreaterEqual(aligned["points_hi"], aligned["points"])
+
+    def test_goal_projection_handles_bad_rate(self):
+        expected = {"goals": 0.4, "goals_lo": 0.0, "goals_hi": 2.0, "assists": 0.3, "points": 0.7}
+        for bad in (float("nan"), float("inf"), -1.0):
+            out = align_goal_projection(dict(expected), bad)
+            self.assertAlmostEqual(out["goals"], 0.4)
+
+    def test_builder_aligns_goal_columns(self):
+        """End-to-end wiring: the payload's Proj G follows the goal rate."""
+        import math
+        from unittest.mock import patch
+
+        scorers = [{
+            "player": "A", "team": "BOS", "position": "C", "opponent": "MTL",
+            "base_pred": 0.2, "live_gp": 5, "live_goals": 2, "live_shots": 10,
+            "live_g_gp": 0.4, "eb_live_weight_pct": 50, "def_multiplier": 1.1,
+            "final_score": 0.449, "mode": "Regular", "injury_status": None,
+            "injury_out": False, "injury_dtd": False, "injury_note": "",
+        }]
+        stat_out = {
+            "goals": 0.388, "goals_lo": 0.0, "goals_hi": 2.0,
+            "assists": 0.301, "assists_lo": 0.0, "assists_hi": 2.0,
+            "points": 0.689, "points_lo": 0.0, "points_hi": 3.0,
+            "sog": 2.211, "sog_lo": 1.0, "sog_hi": 4.0,
+            "model": "xgboost-poisson-v1",
+        }
+        with patch("src.player_profiles.predict_expected_stats", return_value=dict(stat_out)):
+            payload = build_players_payload(
+                slate_scorers=scorers, stat_bundle={"features": []}, updated_utc="x"
+            )
+        p = payload["players"][0]
+        e = p["expected"]
+        self.assertAlmostEqual(e["goals"], 0.449)
+        self.assertAlmostEqual(1 - math.exp(-e["goals"]), p["tonight"]["goal_prob"])
+        self.assertAlmostEqual(p["tonight"]["goal_prob"], 1 - math.exp(-0.449))
+        # untouched columns keep the stat bundle's values
+        self.assertEqual(e["assists"], 0.301)
+        self.assertEqual(e["sog"], 2.211)
+        self.assertAlmostEqual(e["points"], round(0.449 + 0.301, 3))
 
     def test_filter_gp_and_sort_cap(self):
         scorers = []
