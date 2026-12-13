@@ -1,0 +1,32 @@
+name: Hockeypicks Stranded Run Cleanup
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete runs stuck in the queue for over an hour
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          for WF in hockeypicks_live_loop.yml hockeypicks_health.yml hockeypicks_run.yml; do
+            echo "== $WF"
+            gh api "repos/${{ github.repository }}/actions/workflows/$WF/runs?status=queued&per_page=50" \
+              --jq '.workflow_runs[] | select((now - (.created_at|fromdateiso8601)) > 3600) | [.id, .created_at] | @tsv' \
+              | while IFS=$'\t' read -r id created; do
+                  [ -z "${id:-}" ] && continue
+                  echo "deleting run $id (queued since $created)"
+                  if gh api -X DELETE "repos/${{ github.repository }}/actions/runs/$id"; then
+                    echo "deleted $id"
+                  else
+                    echo "delete failed $id"
+                  fi
+                done
+          done
