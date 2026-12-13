@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T15:18:49.950815+00:00",
+  "updated_utc": "2026-12-13T21:19:06.364670+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-12-12T22:57:27.669066+00:00",
@@ -524,18 +524,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.495,
         "goal_prob": 0.39042909270369075,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -643,10 +643,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -746,18 +746,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.441,
         "goal_prob": 0.3566072934270438,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -766,7 +766,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.441,
         "goals_lo": 0.0,
@@ -860,15 +860,15 @@
         "state": "FUT",
         "goal_rate": 0.421,
         "goal_prob": 0.3436098985908288,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -968,18 +968,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.409,
         "goal_prob": 0.33568576767778324,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -988,7 +988,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "1",
+      "tims_group": null,
       "expected": {
         "goals": 0.409,
         "goals_lo": 0.0,
@@ -1079,18 +1079,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.398,
         "goal_prob": 0.3283379723379902,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -1099,7 +1099,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "1",
+      "tims_group": null,
       "expected": {
         "goals": 0.398,
         "goals_lo": 0.0,
@@ -1210,7 +1210,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.389,
         "goals_lo": 0.0,
@@ -1967,18 +1967,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.348,
         "goal_prob": 0.2939011237856156,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -2419,10 +2419,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -2633,18 +2633,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.327,
         "goal_prob": 0.27891625697339295,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -2653,7 +2653,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.327,
         "goals_lo": 0.0,
@@ -2747,15 +2747,15 @@
         "state": "FUT",
         "goal_rate": 0.322,
         "goal_prob": 0.2753018096700971,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -2863,10 +2863,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -2966,27 +2966,27 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.319,
         "goal_prob": 0.27312445069366176,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
-        "status": "DTD",
+        "status": null,
         "out": false,
-        "dtd": true,
-        "note": "day-to-day"
+        "dtd": false,
+        "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.319,
         "goals_lo": 0.0,
@@ -3080,15 +3080,15 @@
         "state": "FUT",
         "goal_rate": 0.318,
         "goal_prob": 0.27239721158540453,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -3188,18 +3188,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.314,
         "goal_prob": 0.26948097184057507,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -3208,7 +3208,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.314,
         "goals_lo": 0.0,
@@ -3299,18 +3299,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.312,
         "goal_prob": 0.26801847177168736,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -3418,10 +3418,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -3529,10 +3529,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -3635,15 +3635,15 @@
         "state": "FUT",
         "goal_rate": 0.306,
         "goal_prob": 0.26361338054389993,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -3743,18 +3743,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.304,
         "goal_prob": 0.2621391335494089,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -4195,10 +4195,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -4496,15 +4496,15 @@
         "state": "FUT",
         "goal_rate": 0.277,
         "goal_prob": 0.24194550288949168,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -4604,18 +4604,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.276,
         "goal_prob": 0.24118706923875866,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -4826,18 +4826,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.265,
         "goal_prob": 0.23279405002414433,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -5048,18 +5048,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.254,
         "goal_prob": 0.22430819795352397,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -5278,10 +5278,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -5944,10 +5944,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -6166,10 +6166,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -6269,18 +6269,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.23,
         "goal_prob": 0.20546639749666595,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -6289,7 +6289,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.23,
         "goals_lo": 0.0,
@@ -6380,18 +6380,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.225,
         "goal_prob": 0.20148378124062294,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -6824,18 +6824,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.219,
         "goal_prob": 0.19667828184637348,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -6935,18 +6935,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.215,
         "goal_prob": 0.19345855982267313,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -7046,18 +7046,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.213,
         "goal_prob": 0.19184386278351162,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -7276,10 +7276,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -7399,7 +7399,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.201,
         "goals_lo": 0.0,
@@ -7498,10 +7498,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -7715,15 +7715,15 @@
         "state": "FUT",
         "goal_rate": 0.199,
         "goal_prob": 0.1804501066670744,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -7937,15 +7937,15 @@
         "state": "FUT",
         "goal_rate": 0.197,
         "goal_prob": 0.17880936668734204,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -7954,7 +7954,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "3",
       "expected": {
         "goals": 0.197,
         "goals_lo": 0.0,
@@ -8156,18 +8156,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.193,
         "goal_prob": 0.17551802586089182,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -8176,7 +8176,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.193,
         "goals_lo": 0.0,
@@ -8267,18 +8267,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.192,
         "goal_prob": 0.17469313150831767,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -8497,10 +8497,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -8714,15 +8714,15 @@
         "state": "FUT",
         "goal_rate": 0.189,
         "goal_prob": 0.17221349330526636,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -8936,15 +8936,15 @@
         "state": "FUT",
         "goal_rate": 0.186,
         "goal_prob": 0.16972640501806735,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -8953,7 +8953,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.186,
         "goals_lo": 0.0,
@@ -9274,10 +9274,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -9286,7 +9286,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "3",
       "expected": {
         "goals": 0.182,
         "goals_lo": 0.0,
@@ -9377,18 +9377,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.182,
         "goal_prob": 0.1663986595842647,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -9718,10 +9718,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -9935,15 +9935,15 @@
         "state": "FUT",
         "goal_rate": 0.177,
         "goal_prob": 0.16222021547700616,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -10162,10 +10162,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -10396,7 +10396,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.173,
         "goals_lo": 0.0,
@@ -10691,18 +10691,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.165,
         "goal_prob": 0.15210629591208413,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -10802,18 +10802,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.162,
         "goal_prob": 0.14955879545976702,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -10916,15 +10916,15 @@
         "state": "FUT",
         "goal_rate": 0.162,
         "goal_prob": 0.14955879545976702,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -11246,18 +11246,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.154,
         "goal_prob": 0.1427279789885425,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -11266,7 +11266,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.154,
         "goals_lo": 0.0,
@@ -11468,18 +11468,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.15,
         "goal_prob": 0.1392920235749422,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -11488,7 +11488,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.15,
         "goals_lo": 0.0,
@@ -11579,18 +11579,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.146,
         "goal_prob": 0.1358422968153572,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -11804,15 +11804,15 @@
         "state": "FUT",
         "goal_rate": 0.143,
         "goal_prob": 0.133245931104511,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -12253,10 +12253,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -12356,18 +12356,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.135,
         "goal_prob": 0.12628408831196558,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -12475,10 +12475,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -12692,15 +12692,15 @@
         "state": "FUT",
         "goal_rate": 0.127,
         "goal_prob": 0.11926632740284304,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -12800,18 +12800,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.125,
         "goal_prob": 0.11750309741540454,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -12820,7 +12820,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.125,
         "goals_lo": 0.0,
@@ -13022,18 +13022,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.124,
         "goal_prob": 0.1166201591172491,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -13133,18 +13133,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.123,
         "goal_prob": 0.1157363374391791,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -13474,10 +13474,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -13696,10 +13696,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -13799,18 +13799,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.116,
         "goal_prob": 0.10952477670252736,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -13918,10 +13918,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -14021,18 +14021,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.115,
         "goal_prob": 0.10863385609316867,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -14041,7 +14041,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.115,
         "goals_lo": 0.0,
@@ -14132,18 +14132,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.115,
         "goal_prob": 0.10863385609316867,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -14246,15 +14246,15 @@
         "state": "FUT",
         "goal_rate": 0.115,
         "goal_prob": 0.10863385609316867,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -14575,10 +14575,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -14789,18 +14789,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.105,
         "goal_prob": 0.09967547741373439,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -15458,15 +15458,15 @@
         "state": "FUT",
         "goal_rate": 0.094,
         "goal_prob": 0.08971723775923302,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -15569,15 +15569,15 @@
         "state": "FUT",
         "goal_rate": 0.094,
         "goal_prob": 0.08971723775923302,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -15677,18 +15677,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.092,
         "goal_prob": 0.08789485045490963,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -15902,15 +15902,15 @@
         "state": "FUT",
         "goal_rate": 0.087,
         "goal_prob": 0.08332290436684775,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -16240,10 +16240,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -16454,18 +16454,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.077,
         "goal_prob": 0.07411014639350466,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -16597,117 +16597,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.335,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8476854,
-      "name": "Hampus Lindholm",
-      "team": "BOS",
-      "position": "D",
-      "gp": 31,
-      "goals": 1,
-      "assists": 5,
-      "points": 6,
-      "sog": 39,
-      "toi_pg": 20.383,
-      "pp_points": 1,
-      "gpg": 0.03225806451612903,
-      "ppg": 0.1935483870967742,
-      "sog_pg": 1.2580645161290323,
-      "last6": [
-        {
-          "date": "2026-11-29",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "19:50"
-        },
-        {
-          "date": "2026-12-01",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "19:27"
-        },
-        {
-          "date": "2026-12-05",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "17:53"
-        },
-        {
-          "date": "2026-12-08",
-          "opp": "FLA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "17:55"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "TBL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "22:08"
-        },
-        {
-          "date": "2026-12-12",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "19:44"
-        }
-      ],
-      "tonight": {
-        "opp": "CAR",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.075,
-        "goal_prob": 0.07225651367144714,
-        "def_multiplier": 0.906,
-        "goalie": {
-          "team": "CAR",
-          "goalie_name": "Pyotr Kochetkov",
-          "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.075,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.208,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.511,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.283,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -17012,15 +16901,15 @@
         "state": "FUT",
         "goal_rate": 0.072,
         "goal_prob": 0.06946910418879426,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -17158,117 +17047,6 @@
       }
     },
     {
-      "id": 8475171,
-      "name": "Oliver Ekman-Larsson",
-      "team": "TOR",
-      "position": "D",
-      "gp": 30,
-      "goals": 0,
-      "assists": 3,
-      "points": 3,
-      "sog": 26,
-      "toi_pg": 18.897,
-      "pp_points": 1,
-      "gpg": 0.0,
-      "ppg": 0.1,
-      "sog_pg": 0.8666666666666667,
-      "last6": [
-        {
-          "date": "2026-11-23",
-          "opp": "NYI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "21:04"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "22:21"
-        },
-        {
-          "date": "2026-11-28",
-          "opp": "PIT",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "19:54"
-        },
-        {
-          "date": "2026-11-30",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "20:02"
-        },
-        {
-          "date": "2026-12-03",
-          "opp": "FLA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "18:48"
-        },
-        {
-          "date": "2026-12-05",
-          "opp": "CAR",
-          "g": 0,
-          "a": 2,
-          "p": 2,
-          "sog": 0,
-          "toi": "20:20"
-        }
-      ],
-      "tonight": {
-        "opp": "ANA",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.071,
-        "goal_prob": 0.06853810787240788,
-        "def_multiplier": 1.02,
-        "goalie": {
-          "team": "ANA",
-          "goalie_name": "Lukas Dostal",
-          "name_clean": "lukas dostal",
-          "confirmation": "Expected",
-          "sv_pct": 0.847,
-          "gaa": 4.05,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.071,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.287,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.402,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.358,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
       "id": 8477369,
       "name": "Carson Soucy",
       "team": "CBJ",
@@ -17350,10 +17128,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -17567,15 +17345,15 @@
         "state": "FUT",
         "goal_rate": 0.063,
         "goal_prob": 0.06105652631086678,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -18127,10 +17905,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -18230,18 +18008,18 @@
       "tonight": {
         "opp": "BOS",
         "home": true,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.055,
         "goal_prob": 0.05351485204651618,
-        "def_multiplier": 1.001,
+        "def_multiplier": 1.002,
         "goalie": {
           "team": "BOS",
           "goalie_name": "Michael DiPietro",
           "name_clean": "michael dipietro",
-          "confirmation": "Expected",
-          "sv_pct": 0.925,
-          "gaa": 2.1,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.92,
+          "gaa": 2.26,
+          "details": "DiPietro will start Sunday in Carolina. "
         }
       },
       "injury": {
@@ -18341,18 +18119,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.052,
         "goal_prob": 0.05067113315711047,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -18455,15 +18233,15 @@
         "state": "FUT",
         "goal_rate": 0.044,
         "goal_prob": 0.04304604252695332,
-        "def_multiplier": 1.031,
+        "def_multiplier": 1.032,
         "goalie": {
           "team": "CBJ",
           "goalie_name": "Jet Greaves",
           "name_clean": "jet greaves",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.892,
           "gaa": 3.14,
-          "details": ""
+          "details": "Greaves will start Sunday in New York. "
         }
       },
       "injury": {
@@ -18563,18 +18341,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.043,
         "goal_prob": 0.04208860993296937,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
@@ -18784,10 +18562,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -19117,10 +18895,10 @@
           "team": "NYR",
           "goalie_name": "Dylan Garand",
           "name_clean": "dylan garand",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.899,
           "gaa": 2.76,
-          "details": ""
+          "details": "Garand will start Sunday vs. the Blue Jackets. "
         }
       },
       "injury": {
@@ -19220,18 +18998,18 @@
       "tonight": {
         "opp": "CAR",
         "home": false,
-        "state": "FUT",
+        "state": "OFF",
         "goal_rate": 0.019,
         "goal_prob": 0.018820637757194003,
-        "def_multiplier": 0.906,
+        "def_multiplier": 0.905,
         "goalie": {
           "team": "CAR",
           "goalie_name": "Pyotr Kochetkov",
           "name_clean": "pyotr kochetkov",
-          "confirmation": "Expected",
-          "sv_pct": 0.913,
-          "gaa": 1.78,
-          "details": ""
+          "confirmation": "Confirmed",
+          "sv_pct": 0.914,
+          "gaa": 1.76,
+          "details": "Kochetkov will start Sunday vs. the Bruins. "
         }
       },
       "injury": {
