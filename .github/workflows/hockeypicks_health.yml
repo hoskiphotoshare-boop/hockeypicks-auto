@@ -8,6 +8,9 @@ on:
 permissions:
   contents: read
   issues: write
+  # Needed by the stale-data backstop below: GitHub allows GITHUB_TOKEN to
+  # trigger workflow_dispatch runs, unlike push-style events.
+  actions: write
 
 concurrency:
   group: hockeypicks-health
@@ -54,6 +57,35 @@ jobs:
           if [ -n "$NUM" ]; then
             gh issue close "$NUM" --comment "Data freshness restored."
           fi
+
+      - name: Backstop live refresh when stale
+        if: steps.health.outputs.status != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # Nothing needs refreshing between midnight and noon ET.
+          HOUR_ET=$(TZ=America/New_York date +%H)
+          if [ "$HOUR_ET" -lt 12 ]; then
+            echo "Outside the game window (${HOUR_ET}:xx ET); not dispatching."
+            exit 0
+          fi
+
+          # A run that has been queued for hours with no jobs is stranded, not
+          # active. Treating it as active is what silenced the live loop from
+          # 2026-12-07 to 2026-12-12, so only recent queued runs block here.
+          CUTOFF=$(date -u -d '20 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+          ACTIVE=$(gh api \
+            "repos/${GITHUB_REPOSITORY}/actions/workflows/hockeypicks_live_loop.yml/runs?per_page=10" \
+            | jq --arg cutoff "$CUTOFF" \
+              '[.workflow_runs[] | select(.status == "in_progress" or .status == "waiting" or (.status == "queued" and .created_at > $cutoff))] | length')
+          if [ "$ACTIVE" != "0" ]; then
+            echo "Live loop already active (${ACTIVE}); not dispatching."
+            exit 0
+          fi
+
+          gh workflow run hockeypicks_live_loop.yml --ref main -f once=true -f dry_run=false
+          echo "Dispatched a backstop live refresh; the next check should pass."
 
       - name: Fail When Stale
         if: steps.health.outputs.status != '0'
