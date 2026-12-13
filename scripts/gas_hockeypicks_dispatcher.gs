@@ -36,6 +36,11 @@ var HP_CONFIG = {
   postStartMaxLagMs: 180 * 60 * 1000,
   liveRefreshMs: 35 * 60 * 1000,
   liveRetryCooldownMs: 20 * 60 * 1000,
+  // A `queued` run normally starts within a minute. GitHub occasionally strands
+  // one with no jobs at all (two did on 2026-12-07 and sat queued for five
+  // days). Ignoring stale queue entries prevents one from suppressing every
+  // live refresh indefinitely.
+  staleQueuedRunMinutes: 20,
   pagesDataUrl: "https://hoskiphotoshare-boop.github.io/hockeypicks-auto/data.json",
   rawDataUrl: "https://raw.githubusercontent.com/hoskiphotoshare-boop/hockeypicks-auto/main/docs/data.json"
 };
@@ -988,13 +993,20 @@ function hpFormatWaveStatus_(cache, nowMs) {
 }
 
 /**
- * Checks whether a workflow currently has an `in_progress` or `queued` run.
+ * Checks whether a workflow currently has a run that is genuinely active.
+ *
+ * A `queued` run only counts while it is younger than `staleQueuedRunMinutes`.
+ * GitHub can strand a dispatched run in the queue with zero jobs — two did on
+ * 2026-12-07 and stayed `queued` for five days. Because this check gated both
+ * the 15-minute live slots and the dynamic puck-drop waves, those zombies
+ * suppressed every refresh from 7:00 PM onward and left docs/data.json stale
+ * mid-game while the health check failed hourly.
  */
 function hpCheckWorkflowActive_(workflowFile, token) {
   var url = "https://api.github.com/repos/" +
     HP_CONFIG.owner + "/" + HP_CONFIG.repo +
     "/actions/workflows/" + encodeURIComponent(workflowFile) +
-    "/runs?per_page=5";
+    "/runs?per_page=20";
 
   var resp = UrlFetchApp.fetch(url, {
     method: "get",
@@ -1017,15 +1029,32 @@ function hpCheckWorkflowActive_(workflowFile, token) {
 
   var parsed = JSON.parse(resp.getContentText());
   var runs = parsed.workflow_runs || [];
+  var nowMs = Date.now();
+  var queuedCutoffMs = HP_CONFIG.staleQueuedRunMinutes * 60 * 1000;
   for (var i = 0; i < runs.length; i++) {
     var st = runs[i].status;
-    if (st === "in_progress" || st === "queued" || st === "waiting") {
+    if (st === "in_progress" || st === "waiting") {
       return {
         ok: true,
         active: true,
         runId: runs[i].id,
         runStatus: st
       };
+    }
+    if (st === "queued") {
+      var createdMs = Date.parse(runs[i].created_at || "");
+      // Missing timestamps stay conservative; only a provably old queue entry
+      // is ignored.
+      if (!isFinite(createdMs) || (nowMs - createdMs) < queuedCutoffMs) {
+        return {
+          ok: true,
+          active: true,
+          runId: runs[i].id,
+          runStatus: st
+        };
+      }
+      Logger.log("Ignoring stranded queued run " + runs[i].id +
+        " (queued " + Math.round((nowMs - createdMs) / 60000) + " min)");
     }
   }
   return { ok: true, active: false };
