@@ -737,8 +737,80 @@
           "injury_out": false
         }
       },
-      "settled": false,
-      "results": null,
+      "settled": true,
+      "results": {
+        "hits_of_3": 2,
+        "total_picks": 3,
+        "group_hits": {
+          "1": {
+            "player": "Cutter Gauthier",
+            "team": "ANA",
+            "goals": 1,
+            "scored": true
+          },
+          "2": {
+            "player": "Jackson Blake",
+            "team": "CAR",
+            "goals": 1,
+            "scored": true
+          },
+          "3": {
+            "player": "Stian Solberg",
+            "team": "ANA",
+            "goals": 0,
+            "scored": false
+          }
+        },
+        "group_random_probs": {
+          "1": 0.4167,
+          "2": 0.2667,
+          "3": 0.0
+        },
+        "player_goals": {
+          "Cutter Gauthier": 1,
+          "Jimmy Snuggerud": 1,
+          "Beckett Sennecke": 0,
+          "Sebastian Aho": 0,
+          "Jake Guentzel": 1,
+          "Auston Matthews": 1,
+          "Andrei Svechnikov": 0,
+          "William Nylander": 0,
+          "Alexis Lafreniere": 0,
+          "Mika Zibanejad": 0,
+          "John Tavares": 0,
+          "Brayden Point": 2,
+          "Jackson Blake": 1,
+          "Logan Stankoven": 1,
+          "J.T. Miller": 0,
+          "Kirill Marchenko": 0,
+          "Jack Roslovic": 1,
+          "Nikolaj Ehlers": 0,
+          "Tye Kartye": 0,
+          "Seth Jarvis": 0,
+          "Casey Mittelstadt": 0,
+          "Fraser Minten": 0,
+          "Judd Caulfield": 1,
+          "Lucas Mercuri": 0,
+          "Darren Raddysh": 0,
+          "Noah Laba": 0,
+          "Zemgus Girgensons": 0,
+          "Stian Solberg": 0,
+          "Sean Walker": 0,
+          "Tristan Luneau": 0,
+          "Victor Hedman": 0,
+          "Denton Mateychuk": 0,
+          "Logan Mailloux": 0,
+          "Mark Kastelic": 0,
+          "Alexander Nikishin": 0,
+          "Colton Parayko": 0,
+          "Ivan Provorov": 0,
+          "Jalen Chatfield": 0,
+          "Vladislav Gavrikov": 0,
+          "Isac Lundestr\u00f6m": 0,
+          "Sean Durzi": 0,
+          "Ivan Ivan": 0
+        }
+      },
       "timing": {
         "decision": "SELECT_NOW",
         "basis": "now",
@@ -824,7 +896,8 @@
           "lock_et": "1:00 PM ET",
           "selection_wave": 1
         }
-      ]
+      ],
+      "settled_et": "2026-12-13 11:14 PM ET"
     },
     {
       "date": "2026-12-12",
@@ -19681,25 +19754,25 @@
   ],
   "summary": {
     "total_days_logged": 26,
-    "settled_days": 25,
-    "pending_days": 1,
-    "ai_hits": 24,
-    "ai_possible": 75,
-    "ai_hit_rate_pct": 32.0,
+    "settled_days": 26,
+    "pending_days": 0,
+    "ai_hits": 26,
+    "ai_possible": 78,
+    "ai_hit_rate_pct": 33.3,
     "random_expected_pct": 22.4,
-    "hit_1plus_days": 16,
-    "hit_2plus_days": 6,
+    "hit_1plus_days": 17,
+    "hit_2plus_days": 7,
     "sweep_3_days": 2,
     "group_hit_rates": {
-      "1": 48.0,
-      "2": 28.0,
-      "3": 20.0
+      "1": 50.0,
+      "2": 30.8,
+      "3": 19.2
     },
     "days": [
       {
         "date": "2026-12-13",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "SELECT_NOW",
           "basis": "now",
@@ -19786,25 +19859,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 2,
         "picks": {
           "1": {
             "player": "Cutter Gauthier",
             "team": "ANA",
             "score": 0.64,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Jackson Blake",
             "team": "CAR",
             "score": 0.396,
-            "scored": null
+            "scored": true
           },
           "3": {
             "player": "Stian Solberg",
             "team": "ANA",
             "score": 0.182,
-            "scored": null
+            "scored": false
           }
         }
       },
@@ -22082,7 +22155,7 @@
       {
         "date": "2026-12-13",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "SELECT_NOW",
           "basis": "now",
@@ -22169,25 +22242,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 2,
         "picks": {
           "1": {
             "player": "Cutter Gauthier",
             "team": "ANA",
             "score": 0.64,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Jackson Blake",
             "team": "CAR",
             "score": 0.396,
-            "scored": null
+            "scored": true
           },
           "3": {
             "player": "Stian Solberg",
             "team": "ANA",
             "score": 0.182,
-            "scored": null
+            "scored": false
           }
         }
       },

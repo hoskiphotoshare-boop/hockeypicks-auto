@@ -2,8 +2,8 @@
   "meta": {
     "status": "live",
     "run_mode": "infer",
-    "updated_utc": "2026-12-14 03:38:50 UTC",
-    "updated_et": "2026-12-13 10:38 PM ET",
+    "updated_utc": "2026-12-14 04:14:54 UTC",
+    "updated_et": "2026-12-13 11:14 PM ET",
     "today_date": "2026-12-13",
     "nhl_season": "20262027",
     "nhl_season_label": "2026-27",
@@ -80,25 +80,25 @@
   },
   "tims_history": {
     "total_days_logged": 26,
-    "settled_days": 25,
-    "pending_days": 1,
-    "ai_hits": 24,
-    "ai_possible": 75,
-    "ai_hit_rate_pct": 32.0,
+    "settled_days": 26,
+    "pending_days": 0,
+    "ai_hits": 26,
+    "ai_possible": 78,
+    "ai_hit_rate_pct": 33.3,
     "random_expected_pct": 22.4,
-    "hit_1plus_days": 16,
-    "hit_2plus_days": 6,
+    "hit_1plus_days": 17,
+    "hit_2plus_days": 7,
     "sweep_3_days": 2,
     "group_hit_rates": {
-      "1": 48.0,
-      "2": 28.0,
-      "3": 20.0
+      "1": 50.0,
+      "2": 30.8,
+      "3": 19.2
     },
     "days": [
       {
         "date": "2026-12-13",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "SELECT_NOW",
           "basis": "now",
@@ -185,25 +185,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 2,
         "picks": {
           "1": {
             "player": "Cutter Gauthier",
             "team": "ANA",
             "score": 0.64,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Jackson Blake",
             "team": "CAR",
             "score": 0.396,
-            "scored": null
+            "scored": true
           },
           "3": {
             "player": "Stian Solberg",
             "team": "ANA",
             "score": 0.182,
-            "scored": null
+            "scored": false
           }
         }
       },
@@ -2481,7 +2481,7 @@
       {
         "date": "2026-12-13",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "SELECT_NOW",
           "basis": "now",
@@ -2568,25 +2568,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 2,
         "picks": {
           "1": {
             "player": "Cutter Gauthier",
             "team": "ANA",
             "score": 0.64,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Jackson Blake",
             "team": "CAR",
             "score": 0.396,
-            "scored": null
+            "scored": true
           },
           "3": {
             "player": "Stian Solberg",
             "team": "ANA",
             "score": 0.182,
-            "scored": null
+            "scored": false
           }
         }
       },
@@ -3305,7 +3305,7 @@
       "wave": 4,
       "wave_et": "8:00 PM ET",
       "goals": 2,
-      "game_state": "CRIT"
+      "game_state": "FINAL"
     },
     {
       "player": "Jackson Blake",
@@ -3375,7 +3375,7 @@
       "wave": 4,
       "wave_et": "8:00 PM ET",
       "goals": 1,
-      "game_state": "CRIT"
+      "game_state": "FINAL"
     },
     {
       "player": "Jimmy Snuggerud",
@@ -3385,13 +3385,13 @@
       "wave": 4,
       "wave_et": "8:00 PM ET",
       "goals": 1,
-      "game_state": "CRIT"
+      "game_state": "FINAL"
     }
   ],
   "tims_scoreboard_meta": {
     "date": "2026-12-13",
     "previous_day": false,
-    "all_final": false,
+    "all_final": true,
     "scorers": 10,
     "goals": 12
   },
@@ -4489,7 +4489,7 @@
       "is_today": true,
       "start_time_utc": "2026-12-14T01:00:00Z",
       "start_time_et": "8:00 PM ET",
-      "game_state": "CRIT",
+      "game_state": "FINAL",
       "game_type": 2,
       "away": "TBL",
       "home": "STL",
@@ -5326,23 +5326,23 @@
   "playoff_series": [],
   "calls_summary": {
     "calls": 138,
-    "graded": 132,
-    "open": 6,
-    "wins": 85,
+    "graded": 133,
+    "open": 5,
+    "wins": 86,
     "losses": 47,
-    "win_rate": 0.6439393939393939,
-    "brier": 0.2222606439393939,
+    "win_rate": 0.6466165413533834,
+    "brier": 0.2221943533834586,
     "current_streak": {
       "type": "W",
-      "n": 4
+      "n": 5
     },
     "by_confidence": {
       "50-55": {
-        "calls": 39,
-        "n": 39,
-        "wins": 21,
+        "calls": 40,
+        "n": 40,
+        "wins": 22,
         "losses": 18,
-        "win_rate": 0.5384615384615384
+        "win_rate": 0.55
       },
       "55-60": {
         "calls": 39,
@@ -5493,11 +5493,11 @@
         "home_prob": 0.462,
         "kickoff": "2026-12-14T01:00:00Z",
         "snapshot_at": "2026-12-12T05:02:43.244228+00:00",
-        "status": "open",
+        "status": "graded",
         "closing_prob": 0.52,
-        "result": null,
-        "final_score": null,
-        "graded_at": null,
+        "result": "win",
+        "final_score": "7-2",
+        "graded_at": "2026-12-14T04:14:38.279539+00:00",
         "closing_at": "2026-12-14T00:41:30.864035+00:00"
       },
       {
@@ -5517,7 +5517,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-14T03:38:37.303189+00:00"
+        "closing_at": "2026-12-14T04:14:38.279539+00:00"
       },
       {
         "id": 2026020532,
@@ -5536,7 +5536,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-14T03:38:37.303189+00:00"
+        "closing_at": "2026-12-14T04:14:38.279539+00:00"
       },
       {
         "id": 2026020533,
@@ -5555,7 +5555,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-14T03:38:37.303189+00:00"
+        "closing_at": "2026-12-14T04:14:38.279539+00:00"
       },
       {
         "id": 2026020534,
@@ -5574,7 +5574,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-14T03:38:37.303189+00:00"
+        "closing_at": "2026-12-14T04:14:38.279539+00:00"
       },
       {
         "id": 2026020535,
@@ -5593,7 +5593,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2026-12-14T03:38:37.303189+00:00"
+        "closing_at": "2026-12-14T04:14:38.279539+00:00"
       }
     ]
   },
@@ -5724,11 +5724,11 @@
       "home_prob": 0.462,
       "kickoff": "2026-12-14T01:00:00Z",
       "snapshot_at": "2026-12-12T05:02:43.244228+00:00",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.52,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "win",
+      "final_score": "7-2",
+      "graded_at": "2026-12-14T04:14:38.279539+00:00",
       "closing_at": "2026-12-14T00:41:30.864035+00:00"
     },
     {
@@ -5748,7 +5748,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-14T03:38:37.303189+00:00"
+      "closing_at": "2026-12-14T04:14:38.279539+00:00"
     },
     {
       "id": 2026020532,
@@ -5767,7 +5767,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-14T03:38:37.303189+00:00"
+      "closing_at": "2026-12-14T04:14:38.279539+00:00"
     },
     {
       "id": 2026020533,
@@ -5786,7 +5786,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-14T03:38:37.303189+00:00"
+      "closing_at": "2026-12-14T04:14:38.279539+00:00"
     },
     {
       "id": 2026020534,
@@ -5805,7 +5805,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-14T03:38:37.303189+00:00"
+      "closing_at": "2026-12-14T04:14:38.279539+00:00"
     },
     {
       "id": 2026020535,
@@ -5824,7 +5824,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-14T03:38:37.303189+00:00"
+      "closing_at": "2026-12-14T04:14:38.279539+00:00"
     }
   ],
   "tims_board_players": [
