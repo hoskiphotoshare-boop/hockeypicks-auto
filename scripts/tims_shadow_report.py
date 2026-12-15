@@ -7,8 +7,14 @@ can be reconstructed from the same frozen pre-lock snapshot:
 
 - ``model``     shipped XGB + EB + defense multiplier
 - ``blend_50``  0.5 x prior-season goals/GP + 0.5 x model
+- ``model_eb``  0.5 x model + 0.5 x empirical-Bayes rate (challenger)
 - ``emp_blend`` (prior goals + live goals + 1.4) / (prior GP + live GP + 10)
 - ``prior_gp``  prior-season goals/GP (model fallback for no prior sample)
+
+``model_eb`` was added on :data:`CHALLENGER_REGISTRATION`; its row is scored on
+the full window for comparability, but the readiness counter for that strategy
+starts at its registration date so a mid-window addition cannot inherit days it
+was not around for.
 
 Grading uses the frozen ``results.player_goals`` map (goals per player on the
 slate), so no post-lock information enters the picks. The report also checks
@@ -28,8 +34,11 @@ from pathlib import Path
 from typing import Any
 
 DEFAULT_DAYS = 30
-STRATEGIES = ("model", "blend_50", "emp_blend", "prior_gp")
+STRATEGIES = ("model", "blend_50", "model_eb", "emp_blend", "prior_gp")
 REQUIRED_FIELDS = ("model_score", "prior_goals_per_game", "prior_gp", "prior_goals")
+# Strategies added after the shadow began cannot claim the earlier days as
+# evidence. Their readiness clock starts on the registration date.
+CHALLENGER_REGISTRATION = {"model_eb": "2026-12-15"}
 
 
 def _score(strategy: str, c: dict[str, Any]) -> float:
@@ -46,6 +55,8 @@ def _score(strategy: str, c: dict[str, Any]) -> float:
         return prior_rate if prior_rate is not None else model
     if strategy == "blend_50":
         return 0.5 * (prior_rate if prior_rate is not None else model) + 0.5 * model
+    if strategy == "model_eb":
+        return 0.5 * model + 0.5 * _neutral(c)
     if strategy == "emp_blend":
         return (prior_goals + live_goals + 1.4) / (prior_gp + live_gp + 10.0)
     raise ValueError(strategy)
@@ -131,6 +142,15 @@ def summarize(history: dict[str, Any], days: int = DEFAULT_DAYS) -> dict[str, An
             instrumentation_start = str(day.get("date"))
             break
     ready = len(window) >= days and days > 0
+    challengers: dict[str, Any] = {}
+    for name, registered in CHALLENGER_REGISTRATION.items():
+        scored = [r for r in rows if str(r.get("date") or "") >= registered]
+        challengers[name] = {
+            "registered": registered,
+            "days": len(scored),
+            "days_required": days,
+            "eligible": days > 0 and len(scored) >= days,
+        }
     note = None
     if not ready:
         if instrumentation_start:
@@ -150,6 +170,7 @@ def summarize(history: dict[str, Any], days: int = DEFAULT_DAYS) -> dict[str, An
         "remaining_days": max(0, days - len(window)) if days > 0 else 0,
         "instrumentation_start": instrumentation_start,
         "note": note,
+        "challengers": challengers,
         "summary": summary,
         "days": rows,
     }
@@ -158,6 +179,7 @@ def summarize(history: dict[str, Any], days: int = DEFAULT_DAYS) -> dict[str, An
 LABELS = {
     "model": "Model (shipped)",
     "blend_50": "50/50 prior + model",
+    "model_eb": "50/50 model + empirical Bayes",
     "emp_blend": "Empirical Bayes (2-line)",
     "prior_gp": "Prior-season G/GP",
     "shipped_actual": "Shipped ticket (control)",
@@ -180,6 +202,13 @@ def to_markdown(report: dict[str, Any]) -> str:
             f"| {label} | {s['hit_1plus_pct']:.1f}% | {s['hit_2plus_pct']:.1f}% | "
             f"{s['sweep_3_pct']:.1f}% | {s['mean_hits']:.3f} | {s['expected_points_per_day']:.2f} |"
         )
+    challengers = report.get("challengers") or {}
+    if challengers:
+        lines.append("")
+        for name, meta in challengers.items():
+            label = LABELS.get(name, name)
+            state = "eligible" if meta.get("eligible") else f"{meta.get('days', 0)}/{meta.get('days_required', 30)} days"
+            lines.append(f"- {label}: pre-registered {meta.get('registered', '—')} — {state}")
     lines += [
         "",
         "Picks are reconstructed from the frozen pre-lock candidate pool and graded against the "

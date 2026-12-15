@@ -52,8 +52,17 @@ class TimsShadowReportTests(unittest.TestCase):
         self.assertEqual(report["summary"]["prior_gp"]["mean_hits"], 1.0)
         self.assertEqual(report["summary"]["prior_gp"]["expected_points_per_day"], 10.0)
         self.assertEqual(report["summary"]["blend_50"]["mean_hits"], 1.0)
+        # model_eb = 0.5*model + 0.5*EB. It agrees with blend_50 on groups 1-2
+        # but prefers F's model/EB mix over E on group 3 (tie broken by neutral
+        # rate under blend_50).
+        row = report["days"][0]
+        self.assertEqual(row["picks"]["model_eb"], ["A", "C", "F"])
+        self.assertEqual(row["picks"]["blend_50"], ["A", "C", "E"])
+        self.assertEqual(report["summary"]["model_eb"]["mean_hits"], 1.0)
+        self.assertIn("model_eb", report["summary"])
         md = to_markdown(report)
         self.assertIn("| Model (shipped)", md)
+        self.assertIn("50/50 model + empirical Bayes", md)
         self.assertIn("Window:", md)
         self.assertIn("E[pts/day]", md)
         # The shipped ticket is carried through when hits_of_3 exists.
@@ -86,6 +95,23 @@ class TimsShadowReportTests(unittest.TestCase):
         self.assertEqual(report["instrumentation_start"], "2026-11-27")
         self.assertIn("2026-11-27", report["note"])
         self.assertIn("first capture", report["note"])
+
+    def test_challenger_clock_starts_at_registration(self) -> None:
+        day = _day(
+            "2026-12-15",
+            {
+                "1": [_cand("A", 0.4, 0.5, 6)],
+                "2": [_cand("C", 0.3, 0.3, 3)],
+                "3": [_cand("E", 0.2, 0.2, 1)],
+            },
+            {"A": 1, "C": 1, "E": 0},
+        )
+        report = summarize({"days": [day]}, days=1)
+        meta = report["challengers"]["model_eb"]
+        self.assertEqual(meta["registered"], "2026-12-15")
+        self.assertEqual(meta["days"], 1)
+        self.assertTrue(meta["eligible"])
+        self.assertIn("pre-registered 2026-12-15", to_markdown(report))
 
     def test_ready_when_window_is_full(self) -> None:
         day = _day(

@@ -1,56 +1,72 @@
 {
-  "generated_utc": "2026-12-15 11:02 UTC",
+  "generated_utc": "2026-12-15 20:17 UTC",
   "window_days_requested": 30,
-  "eligible_days": 17,
+  "eligible_days": 18,
   "window": {
     "start": "2026-11-27",
-    "end": "2026-12-13",
-    "days": 17
+    "end": "2026-12-14",
+    "days": 18
   },
   "ready": false,
-  "remaining_days": 13,
+  "remaining_days": 12,
   "instrumentation_start": "2026-11-27",
   "note": "Eligible days are counted from 2026-11-27, the first capture with frozen prior-season inputs. Earlier settled days predate that instrumentation and cannot be reconstructed without post-lock information.",
+  "challengers": {
+    "model_eb": {
+      "registered": "2026-12-15",
+      "days": 0,
+      "days_required": 30,
+      "eligible": false
+    }
+  },
   "summary": {
     "model": {
-      "days": 17,
-      "hit_1plus_pct": 64.71,
-      "hit_2plus_pct": 23.53,
-      "sweep_3_pct": 5.88,
-      "mean_hits": 0.941,
-      "expected_points_per_day": 14.41
+      "days": 18,
+      "hit_1plus_pct": 61.11,
+      "hit_2plus_pct": 22.22,
+      "sweep_3_pct": 5.56,
+      "mean_hits": 0.889,
+      "expected_points_per_day": 13.61
     },
     "blend_50": {
-      "days": 17,
-      "hit_1plus_pct": 76.47,
-      "hit_2plus_pct": 23.53,
-      "sweep_3_pct": 5.88,
-      "mean_hits": 1.059,
-      "expected_points_per_day": 15.59
+      "days": 18,
+      "hit_1plus_pct": 72.22,
+      "hit_2plus_pct": 22.22,
+      "sweep_3_pct": 5.56,
+      "mean_hits": 1.0,
+      "expected_points_per_day": 14.72
+    },
+    "model_eb": {
+      "days": 18,
+      "hit_1plus_pct": 66.67,
+      "hit_2plus_pct": 22.22,
+      "sweep_3_pct": 5.56,
+      "mean_hits": 0.944,
+      "expected_points_per_day": 14.17
     },
     "emp_blend": {
-      "days": 17,
-      "hit_1plus_pct": 70.59,
-      "hit_2plus_pct": 17.65,
-      "sweep_3_pct": 5.88,
-      "mean_hits": 0.941,
-      "expected_points_per_day": 14.12
+      "days": 18,
+      "hit_1plus_pct": 72.22,
+      "hit_2plus_pct": 16.67,
+      "sweep_3_pct": 5.56,
+      "mean_hits": 0.944,
+      "expected_points_per_day": 13.89
     },
     "prior_gp": {
-      "days": 17,
-      "hit_1plus_pct": 58.82,
-      "hit_2plus_pct": 23.53,
+      "days": 18,
+      "hit_1plus_pct": 61.11,
+      "hit_2plus_pct": 22.22,
       "sweep_3_pct": 0.0,
-      "mean_hits": 0.824,
-      "expected_points_per_day": 9.41
+      "mean_hits": 0.833,
+      "expected_points_per_day": 9.44
     },
     "shipped_actual": {
-      "days": 17,
-      "hit_1plus_pct": 64.71,
-      "hit_2plus_pct": 23.53,
-      "sweep_3_pct": 5.88,
-      "mean_hits": 0.941,
-      "expected_points_per_day": 14.41
+      "days": 18,
+      "hit_1plus_pct": 61.11,
+      "hit_2plus_pct": 22.22,
+      "sweep_3_pct": 5.56,
+      "mean_hits": 0.889,
+      "expected_points_per_day": 13.61
     }
   },
   "days": [
@@ -59,6 +75,7 @@
       "hits": {
         "model": 1,
         "blend_50": 2,
+        "model_eb": 2,
         "emp_blend": 2,
         "prior_gp": 2
       },
@@ -69,6 +86,11 @@
           "Morgan Barron"
         ],
         "blend_50": [
+          "Leon Draisaitl",
+          "Jason Robertson",
+          "Morgan Barron"
+        ],
+        "model_eb": [
           "Leon Draisaitl",
           "Jason Robertson",
           "Morgan Barron"
@@ -91,6 +113,7 @@
       "hits": {
         "model": 2,
         "blend_50": 1,
+        "model_eb": 1,
         "emp_blend": 1,
         "prior_gp": 0
       },
@@ -104,6 +127,11 @@
           "Leon Draisaitl",
           "Jake Guentzel",
           "Collin Graf"
+        ],
+        "model_eb": [
+          "Leon Draisaitl",
+          "Jake Guentzel",
+          "Glenn Gawdin"
         ],
         "emp_blend": [
           "Leon Draisaitl",
@@ -123,6 +151,7 @@
       "hits": {
         "model": 0,
         "blend_50": 0,
+        "model_eb": 0,
         "emp_blend": 0,
         "prior_gp": 0
       },
@@ -133,6 +162,11 @@
           "Mason Lohrei"
         ],
         "blend_50": [
+          "Kirill Kaprizov",
+          "Blake Coleman",
+          "Mark Kastelic"
+        ],
+        "model_eb": [
           "Kirill Kaprizov",
           "Blake Coleman",
           "Mark Kastelic"
@@ -155,6 +189,7 @@
       "hits": {
         "model": 0,
         "blend_50": 1,
+        "model_eb": 1,
         "emp_blend": 1,
         "prior_gp": 1
       },
@@ -165,6 +200,11 @@
           "Damon Severson"
         ],
         "blend_50": [
+          "Kyle Connor",
+          "Steven Stamkos",
+          "Teddy Blueger"
+        ],
+        "model_eb": [
           "Kyle Connor",
           "Steven Stamkos",
           "Teddy Blueger"
@@ -187,6 +227,7 @@
       "hits": {
         "model": 1,
         "blend_50": 3,
+        "model_eb": 3,
         "emp_blend": 3,
         "prior_gp": 2
       },
@@ -197,6 +238,11 @@
           "Nikita Nesterenko"
         ],
         "blend_50": [
+          "Leon Draisaitl",
+          "Macklin Celebrini",
+          "Cody Glass"
+        ],
+        "model_eb": [
           "Leon Draisaitl",
           "Macklin Celebrini",
           "Cody Glass"
@@ -219,6 +265,7 @@
       "hits": {
         "model": 0,
         "blend_50": 0,
+        "model_eb": 0,
         "emp_blend": 0,
         "prior_gp": 0
       },
@@ -229,6 +276,11 @@
           "Hendrix Lapierre"
         ],
         "blend_50": [
+          "Kyle Connor",
+          "Rickard Rakell",
+          "Connor Dewar"
+        ],
+        "model_eb": [
           "Kyle Connor",
           "Rickard Rakell",
           "Connor Dewar"
@@ -251,6 +303,7 @@
       "hits": {
         "model": 3,
         "blend_50": 2,
+        "model_eb": 2,
         "emp_blend": 2,
         "prior_gp": 2
       },
@@ -264,6 +317,11 @@
           "Leon Draisaitl",
           "Steven Stamkos",
           "Dmitri Voronkov"
+        ],
+        "model_eb": [
+          "Leon Draisaitl",
+          "Steven Stamkos",
+          "Sandis Vilmanis"
         ],
         "emp_blend": [
           "Leon Draisaitl",
@@ -283,6 +341,7 @@
       "hits": {
         "model": 1,
         "blend_50": 1,
+        "model_eb": 1,
         "emp_blend": 1,
         "prior_gp": 1
       },
@@ -296,6 +355,11 @@
           "Cutter Gauthier",
           "Jordan Eberle",
           "Casey Cizikas"
+        ],
+        "model_eb": [
+          "Cutter Gauthier",
+          "Jordan Eberle",
+          "Ian Moore"
         ],
         "emp_blend": [
           "Cutter Gauthier",
@@ -315,6 +379,7 @@
       "hits": {
         "model": 0,
         "blend_50": 0,
+        "model_eb": 0,
         "emp_blend": 0,
         "prior_gp": 1
       },
@@ -327,6 +392,11 @@
         "blend_50": [
           "Jason Robertson",
           "Jake Guentzel",
+          "Darren Raddysh"
+        ],
+        "model_eb": [
+          "Kirill Kaprizov",
+          "Alex Tuch",
           "Darren Raddysh"
         ],
         "emp_blend": [
@@ -347,6 +417,7 @@
       "hits": {
         "model": 1,
         "blend_50": 1,
+        "model_eb": 1,
         "emp_blend": 1,
         "prior_gp": 0
       },
@@ -357,6 +428,11 @@
           "Stian Solberg"
         ],
         "blend_50": [
+          "Leon Draisaitl",
+          "Macklin Celebrini",
+          "Stian Solberg"
+        ],
+        "model_eb": [
           "Leon Draisaitl",
           "Macklin Celebrini",
           "Stian Solberg"
@@ -379,6 +455,7 @@
       "hits": {
         "model": 0,
         "blend_50": 0,
+        "model_eb": 0,
         "emp_blend": 0,
         "prior_gp": 0
       },
@@ -389,6 +466,11 @@
           "Cole Sillinger"
         ],
         "blend_50": [
+          "Alex Tuch",
+          "Brock Nelson",
+          "Cody Glass"
+        ],
+        "model_eb": [
           "Alex Tuch",
           "Brock Nelson",
           "Cody Glass"
@@ -411,6 +493,7 @@
       "hits": {
         "model": 0,
         "blend_50": 1,
+        "model_eb": 0,
         "emp_blend": 0,
         "prior_gp": 0
       },
@@ -424,6 +507,11 @@
           "Leon Draisaitl",
           "Andrei Svechnikov",
           "Tristan Luneau"
+        ],
+        "model_eb": [
+          "Leon Draisaitl",
+          "Artturi Lehkonen",
+          "Stian Solberg"
         ],
         "emp_blend": [
           "Leon Draisaitl",
@@ -443,6 +531,7 @@
       "hits": {
         "model": 1,
         "blend_50": 1,
+        "model_eb": 1,
         "emp_blend": 1,
         "prior_gp": 1
       },
@@ -453,6 +542,11 @@
           "Colton Sissons"
         ],
         "blend_50": [
+          "Jason Robertson",
+          "Alex DeBrincat",
+          "Justin Faulk"
+        ],
+        "model_eb": [
           "Jason Robertson",
           "Alex DeBrincat",
           "Justin Faulk"
@@ -475,6 +569,7 @@
       "hits": {
         "model": 1,
         "blend_50": 1,
+        "model_eb": 1,
         "emp_blend": 1,
         "prior_gp": 0
       },
@@ -485,6 +580,11 @@
           "Tristan Luneau"
         ],
         "blend_50": [
+          "Leon Draisaitl",
+          "Nicholas Suzuki",
+          "Tristan Luneau"
+        ],
+        "model_eb": [
           "Leon Draisaitl",
           "Nicholas Suzuki",
           "Tristan Luneau"
@@ -507,6 +607,7 @@
       "hits": {
         "model": 2,
         "blend_50": 1,
+        "model_eb": 1,
         "emp_blend": 1,
         "prior_gp": 1
       },
@@ -517,6 +618,11 @@
           "Martin Pospisil"
         ],
         "blend_50": [
+          "Macklin Celebrini",
+          "Bo Horvat",
+          "Glenn Gawdin"
+        ],
+        "model_eb": [
           "Macklin Celebrini",
           "Bo Horvat",
           "Glenn Gawdin"
@@ -539,6 +645,7 @@
       "hits": {
         "model": 1,
         "blend_50": 1,
+        "model_eb": 1,
         "emp_blend": 1,
         "prior_gp": 2
       },
@@ -549,6 +656,11 @@
           "Ben Steeves"
         ],
         "blend_50": [
+          "Leon Draisaitl",
+          "Alex DeBrincat",
+          "Ben Steeves"
+        ],
+        "model_eb": [
           "Leon Draisaitl",
           "Alex DeBrincat",
           "Ben Steeves"
@@ -571,6 +683,7 @@
       "hits": {
         "model": 2,
         "blend_50": 2,
+        "model_eb": 2,
         "emp_blend": 1,
         "prior_gp": 1
       },
@@ -585,6 +698,11 @@
           "Logan Stankoven",
           "Tristan Luneau"
         ],
+        "model_eb": [
+          "Cutter Gauthier",
+          "Logan Stankoven",
+          "Stian Solberg"
+        ],
         "emp_blend": [
           "Cutter Gauthier",
           "Seth Jarvis",
@@ -597,6 +715,44 @@
         ]
       },
       "shipped_hits": 2
+    },
+    {
+      "date": "2026-12-14",
+      "hits": {
+        "model": 0,
+        "blend_50": 0,
+        "model_eb": 0,
+        "emp_blend": 1,
+        "prior_gp": 1
+      },
+      "picks": {
+        "model": [
+          "Leon Draisaitl",
+          "Artturi Lehkonen",
+          "Owen Power"
+        ],
+        "blend_50": [
+          "Leon Draisaitl",
+          "Sam Reinhart",
+          "Jason Dickinson"
+        ],
+        "model_eb": [
+          "Leon Draisaitl",
+          "Artturi Lehkonen",
+          "Owen Power"
+        ],
+        "emp_blend": [
+          "Leon Draisaitl",
+          "Dylan Guenther",
+          "Jason Dickinson"
+        ],
+        "prior_gp": [
+          "Cole Caufield",
+          "Dylan Guenther",
+          "Max Jones"
+        ]
+      },
+      "shipped_hits": 0
     }
   ]
 }
