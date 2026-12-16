@@ -1,29 +1,29 @@
 {
   "calls": 153,
-  "graded": 139,
-  "open": 14,
-  "wins": 87,
-  "losses": 52,
-  "win_rate": 0.6258992805755396,
-  "brier": 0.2269187338129496,
+  "graded": 143,
+  "open": 10,
+  "wins": 90,
+  "losses": 53,
+  "win_rate": 0.6293706293706294,
+  "brier": 0.22606513286713287,
   "current_streak": {
-    "type": "L",
+    "type": "W",
     "n": 1
   },
   "by_confidence": {
     "50-55": {
-      "calls": 40,
-      "n": 40,
-      "wins": 22,
+      "calls": 41,
+      "n": 41,
+      "wins": 23,
       "losses": 18,
-      "win_rate": 0.55
+      "win_rate": 0.5609756097560976
     },
     "55-60": {
-      "calls": 42,
-      "n": 42,
-      "wins": 25,
-      "losses": 17,
-      "win_rate": 0.5952380952380952
+      "calls": 44,
+      "n": 44,
+      "wins": 26,
+      "losses": 18,
+      "win_rate": 0.5909090909090909
     },
     "60-65": {
       "calls": 29,
@@ -33,11 +33,11 @@
       "win_rate": 0.6206896551724138
     },
     "65+": {
-      "calls": 28,
-      "n": 28,
-      "wins": 22,
+      "calls": 29,
+      "n": 29,
+      "wins": 23,
       "losses": 6,
-      "win_rate": 0.7857142857142857
+      "win_rate": 0.7931034482758621
     }
   },
   "recent": [
@@ -53,11 +53,11 @@
       "home_prob": 0.439,
       "kickoff": "2026-12-16T00:00:00Z",
       "snapshot_at": "2026-12-14T05:02:47.319194+00:00",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.581,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "loss",
+      "final_score": "2-6",
+      "graded_at": "2026-12-16T03:01:24.455040+00:00",
       "closing_at": "2026-12-15T23:41:24.958014+00:00"
     },
     {
@@ -72,11 +72,11 @@
       "home_prob": 0.293,
       "kickoff": "2026-12-16T00:00:00Z",
       "snapshot_at": "2026-12-14T05:02:47.319194+00:00",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.703,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "win",
+      "final_score": "8-2",
+      "graded_at": "2026-12-16T03:01:24.455040+00:00",
       "closing_at": "2026-12-15T23:41:24.958014+00:00"
     },
     {
@@ -210,7 +210,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-16T02:34:35.215260+00:00"
+      "closing_at": "2026-12-16T03:01:24.455040+00:00"
     },
     {
       "id": 2026020548,
@@ -229,7 +229,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-16T02:34:35.215260+00:00"
+      "closing_at": "2026-12-16T03:01:24.455040+00:00"
     },
     {
       "id": 2026020549,
@@ -248,7 +248,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-16T02:34:35.215260+00:00"
+      "closing_at": "2026-12-16T03:01:24.455040+00:00"
     },
     {
       "id": 2026020550,
@@ -267,7 +267,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-16T02:34:35.215260+00:00"
+      "closing_at": "2026-12-16T03:01:24.455040+00:00"
     }
   ]
 }
