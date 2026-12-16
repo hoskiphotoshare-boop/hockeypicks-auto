@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16T05:03:03.171258+00:00",
+  "updated_utc": "2026-12-16T15:20:31.458938+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-12-12T22:57:27.669066+00:00",
@@ -83,8 +83,16 @@
         "state": "FUT",
         "goal_rate": 0.667,
         "goal_prob": 0.4867539914870812,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -187,7 +195,15 @@
         "goal_rate": 0.498,
         "goal_prob": 0.39225506509750985,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -289,8 +305,16 @@
         "state": "FUT",
         "goal_rate": 0.494,
         "goal_prob": 0.3898192169093202,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -392,8 +416,16 @@
         "state": "FUT",
         "goal_rate": 0.481,
         "goal_prob": 0.3818350822970742,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -495,8 +527,16 @@
         "state": "FUT",
         "goal_rate": 0.478,
         "goal_prob": 0.379977803018006,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -599,7 +639,15 @@
         "goal_rate": 0.468,
         "goal_prob": 0.37374647634244407,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -701,8 +749,16 @@
         "state": "FUT",
         "goal_rate": 0.448,
         "goal_prob": 0.36109531596808375,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -804,8 +860,16 @@
         "state": "FUT",
         "goal_rate": 0.44,
         "goal_prob": 0.3559635789168586,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -905,10 +969,18 @@
         "opp": "PHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.415,
-        "goal_prob": 0.33965971929501715,
+        "goal_rate": 0.423,
+        "goal_prob": 0.34492136688819375,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -918,16 +990,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.415,
+        "goals": 0.423,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.551,
+        "assists": 0.55,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.352,
+        "sog": 2.409,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.966,
+        "points": 0.973,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -1010,8 +1082,16 @@
         "state": "FUT",
         "goal_rate": 0.412,
         "goal_prob": 0.3376757239478777,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1113,8 +1193,16 @@
         "state": "FUT",
         "goal_rate": 0.409,
         "goal_prob": 0.33568576767778324,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1144,16 +1232,16 @@
       "name": "Bo Horvat",
       "team": "NYI",
       "position": "C",
-      "gp": 32,
-      "goals": 11,
+      "gp": 33,
+      "goals": 13,
       "assists": 16,
-      "points": 27,
-      "sog": 96,
-      "toi_pg": 20.775,
+      "points": 29,
+      "sog": 98,
+      "toi_pg": 20.787,
       "pp_points": 8,
-      "gpg": 0.34375,
-      "ppg": 0.84375,
-      "sog_pg": 3.0,
+      "gpg": 0.3939393939393939,
+      "ppg": 0.8787878787878788,
+      "sog_pg": 2.9696969696969697,
       "last6": [
         {
           "date": "2026-12-03",
@@ -1214,10 +1302,18 @@
         "opp": "COL",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.407,
-        "goal_prob": 0.3343558096984788,
-        "def_multiplier": 0.947,
-        "goalie": null
+        "goal_rate": 0.408,
+        "goal_prob": 0.3350211211775981,
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1227,119 +1323,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.407,
+        "goals": 0.408,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.394,
+        "assists": 0.395,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.976,
+        "sog": 2.988,
         "sog_lo": 0.0,
         "sog_hi": 6.0,
-        "points": 0.801,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8485388,
-      "name": "Victor Eklund",
-      "team": "NYI",
-      "position": "R",
-      "gp": 32,
-      "goals": 9,
-      "assists": 5,
-      "points": 14,
-      "sog": 42,
-      "toi_pg": 14.885,
-      "pp_points": 3,
-      "gpg": 0.28125,
-      "ppg": 0.4375,
-      "sog_pg": 1.3125,
-      "last6": [
-        {
-          "date": "2026-12-03",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "14:02"
-        },
-        {
-          "date": "2026-12-04",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "15:41"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "15:59"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "CGY",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "18:28"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:09"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "UTA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "11:54"
-        }
-      ],
-      "tonight": {
-        "opp": "COL",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.404,
-        "goal_prob": 0.3323558787310711,
-        "def_multiplier": 0.947,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.404,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.325,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.831,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.729,
+        "points": 0.803,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -1422,8 +1415,16 @@
         "state": "FUT",
         "goal_rate": 0.403,
         "goal_prob": 0.3316879006764397,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1525,8 +1526,16 @@
         "state": "FUT",
         "goal_rate": 0.393,
         "goal_prob": 0.3249712524138668,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1546,6 +1555,117 @@
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 0.682,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8485388,
+      "name": "Victor Eklund",
+      "team": "NYI",
+      "position": "R",
+      "gp": 33,
+      "goals": 9,
+      "assists": 6,
+      "points": 15,
+      "sog": 43,
+      "toi_pg": 14.794,
+      "pp_points": 3,
+      "gpg": 0.2727272727272727,
+      "ppg": 0.45454545454545453,
+      "sog_pg": 1.303030303030303,
+      "last6": [
+        {
+          "date": "2026-12-03",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "14:02"
+        },
+        {
+          "date": "2026-12-04",
+          "opp": "SJS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "15:41"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "15:59"
+        },
+        {
+          "date": "2026-12-10",
+          "opp": "CGY",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 3,
+          "toi": "18:28"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "16:09"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "UTA",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "11:54"
+        }
+      ],
+      "tonight": {
+        "opp": "COL",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.391,
+        "goal_prob": 0.32361984396071086,
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.391,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.318,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.831,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.709,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -1628,8 +1748,16 @@
         "state": "FUT",
         "goal_rate": 0.388,
         "goal_prob": 0.32158765673589595,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1732,7 +1860,15 @@
         "goal_rate": 0.383,
         "goal_prob": 0.31818710071400946,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1834,8 +1970,16 @@
         "state": "FUT",
         "goal_rate": 0.381,
         "goal_prob": 0.31682211038010033,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1938,7 +2082,15 @@
         "goal_rate": 0.374,
         "goal_prob": 0.31202308817102054,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2040,8 +2192,16 @@
         "state": "FUT",
         "goal_rate": 0.361,
         "goal_prob": 0.3030210015331273,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2143,8 +2303,16 @@
         "state": "FUT",
         "goal_rate": 0.36,
         "goal_prob": 0.302323673928969,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2246,8 +2414,16 @@
         "state": "FUT",
         "goal_rate": 0.356,
         "goal_prob": 0.29952737976474764,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2349,8 +2525,16 @@
         "state": "FUT",
         "goal_rate": 0.355,
         "goal_prob": 0.29882655679142756,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2452,8 +2636,16 @@
         "state": "FUT",
         "goal_rate": 0.351,
         "goal_prob": 0.29601624614437905,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2555,8 +2747,16 @@
         "state": "FUT",
         "goal_rate": 0.347,
         "goal_prob": 0.29319467174225056,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2658,8 +2858,16 @@
         "state": "FUT",
         "goal_rate": 0.338,
         "goal_prob": 0.28680471210171776,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2761,8 +2969,16 @@
         "state": "FUT",
         "goal_rate": 0.334,
         "goal_prob": 0.2839462177727915,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2865,7 +3081,15 @@
         "goal_rate": 0.331,
         "goal_prob": 0.2817948309594297,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2967,8 +3191,16 @@
         "state": "FUT",
         "goal_rate": 0.324,
         "goal_prob": 0.27674975762015763,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3068,10 +3300,18 @@
         "opp": "PHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.319,
-        "goal_prob": 0.27312445069366176,
+        "goal_rate": 0.318,
+        "goal_prob": 0.27239721158540453,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3081,222 +3321,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.319,
+        "goals": 0.318,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.533,
+        "assists": 0.528,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.198,
+        "sog": 2.199,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.852,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8482070,
-      "name": "Mitchell Chaffee",
-      "team": "NYI",
-      "position": "R",
-      "gp": 17,
-      "goals": 3,
-      "assists": 1,
-      "points": 4,
-      "sog": 20,
-      "toi_pg": 10.273,
-      "pp_points": 0,
-      "gpg": 0.17647058823529413,
-      "ppg": 0.23529411764705882,
-      "sog_pg": 1.1764705882352942,
-      "last6": [
-        {
-          "date": "2026-12-01",
-          "opp": "FLA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "15:33"
-        },
-        {
-          "date": "2026-12-03",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "10:11"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "COL",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "10:21"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "8:29"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "11:34"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "UTA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "12:33"
-        }
-      ],
-      "tonight": {
-        "opp": "COL",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.315,
-        "goal_prob": 0.2702111257309432,
-        "def_multiplier": 0.947,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.315,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.111,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 1.16,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.426,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8484387,
-      "name": "Matvei Michkov",
-      "team": "PHI",
-      "position": "R",
-      "gp": 33,
-      "goals": 15,
-      "assists": 11,
-      "points": 26,
-      "sog": 54,
-      "toi_pg": 16.293,
-      "pp_points": 8,
-      "gpg": 0.45454545454545453,
-      "ppg": 0.7878787878787878,
-      "sog_pg": 1.6363636363636365,
-      "last6": [
-        {
-          "date": "2026-11-30",
-          "opp": "TOR",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "16:36"
-        },
-        {
-          "date": "2026-12-03",
-          "opp": "NYI",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "18:50"
-        },
-        {
-          "date": "2026-12-05",
-          "opp": "MIN",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "14:59"
-        },
-        {
-          "date": "2026-12-08",
-          "opp": "WPG",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 4,
-          "toi": "18:37"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "14:50"
-        },
-        {
-          "date": "2026-12-14",
-          "opp": "FLA",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 3,
-          "toi": "17:21"
-        }
-      ],
-      "tonight": {
-        "opp": "NYR",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.314,
-        "goal_prob": 0.26948097184057507,
-        "def_multiplier": 1.0,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": "2",
-      "expected": {
-        "goals": 0.314,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.44,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.019,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.754,
+        "points": 0.846,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -3377,10 +3411,18 @@
         "opp": "PHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.312,
-        "goal_prob": 0.26801847177168736,
+        "goal_rate": 0.315,
+        "goal_prob": 0.2702111257309432,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3390,16 +3432,127 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.312,
+        "goals": 0.315,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.478,
+        "assists": 0.486,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.068,
+        "sog": 2.098,
         "sog_lo": 0.0,
         "sog_hi": 5.0,
-        "points": 0.79,
+        "points": 0.801,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8484387,
+      "name": "Matvei Michkov",
+      "team": "PHI",
+      "position": "R",
+      "gp": 33,
+      "goals": 15,
+      "assists": 11,
+      "points": 26,
+      "sog": 54,
+      "toi_pg": 16.293,
+      "pp_points": 8,
+      "gpg": 0.45454545454545453,
+      "ppg": 0.7878787878787878,
+      "sog_pg": 1.6363636363636365,
+      "last6": [
+        {
+          "date": "2026-11-30",
+          "opp": "TOR",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 3,
+          "toi": "16:36"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "NYI",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 2,
+          "toi": "18:50"
+        },
+        {
+          "date": "2026-12-05",
+          "opp": "MIN",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "14:59"
+        },
+        {
+          "date": "2026-12-08",
+          "opp": "WPG",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 4,
+          "toi": "18:37"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "14:50"
+        },
+        {
+          "date": "2026-12-14",
+          "opp": "FLA",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 3,
+          "toi": "17:21"
+        }
+      ],
+      "tonight": {
+        "opp": "NYR",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.314,
+        "goal_prob": 0.26948097184057507,
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": "2",
+      "expected": {
+        "goals": 0.314,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.44,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 2.019,
+        "sog_lo": 0.0,
+        "sog_hi": 5.0,
+        "points": 0.754,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -3482,8 +3635,16 @@
         "state": "FUT",
         "goal_rate": 0.307,
         "goal_prob": 0.2643493990927467,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3586,7 +3747,15 @@
         "goal_rate": 0.307,
         "goal_prob": 0.2643493990927467,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": "DTD",
@@ -3608,6 +3777,117 @@
         "points": 0.644,
         "points_lo": 0.0,
         "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8482070,
+      "name": "Mitchell Chaffee",
+      "team": "NYI",
+      "position": "R",
+      "gp": 18,
+      "goals": 3,
+      "assists": 1,
+      "points": 4,
+      "sog": 21,
+      "toi_pg": 10.399,
+      "pp_points": 0,
+      "gpg": 0.16666666666666666,
+      "ppg": 0.2222222222222222,
+      "sog_pg": 1.1666666666666667,
+      "last6": [
+        {
+          "date": "2026-12-01",
+          "opp": "FLA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "15:33"
+        },
+        {
+          "date": "2026-12-03",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "10:11"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "COL",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 2,
+          "toi": "10:21"
+        },
+        {
+          "date": "2026-12-10",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "8:29"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "11:34"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "12:33"
+        }
+      ],
+      "tonight": {
+        "opp": "COL",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.306,
+        "goal_prob": 0.26361338054389993,
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.306,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.113,
+        "assists_lo": 0.0,
+        "assists_hi": 1.0,
+        "sog": 1.153,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.419,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -3688,8 +3968,16 @@
         "state": "FUT",
         "goal_rate": 0.304,
         "goal_prob": 0.2621391335494089,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": "DTD",
@@ -3709,109 +3997,6 @@
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 0.675,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8482157,
-      "name": "Will Cuylle",
-      "team": "NYR",
-      "position": "L",
-      "gp": 34,
-      "goals": 13,
-      "assists": 8,
-      "points": 21,
-      "sog": 78,
-      "toi_pg": 17.03,
-      "pp_points": 3,
-      "gpg": 0.38235294117647056,
-      "ppg": 0.6176470588235294,
-      "sog_pg": 2.2941176470588234,
-      "last6": [
-        {
-          "date": "2026-12-05",
-          "opp": "COL",
-          "g": 2,
-          "a": 0,
-          "p": 2,
-          "sog": 4,
-          "toi": "18:22"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "19:05"
-        },
-        {
-          "date": "2026-12-08",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "19:19"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "DET",
-          "g": 2,
-          "a": 1,
-          "p": 3,
-          "sog": 2,
-          "toi": "16:51"
-        },
-        {
-          "date": "2026-12-13",
-          "opp": "CBJ",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 5,
-          "toi": "18:10"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "NJD",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 3,
-          "toi": "15:46"
-        }
-      ],
-      "tonight": {
-        "opp": "PHI",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.303,
-        "goal_prob": 0.2614009036295174,
-        "def_multiplier": 1.006,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.303,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.329,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.205,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.632,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -3894,8 +4079,16 @@
         "state": "FUT",
         "goal_rate": 0.301,
         "goal_prob": 0.2599222272532924,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3998,7 +4191,15 @@
         "goal_rate": 0.301,
         "goal_prob": 0.2599222272532924,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4018,6 +4219,117 @@
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 0.675,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8482157,
+      "name": "Will Cuylle",
+      "team": "NYR",
+      "position": "L",
+      "gp": 34,
+      "goals": 13,
+      "assists": 8,
+      "points": 21,
+      "sog": 78,
+      "toi_pg": 17.03,
+      "pp_points": 3,
+      "gpg": 0.38235294117647056,
+      "ppg": 0.6176470588235294,
+      "sog_pg": 2.2941176470588234,
+      "last6": [
+        {
+          "date": "2026-12-05",
+          "opp": "COL",
+          "g": 2,
+          "a": 0,
+          "p": 2,
+          "sog": 4,
+          "toi": "18:22"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "NJD",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "19:05"
+        },
+        {
+          "date": "2026-12-08",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "19:19"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "DET",
+          "g": 2,
+          "a": 1,
+          "p": 3,
+          "sog": 2,
+          "toi": "16:51"
+        },
+        {
+          "date": "2026-12-13",
+          "opp": "CBJ",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 5,
+          "toi": "18:10"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "NJD",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 3,
+          "toi": "15:46"
+        }
+      ],
+      "tonight": {
+        "opp": "PHI",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.298,
+        "goal_prob": 0.25769866025222565,
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.298,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.329,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 2.2,
+        "sog_lo": 0.0,
+        "sog_hi": 5.0,
+        "points": 0.627,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -4089,10 +4401,18 @@
         "opp": "PHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.29,
-        "goal_prob": 0.25173643242143473,
+        "goal_rate": 0.289,
+        "goal_prob": 0.25098779459733067,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4102,16 +4422,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.29,
+        "goals": 0.289,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.37,
+        "assists": 0.375,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.973,
+        "sog": 1.962,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.66,
+        "points": 0.664,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -4194,8 +4514,16 @@
         "state": "FUT",
         "goal_rate": 0.286,
         "goal_prob": 0.24873738405311396,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4215,6 +4543,117 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.646,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8478445,
+      "name": "Mathew Barzal",
+      "team": "NYI",
+      "position": "C",
+      "gp": 15,
+      "goals": 3,
+      "assists": 7,
+      "points": 10,
+      "sog": 37,
+      "toi_pg": 17.797,
+      "pp_points": 2,
+      "gpg": 0.2,
+      "ppg": 0.6666666666666666,
+      "sog_pg": 2.466666666666667,
+      "last6": [
+        {
+          "date": "2026-12-03",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "15:06"
+        },
+        {
+          "date": "2026-12-04",
+          "opp": "SJS",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 2,
+          "toi": "16:54"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "19:15"
+        },
+        {
+          "date": "2026-12-10",
+          "opp": "CGY",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 5,
+          "toi": "18:14"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 4,
+          "toi": "17:48"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "UTA",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "17:48"
+        }
+      ],
+      "tonight": {
+        "opp": "COL",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.28,
+        "goal_prob": 0.24421625854427453,
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.28,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.449,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 2.293,
+        "sog_lo": 0.0,
+        "sog_hi": 5.0,
+        "points": 0.729,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -4297,8 +4736,16 @@
         "state": "FUT",
         "goal_rate": 0.278,
         "goal_prob": 0.24270317848566447,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4318,109 +4765,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.683,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8478445,
-      "name": "Mathew Barzal",
-      "team": "NYI",
-      "position": "C",
-      "gp": 14,
-      "goals": 3,
-      "assists": 6,
-      "points": 9,
-      "sog": 37,
-      "toi_pg": 17.796,
-      "pp_points": 2,
-      "gpg": 0.21428571428571427,
-      "ppg": 0.6428571428571429,
-      "sog_pg": 2.642857142857143,
-      "last6": [
-        {
-          "date": "2026-12-03",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "15:06"
-        },
-        {
-          "date": "2026-12-04",
-          "opp": "SJS",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 2,
-          "toi": "16:54"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "19:15"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "CGY",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 5,
-          "toi": "18:14"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 4,
-          "toi": "17:48"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "UTA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "17:48"
-        }
-      ],
-      "tonight": {
-        "opp": "COL",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.278,
-        "goal_prob": 0.24270317848566447,
-        "def_multiplier": 0.947,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.278,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.442,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.328,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.72,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -4504,7 +4848,15 @@
         "goal_rate": 0.276,
         "goal_prob": 0.24118706923875866,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4606,8 +4958,16 @@
         "state": "FUT",
         "goal_rate": 0.276,
         "goal_prob": 0.24118706923875866,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4709,8 +5069,16 @@
         "state": "FUT",
         "goal_rate": 0.272,
         "goal_prob": 0.23814573891016244,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4812,8 +5180,16 @@
         "state": "FUT",
         "goal_rate": 0.268,
         "goal_prob": 0.23509221889713605,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4915,8 +5291,16 @@
         "state": "FUT",
         "goal_rate": 0.268,
         "goal_prob": 0.23509221889713605,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5018,8 +5402,16 @@
         "state": "FUT",
         "goal_rate": 0.266,
         "goal_prob": 0.23356087249898083,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5121,8 +5513,16 @@
         "state": "FUT",
         "goal_rate": 0.264,
         "goal_prob": 0.23202646034329388,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5224,8 +5624,16 @@
         "state": "FUT",
         "goal_rate": 0.262,
         "goal_prob": 0.23048897629242415,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5327,8 +5735,16 @@
         "state": "FUT",
         "goal_rate": 0.256,
         "goal_prob": 0.2258580312077516,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5430,8 +5846,16 @@
         "state": "FUT",
         "goal_rate": 0.255,
         "goal_prob": 0.22508350203891903,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5533,8 +5957,16 @@
         "state": "FUT",
         "goal_rate": 0.252,
         "goal_prob": 0.22275526193105388,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5636,8 +6068,16 @@
         "state": "FUT",
         "goal_rate": 0.246,
         "goal_prob": 0.21807777507452275,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5739,8 +6179,16 @@
         "state": "FUT",
         "goal_rate": 0.242,
         "goal_prob": 0.21494382244817045,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5842,8 +6290,16 @@
         "state": "FUT",
         "goal_rate": 0.241,
         "goal_prob": 0.21415837361165446,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5945,8 +6401,16 @@
         "state": "FUT",
         "goal_rate": 0.24,
         "goal_prob": 0.21337213893344653,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5976,16 +6440,16 @@
       "name": "Simon Holmstrom",
       "team": "NYI",
       "position": "R",
-      "gp": 32,
+      "gp": 33,
       "goals": 11,
       "assists": 11,
       "points": 22,
-      "sog": 53,
-      "toi_pg": 18.168,
+      "sog": 55,
+      "toi_pg": 18.157,
       "pp_points": 3,
-      "gpg": 0.34375,
-      "ppg": 0.6875,
-      "sog_pg": 1.65625,
+      "gpg": 0.3333333333333333,
+      "ppg": 0.6666666666666666,
+      "sog_pg": 1.6666666666666667,
       "last6": [
         {
           "date": "2026-12-03",
@@ -6046,10 +6510,18 @@
         "opp": "COL",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.239,
-        "goal_prob": 0.21258511762731203,
-        "def_multiplier": 0.947,
-        "goalie": null
+        "goal_rate": 0.238,
+        "goal_prob": 0.2117973089062296,
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6059,13 +6531,13 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.239,
+        "goals": 0.238,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.277,
+        "assists": 0.278,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.52,
+        "sog": 1.531,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.516,
@@ -6151,8 +6623,16 @@
         "state": "FUT",
         "goal_rate": 0.236,
         "goal_prob": 0.2102193260671973,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6254,8 +6734,16 @@
         "state": "FUT",
         "goal_rate": 0.235,
         "goal_prob": 0.20942915037126442,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6357,8 +6845,16 @@
         "state": "FUT",
         "goal_rate": 0.234,
         "goal_prob": 0.20863818410441615,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6378,109 +6874,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.421,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8482476,
-      "name": "Emil Heineman",
-      "team": "NYI",
-      "position": "L",
-      "gp": 32,
-      "goals": 4,
-      "assists": 9,
-      "points": 13,
-      "sog": 44,
-      "toi_pg": 15.306,
-      "pp_points": 1,
-      "gpg": 0.125,
-      "ppg": 0.40625,
-      "sog_pg": 1.375,
-      "last6": [
-        {
-          "date": "2026-12-03",
-          "opp": "PHI",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "15:52"
-        },
-        {
-          "date": "2026-12-04",
-          "opp": "SJS",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "13:02"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "16:26"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "CGY",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "14:22"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 4,
-          "toi": "17:01"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "UTA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 5,
-          "toi": "19:19"
-        }
-      ],
-      "tonight": {
-        "opp": "COL",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.232,
-        "goal_prob": 0.20705387669331632,
-        "def_multiplier": 0.947,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.232,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.203,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.028,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.435,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -6563,8 +6956,16 @@
         "state": "FUT",
         "goal_rate": 0.232,
         "goal_prob": 0.20705387669331632,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6667,7 +7068,15 @@
         "goal_rate": 0.231,
         "goal_prob": 0.2062605339647573,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6689,6 +7098,228 @@
         "points": 0.586,
         "points_lo": 0.0,
         "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8475170,
+      "name": "Brayden Schenn",
+      "team": "NYI",
+      "position": "C",
+      "gp": 33,
+      "goals": 8,
+      "assists": 13,
+      "points": 21,
+      "sog": 50,
+      "toi_pg": 16.395,
+      "pp_points": 4,
+      "gpg": 0.24242424242424243,
+      "ppg": 0.6363636363636364,
+      "sog_pg": 1.5151515151515151,
+      "last6": [
+        {
+          "date": "2026-12-03",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "13:21"
+        },
+        {
+          "date": "2026-12-04",
+          "opp": "SJS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "15:03"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "15:48"
+        },
+        {
+          "date": "2026-12-10",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "16:16"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "17:22"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "UTA",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 2,
+          "toi": "16:52"
+        }
+      ],
+      "tonight": {
+        "opp": "COL",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.23,
+        "goal_prob": 0.20546639749666595,
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.23,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.249,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.641,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.479,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8482476,
+      "name": "Emil Heineman",
+      "team": "NYI",
+      "position": "L",
+      "gp": 33,
+      "goals": 4,
+      "assists": 10,
+      "points": 14,
+      "sog": 49,
+      "toi_pg": 15.427,
+      "pp_points": 1,
+      "gpg": 0.12121212121212122,
+      "ppg": 0.42424242424242425,
+      "sog_pg": 1.4848484848484849,
+      "last6": [
+        {
+          "date": "2026-12-03",
+          "opp": "PHI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "15:52"
+        },
+        {
+          "date": "2026-12-04",
+          "opp": "SJS",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 1,
+          "toi": "13:02"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "16:26"
+        },
+        {
+          "date": "2026-12-10",
+          "opp": "CGY",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "14:22"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 4,
+          "toi": "17:01"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "UTA",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 5,
+          "toi": "19:19"
+        }
+      ],
+      "tonight": {
+        "opp": "COL",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.23,
+        "goal_prob": 0.20546639749666595,
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.23,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.209,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 2.044,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.439,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -6769,8 +7400,16 @@
         "state": "FUT",
         "goal_rate": 0.229,
         "goal_prob": 0.20467146649490608,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6872,8 +7511,16 @@
         "state": "FUT",
         "goal_rate": 0.226,
         "goal_prob": 0.20228189833432575,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6975,8 +7622,16 @@
         "state": "FUT",
         "goal_rate": 0.226,
         "goal_prob": 0.20228189833432575,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6996,109 +7651,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.452,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8475170,
-      "name": "Brayden Schenn",
-      "team": "NYI",
-      "position": "C",
-      "gp": 32,
-      "goals": 7,
-      "assists": 13,
-      "points": 20,
-      "sog": 48,
-      "toi_pg": 16.38,
-      "pp_points": 4,
-      "gpg": 0.21875,
-      "ppg": 0.625,
-      "sog_pg": 1.5,
-      "last6": [
-        {
-          "date": "2026-12-03",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:21"
-        },
-        {
-          "date": "2026-12-04",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "15:03"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "15:48"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "16:16"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "17:22"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "UTA",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "16:52"
-        }
-      ],
-      "tonight": {
-        "opp": "COL",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.223,
-        "goal_prob": 0.19988515070544588,
-        "def_multiplier": 0.947,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.223,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.251,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.633,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.474,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -7181,8 +7733,16 @@
         "state": "FUT",
         "goal_rate": 0.221,
         "goal_prob": 0.19828331970980473,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -7284,8 +7844,16 @@
         "state": "FUT",
         "goal_rate": 0.218,
         "goal_prob": 0.19587455833344036,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -7307,6 +7875,117 @@
         "points": 0.452,
         "points_lo": 0.0,
         "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8485366,
+      "name": "Matthew Schaefer",
+      "team": "NYI",
+      "position": "D",
+      "gp": 33,
+      "goals": 9,
+      "assists": 19,
+      "points": 28,
+      "sog": 113,
+      "toi_pg": 27.03,
+      "pp_points": 7,
+      "gpg": 0.2727272727272727,
+      "ppg": 0.8484848484848485,
+      "sog_pg": 3.4242424242424243,
+      "last6": [
+        {
+          "date": "2026-12-03",
+          "opp": "PHI",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "24:45"
+        },
+        {
+          "date": "2026-12-04",
+          "opp": "SJS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 6,
+          "toi": "30:42"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 5,
+          "toi": "28:03"
+        },
+        {
+          "date": "2026-12-10",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "31:48"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 5,
+          "toi": "27:07"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "UTA",
+          "g": 0,
+          "a": 2,
+          "p": 2,
+          "sog": 3,
+          "toi": "27:09"
+        }
+      ],
+      "tonight": {
+        "opp": "COL",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.218,
+        "goal_prob": 0.19587455833344036,
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.218,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.475,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 2.62,
+        "sog_lo": 0.0,
+        "sog_hi": 6.0,
+        "points": 0.693,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -7387,8 +8066,16 @@
         "state": "FUT",
         "goal_rate": 0.216,
         "goal_prob": 0.19426469812652036,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -7490,8 +8177,16 @@
         "state": "FUT",
         "goal_rate": 0.215,
         "goal_prob": 0.19345855982267313,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -7593,8 +8288,16 @@
         "state": "FUT",
         "goal_rate": 0.215,
         "goal_prob": 0.19345855982267313,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -7616,109 +8319,6 @@
         "points": 0.437,
         "points_lo": 0.0,
         "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8485366,
-      "name": "Matthew Schaefer",
-      "team": "NYI",
-      "position": "D",
-      "gp": 32,
-      "goals": 9,
-      "assists": 17,
-      "points": 26,
-      "sog": 110,
-      "toi_pg": 27.026,
-      "pp_points": 7,
-      "gpg": 0.28125,
-      "ppg": 0.8125,
-      "sog_pg": 3.4375,
-      "last6": [
-        {
-          "date": "2026-12-03",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "24:45"
-        },
-        {
-          "date": "2026-12-04",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 6,
-          "toi": "30:42"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 5,
-          "toi": "28:03"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "31:48"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 5,
-          "toi": "27:07"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "UTA",
-          "g": 0,
-          "a": 2,
-          "p": 2,
-          "sog": 3,
-          "toi": "27:09"
-        }
-      ],
-      "tonight": {
-        "opp": "COL",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.214,
-        "goal_prob": 0.19265161497731853,
-        "def_multiplier": 0.947,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.214,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.463,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.604,
-        "sog_lo": 0.0,
-        "sog_hi": 6.0,
-        "points": 0.677,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -7799,8 +8399,16 @@
         "state": "FUT",
         "goal_rate": 0.214,
         "goal_prob": 0.19265161497731853,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -7902,8 +8510,16 @@
         "state": "FUT",
         "goal_rate": 0.208,
         "goal_prob": 0.18779296328806094,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8005,8 +8621,16 @@
         "state": "FUT",
         "goal_rate": 0.207,
         "goal_prob": 0.18698035001242896,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8026,6 +8650,117 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.409,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8476419,
+      "name": "Jean-Gabriel Pageau",
+      "team": "NYI",
+      "position": "C",
+      "gp": 30,
+      "goals": 2,
+      "assists": 9,
+      "points": 11,
+      "sog": 40,
+      "toi_pg": 15.585,
+      "pp_points": 0,
+      "gpg": 0.06666666666666667,
+      "ppg": 0.36666666666666664,
+      "sog_pg": 1.3333333333333333,
+      "last6": [
+        {
+          "date": "2026-12-03",
+          "opp": "PHI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "16:28"
+        },
+        {
+          "date": "2026-12-04",
+          "opp": "SJS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "16:22"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "16:58"
+        },
+        {
+          "date": "2026-12-10",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "16:51"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "CAR",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 3,
+          "toi": "16:17"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "13:34"
+        }
+      ],
+      "tonight": {
+        "opp": "COL",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.203,
+        "goal_prob": 0.1837217585743901,
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.203,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.213,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.452,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.416,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -8108,8 +8843,16 @@
         "state": "FUT",
         "goal_rate": 0.203,
         "goal_prob": 0.1837217585743901,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8129,109 +8872,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.382,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8476419,
-      "name": "Jean-Gabriel Pageau",
-      "team": "NYI",
-      "position": "C",
-      "gp": 29,
-      "goals": 2,
-      "assists": 9,
-      "points": 11,
-      "sog": 38,
-      "toi_pg": 15.655,
-      "pp_points": 0,
-      "gpg": 0.06896551724137931,
-      "ppg": 0.3793103448275862,
-      "sog_pg": 1.3103448275862069,
-      "last6": [
-        {
-          "date": "2026-12-03",
-          "opp": "PHI",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "16:28"
-        },
-        {
-          "date": "2026-12-04",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:22"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "16:58"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:51"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "CAR",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 3,
-          "toi": "16:17"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "UTA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "13:34"
-        }
-      ],
-      "tonight": {
-        "opp": "COL",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.2,
-        "goal_prob": 0.18126924692201818,
-        "def_multiplier": 0.947,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.2,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.212,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.433,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.412,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -8314,8 +8954,16 @@
         "state": "FUT",
         "goal_rate": 0.197,
         "goal_prob": 0.17880936668734204,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8341,84 +8989,92 @@
       }
     },
     {
-      "id": 8481711,
-      "name": "Matias Maccelli",
-      "team": "NYI",
-      "position": "L",
-      "gp": 23,
-      "goals": 3,
-      "assists": 11,
-      "points": 14,
-      "sog": 33,
-      "toi_pg": 15.115,
-      "pp_points": 5,
-      "gpg": 0.13043478260869565,
-      "ppg": 0.6086956521739131,
-      "sog_pg": 1.434782608695652,
+      "id": 8484136,
+      "name": "Max Sasson",
+      "team": "VAN",
+      "position": "C",
+      "gp": 36,
+      "goals": 6,
+      "assists": 4,
+      "points": 10,
+      "sog": 42,
+      "toi_pg": 12.259,
+      "pp_points": 0,
+      "gpg": 0.16666666666666666,
+      "ppg": 0.2777777777777778,
+      "sog_pg": 1.1666666666666667,
       "last6": [
         {
-          "date": "2026-12-03",
-          "opp": "PHI",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "15:11"
-        },
-        {
-          "date": "2026-12-04",
-          "opp": "SJS",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "17:42"
-        },
-        {
-          "date": "2026-12-07",
+          "date": "2026-12-05",
           "opp": "COL",
           "g": 0,
           "a": 0,
           "p": 0,
-          "sog": 0,
-          "toi": "17:35"
+          "sog": 2,
+          "toi": "13:24"
         },
         {
-          "date": "2026-12-10",
-          "opp": "CGY",
+          "date": "2026-12-07",
+          "opp": "NJD",
           "g": 0,
           "a": 0,
           "p": 0,
-          "sog": 1,
-          "toi": "15:42"
+          "sog": 2,
+          "toi": "11:54"
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-08",
           "opp": "CAR",
           "g": 0,
           "a": 0,
           "p": 0,
           "sog": 0,
-          "toi": "13:51"
+          "toi": "10:39"
         },
         {
-          "date": "2026-12-15",
-          "opp": "UTA",
+          "date": "2026-12-11",
+          "opp": "DET",
           "g": 0,
           "a": 0,
           "p": 0,
-          "sog": 2,
-          "toi": "13:17"
+          "sog": 1,
+          "toi": "14:05"
+        },
+        {
+          "date": "2026-12-13",
+          "opp": "CBJ",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "11:56"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "NJD",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "15:24"
         }
       ],
       "tonight": {
-        "opp": "COL",
+        "opp": "ANA",
         "home": false,
         "state": "FUT",
         "goal_rate": 0.196,
         "goal_prob": 0.17798776532181348,
-        "def_multiplier": 0.947,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8431,13 +9087,13 @@
         "goals": 0.196,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.271,
+        "assists": 0.14,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.469,
+        "sog": 1.338,
         "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.467,
+        "sog_hi": 3.0,
+        "points": 0.336,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -8520,8 +9176,16 @@
         "state": "FUT",
         "goal_rate": 0.195,
         "goal_prob": 0.1771653419439816,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8624,7 +9288,15 @@
         "goal_rate": 0.195,
         "goal_prob": 0.1771653419439816,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8646,109 +9318,6 @@
         "points": 0.762,
         "points_lo": 0.0,
         "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8484136,
-      "name": "Max Sasson",
-      "team": "VAN",
-      "position": "C",
-      "gp": 36,
-      "goals": 6,
-      "assists": 4,
-      "points": 10,
-      "sog": 42,
-      "toi_pg": 12.259,
-      "pp_points": 0,
-      "gpg": 0.16666666666666666,
-      "ppg": 0.2777777777777778,
-      "sog_pg": 1.1666666666666667,
-      "last6": [
-        {
-          "date": "2026-12-05",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "13:24"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "11:54"
-        },
-        {
-          "date": "2026-12-08",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "10:39"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "14:05"
-        },
-        {
-          "date": "2026-12-13",
-          "opp": "CBJ",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "11:56"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "15:24"
-        }
-      ],
-      "tonight": {
-        "opp": "ANA",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.195,
-        "goal_prob": 0.1771653419439816,
-        "def_multiplier": 1.018,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.195,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.138,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.344,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.333,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -8830,7 +9399,15 @@
         "goal_rate": 0.194,
         "goal_prob": 0.17634209573142312,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8932,8 +9509,16 @@
         "state": "FUT",
         "goal_rate": 0.193,
         "goal_prob": 0.17551802586089182,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8953,6 +9538,117 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.519,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8481711,
+      "name": "Matias Maccelli",
+      "team": "NYI",
+      "position": "L",
+      "gp": 24,
+      "goals": 3,
+      "assists": 11,
+      "points": 14,
+      "sog": 35,
+      "toi_pg": 15.039,
+      "pp_points": 5,
+      "gpg": 0.125,
+      "ppg": 0.5833333333333334,
+      "sog_pg": 1.4583333333333333,
+      "last6": [
+        {
+          "date": "2026-12-03",
+          "opp": "PHI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "15:11"
+        },
+        {
+          "date": "2026-12-04",
+          "opp": "SJS",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "17:42"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "17:35"
+        },
+        {
+          "date": "2026-12-10",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "15:42"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "13:51"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "13:17"
+        }
+      ],
+      "tonight": {
+        "opp": "COL",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.193,
+        "goal_prob": 0.17551802586089182,
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.193,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.271,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.462,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.464,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -9036,7 +9732,15 @@
         "goal_rate": 0.193,
         "goal_prob": 0.17551802586089182,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -9049,13 +9753,13 @@
         "goals": 0.193,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.313,
+        "assists": 0.315,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.619,
+        "sog": 1.624,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.506,
+        "points": 0.508,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -9139,7 +9843,15 @@
         "goal_rate": 0.189,
         "goal_prob": 0.17221349330526636,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -9241,8 +9953,16 @@
         "state": "FUT",
         "goal_rate": 0.188,
         "goal_prob": 0.1713852927673194,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -9335,8 +10055,16 @@
         "state": "FUT",
         "goal_rate": 0.185,
         "goal_prob": 0.16889571614787435,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -9356,6 +10084,117 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.3,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8480802,
+      "name": "Ryan McLeod",
+      "team": "NYR",
+      "position": "C",
+      "gp": 30,
+      "goals": 2,
+      "assists": 6,
+      "points": 8,
+      "sog": 30,
+      "toi_pg": 14.801,
+      "pp_points": 1,
+      "gpg": 0.06666666666666667,
+      "ppg": 0.26666666666666666,
+      "sog_pg": 1.0,
+      "last6": [
+        {
+          "date": "2026-12-04",
+          "opp": "VAN",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "11:55"
+        },
+        {
+          "date": "2026-12-06",
+          "opp": "SEA",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "17:40"
+        },
+        {
+          "date": "2026-12-10",
+          "opp": "EDM",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "18:13"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "DET",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "13:42"
+        },
+        {
+          "date": "2026-12-13",
+          "opp": "CBJ",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "13:42"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "NJD",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "14:38"
+        }
+      ],
+      "tonight": {
+        "opp": "PHI",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.183,
+        "goal_prob": 0.16723184426290905,
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.183,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.322,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.42,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.505,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -9438,8 +10277,16 @@
         "state": "FUT",
         "goal_rate": 0.182,
         "goal_prob": 0.1663986595842647,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -9541,8 +10388,16 @@
         "state": "FUT",
         "goal_rate": 0.182,
         "goal_prob": 0.1663986595842647,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -9562,109 +10417,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.338,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8480802,
-      "name": "Ryan McLeod",
-      "team": "NYR",
-      "position": "C",
-      "gp": 30,
-      "goals": 2,
-      "assists": 6,
-      "points": 8,
-      "sog": 30,
-      "toi_pg": 14.801,
-      "pp_points": 1,
-      "gpg": 0.06666666666666667,
-      "ppg": 0.26666666666666666,
-      "sog_pg": 1.0,
-      "last6": [
-        {
-          "date": "2026-12-04",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "11:55"
-        },
-        {
-          "date": "2026-12-06",
-          "opp": "SEA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "17:40"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "EDM",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "18:13"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "13:42"
-        },
-        {
-          "date": "2026-12-13",
-          "opp": "CBJ",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:42"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "14:38"
-        }
-      ],
-      "tonight": {
-        "opp": "PHI",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.182,
-        "goal_prob": 0.1663986595842647,
-        "def_multiplier": 1.006,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.182,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.324,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.416,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.506,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -9747,8 +10499,16 @@
         "state": "FUT",
         "goal_rate": 0.181,
         "goal_prob": 0.16556464130421045,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -9841,8 +10601,16 @@
         "state": "FUT",
         "goal_rate": 0.179,
         "goal_prob": 0.1638941006029645,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -9944,8 +10712,16 @@
         "state": "FUT",
         "goal_rate": 0.179,
         "goal_prob": 0.1638941006029645,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -9965,109 +10741,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.57,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8481605,
-      "name": "Jackson LaCombe",
-      "team": "ANA",
-      "position": "D",
-      "gp": 35,
-      "goals": 2,
-      "assists": 34,
-      "points": 36,
-      "sog": 30,
-      "toi_pg": 25.646,
-      "pp_points": 15,
-      "gpg": 0.05714285714285714,
-      "ppg": 1.0285714285714285,
-      "sog_pg": 0.8571428571428571,
-      "last6": [
-        {
-          "date": "2026-12-04",
-          "opp": "SEA",
-          "g": 0,
-          "a": 2,
-          "p": 2,
-          "sog": 0,
-          "toi": "20:36"
-        },
-        {
-          "date": "2026-12-06",
-          "opp": "WPG",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 1,
-          "toi": "20:32"
-        },
-        {
-          "date": "2026-12-08",
-          "opp": "OTT",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "17:21"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "MTL",
-          "g": 0,
-          "a": 2,
-          "p": 2,
-          "sog": 2,
-          "toi": "23:31"
-        },
-        {
-          "date": "2026-12-12",
-          "opp": "BUF",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "24:43"
-        },
-        {
-          "date": "2026-12-13",
-          "opp": "TOR",
-          "g": 0,
-          "a": 2,
-          "p": 2,
-          "sog": 1,
-          "toi": "26:45"
-        }
-      ],
-      "tonight": {
-        "opp": "VAN",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.172,
-        "goal_prob": 0.1580208268315001,
-        "def_multiplier": 1.109,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": "2",
-      "expected": {
-        "goals": 0.172,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.747,
-        "assists_lo": 0.0,
-        "assists_hi": 3.0,
-        "sog": 2.066,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.919,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -10148,10 +10821,18 @@
         "opp": "PHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.172,
-        "goal_prob": 0.1580208268315001,
+        "goal_rate": 0.178,
+        "goal_prob": 0.16305757651123187,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -10161,18 +10842,129 @@
       },
       "tims_group": "3",
       "expected": {
-        "goals": 0.172,
+        "goals": 0.178,
         "goals_lo": 0.0,
         "goals_hi": 2.0,
-        "assists": 0.19,
+        "assists": 0.193,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.246,
+        "sog": 1.248,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.362,
+        "points": 0.371,
         "points_lo": 0.0,
         "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8481605,
+      "name": "Jackson LaCombe",
+      "team": "ANA",
+      "position": "D",
+      "gp": 35,
+      "goals": 2,
+      "assists": 34,
+      "points": 36,
+      "sog": 30,
+      "toi_pg": 25.646,
+      "pp_points": 15,
+      "gpg": 0.05714285714285714,
+      "ppg": 1.0285714285714285,
+      "sog_pg": 0.8571428571428571,
+      "last6": [
+        {
+          "date": "2026-12-04",
+          "opp": "SEA",
+          "g": 0,
+          "a": 2,
+          "p": 2,
+          "sog": 0,
+          "toi": "20:36"
+        },
+        {
+          "date": "2026-12-06",
+          "opp": "WPG",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 1,
+          "toi": "20:32"
+        },
+        {
+          "date": "2026-12-08",
+          "opp": "OTT",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "17:21"
+        },
+        {
+          "date": "2026-12-10",
+          "opp": "MTL",
+          "g": 0,
+          "a": 2,
+          "p": 2,
+          "sog": 2,
+          "toi": "23:31"
+        },
+        {
+          "date": "2026-12-12",
+          "opp": "BUF",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "24:43"
+        },
+        {
+          "date": "2026-12-13",
+          "opp": "TOR",
+          "g": 0,
+          "a": 2,
+          "p": 2,
+          "sog": 1,
+          "toi": "26:45"
+        }
+      ],
+      "tonight": {
+        "opp": "VAN",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.172,
+        "goal_prob": 0.1580208268315001,
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": "2",
+      "expected": {
+        "goals": 0.172,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.747,
+        "assists_lo": 0.0,
+        "assists_hi": 3.0,
+        "sog": 2.066,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.919,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -10253,8 +11045,16 @@
         "state": "FUT",
         "goal_rate": 0.171,
         "goal_prob": 0.1571784265283801,
-        "def_multiplier": 0.947,
-        "goalie": null
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -10356,8 +11156,16 @@
         "state": "FUT",
         "goal_rate": 0.162,
         "goal_prob": 0.14955879545976702,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -10459,8 +11267,16 @@
         "state": "FUT",
         "goal_rate": 0.159,
         "goal_prob": 0.1470036410308685,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -10560,10 +11376,18 @@
         "opp": "PHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.157,
-        "goal_prob": 0.14529594118231492,
+        "goal_rate": 0.155,
+        "goal_prob": 0.1435848225163865,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -10573,16 +11397,16 @@
       },
       "tims_group": "2",
       "expected": {
-        "goals": 0.157,
+        "goals": 0.155,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.721,
+        "assists": 0.726,
         "assists_lo": 0.0,
         "assists_hi": 3.0,
-        "sog": 1.763,
+        "sog": 1.762,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.878,
+        "points": 0.881,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -10666,7 +11490,15 @@
         "goal_rate": 0.155,
         "goal_prob": 0.1435848225163865,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -10768,8 +11600,16 @@
         "state": "FUT",
         "goal_rate": 0.153,
         "goal_prob": 0.1418702781886062,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -10871,8 +11711,16 @@
         "state": "FUT",
         "goal_rate": 0.152,
         "goal_prob": 0.14101171925887657,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -10974,8 +11822,16 @@
         "state": "FUT",
         "goal_rate": 0.152,
         "goal_prob": 0.14101171925887657,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -11077,8 +11933,16 @@
         "state": "FUT",
         "goal_rate": 0.15,
         "goal_prob": 0.1392920235749422,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -11180,8 +12044,16 @@
         "state": "FUT",
         "goal_rate": 0.15,
         "goal_prob": 0.1392920235749422,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -11201,6 +12073,117 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.316,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8482877,
+      "name": "Jaroslav Chmelar",
+      "team": "NYR",
+      "position": "R",
+      "gp": 26,
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "sog": 22,
+      "toi_pg": 10.166,
+      "pp_points": 0,
+      "gpg": 0.07692307692307693,
+      "ppg": 0.15384615384615385,
+      "sog_pg": 0.8461538461538461,
+      "last6": [
+        {
+          "date": "2026-12-05",
+          "opp": "COL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "14:06"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "NJD",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "12:53"
+        },
+        {
+          "date": "2026-12-08",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "11:13"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "DET",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "13:17"
+        },
+        {
+          "date": "2026-12-13",
+          "opp": "CBJ",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "12:42"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "NJD",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "15:05"
+        }
+      ],
+      "tonight": {
+        "opp": "PHI",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.146,
+        "goal_prob": 0.1358422968153572,
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.146,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.118,
+        "assists_lo": 0.0,
+        "assists_hi": 1.0,
+        "sog": 1.23,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.264,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -11283,8 +12266,16 @@
         "state": "FUT",
         "goal_rate": 0.146,
         "goal_prob": 0.1358422968153572,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -11304,109 +12295,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.27,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8482877,
-      "name": "Jaroslav Chmelar",
-      "team": "NYR",
-      "position": "R",
-      "gp": 26,
-      "goals": 2,
-      "assists": 2,
-      "points": 4,
-      "sog": 22,
-      "toi_pg": 10.166,
-      "pp_points": 0,
-      "gpg": 0.07692307692307693,
-      "ppg": 0.15384615384615385,
-      "sog_pg": 0.8461538461538461,
-      "last6": [
-        {
-          "date": "2026-12-05",
-          "opp": "COL",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "14:06"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "12:53"
-        },
-        {
-          "date": "2026-12-08",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "11:13"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:17"
-        },
-        {
-          "date": "2026-12-13",
-          "opp": "CBJ",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "12:42"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "15:05"
-        }
-      ],
-      "tonight": {
-        "opp": "PHI",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.145,
-        "goal_prob": 0.1349777068892587,
-        "def_multiplier": 1.006,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.145,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.113,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 1.234,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.258,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -11490,7 +12378,15 @@
         "goal_rate": 0.142,
         "goal_prob": 0.13237874351408596,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -11593,7 +12489,15 @@
         "goal_rate": 0.142,
         "goal_prob": 0.13237874351408596,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -11695,8 +12599,16 @@
         "state": "FUT",
         "goal_rate": 0.139,
         "goal_prob": 0.12977197154174847,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -11799,7 +12711,15 @@
         "goal_rate": 0.136,
         "goal_prob": 0.1271573675112807,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -11901,8 +12821,16 @@
         "state": "FUT",
         "goal_rate": 0.135,
         "goal_prob": 0.12628408831196558,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12004,8 +12932,16 @@
         "state": "FUT",
         "goal_rate": 0.135,
         "goal_prob": 0.12628408831196558,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12107,8 +13043,16 @@
         "state": "FUT",
         "goal_rate": 0.133,
         "goal_prob": 0.1245349078912289,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12210,8 +13154,16 @@
         "state": "FUT",
         "goal_rate": 0.13,
         "goal_prob": 0.1219045690794387,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12314,7 +13266,15 @@
         "goal_rate": 0.129,
         "goal_prob": 0.12102603445441684,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12416,8 +13376,16 @@
         "state": "FUT",
         "goal_rate": 0.125,
         "goal_prob": 0.11750309741540454,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12519,8 +13487,16 @@
         "state": "FUT",
         "goal_rate": 0.123,
         "goal_prob": 0.1157363374391791,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12550,16 +13526,16 @@
       "name": "Casey Cizikas",
       "team": "NYI",
       "position": "C",
-      "gp": 32,
+      "gp": 33,
       "goals": 2,
       "assists": 4,
       "points": 6,
       "sog": 20,
-      "toi_pg": 12.115,
+      "toi_pg": 12.13,
       "pp_points": 0,
-      "gpg": 0.0625,
-      "ppg": 0.1875,
-      "sog_pg": 0.625,
+      "gpg": 0.06060606060606061,
+      "ppg": 0.18181818181818182,
+      "sog_pg": 0.6060606060606061,
       "last6": [
         {
           "date": "2026-12-03",
@@ -12622,8 +13598,16 @@
         "state": "FUT",
         "goal_rate": 0.123,
         "goal_prob": 0.1157363374391791,
-        "def_multiplier": 0.947,
-        "goalie": null
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12726,7 +13710,15 @@
         "goal_rate": 0.122,
         "goal_prob": 0.11485163149737287,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12828,8 +13820,16 @@
         "state": "FUT",
         "goal_rate": 0.121,
         "goal_prob": 0.11396604040712444,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12931,8 +13931,16 @@
         "state": "FUT",
         "goal_rate": 0.121,
         "goal_prob": 0.11396604040712444,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -13034,8 +14042,16 @@
         "state": "FUT",
         "goal_rate": 0.12,
         "goal_prob": 0.11307956328284252,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -13137,8 +14153,16 @@
         "state": "FUT",
         "goal_rate": 0.12,
         "goal_prob": 0.11307956328284252,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -13240,8 +14264,16 @@
         "state": "FUT",
         "goal_rate": 0.118,
         "goal_prob": 0.11130394738538263,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -13343,8 +14375,16 @@
         "state": "FUT",
         "goal_rate": 0.117,
         "goal_prob": 0.11041480683658866,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -13364,6 +14404,117 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.264,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8478882,
+      "name": "Vladislav Gavrikov",
+      "team": "NYR",
+      "position": "D",
+      "gp": 34,
+      "goals": 3,
+      "assists": 10,
+      "points": 13,
+      "sog": 51,
+      "toi_pg": 21.364,
+      "pp_points": 0,
+      "gpg": 0.08823529411764706,
+      "ppg": 0.38235294117647056,
+      "sog_pg": 1.5,
+      "last6": [
+        {
+          "date": "2026-12-05",
+          "opp": "COL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "23:40"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "NJD",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "21:21"
+        },
+        {
+          "date": "2026-12-08",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "23:38"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "DET",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 2,
+          "toi": "21:10"
+        },
+        {
+          "date": "2026-12-13",
+          "opp": "CBJ",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "20:37"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "NJD",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 3,
+          "toi": "22:21"
+        }
+      ],
+      "tonight": {
+        "opp": "PHI",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.116,
+        "goal_prob": 0.10952477670252736,
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": "3",
+      "expected": {
+        "goals": 0.116,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.313,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.632,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.429,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -13447,7 +14598,15 @@
         "goal_rate": 0.114,
         "goal_prob": 0.1077420441175917,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -13549,8 +14708,16 @@
         "state": "FUT",
         "goal_rate": 0.113,
         "goal_prob": 0.10684933988398448,
-        "def_multiplier": 0.947,
-        "goalie": null
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -13643,8 +14810,16 @@
         "state": "FUT",
         "goal_rate": 0.11,
         "goal_prob": 0.10416586470347178,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -13670,84 +14845,92 @@
       }
     },
     {
-      "id": 8478882,
-      "name": "Vladislav Gavrikov",
-      "team": "NYR",
+      "id": 8480012,
+      "name": "Elias Pettersson",
+      "team": "VAN",
       "position": "D",
-      "gp": 34,
-      "goals": 3,
-      "assists": 10,
-      "points": 13,
-      "sog": 51,
-      "toi_pg": 21.364,
-      "pp_points": 0,
-      "gpg": 0.08823529411764706,
-      "ppg": 0.38235294117647056,
-      "sog_pg": 1.5,
+      "gp": 26,
+      "goals": 7,
+      "assists": 18,
+      "points": 25,
+      "sog": 34,
+      "toi_pg": 20.694,
+      "pp_points": 9,
+      "gpg": 0.2692307692307692,
+      "ppg": 0.9615384615384616,
+      "sog_pg": 1.3076923076923077,
       "last6": [
         {
-          "date": "2026-12-05",
-          "opp": "COL",
+          "date": "2026-11-09",
+          "opp": "PHI",
           "g": 0,
           "a": 1,
           "p": 1,
-          "sog": 0,
-          "toi": "23:40"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "NJD",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "21:21"
-        },
-        {
-          "date": "2026-12-08",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
           "sog": 1,
-          "toi": "23:38"
+          "toi": "24:35"
         },
         {
-          "date": "2026-12-11",
-          "opp": "DET",
+          "date": "2026-11-13",
+          "opp": "NYR",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 1,
+          "toi": "21:37"
+        },
+        {
+          "date": "2026-11-15",
+          "opp": "VGK",
           "g": 1,
           "a": 1,
           "p": 2,
-          "sog": 2,
-          "toi": "21:10"
+          "sog": 1,
+          "toi": "19:52"
         },
         {
-          "date": "2026-12-13",
-          "opp": "CBJ",
+          "date": "2026-11-16",
+          "opp": "UTA",
           "g": 0,
-          "a": 1,
-          "p": 1,
+          "a": 0,
+          "p": 0,
           "sog": 0,
-          "toi": "20:37"
+          "toi": "21:57"
         },
         {
-          "date": "2026-12-15",
-          "opp": "NJD",
+          "date": "2026-11-19",
+          "opp": "SEA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "22:23"
+        },
+        {
+          "date": "2026-12-12",
+          "opp": "LAK",
           "g": 0,
           "a": 1,
           "p": 1,
           "sog": 3,
-          "toi": "22:21"
+          "toi": "20:43"
         }
       ],
       "tonight": {
-        "opp": "PHI",
+        "opp": "ANA",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.108,
-        "goal_prob": 0.10237240356956512,
-        "def_multiplier": 1.006,
-        "goalie": null
+        "goal_rate": 0.109,
+        "goal_prob": 0.10326958250176455,
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -13755,18 +14938,18 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
-        "goals": 0.108,
+        "goals": 0.109,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.314,
+        "assists": 0.306,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.63,
+        "sog": 1.301,
         "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.422,
+        "sog_hi": 3.0,
+        "points": 0.415,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -13777,16 +14960,16 @@
       "name": "Ondrej Palat",
       "team": "NYI",
       "position": "L",
-      "gp": 32,
+      "gp": 33,
       "goals": 5,
       "assists": 3,
       "points": 8,
-      "sog": 36,
-      "toi_pg": 13.229,
+      "sog": 37,
+      "toi_pg": 13.183,
       "pp_points": 0,
-      "gpg": 0.15625,
-      "ppg": 0.25,
-      "sog_pg": 1.125,
+      "gpg": 0.15151515151515152,
+      "ppg": 0.24242424242424243,
+      "sog_pg": 1.121212121212121,
       "last6": [
         {
           "date": "2026-12-03",
@@ -13849,8 +15032,16 @@
         "state": "FUT",
         "goal_rate": 0.106,
         "goal_prob": 0.10057535192407596,
-        "def_multiplier": 0.947,
-        "goalie": null
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -13863,13 +15054,13 @@
         "goals": 0.106,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.134,
+        "assists": 0.128,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.277,
+        "sog": 1.273,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.24,
+        "points": 0.234,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -13952,8 +15143,16 @@
         "state": "FUT",
         "goal_rate": 0.103,
         "goal_prob": 0.09787302651848351,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14055,8 +15254,16 @@
         "state": "FUT",
         "goal_rate": 0.101,
         "goal_prob": 0.09606696711413587,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14158,8 +15365,16 @@
         "state": "FUT",
         "goal_rate": 0.1,
         "goal_prob": 0.09516258196404048,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14179,109 +15394,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.201,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8477950,
-      "name": "Tony DeAngelo",
-      "team": "NYI",
-      "position": "D",
-      "gp": 32,
-      "goals": 3,
-      "assists": 7,
-      "points": 10,
-      "sog": 48,
-      "toi_pg": 18.473,
-      "pp_points": 2,
-      "gpg": 0.09375,
-      "ppg": 0.3125,
-      "sog_pg": 1.5,
-      "last6": [
-        {
-          "date": "2026-12-03",
-          "opp": "PHI",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "17:51"
-        },
-        {
-          "date": "2026-12-04",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "20:30"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "COL",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 3,
-          "toi": "23:19"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "21:40"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "17:48"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "UTA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "18:39"
-        }
-      ],
-      "tonight": {
-        "opp": "COL",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.096,
-        "goal_prob": 0.09153598393129381,
-        "def_multiplier": 0.947,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": "3",
-      "expected": {
-        "goals": 0.096,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.275,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.858,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.371,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -14364,8 +15476,16 @@
         "state": "FUT",
         "goal_rate": 0.095,
         "goal_prob": 0.09062706553176858,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14468,7 +15588,15 @@
         "goal_rate": 0.092,
         "goal_prob": 0.08789485045490963,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14570,8 +15698,16 @@
         "state": "FUT",
         "goal_rate": 0.092,
         "goal_prob": 0.08789485045490963,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14671,10 +15807,18 @@
         "opp": "PHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.092,
-        "goal_prob": 0.08789485045490963,
+        "goal_rate": 0.091,
+        "goal_prob": 0.08698228910073424,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14684,16 +15828,127 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.092,
+        "goals": 0.091,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.128,
+        "assists": 0.129,
         "assists_lo": 0.0,
         "assists_hi": 1.0,
         "sog": 1.055,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.22,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8477950,
+      "name": "Tony DeAngelo",
+      "team": "NYI",
+      "position": "D",
+      "gp": 33,
+      "goals": 3,
+      "assists": 7,
+      "points": 10,
+      "sog": 49,
+      "toi_pg": 18.478,
+      "pp_points": 2,
+      "gpg": 0.09090909090909091,
+      "ppg": 0.30303030303030304,
+      "sog_pg": 1.4848484848484849,
+      "last6": [
+        {
+          "date": "2026-12-03",
+          "opp": "PHI",
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "sog": 2,
+          "toi": "17:51"
+        },
+        {
+          "date": "2026-12-04",
+          "opp": "SJS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "20:30"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "COL",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 3,
+          "toi": "23:19"
+        },
+        {
+          "date": "2026-12-10",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "21:40"
+        },
+        {
+          "date": "2026-12-11",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "17:48"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "UTA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "18:39"
+        }
+      ],
+      "tonight": {
+        "opp": "COL",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.091,
+        "goal_prob": 0.08698228910073424,
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": "3",
+      "expected": {
+        "goals": 0.091,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.267,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.849,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.358,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -14776,8 +16031,16 @@
         "state": "FUT",
         "goal_rate": 0.089,
         "goal_prob": 0.08515442642554805,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14879,8 +16142,16 @@
         "state": "FUT",
         "goal_rate": 0.089,
         "goal_prob": 0.08515442642554805,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14982,8 +16253,16 @@
         "state": "FUT",
         "goal_rate": 0.081,
         "goal_prob": 0.07780630855539195,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15085,8 +16364,16 @@
         "state": "FUT",
         "goal_rate": 0.08,
         "goal_prob": 0.07688365361336424,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15116,16 +16403,16 @@
       "name": "Logan Stanley",
       "team": "NYI",
       "position": "D",
-      "gp": 29,
+      "gp": 30,
       "goals": 1,
       "assists": 8,
       "points": 9,
       "sog": 26,
-      "toi_pg": 20.666,
+      "toi_pg": 20.746,
       "pp_points": 0,
-      "gpg": 0.034482758620689655,
-      "ppg": 0.3103448275862069,
-      "sog_pg": 0.896551724137931,
+      "gpg": 0.03333333333333333,
+      "ppg": 0.3,
+      "sog_pg": 0.8666666666666667,
       "last6": [
         {
           "date": "2026-12-01",
@@ -15188,8 +16475,16 @@
         "state": "FUT",
         "goal_rate": 0.079,
         "goal_prob": 0.07596007555491324,
-        "def_multiplier": 0.947,
-        "goalie": null
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15205,7 +16500,7 @@
         "assists": 0.201,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.401,
+        "sog": 1.397,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.28,
@@ -15289,10 +16584,18 @@
         "opp": "PHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.079,
-        "goal_prob": 0.07596007555491324,
+        "goal_rate": 0.078,
+        "goal_prob": 0.07503557345646072,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15302,16 +16605,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.079,
+        "goals": 0.078,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.286,
+        "assists": 0.283,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
         "sog": 1.396,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.365,
+        "points": 0.361,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -15394,8 +16697,16 @@
         "state": "FUT",
         "goal_rate": 0.076,
         "goal_prob": 0.07318379344061776,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15497,8 +16808,16 @@
         "state": "FUT",
         "goal_rate": 0.076,
         "goal_prob": 0.07318379344061776,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15600,8 +16919,16 @@
         "state": "FUT",
         "goal_rate": 0.072,
         "goal_prob": 0.06946910418879426,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15704,7 +17031,15 @@
         "goal_rate": 0.072,
         "goal_prob": 0.06946910418879426,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15806,8 +17141,16 @@
         "state": "FUT",
         "goal_rate": 0.072,
         "goal_prob": 0.06946910418879426,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15837,16 +17180,16 @@
       "name": "Ben Hutton",
       "team": "NYI",
       "position": "D",
-      "gp": 17,
+      "gp": 18,
       "goals": 2,
       "assists": 4,
       "points": 6,
-      "sog": 26,
-      "toi_pg": 15.659,
+      "sog": 27,
+      "toi_pg": 15.744,
       "pp_points": 0,
-      "gpg": 0.11764705882352941,
-      "ppg": 0.35294117647058826,
-      "sog_pg": 1.5294117647058822,
+      "gpg": 0.1111111111111111,
+      "ppg": 0.3333333333333333,
+      "sog_pg": 1.5,
       "last6": [
         {
           "date": "2026-12-03",
@@ -15909,8 +17252,16 @@
         "state": "FUT",
         "goal_rate": 0.071,
         "goal_prob": 0.06853810787240788,
-        "def_multiplier": 0.947,
-        "goalie": null
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15923,13 +17274,13 @@
         "goals": 0.071,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.145,
+        "assists": 0.143,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.395,
+        "sog": 1.388,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.216,
+        "points": 0.214,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -16012,8 +17363,16 @@
         "state": "FUT",
         "goal_rate": 0.071,
         "goal_prob": 0.06853810787240788,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16033,6 +17392,117 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.257,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8482073,
+      "name": "Braden Schneider",
+      "team": "NYR",
+      "position": "D",
+      "gp": 34,
+      "goals": 0,
+      "assists": 3,
+      "points": 3,
+      "sog": 44,
+      "toi_pg": 18.579,
+      "pp_points": 0,
+      "gpg": 0.0,
+      "ppg": 0.08823529411764706,
+      "sog_pg": 1.2941176470588236,
+      "last6": [
+        {
+          "date": "2026-12-05",
+          "opp": "COL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "24:27"
+        },
+        {
+          "date": "2026-12-07",
+          "opp": "NJD",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 1,
+          "toi": "18:10"
+        },
+        {
+          "date": "2026-12-08",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "21:44"
+        },
+        {
+          "date": "2026-12-12",
+          "opp": "ANA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "21:27"
+        },
+        {
+          "date": "2026-12-14",
+          "opp": "OTT",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "19:11"
+        },
+        {
+          "date": "2026-12-15",
+          "opp": "CGY",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "19:03"
+        }
+      ],
+      "tonight": {
+        "opp": "PHI",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.069,
+        "goal_prob": 0.06667331992179804,
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.069,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.202,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.363,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.271,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -16115,8 +17585,16 @@
         "state": "FUT",
         "goal_rate": 0.069,
         "goal_prob": 0.06667331992179804,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16218,8 +17696,16 @@
         "state": "FUT",
         "goal_rate": 0.069,
         "goal_prob": 0.06667331992179804,
-        "def_multiplier": 0.976,
-        "goalie": null
+        "def_multiplier": 0.977,
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Expected",
+          "sv_pct": 0.883,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16239,109 +17725,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.263,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8482073,
-      "name": "Braden Schneider",
-      "team": "NYR",
-      "position": "D",
-      "gp": 34,
-      "goals": 0,
-      "assists": 3,
-      "points": 3,
-      "sog": 44,
-      "toi_pg": 18.579,
-      "pp_points": 0,
-      "gpg": 0.0,
-      "ppg": 0.08823529411764706,
-      "sog_pg": 1.2941176470588236,
-      "last6": [
-        {
-          "date": "2026-12-05",
-          "opp": "COL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "24:27"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "NJD",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "18:10"
-        },
-        {
-          "date": "2026-12-08",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "21:44"
-        },
-        {
-          "date": "2026-12-12",
-          "opp": "ANA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "21:27"
-        },
-        {
-          "date": "2026-12-14",
-          "opp": "OTT",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "19:11"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "CGY",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "19:03"
-        }
-      ],
-      "tonight": {
-        "opp": "PHI",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.068,
-        "goal_prob": 0.06573952642278647,
-        "def_multiplier": 1.006,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.068,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.204,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.365,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.272,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -16425,7 +17808,15 @@
         "goal_rate": 0.067,
         "goal_prob": 0.06480479866322342,
         "def_multiplier": 1.037,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Yaroslav Askarov",
+          "name_clean": "yaroslav askarov",
+          "confirmation": "Expected",
+          "sv_pct": 0.886,
+          "gaa": 3.39,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16527,8 +17918,16 @@
         "state": "FUT",
         "goal_rate": 0.065,
         "goal_prob": 0.06293253662259657,
-        "def_multiplier": 1.0,
-        "goalie": null
+        "def_multiplier": 0.999,
+        "goalie": {
+          "team": "NYR",
+          "goalie_name": "Dylan Garand",
+          "name_clean": "dylan garand",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.66,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16558,16 +17957,16 @@
       "name": "Adam Pelech",
       "team": "NYI",
       "position": "D",
-      "gp": 32,
+      "gp": 33,
       "goals": 2,
       "assists": 3,
       "points": 5,
-      "sog": 42,
-      "toi_pg": 20.002,
+      "sog": 44,
+      "toi_pg": 19.984,
       "pp_points": 0,
-      "gpg": 0.0625,
-      "ppg": 0.15625,
-      "sog_pg": 1.3125,
+      "gpg": 0.06060606060606061,
+      "ppg": 0.15151515151515152,
+      "sog_pg": 1.3333333333333333,
       "last6": [
         {
           "date": "2026-12-03",
@@ -16630,8 +18029,16 @@
         "state": "FUT",
         "goal_rate": 0.062,
         "goal_prob": 0.06011711320891111,
-        "def_multiplier": 0.947,
-        "goalie": null
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16644,13 +18051,13 @@
         "goals": 0.062,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.142,
+        "assists": 0.146,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.542,
+        "sog": 1.546,
         "sog_lo": 0.0,
         "sog_hi": 4.0,
-        "points": 0.204,
+        "points": 0.208,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -16731,10 +18138,18 @@
         "opp": "PHI",
         "home": false,
         "state": "FUT",
-        "goal_rate": 0.057,
-        "goal_prob": 0.05540593063347665,
+        "goal_rate": 0.058,
+        "goal_prob": 0.05635005256320147,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16744,16 +18159,16 @@
       },
       "tims_group": null,
       "expected": {
-        "goals": 0.057,
+        "goals": 0.058,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.159,
+        "assists": 0.163,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
         "sog": 1.202,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.216,
+        "points": 0.221,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -16836,8 +18251,16 @@
         "state": "FUT",
         "goal_rate": 0.053,
         "goal_prob": 0.051619987517701804,
-        "def_multiplier": 1.018,
-        "goalie": null
+        "def_multiplier": 1.02,
+        "goalie": {
+          "team": "ANA",
+          "goalie_name": "Ville Husso",
+          "name_clean": "ville husso",
+          "confirmation": "Expected",
+          "sv_pct": 0.865,
+          "gaa": 3.36,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16939,8 +18362,16 @@
         "state": "FUT",
         "goal_rate": 0.053,
         "goal_prob": 0.051619987517701804,
-        "def_multiplier": 0.947,
-        "goalie": null
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16960,109 +18391,6 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.215,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8483678,
-      "name": "Elias Pettersson",
-      "team": "VAN",
-      "position": "D",
-      "gp": 35,
-      "goals": 4,
-      "assists": 1,
-      "points": 5,
-      "sog": 34,
-      "toi_pg": 18.4,
-      "pp_points": 9,
-      "gpg": 0.11428571428571428,
-      "ppg": 0.14285714285714285,
-      "sog_pg": 0.9714285714285714,
-      "last6": [
-        {
-          "date": "2026-12-04",
-          "opp": "BUF",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "15:49"
-        },
-        {
-          "date": "2026-12-05",
-          "opp": "DAL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "20:55"
-        },
-        {
-          "date": "2026-12-07",
-          "opp": "WSH",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "15:13"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "NSH",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "20:55"
-        },
-        {
-          "date": "2026-12-12",
-          "opp": "LAK",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "24:28"
-        },
-        {
-          "date": "2026-12-14",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "22:39"
-        }
-      ],
-      "tonight": {
-        "opp": "ANA",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.051,
-        "goal_prob": 0.04972132946757302,
-        "def_multiplier": 1.018,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.051,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.167,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 1.104,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.218,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -17146,7 +18474,15 @@
         "goal_rate": 0.05,
         "goal_prob": 0.048770575499285984,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -17159,13 +18495,13 @@
         "goals": 0.05,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.232,
+        "assists": 0.231,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
         "sog": 1.138,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.282,
+        "points": 0.281,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -17248,8 +18584,16 @@
         "state": "FUT",
         "goal_rate": 0.048,
         "goal_prob": 0.046866212922495265,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -17351,8 +18695,16 @@
         "state": "FUT",
         "goal_rate": 0.048,
         "goal_prob": 0.046866212922495265,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -17454,8 +18806,16 @@
         "state": "FUT",
         "goal_rate": 0.044,
         "goal_prob": 0.04304604252695332,
-        "def_multiplier": 1.109,
-        "goalie": null
+        "def_multiplier": 1.11,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Leevi Merilainen",
+          "name_clean": "leevi merilainen",
+          "confirmation": "Expected",
+          "sv_pct": 0.875,
+          "gaa": 3.78,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -17485,16 +18845,16 @@
       "name": "Scott Mayfield",
       "team": "NYI",
       "position": "D",
-      "gp": 10,
+      "gp": 11,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "sog": 8,
-      "toi_pg": 13.06,
+      "toi_pg": 13.33,
       "pp_points": 0,
       "gpg": 0.0,
       "ppg": 0.0,
-      "sog_pg": 0.8,
+      "sog_pg": 0.7272727272727273,
       "last6": [
         {
           "date": "2026-11-05",
@@ -17557,8 +18917,16 @@
         "state": "FUT",
         "goal_rate": 0.039,
         "goal_prob": 0.038249290853633267,
-        "def_multiplier": 0.947,
-        "goalie": null
+        "def_multiplier": 0.946,
+        "goalie": {
+          "team": "COL",
+          "goalie_name": "Scott Wedgewood",
+          "name_clean": "scott wedgewood",
+          "confirmation": "Expected",
+          "sv_pct": 0.892,
+          "gaa": 2.92,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -17571,13 +18939,13 @@
         "goals": 0.039,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.12,
+        "assists": 0.121,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 1.129,
+        "sog": 1.128,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.159,
+        "points": 0.16,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -17660,8 +19028,16 @@
         "state": "FUT",
         "goal_rate": 0.033,
         "goal_prob": 0.03246144041096799,
-        "def_multiplier": 1.027,
-        "goalie": null
+        "def_multiplier": 1.022,
+        "goalie": {
+          "team": "NYI",
+          "goalie_name": "Semyon Varlamov",
+          "name_clean": "semyon varlamov",
+          "confirmation": "Expected",
+          "sv_pct": 0.895,
+          "gaa": 2.87,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -17764,7 +19140,15 @@
         "goal_rate": 0.031,
         "goal_prob": 0.030524426923974057,
         "def_multiplier": 1.006,
-        "goalie": null
+        "goalie": {
+          "team": "PHI",
+          "goalie_name": "Joseph Woll",
+          "name_clean": "joseph woll",
+          "confirmation": "Expected",
+          "sv_pct": 0.893,
+          "gaa": 3.01,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
