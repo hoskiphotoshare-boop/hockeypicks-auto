@@ -3,14 +3,16 @@
 <!--
   Weekly private policy-shadow run (Sunday 18:00 local).
 
-  Install:
-    cp scripts/com.hockeypicks.policy-shadow.plist ~/Library/LaunchAgents/
-    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.hockeypicks.policy-shadow.plist
+  The repo lives under ~/Downloads, which launchd jobs cannot read (macOS TCC
+  returns "Operation not permitted", exit 126). So the job runs a self-contained
+  copy under ~/.local/share/hockeypicks-policy-shadow/ that fetches the admin
+  bundle over HTTPS with the token from ~/.config/hockeypicks/shadow.env.
+
+  Install / refresh after editing shadow code:
+    bash scripts/install_policy_shadow_runner.sh
 
   Remove:
     launchctl bootout gui/$(id -u)/com.hockeypicks.policy-shadow
-
-  The token is read from ~/.config/hockeypicks/shadow.env by the runner.
 -->
 <plist version="1.0">
 <dict>
@@ -19,7 +21,7 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
-    <string>/Users/mike/Downloads/_Sports/hockeypicks-auto/scripts/run_policy_shadow.sh</string>
+    <string>/Users/mike/.local/share/hockeypicks-policy-shadow/run.sh</string>
   </array>
   <key>StartCalendarInterval</key>
   <dict>
@@ -33,8 +35,8 @@
   <key>RunAtLoad</key>
   <false/>
   <key>StandardOutPath</key>
-  <string>/Users/mike/Downloads/_Sports/hockeypicks-auto/data/backtest/policy_shadow.out</string>
+  <string>/Users/mike/.local/share/hockeypicks-policy-shadow/data/policy_shadow.out</string>
   <key>StandardErrorPath</key>
-  <string>/Users/mike/Downloads/_Sports/hockeypicks-auto/data/backtest/policy_shadow.err</string>
+  <string>/Users/mike/.local/share/hockeypicks-policy-shadow/data/policy_shadow.err</string>
 </dict>
 </plist>
