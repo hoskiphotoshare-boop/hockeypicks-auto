@@ -43,6 +43,18 @@ EXECUTION_NOTE = (
     "operator; they are archived and excluded from the live record."
 )
 
+# Public call freeze rule. Calls freeze at the last pipeline run before the
+# opening faceoff: an open public call is refreshed on every pre-game run
+# until the puck drops, keeping the first-sight values as audit fields.
+# Graded calls are never touched. Calls graded before the effective date froze
+# at first sight and carry no freeze_rule field.
+FREEZE_RULE = "last_pregame_run"
+FREEZE_RULE_EFFECTIVE_DATE = "2026-12-17"
+
+# Game states that are still pre-game. Empty is allowed because some callers
+# pass schedule rows without a state; LIVE/CRIT/FINAL/OFF are never refreshed.
+_PREGAME_STATES = ("", "FUT", "PRE", "PREGAME", "SCHEDULED", "TBD")
+
 # Frozen summary of the archived 2026-11-28 -> 2026-12-08 ledger. Kept in code
 # so the admin card can still show that model signal after the reset without
 # the live ledger carrying non-executable rows.
@@ -254,6 +266,13 @@ def snapshot_calls(
     if best_price_execution is None:
         best_price_execution = _env_flag("HP_BEST_PRICE_EXECUTION", default=True)
     allowed_books = _allowed_books()
+    is_admin_mode = bool(
+        admin
+        or kind == 'admin'
+        or kwargs.get('is_admin')
+        or kwargs.get('admin_mode')
+        or (existing and _is_admin_call(existing[0]))
+    )
 
     for game in games or []:
         gid = game.get("id")
@@ -265,7 +284,7 @@ def snapshot_calls(
         if start_dt is None or start_dt <= now:
             continue
 
-        is_admin = bool(admin or kind == 'admin' or kwargs.get('is_admin') or kwargs.get('admin_mode') or (existing and _is_admin_call(existing[0])))
+        is_admin = is_admin_mode
 
         if is_admin:
             # choose larger of away_edge/home_edge only if edge_pct >= 2 and odds present
@@ -381,6 +400,11 @@ def snapshot_calls(
                 "home_prob": home_prob,
                 "kickoff": game.get("start_time_utc"),
                 "snapshot_at": now_iso,
+                "first_pick": pick,
+                "first_pick_prob": pick_prob,
+                "first_snapshot_at": now_iso,
+                "revision_count": 0,
+                "freeze_rule": FREEZE_RULE,
                 "status": "open",
                 "closing_prob": None,
                 "result": None,
@@ -391,7 +415,92 @@ def snapshot_calls(
             existing_ids.add(gid)
             created += 1
 
+    if not is_admin_mode:
+        refresh_open_public_calls(games, existing, now)
+
     return created
+
+
+def refresh_open_public_calls(
+    games: list[dict[str, Any]],
+    public_calls: list[dict[str, Any]],
+    now_utc: Any,
+) -> int:
+    """Re-freeze open public calls at the latest pre-game probabilities.
+
+    Implements the freeze rule: a call freezes at the last pipeline run before
+    faceoff. Open calls are refreshed while the game is still pre-game and
+    kickoff is in the future; once the puck drops the last pre-game values (or
+    for a game missing from the feed, the previous values) stand. Graded calls
+    and admin ledger rows are never modified.
+
+    First-sight lineage is preserved in ``first_pick`` / ``first_pick_prob`` /
+    ``first_snapshot_at``; ``snapshot_at`` is the time of the latest pre-game
+    snapshot and ``revision_count`` counts pre-game runs that changed the pick
+    or its probability. Legacy calls without ``freeze_rule`` are backfilled
+    from their stored values on their first pre-game run under the new rule.
+
+    Returns the number of calls refreshed.
+    """
+    now = _normalize_now(now_utc)
+    now_iso = now.isoformat()
+    games_by_id = {
+        g.get("id"): g for g in (games or []) if isinstance(g, dict) and g.get("id") is not None
+    }
+    refreshed = 0
+    for call in public_calls or []:
+        if not isinstance(call, dict):
+            continue
+        if _is_admin_call(call):
+            continue
+        if _is_graded(call) or call.get("status") not in (None, "open"):
+            continue
+        gid = _call_id(call)
+        game = games_by_id.get(gid)
+        if not game:
+            continue
+        state = str(game.get("game_state") or "").upper()
+        if state not in _PREGAME_STATES:
+            continue
+        start_dt = _parse_start(game.get("start_time_utc")) or _parse_start(call.get("kickoff"))
+        if start_dt is None or start_dt <= now:
+            continue
+        away_prob = _to_prob(game.get("away_prob"))
+        home_prob = _to_prob(game.get("home_prob"))
+        if away_prob is None or home_prob is None:
+            continue
+        if away_prob >= home_prob:
+            pick, pick_prob = game.get("away"), away_prob
+        else:
+            pick, pick_prob = game.get("home"), home_prob
+
+        if call.get("freeze_rule") != FREEZE_RULE:
+            call.setdefault("first_pick", call.get("pick"))
+            call.setdefault("first_pick_prob", call.get("pick_prob"))
+            call.setdefault("first_snapshot_at", call.get("snapshot_at"))
+            call.setdefault("revision_count", 0)
+            call["freeze_rule"] = FREEZE_RULE
+
+        old_pick = call.get("pick")
+        old_prob = _to_prob(call.get("pick_prob"))
+        changed = (
+            pick != old_pick
+            or old_prob is None
+            or abs(pick_prob - old_prob) > 1e-9
+        )
+        call["pick"] = pick
+        call["pick_prob"] = pick_prob
+        call["away_prob"] = away_prob
+        call["home_prob"] = home_prob
+        call["snapshot_at"] = now_iso
+        if changed:
+            try:
+                prior = int(call.get("revision_count") or 0)
+            except (TypeError, ValueError):
+                prior = 0
+            call["revision_count"] = prior + 1
+        refreshed += 1
+    return refreshed
 
 
 def update_closing(

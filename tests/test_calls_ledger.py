@@ -472,6 +472,115 @@ class TestCallsLedger(unittest.TestCase):
             for k in ("price", "bookmaker", "profit", "roi", "bookie"):
                 self.assertNotIn(k, c)
 
+    def test_new_public_call_records_freeze_audit_fields(self):
+        existing: list = []
+        snapshot_calls([make_game(id=1)], existing, NOW)
+        c = existing[0]
+        self.assertEqual(c["freeze_rule"], "last_pregame_run")
+        self.assertEqual(c["first_pick"], "BOS")
+        self.assertAlmostEqual(c["first_pick_prob"], 0.55)
+        self.assertEqual(c["first_snapshot_at"], c["snapshot_at"])
+        self.assertEqual(c["revision_count"], 0)
+        # Admin ledger rows do not pick up the public freeze fields.
+        adm: list = []
+        snapshot_calls([make_game(id=1)], adm, NOW, admin=True)
+        for k in ("first_pick", "first_pick_prob", "first_snapshot_at", "revision_count", "freeze_rule"):
+            self.assertNotIn(k, adm[0])
+
+    def test_open_public_call_refreezes_until_faceoff(self):
+        calls: list = []
+        snapshot_calls([make_game(id=1, away_prob=55.0, home_prob=45.0)], calls, NOW)
+        later = datetime(2026, 11, 25, 20, 0, tzinfo=timezone.utc)
+        # Probability moves but the pick stays.
+        snapshot_calls([make_game(id=1, away_prob=60.0, home_prob=40.0)], calls, later)
+        c = calls[0]
+        self.assertEqual(c["pick"], "BOS")
+        self.assertAlmostEqual(c["pick_prob"], 0.60)
+        self.assertAlmostEqual(c["first_pick_prob"], 0.55)
+        self.assertEqual(c["first_pick"], "BOS")
+        self.assertEqual(c["first_snapshot_at"], NOW.isoformat())
+        self.assertEqual(c["snapshot_at"], later.isoformat())
+        self.assertEqual(c["revision_count"], 1)
+        # Side flip: the frozen call follows the model until puck drop.
+        later2 = datetime(2026, 11, 25, 22, 0, tzinfo=timezone.utc)
+        snapshot_calls([make_game(id=1, away_prob=44.0, home_prob=56.0)], calls, later2)
+        self.assertEqual(c["pick"], "MTL")
+        self.assertAlmostEqual(c["pick_prob"], 0.56)
+        self.assertAlmostEqual(c["away_prob"], 0.44)
+        self.assertAlmostEqual(c["home_prob"], 0.56)
+        self.assertEqual(c["first_pick"], "BOS")
+        self.assertEqual(c["revision_count"], 2)
+        self.assertEqual(c["status"], "open")
+
+    def test_open_public_call_not_refrozen_after_kickoff_or_live(self):
+        calls: list = []
+        snapshot_calls([make_game(id=1, away_prob=55.0, home_prob=45.0)], calls, NOW)
+        # Kickoff passed, even if the feed still says FUT.
+        snap = dict(calls[0])
+        snapshot_calls(
+            [make_game(id=1, away_prob=70.0, home_prob=30.0)],
+            calls,
+            datetime(2026, 11, 25, 23, 30, tzinfo=timezone.utc),
+        )
+        self.assertEqual(calls[0]["pick"], "BOS")
+        self.assertAlmostEqual(calls[0]["pick_prob"], 0.55)
+        self.assertEqual(calls[0], snap)
+        # Live state before the nominal kickoff also freezes the call.
+        calls2: list = []
+        snapshot_calls([make_game(id=2, start_time_utc="2026-11-25T23:00:00Z")], calls2, NOW)
+        before = dict(calls2[0])
+        snapshot_calls(
+            [make_game(id=2, start_time_utc="2026-11-25T23:00:00Z", game_state="LIVE", away_prob=80.0, home_prob=20.0)],
+            calls2,
+            NOW,
+        )
+        self.assertEqual(calls2[0], before)
+
+    def test_graded_public_call_never_refrozen(self):
+        calls: list = []
+        snapshot_calls([make_game(id=1, away_prob=55.0, home_prob=45.0)], calls, NOW)
+        grade_calls([make_game(id=1, game_state="FINAL", away_score=3, home_score=2, start_time_utc=PAST)], calls, [], NOW)
+        graded = dict(calls[0])
+        snapshot_calls([make_game(id=1, away_prob=70.0, home_prob=30.0)], calls, NOW)
+        self.assertEqual(calls[0], graded)
+
+    def test_legacy_open_call_backfills_first_sight_and_refreezes(self):
+        legacy = {
+            "id": 1,
+            "call_id": 1,
+            "date": "2026-11-25",
+            "away": "BOS",
+            "home": "MTL",
+            "pick": "BOS",
+            "pick_prob": 0.55,
+            "away_prob": 0.55,
+            "home_prob": 0.45,
+            "kickoff": FUTURE,
+            "snapshot_at": "2026-11-24T12:00:00+00:00",
+            "status": "open",
+            "closing_prob": None,
+            "result": None,
+            "final_score": None,
+            "graded_at": None,
+        }
+        calls = [legacy]
+        snapshot_calls([make_game(id=1, away_prob=60.0, home_prob=40.0)], calls, NOW)
+        c = calls[0]
+        self.assertEqual(c["first_pick"], "BOS")
+        self.assertAlmostEqual(c["first_pick_prob"], 0.55)
+        self.assertEqual(c["first_snapshot_at"], "2026-11-24T12:00:00+00:00")
+        self.assertEqual(c["freeze_rule"], "last_pregame_run")
+        self.assertAlmostEqual(c["pick_prob"], 0.60)
+        self.assertEqual(c["revision_count"], 1)
+
+    def test_missing_game_leaves_open_call_untouched(self):
+        calls: list = []
+        snapshot_calls([make_game(id=1)], calls, NOW)
+        snap = dict(calls[0])
+        other = datetime(2026, 11, 25, 18, 0, tzinfo=timezone.utc)
+        snapshot_calls([make_game(id=2)], calls, other)
+        self.assertEqual(calls[0], snap)
+
     def test_update_calls_ledger(self):
         d = tempfile.mkdtemp()
         games = [make_game(id=1)]
