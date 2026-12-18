@@ -705,8 +705,78 @@
           "injury_out": false
         }
       },
-      "settled": false,
-      "results": null,
+      "settled": true,
+      "results": {
+        "hits_of_3": 1,
+        "total_picks": 3,
+        "group_hits": {
+          "1": {
+            "player": "Leon Draisaitl",
+            "team": "EDM",
+            "goals": 2,
+            "scored": true
+          },
+          "2": {
+            "player": "Jimmy Snuggerud",
+            "team": "STL",
+            "goals": 0,
+            "scored": false
+          },
+          "3": {
+            "player": "Thomas Harley",
+            "team": "DAL",
+            "goals": 0,
+            "scored": false
+          }
+        },
+        "group_random_probs": {
+          "1": 0.4167,
+          "2": 0.2667,
+          "3": 0.0769
+        },
+        "player_goals": {
+          "Leon Draisaitl": 2,
+          "Connor McDavid": 2,
+          "Jake Guentzel": 1,
+          "Sebastian Aho": 0,
+          "Jason Robertson": 1,
+          "Jack Hughes": 0,
+          "Alex Tuch": 0,
+          "Auston Matthews": 0,
+          "Nico Hischier": 1,
+          "Wyatt Johnston": 0,
+          "Timo Meier": 0,
+          "Brayden Point": 0,
+          "Jimmy Snuggerud": 0,
+          "Artemi Panarin": 0,
+          "Andrei Svechnikov": 0,
+          "Alex DeBrincat": 1,
+          "Lucas Raymond": 1,
+          "Jordan Eberle": 0,
+          "Nick Schmaltz": 0,
+          "Morgan Geekie": 1,
+          "Joel Farabee": 1,
+          "Dylan Strome": 0,
+          "Tyler Seguin": 0,
+          "Pius Suter": 0,
+          "Eric Robinson": 0,
+          "Jamie Benn": 0,
+          "Ivan Provorov": 0,
+          "Thomas Harley": 0,
+          "Matt Roy": 0,
+          "Alexander Nikishin": 0,
+          "Carter Mazur": 0,
+          "Kris Letang": 0,
+          "Teddy Blueger": 0,
+          "Jack McBain": 0,
+          "Jason Dickinson": 0,
+          "Ben Meyers": 0,
+          "Keegan Kolesar": 0,
+          "Nate Danielson": 0,
+          "Drew Doughty": 0,
+          "Ross Johnston": 1
+        }
+      },
       "timing": {
         "decision": "SELECT_NOW",
         "basis": "now",
@@ -836,7 +906,8 @@
           "lock_et": "7:00 PM ET",
           "selection_wave": 1
         }
-      ]
+      ],
+      "settled_et": "2026-12-17 11:50 PM ET"
     },
     {
       "date": "2026-12-16",
@@ -23262,25 +23333,25 @@
   ],
   "summary": {
     "total_days_logged": 30,
-    "settled_days": 29,
-    "pending_days": 1,
-    "ai_hits": 27,
-    "ai_possible": 87,
-    "ai_hit_rate_pct": 31.0,
-    "random_expected_pct": 21.8,
-    "hit_1plus_days": 18,
+    "settled_days": 30,
+    "pending_days": 0,
+    "ai_hits": 28,
+    "ai_possible": 90,
+    "ai_hit_rate_pct": 31.1,
+    "random_expected_pct": 21.9,
+    "hit_1plus_days": 19,
     "hit_2plus_days": 7,
     "sweep_3_days": 2,
     "group_hit_rates": {
-      "1": 48.3,
-      "2": 27.6,
-      "3": 17.2
+      "1": 50.0,
+      "2": 26.7,
+      "3": 16.7
     },
     "days": [
       {
         "date": "2026-12-17",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "SELECT_NOW",
           "basis": "now",
@@ -23411,25 +23482,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 1,
         "picks": {
           "1": {
             "player": "Leon Draisaitl",
             "team": "EDM",
             "score": 0.64,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Jimmy Snuggerud",
             "team": "STL",
             "score": 0.505,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Thomas Harley",
             "team": "DAL",
             "score": 0.122,
-            "scored": null
+            "scored": false
           }
         }
       },
@@ -26111,7 +26182,7 @@
       {
         "date": "2026-12-17",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "SELECT_NOW",
           "basis": "now",
@@ -26242,25 +26313,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 1,
         "picks": {
           "1": {
             "player": "Leon Draisaitl",
             "team": "EDM",
             "score": 0.64,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Jimmy Snuggerud",
             "team": "STL",
             "score": 0.505,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Thomas Harley",
             "team": "DAL",
             "score": 0.122,
-            "scored": null
+            "scored": false
           }
         }
       },
