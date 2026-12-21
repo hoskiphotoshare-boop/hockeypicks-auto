@@ -753,8 +753,81 @@
           "injury_out": false
         }
       },
-      "settled": false,
-      "results": null,
+      "settled": true,
+      "results": {
+        "hits_of_3": 1,
+        "total_picks": 3,
+        "group_hits": {
+          "1": {
+            "player": "Leon Draisaitl",
+            "team": "EDM",
+            "goals": 1,
+            "scored": true
+          },
+          "2": {
+            "player": "Jason Robertson",
+            "team": "DAL",
+            "goals": 0,
+            "scored": false
+          },
+          "3": {
+            "player": "A.J. Greer",
+            "team": "ANA",
+            "goals": 0,
+            "scored": false
+          }
+        },
+        "group_random_probs": {
+          "1": 0.3077,
+          "2": 0.2667,
+          "3": 0.0667
+        },
+        "player_goals": {
+          "Leon Draisaitl": 1,
+          "Cutter Gauthier": 0,
+          "Kyle Connor": 0,
+          "Connor McDavid": 1,
+          "Tage Thompson": 0,
+          "Jake Guentzel": 0,
+          "Jack Quinn": 0,
+          "Jack Hughes": 0,
+          "Wyatt Johnston": 1,
+          "Mikko Rantanen": 0,
+          "David Pastrnak": 0,
+          "Brock Nelson": 0,
+          "Nazem Kadri": 1,
+          "Jason Robertson": 0,
+          "Nikita Kucherov": 1,
+          "Steven Stamkos": 0,
+          "Artemi Panarin": 0,
+          "Martin Necas": 0,
+          "Drake Batherson": 2,
+          "Matvei Michkov": 0,
+          "Cale Makar": 0,
+          "Devon Toews": 0,
+          "Victor Eklund": 0,
+          "Claude Giroux": 0,
+          "Kaapo Kakko": 0,
+          "Jesper Boqvist": 0,
+          "Adam Lowry": 1,
+          "Charlie McAvoy": 1,
+          "A.J. Greer": 0,
+          "Jaroslav Chmelar": 0,
+          "Mattias Ekholm": 0,
+          "Olen Zellweger": 0,
+          "Jason Dickinson": 0,
+          "Jackson LaCombe": 0,
+          "Vladislav Gavrikov": 0,
+          "Scott Sabourin": 0,
+          "Ben Meyers": 0,
+          "Tyson Kozak": 0,
+          "Beck Malenstyn": 0,
+          "Frederic Brunet": 0,
+          "Sam Malinski": 1,
+          "Brent Burns": 0,
+          "Oskar B\u00e4ck": 0
+        }
+      },
       "timing": {
         "decision": "BORDERLINE_WATCH",
         "basis": "now",
@@ -818,7 +891,8 @@
           "lock_et": "8:00 AM ET",
           "selection_wave": 1
         }
-      ]
+      ],
+      "settled_et": "2026-12-20 11:14 PM ET"
     },
     {
       "date": "2026-12-19",
@@ -25924,25 +25998,25 @@
   ],
   "summary": {
     "total_days_logged": 33,
-    "settled_days": 32,
-    "pending_days": 1,
-    "ai_hits": 30,
-    "ai_possible": 96,
-    "ai_hit_rate_pct": 31.2,
-    "random_expected_pct": 22.5,
-    "hit_1plus_days": 20,
+    "settled_days": 33,
+    "pending_days": 0,
+    "ai_hits": 31,
+    "ai_possible": 99,
+    "ai_hit_rate_pct": 31.3,
+    "random_expected_pct": 22.4,
+    "hit_1plus_days": 21,
     "hit_2plus_days": 8,
     "sweep_3_days": 2,
     "group_hit_rates": {
-      "1": 46.9,
-      "2": 28.1,
-      "3": 18.8
+      "1": 48.5,
+      "2": 27.3,
+      "3": 18.2
     },
     "days": [
       {
         "date": "2026-12-20",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "BORDERLINE_WATCH",
           "basis": "now",
@@ -26007,25 +26081,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 1,
         "picks": {
           "1": {
             "player": "Leon Draisaitl",
             "team": "EDM",
             "score": 0.687,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Jason Robertson",
             "team": "DAL",
             "score": 0.5,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "A.J. Greer",
             "team": "ANA",
             "score": 0.168,
-            "scored": null
+            "scored": false
           }
         }
       },
@@ -29043,7 +29117,7 @@
       {
         "date": "2026-12-20",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "BORDERLINE_WATCH",
           "basis": "now",
@@ -29108,25 +29182,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 1,
         "picks": {
           "1": {
             "player": "Leon Draisaitl",
             "team": "EDM",
             "score": 0.687,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Jason Robertson",
             "team": "DAL",
             "score": 0.5,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "A.J. Greer",
             "team": "ANA",
             "score": 0.168,
-            "scored": null
+            "scored": false
           }
         }
       },
