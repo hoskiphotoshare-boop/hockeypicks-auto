@@ -1,29 +1,29 @@
 {
   "calls": 192,
-  "graded": 183,
-  "open": 9,
-  "wins": 111,
-  "losses": 72,
-  "win_rate": 0.6065573770491803,
-  "brier": 0.22931505464480878,
+  "graded": 186,
+  "open": 6,
+  "wins": 113,
+  "losses": 73,
+  "win_rate": 0.6075268817204301,
+  "brier": 0.22941432258064526,
   "current_streak": {
     "type": "W",
-    "n": 1
+    "n": 2
   },
   "by_confidence": {
     "50-55": {
-      "calls": 55,
-      "n": 55,
-      "wins": 28,
-      "losses": 27,
-      "win_rate": 0.509090909090909
+      "calls": 57,
+      "n": 57,
+      "wins": 29,
+      "losses": 28,
+      "win_rate": 0.5087719298245614
     },
     "55-60": {
-      "calls": 51,
-      "n": 51,
-      "wins": 30,
+      "calls": 52,
+      "n": 52,
+      "wins": 31,
       "losses": 21,
-      "win_rate": 0.5882352941176471
+      "win_rate": 0.5961538461538461
     },
     "60-65": {
       "calls": 39,
@@ -130,11 +130,11 @@
       "first_snapshot_at": "2026-12-19T05:02:49.500468+00:00",
       "revision_count": 11,
       "freeze_rule": "last_pregame_run",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.5379999999999999,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "loss",
+      "final_score": "3-2",
+      "graded_at": "2026-12-21T02:55:37.777150+00:00",
       "closing_at": "2026-12-20T23:40:37.520552+00:00"
     },
     {
@@ -154,11 +154,11 @@
       "first_snapshot_at": "2026-12-19T05:02:49.500468+00:00",
       "revision_count": 27,
       "freeze_rule": "last_pregame_run",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.534,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "win",
+      "final_score": "3-4",
+      "graded_at": "2026-12-21T02:55:37.777150+00:00",
       "closing_at": "2026-12-20T23:40:37.520552+00:00"
     },
     {
@@ -178,11 +178,11 @@
       "first_snapshot_at": "2026-12-19T05:02:49.500468+00:00",
       "revision_count": 12,
       "freeze_rule": "last_pregame_run",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.5529999999999999,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "win",
+      "final_score": "2-3",
+      "graded_at": "2026-12-21T02:55:37.777150+00:00",
       "closing_at": "2026-12-20T23:40:37.520552+00:00"
     },
     {
@@ -220,7 +220,7 @@
       "away_prob": 0.5670000000000001,
       "home_prob": 0.433,
       "kickoff": "2026-12-21T19:00:00Z",
-      "snapshot_at": "2026-12-21T02:18:46.657514+00:00",
+      "snapshot_at": "2026-12-21T02:55:37.777150+00:00",
       "first_pick": "WSH",
       "first_pick_prob": 0.5660000000000001,
       "first_snapshot_at": "2026-12-20T05:03:13.847708+00:00",
@@ -231,7 +231,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-21T02:18:46.657514+00:00"
+      "closing_at": "2026-12-21T02:55:37.777150+00:00"
     },
     {
       "id": 2026020586,
@@ -244,7 +244,7 @@
       "away_prob": 0.379,
       "home_prob": 0.621,
       "kickoff": "2026-12-22T00:00:00Z",
-      "snapshot_at": "2026-12-21T02:18:46.657514+00:00",
+      "snapshot_at": "2026-12-21T02:55:37.777150+00:00",
       "first_pick": "FLA",
       "first_pick_prob": 0.63,
       "first_snapshot_at": "2026-12-20T05:03:13.847708+00:00",
@@ -255,7 +255,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-21T02:18:46.657514+00:00"
+      "closing_at": "2026-12-21T02:55:37.777150+00:00"
     },
     {
       "id": 2026020587,
@@ -268,7 +268,7 @@
       "away_prob": 0.579,
       "home_prob": 0.42100000000000004,
       "kickoff": "2026-12-22T00:00:00Z",
-      "snapshot_at": "2026-12-21T02:18:46.657514+00:00",
+      "snapshot_at": "2026-12-21T02:55:37.777150+00:00",
       "first_pick": "CBJ",
       "first_pick_prob": 0.5579999999999999,
       "first_snapshot_at": "2026-12-20T05:03:13.847708+00:00",
@@ -279,7 +279,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-21T02:18:46.657514+00:00"
+      "closing_at": "2026-12-21T02:55:37.777150+00:00"
     },
     {
       "id": 2026020588,
@@ -292,7 +292,7 @@
       "away_prob": 0.6779999999999999,
       "home_prob": 0.322,
       "kickoff": "2026-12-22T02:00:00Z",
-      "snapshot_at": "2026-12-21T02:18:46.657514+00:00",
+      "snapshot_at": "2026-12-21T02:55:37.777150+00:00",
       "first_pick": "UTA",
       "first_pick_prob": 0.667,
       "first_snapshot_at": "2026-12-20T05:03:13.847708+00:00",
@@ -303,7 +303,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-21T02:18:46.657514+00:00"
+      "closing_at": "2026-12-21T02:55:37.777150+00:00"
     },
     {
       "id": 2026020589,
@@ -316,7 +316,7 @@
       "away_prob": 0.635,
       "home_prob": 0.365,
       "kickoff": "2026-12-22T03:00:00Z",
-      "snapshot_at": "2026-12-21T02:18:46.657514+00:00",
+      "snapshot_at": "2026-12-21T02:55:37.777150+00:00",
       "first_pick": "CAR",
       "first_pick_prob": 0.636,
       "first_snapshot_at": "2026-12-20T05:03:13.847708+00:00",
@@ -327,7 +327,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2026-12-21T02:18:46.657514+00:00"
+      "closing_at": "2026-12-21T02:55:37.777150+00:00"
     }
   ]
 }
