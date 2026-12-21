@@ -1,72 +1,72 @@
 {
-  "generated_utc": "2026-12-15 20:17 UTC",
+  "generated_utc": "2026-12-21 21:52 UTC",
   "window_days_requested": 30,
-  "eligible_days": 18,
+  "eligible_days": 24,
   "window": {
     "start": "2026-11-27",
-    "end": "2026-12-14",
-    "days": 18
+    "end": "2026-12-20",
+    "days": 24
   },
   "ready": false,
-  "remaining_days": 12,
+  "remaining_days": 6,
   "instrumentation_start": "2026-11-27",
   "note": "Eligible days are counted from 2026-11-27, the first capture with frozen prior-season inputs. Earlier settled days predate that instrumentation and cannot be reconstructed without post-lock information.",
   "challengers": {
     "model_eb": {
       "registered": "2026-12-15",
-      "days": 0,
+      "days": 6,
       "days_required": 30,
       "eligible": false
     }
   },
   "summary": {
     "model": {
-      "days": 18,
-      "hit_1plus_pct": 61.11,
-      "hit_2plus_pct": 22.22,
-      "sweep_3_pct": 5.56,
-      "mean_hits": 0.889,
-      "expected_points_per_day": 13.61
+      "days": 24,
+      "hit_1plus_pct": 62.5,
+      "hit_2plus_pct": 20.83,
+      "sweep_3_pct": 4.17,
+      "mean_hits": 0.875,
+      "expected_points_per_day": 12.5
     },
     "blend_50": {
-      "days": 18,
-      "hit_1plus_pct": 72.22,
-      "hit_2plus_pct": 22.22,
-      "sweep_3_pct": 5.56,
-      "mean_hits": 1.0,
-      "expected_points_per_day": 14.72
+      "days": 24,
+      "hit_1plus_pct": 70.83,
+      "hit_2plus_pct": 20.83,
+      "sweep_3_pct": 4.17,
+      "mean_hits": 0.958,
+      "expected_points_per_day": 13.33
     },
     "model_eb": {
-      "days": 18,
-      "hit_1plus_pct": 66.67,
-      "hit_2plus_pct": 22.22,
-      "sweep_3_pct": 5.56,
-      "mean_hits": 0.944,
-      "expected_points_per_day": 14.17
+      "days": 24,
+      "hit_1plus_pct": 70.83,
+      "hit_2plus_pct": 16.67,
+      "sweep_3_pct": 4.17,
+      "mean_hits": 0.917,
+      "expected_points_per_day": 12.71
     },
     "emp_blend": {
-      "days": 18,
-      "hit_1plus_pct": 72.22,
+      "days": 24,
+      "hit_1plus_pct": 70.83,
       "hit_2plus_pct": 16.67,
-      "sweep_3_pct": 5.56,
-      "mean_hits": 0.944,
-      "expected_points_per_day": 13.89
+      "sweep_3_pct": 4.17,
+      "mean_hits": 0.917,
+      "expected_points_per_day": 12.71
     },
     "prior_gp": {
-      "days": 18,
-      "hit_1plus_pct": 61.11,
-      "hit_2plus_pct": 22.22,
+      "days": 24,
+      "hit_1plus_pct": 62.5,
+      "hit_2plus_pct": 20.83,
       "sweep_3_pct": 0.0,
       "mean_hits": 0.833,
-      "expected_points_per_day": 9.44
+      "expected_points_per_day": 9.38
     },
     "shipped_actual": {
-      "days": 18,
-      "hit_1plus_pct": 61.11,
-      "hit_2plus_pct": 22.22,
-      "sweep_3_pct": 5.56,
-      "mean_hits": 0.889,
-      "expected_points_per_day": 13.61
+      "days": 24,
+      "hit_1plus_pct": 62.5,
+      "hit_2plus_pct": 20.83,
+      "sweep_3_pct": 4.17,
+      "mean_hits": 0.875,
+      "expected_points_per_day": 12.5
     }
   },
   "days": [
@@ -753,6 +753,234 @@
         ]
       },
       "shipped_hits": 0
+    },
+    {
+      "date": "2026-12-15",
+      "hits": {
+        "model": 0,
+        "blend_50": 0,
+        "model_eb": 0,
+        "emp_blend": 0,
+        "prior_gp": 0
+      },
+      "picks": {
+        "model": [
+          "Kyle Connor",
+          "Jimmy Snuggerud",
+          "Dylan Gambrell"
+        ],
+        "blend_50": [
+          "Kyle Connor",
+          "Auston Matthews",
+          "Mikael Pyyhtia"
+        ],
+        "model_eb": [
+          "Kyle Connor",
+          "Jimmy Snuggerud",
+          "Andre Lee"
+        ],
+        "emp_blend": [
+          "Jason Robertson",
+          "Auston Matthews",
+          "Andre Lee"
+        ],
+        "prior_gp": [
+          "Jason Robertson",
+          "Auston Matthews",
+          "Mikael Pyyhtia"
+        ]
+      },
+      "shipped_hits": 0
+    },
+    {
+      "date": "2026-12-16",
+      "hits": {
+        "model": 1,
+        "blend_50": 1,
+        "model_eb": 1,
+        "emp_blend": 1,
+        "prior_gp": 0
+      },
+      "picks": {
+        "model": [
+          "Cutter Gauthier",
+          "Bo Horvat",
+          "Tristan Luneau"
+        ],
+        "blend_50": [
+          "Cutter Gauthier",
+          "Bo Horvat",
+          "Tristan Luneau"
+        ],
+        "model_eb": [
+          "Cutter Gauthier",
+          "Bo Horvat",
+          "Tristan Luneau"
+        ],
+        "emp_blend": [
+          "Cutter Gauthier",
+          "Bo Horvat",
+          "Tristan Luneau"
+        ],
+        "prior_gp": [
+          "Macklin Celebrini",
+          "Bo Horvat",
+          "Tristan Luneau"
+        ]
+      },
+      "shipped_hits": 1
+    },
+    {
+      "date": "2026-12-17",
+      "hits": {
+        "model": 1,
+        "blend_50": 2,
+        "model_eb": 1,
+        "emp_blend": 2,
+        "prior_gp": 2
+      },
+      "picks": {
+        "model": [
+          "Leon Draisaitl",
+          "Jimmy Snuggerud",
+          "Thomas Harley"
+        ],
+        "blend_50": [
+          "Leon Draisaitl",
+          "Alex DeBrincat",
+          "Teddy Blueger"
+        ],
+        "model_eb": [
+          "Leon Draisaitl",
+          "Jimmy Snuggerud",
+          "Teddy Blueger"
+        ],
+        "emp_blend": [
+          "Leon Draisaitl",
+          "Alex DeBrincat",
+          "Teddy Blueger"
+        ],
+        "prior_gp": [
+          "Jason Robertson",
+          "Alex DeBrincat",
+          "Teddy Blueger"
+        ]
+      },
+      "shipped_hits": 1
+    },
+    {
+      "date": "2026-12-18",
+      "hits": {
+        "model": 2,
+        "blend_50": 0,
+        "model_eb": 1,
+        "emp_blend": 0,
+        "prior_gp": 1
+      },
+      "picks": {
+        "model": [
+          "Cutter Gauthier",
+          "Sebastian Aho",
+          "Sean Walker"
+        ],
+        "blend_50": [
+          "Cutter Gauthier",
+          "Alex DeBrincat",
+          "Zachary L'Heureux"
+        ],
+        "model_eb": [
+          "Cutter Gauthier",
+          "Alex DeBrincat",
+          "Sean Walker"
+        ],
+        "emp_blend": [
+          "Cutter Gauthier",
+          "Alex DeBrincat",
+          "Vladislav Gavrikov"
+        ],
+        "prior_gp": [
+          "Cole Caufield",
+          "Alex DeBrincat",
+          "Vladislav Gavrikov"
+        ]
+      },
+      "shipped_hits": 2
+    },
+    {
+      "date": "2026-12-19",
+      "hits": {
+        "model": 0,
+        "blend_50": 1,
+        "model_eb": 1,
+        "emp_blend": 1,
+        "prior_gp": 1
+      },
+      "picks": {
+        "model": [
+          "Leon Draisaitl",
+          "Alex Tuch",
+          "Colton Sissons"
+        ],
+        "blend_50": [
+          "Leon Draisaitl",
+          "Wyatt Johnston",
+          "Teddy Blueger"
+        ],
+        "model_eb": [
+          "Leon Draisaitl",
+          "Wyatt Johnston",
+          "Teddy Blueger"
+        ],
+        "emp_blend": [
+          "Leon Draisaitl",
+          "Cole Caufield",
+          "Teddy Blueger"
+        ],
+        "prior_gp": [
+          "Matt Boldy",
+          "Cole Caufield",
+          "Teddy Blueger"
+        ]
+      },
+      "shipped_hits": 0
+    },
+    {
+      "date": "2026-12-20",
+      "hits": {
+        "model": 1,
+        "blend_50": 1,
+        "model_eb": 1,
+        "emp_blend": 1,
+        "prior_gp": 1
+      },
+      "picks": {
+        "model": [
+          "Leon Draisaitl",
+          "Jason Robertson",
+          "A.J. Greer"
+        ],
+        "blend_50": [
+          "Leon Draisaitl",
+          "Jason Robertson",
+          "A.J. Greer"
+        ],
+        "model_eb": [
+          "Leon Draisaitl",
+          "Jason Robertson",
+          "A.J. Greer"
+        ],
+        "emp_blend": [
+          "Leon Draisaitl",
+          "Jason Robertson",
+          "A.J. Greer"
+        ],
+        "prior_gp": [
+          "Connor McDavid",
+          "Jason Robertson",
+          "A.J. Greer"
+        ]
+      },
+      "shipped_hits": 1
     }
   ]
 }
