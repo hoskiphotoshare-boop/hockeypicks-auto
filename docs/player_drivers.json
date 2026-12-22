@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22T15:19:00.772529+00:00",
+  "updated_utc": "2026-12-22T21:19:10.077941+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-12-12T22:57:27.669066+00:00",
@@ -62,201 +62,201 @@
     "goals": [
       {
         "feature": "prior_g_pg",
-        "mean_abs": 0.3176959766165697
+        "mean_abs": 0.3189660140796245
       },
       {
         "feature": "prior_sh_pct",
-        "mean_abs": 0.1910413478875508
+        "mean_abs": 0.19194557358924574
       },
       {
         "feature": "roll5_toi_min",
-        "mean_abs": 0.05695450529480647
+        "mean_abs": 0.05719560052507491
       },
       {
         "feature": "season_points_pg",
-        "mean_abs": 0.0417471582150871
+        "mean_abs": 0.041759388131856014
       },
       {
         "feature": "prior_sog_pg",
-        "mean_abs": 0.03915245521556292
+        "mean_abs": 0.039025886236865724
       },
       {
         "feature": "roll10_xg_shots",
-        "mean_abs": 0.03864448386538578
+        "mean_abs": 0.03888960567693701
       },
       {
         "feature": "roll5_xg_shots",
-        "mean_abs": 0.029171612033111926
+        "mean_abs": 0.028925221906525633
       },
       {
         "feature": "prior_opp_gf_pg",
-        "mean_abs": 0.02735951747414411
+        "mean_abs": 0.027279874747882148
       },
       {
         "feature": "roll10_toi_min",
-        "mean_abs": 0.02491178478269017
+        "mean_abs": 0.025149477093961082
       },
       {
         "feature": "season_xg_pg",
-        "mean_abs": 0.023231295123512515
+        "mean_abs": 0.02321618100111214
       },
       {
         "feature": "prior_p_pg",
-        "mean_abs": 0.021275273077940495
+        "mean_abs": 0.021327865552043603
       },
       {
         "feature": "season_goals_pg",
-        "mean_abs": 0.020582089538128408
+        "mean_abs": 0.020582735016506398
       }
     ],
     "assists": [
       {
         "feature": "prior_a_pg",
-        "mean_abs": 0.4889081989603705
+        "mean_abs": 0.4891704250753089
       },
       {
         "feature": "roll5_toi_min",
-        "mean_abs": 0.09663169751648398
+        "mean_abs": 0.0971146665901608
       },
       {
         "feature": "prior_p_pg",
-        "mean_abs": 0.0686997219452659
-      },
-      {
-        "feature": "roll10_toi_min",
-        "mean_abs": 0.0415727619633483
+        "mean_abs": 0.06860545782506643
       },
       {
         "feature": "season_points_pg",
-        "mean_abs": 0.041415983009348185
+        "mean_abs": 0.04153982902701293
+      },
+      {
+        "feature": "roll10_toi_min",
+        "mean_abs": 0.041409973129993734
       },
       {
         "feature": "season_assists_pg",
-        "mean_abs": 0.03932212350307964
+        "mean_abs": 0.039221088857767775
       },
       {
         "feature": "prior_opp_gf_pg",
-        "mean_abs": 0.030629842084048217
+        "mean_abs": 0.030676955880194125
       },
       {
         "feature": "season_toi_min_pg",
-        "mean_abs": 0.03055630713492926
+        "mean_abs": 0.03056379365124134
       },
       {
         "feature": "prior_sog_pg",
-        "mean_abs": 0.026114108128914317
+        "mean_abs": 0.02628107167366368
       },
       {
         "feature": "is_home",
-        "mean_abs": 0.019260772709661214
+        "mean_abs": 0.019246314287380273
       },
       {
         "feature": "opp_ga_pg",
-        "mean_abs": 0.015814256498844388
+        "mean_abs": 0.015860373247722
       },
       {
-        "feature": "season_sog_pg",
-        "mean_abs": 0.013638928882642894
+        "feature": "opp_win_pct",
+        "mean_abs": 0.013642447559894728
       }
     ],
     "points": [
       {
         "feature": "prior_a_pg",
-        "mean_abs": 0.47858485250538685
+        "mean_abs": 0.4788879848054165
       },
       {
         "feature": "prior_g_pg",
-        "mean_abs": 0.30669515103404255
+        "mean_abs": 0.3078898757321013
       },
       {
         "feature": "prior_sh_pct",
-        "mean_abs": 0.18280955358380818
+        "mean_abs": 0.1837542641444441
       },
       {
         "feature": "roll5_toi_min",
-        "mean_abs": 0.151867372715956
+        "mean_abs": 0.1526515547180303
       },
       {
         "feature": "prior_p_pg",
-        "mean_abs": 0.0882465730624206
+        "mean_abs": 0.0883554659685576
       },
       {
         "feature": "season_points_pg",
-        "mean_abs": 0.08248586152851778
+        "mean_abs": 0.08261314230829056
       },
       {
         "feature": "roll10_toi_min",
-        "mean_abs": 0.06585109330675454
+        "mean_abs": 0.06593245514887579
       },
       {
         "feature": "prior_opp_gf_pg",
-        "mean_abs": 0.05598954596250367
+        "mean_abs": 0.056053054565538975
       },
       {
         "feature": "prior_sog_pg",
-        "mean_abs": 0.05009476622444038
+        "mean_abs": 0.049970857728310406
       },
       {
         "feature": "season_assists_pg",
-        "mean_abs": 0.04716163362554844
+        "mean_abs": 0.046946181094936736
       },
       {
         "feature": "season_toi_min_pg",
-        "mean_abs": 0.04527162165564828
+        "mean_abs": 0.04543687287729972
       },
       {
         "feature": "roll10_xg_shots",
-        "mean_abs": 0.03975374848280664
+        "mean_abs": 0.04003755731576606
       }
     ],
     "sog": [
       {
         "feature": "prior_sog_pg",
-        "mean_abs": 0.49459190521919244
+        "mean_abs": 0.49196398544798187
       },
       {
         "feature": "roll5_xg_shots",
-        "mean_abs": 0.0976749565569978
+        "mean_abs": 0.09725309735231562
       },
       {
         "feature": "prior_p_pg",
-        "mean_abs": 0.07114432725721455
+        "mean_abs": 0.07108715017522767
       },
       {
         "feature": "roll5_toi_min",
-        "mean_abs": 0.03417028153121416
+        "mean_abs": 0.03447483099432436
       },
       {
         "feature": "season_sog_pg",
-        "mean_abs": 0.03083602303397033
+        "mean_abs": 0.030859648166300067
       },
       {
         "feature": "prior_a_pg",
-        "mean_abs": 0.024044261825712104
+        "mean_abs": 0.023880871507261734
       },
       {
         "feature": "prior_team_gf_pg",
-        "mean_abs": 0.01762727332767099
+        "mean_abs": 0.01767720904936994
       },
       {
         "feature": "roll10_xg_shots",
-        "mean_abs": 0.015389502294802744
+        "mean_abs": 0.015334895174793486
       },
       {
         "feature": "prior_opp_gf_pg",
-        "mean_abs": 0.01444625282978737
+        "mean_abs": 0.014317825497406076
       },
       {
         "feature": "season_shot_pg",
-        "mean_abs": 0.013949014704006626
+        "mean_abs": 0.01406083760659835
       },
       {
         "feature": "prior_g_pg",
-        "mean_abs": 0.013110429739566538
+        "mean_abs": 0.01317534038362806
       },
       {
         "feature": "roll10_toi_min",
-        "mean_abs": 0.008743343502604771
+        "mean_abs": 0.008676605161058152
       }
     ]
   },
@@ -4966,20 +4966,20 @@
       "position": "C",
       "stats": {
         "goals": {
-          "pred": 0.45425727871028165,
+          "pred": 0.45505824970755565,
           "base_prior": -1.0082282271998406,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": -0.2489682137966156
+              "contrib": -0.24925930798053741
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.08030421286821365
+              "contrib": 0.08034384250640869
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.06784878671169281
+              "contrib": -0.06784137338399887
             },
             {
               "feature": "roll10_xg_shots",
@@ -4987,25 +4987,25 @@
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.0440879687666893
+              "contrib": 0.045754287391901016
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": 0.042824067175388336
+              "contrib": 0.04483753815293312
             }
           ]
         },
         "assists": {
-          "pred": 0.730541402614219,
+          "pred": 0.7257419461333304,
           "base_prior": -0.16093036681263712,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.5730165243148804
+              "contrib": -0.5717523097991943
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.08040093630552292
+              "contrib": 0.07851892709732056
             },
             {
               "feature": "season_assists_pg",
@@ -5013,45 +5013,45 @@
             },
             {
               "feature": "season_toi_min_pg",
-              "contrib": 0.05282314121723175
+              "contrib": 0.052787330001592636
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.046657487750053406
+              "contrib": -0.0466974601149559
             },
             {
               "feature": "season_points_pg",
-              "contrib": 0.04351281374692917
+              "contrib": 0.04348368942737579
             }
           ]
         },
         "points": {
-          "pred": 1.185,
+          "pred": 1.181,
           "base_prior": -1.1691585940124778,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.5735058888676576
+              "contrib": -0.572172270185547
             },
             {
               "feature": "prior_g_pg",
-              "contrib": -0.24127175752073526
+              "contrib": -0.24156285170465708
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.16070514917373657
+              "contrib": 0.15886276960372925
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.10301055386662483
+              "contrib": -0.10300314053893089
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": 0.08136596903204918
+              "contrib": 0.08121159672737122
             },
             {
               "feature": "season_toi_min_pg",
-              "contrib": 0.07948683574795723
+              "contrib": 0.0796032901853323
             }
           ]
         },
@@ -5061,27 +5061,27 @@
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.42775413393974304
+              "contrib": -0.426690936088562
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.08774188905954361
+              "contrib": 0.08783605694770813
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.04307344928383827
+              "contrib": -0.043011218309402466
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.03121204487979412
+              "contrib": 0.031211936846375465
             },
             {
               "feature": "season_sog_pg",
-              "contrib": 0.029163923114538193
+              "contrib": 0.029163705185055733
             },
             {
               "feature": "prior_g_pg",
-              "contrib": -0.02384115755558014
+              "contrib": -0.023841816931962967
             }
           ]
         }
@@ -5093,62 +5093,62 @@
       "position": "R",
       "stats": {
         "goals": {
-          "pred": 0.4667009230049566,
+          "pred": 0.4671117934853286,
           "base_prior": -0.7621400520468967,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": -0.3483084738254547
+              "contrib": -0.34686729311943054
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.19623307883739471
+              "contrib": -0.19773142039775848
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.06036641076207161
+              "contrib": 0.0611727237701416
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.05165661498904228
+              "contrib": 0.0514821782708168
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.049083877354860306
+              "contrib": 0.04869333282113075
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.04226573929190636
+              "contrib": -0.04222620278596878
             }
           ]
         },
         "assists": {
-          "pred": 0.5392395324610367,
+          "pred": 0.5390847680382995,
           "base_prior": -0.2876820724517809,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.5024272203445435
+              "contrib": -0.5097977519035339
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.07443633675575256
+              "contrib": 0.0739956870675087
             },
             {
               "feature": "roll5_xg_xg_pp",
-              "contrib": -0.06649604439735413
+              "contrib": -0.06915789842605591
             },
             {
               "feature": "roll10_xg_xg_pp",
-              "contrib": -0.059860724955797195
+              "contrib": -0.06385810673236847
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.052011795341968536
+              "contrib": -0.04723133146762848
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.03814263641834259
+              "contrib": -0.03789479658007622
             }
           ]
         },
@@ -5158,57 +5158,57 @@
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.4984931405633688
+              "contrib": -0.5058672749437392
             },
             {
               "feature": "prior_g_pg",
-              "contrib": -0.3267507404088974
+              "contrib": -0.32550065964460373
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.1760885864496231
+              "contrib": -0.17750782519578934
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.12352021411061287
+              "contrib": 0.12268901988863945
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.08079906180500984
+              "contrib": 0.08160537481307983
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.07093707658350468
+              "contrib": -0.07082447595894337
             }
           ]
         },
         "sog": {
-          "pred": 2.078986643491491,
+          "pred": 2.0895935135895907,
           "base_prior": 0.7731898882334817,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.253130167722702
+              "contrib": -0.25217533111572266
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.08229764550924301
+              "contrib": 0.08231884986162186
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.04564380645751953
+              "contrib": -0.044852614402770996
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.03073471412062645
             },
             {
               "feature": "prior_g_pg",
               "contrib": -0.030667725950479507
             },
             {
-              "feature": "roll5_toi_min",
-              "contrib": 0.029756346717476845
-            },
-            {
               "feature": "prior_team_gf_pg",
-              "contrib": -0.0213935524225235
+              "contrib": -0.021408654749393463
             }
           ]
         }
@@ -5463,133 +5463,6 @@
             {
               "feature": "prior_team_gf_pg",
               "contrib": -0.018556056544184685
-            }
-          ]
-        }
-      }
-    },
-    "8471215": {
-      "name": "Evgeni Malkin",
-      "team": "PIT",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.3725828173811887,
-          "base_prior": -1.0809127115687087,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.24153611063957214
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.10056904703378677
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.056454818695783615
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.04283945634961128
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.03807980939745903
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": 0.0348220095038414
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.6589919474709028,
-          "base_prior": -0.2876820724517809,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.49986428022384644
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.07017107307910919
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.04587233439087868
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": 0.045163657516241074
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.0357498936355114
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.03419222682714462
-            }
-          ]
-        },
-        "points": {
-          "pred": 1.032,
-          "base_prior": -1.3685947840204897,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.49942720934632234
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.23156843706965446
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.11301052942872047
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.10253373300656676
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": 0.06885584816336632
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.068574458360672
-            }
-          ]
-        },
-        "sog": {
-          "pred": 2.4963120861915566,
-          "base_prior": 0.9718605830289658,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.34453287720680237
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.08951939642429352
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.04240012541413307
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.029022488743066788
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.02671542949974537
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.01599929854273796
             }
           ]
         }
@@ -5855,32 +5728,32 @@
       "position": "R",
       "stats": {
         "goals": {
-          "pred": 0.3515091751821742,
+          "pred": 0.3432709643782365,
           "base_prior": -1.2163953243244932,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": -0.2056598961353302
+              "contrib": -0.2067352831363678
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.12348649650812149
+              "contrib": -0.12349271029233932
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.061177585273981094
+              "contrib": 0.06106982380151749
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.056747399270534515
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.04612739384174347
+              "contrib": 0.056742116808891296
             },
             {
               "feature": "prior_opp_gf_pg",
               "contrib": -0.0377434566617012
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.03631963953375816
             }
           ]
         },
@@ -5890,19 +5763,19 @@
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.5104511380195618
+              "contrib": -0.517964780330658
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.07293491810560226
+              "contrib": 0.07431637495756149
             },
             {
               "feature": "season_points_pg",
-              "contrib": 0.06780771911144257
+              "contrib": 0.06797552853822708
             },
             {
               "feature": "season_assists_pg",
-              "contrib": 0.05985061824321747
+              "contrib": 0.06095084547996521
             },
             {
               "feature": "prior_p_pg",
@@ -5910,63 +5783,63 @@
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.03736816719174385
+              "contrib": -0.037416063249111176
             }
           ]
         },
         "points": {
-          "pred": 0.956,
+          "pred": 0.947,
           "base_prior": -1.5854927882617829,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.5090598900569603
+              "contrib": -0.5165735323680565
             },
             {
               "feature": "prior_g_pg",
-              "contrib": -0.19953205715864897
+              "contrib": -0.20060994243249297
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.13411250337958336
+              "contrib": 0.13538619875907898
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.12274405255448073
+              "contrib": -0.12275026633869857
             },
             {
               "feature": "season_points_pg",
-              "contrib": 0.10031301155686378
+              "contrib": 0.10043250396847725
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.07225039973855019
+              "contrib": -0.07239356264472008
             }
           ]
         },
         "sog": {
-          "pred": 2.1524642604950692,
+          "pred": 2.1776563436772203,
           "base_prior": 0.7114963192281419,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.24184100329875946
+              "contrib": -0.2391185760498047
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.0941409021615982
+              "contrib": 0.09418030828237534
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.04398256167769432
+              "contrib": -0.04392693564295769
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.030951768159866333
+              "contrib": 0.030898263677954674
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.02163172885775566
+              "contrib": 0.021627409383654594
             },
             {
               "feature": "prior_team_gf_pg",
@@ -5982,122 +5855,122 @@
       "position": "C",
       "stats": {
         "goals": {
-          "pred": 0.3027013851452026,
+          "pred": 0.29619438983777113,
           "base_prior": -1.2286654169163076,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": -0.2160736620426178
+              "contrib": -0.21949385106563568
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.061424460262060165
+              "contrib": -0.06003161147236824
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.055766962468624115
+              "contrib": 0.05613032728433609
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.054547540843486786
+              "contrib": 0.054389599710702896
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.04607324302196503
+              "contrib": -0.04562569409608841
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.037330180406570435
+              "contrib": -0.03731272369623184
             }
           ]
         },
         "assists": {
-          "pred": 0.35949069602869393,
+          "pred": 0.3514402159800975,
           "base_prior": -0.8803587226480918,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.2527250051498413
+              "contrib": -0.25780439376831055
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.06852131336927414
+              "contrib": -0.07672835141420364
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.03819780424237251
+              "contrib": -0.03862497955560684
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.03590083122253418
+              "contrib": -0.034457143396139145
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.031262509524822235
+              "contrib": 0.03246155381202698
             },
             {
-              "feature": "is_home",
-              "contrib": -0.029434237629175186
+              "feature": "season_points_pg",
+              "contrib": 0.028685593977570534
             }
           ]
         },
         "points": {
-          "pred": 0.662,
+          "pred": 0.647,
           "base_prior": -2.1090241395643994,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.25290579539432656
+              "contrib": -0.2579863969440339
             },
             {
               "feature": "prior_g_pg",
-              "contrib": -0.20807754434645176
+              "contrib": -0.2114963410422206
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.10023348405957222
+              "contrib": -0.11036533862352371
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.08702947199344635
+              "contrib": 0.08859188109636307
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.0819740742444992
+              "contrib": -0.08008283749222755
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.06550520099699497
+              "contrib": -0.06550792045891285
             }
           ]
         },
         "sog": {
-          "pred": 2.2624829955698016,
+          "pred": 2.259169439736033,
           "base_prior": 0.9015484501369516,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.29805701971054077
+              "contrib": -0.2977326214313507
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.06619326770305634
+              "contrib": 0.0661892294883728
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.0406191311776638
+              "contrib": -0.0404486358165741
             },
             {
               "feature": "prior_team_gf_pg",
-              "contrib": -0.019981002435088158
+              "contrib": -0.019891077652573586
             },
             {
               "feature": "prior_g_pg",
-              "contrib": -0.017442602664232254
+              "contrib": -0.01740390621125698
             },
             {
               "feature": "prior_opp_ga_pg",
-              "contrib": 0.015003064647316933
+              "contrib": 0.01494969055056572
             }
           ]
         }
@@ -6357,133 +6230,6 @@
         }
       }
     },
-    "8485366": {
-      "name": "Matthew Schaefer",
-      "team": "NYI",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.28514701804974996,
-          "base_prior": -1.2712250313351032,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.49781572818756104
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.2583993673324585
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": 0.12972645461559296
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.10382850468158722
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.09178394824266434
-            },
-            {
-              "feature": "season_xg_pg",
-              "contrib": 0.06488440930843353
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.5997150501776556,
-          "base_prior": -0.8232003088081431,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.332546204328537
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": 0.11416811496019363
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.10480495542287827
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.07618504017591476
-            },
-            {
-              "feature": "season_toi_min_pg",
-              "contrib": 0.06965946406126022
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.06777998059988022
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.885,
-          "base_prior": -2.094425340143246,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.4802333265542984
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.31794259510934353
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.2458261465653777
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": 0.2438945695757866
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.11586879752576351
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.1037756409496069
-            }
-          ]
-        },
-        "sog": {
-          "pred": 2.7913041897959183,
-          "base_prior": 0.9914434542534998,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.4691154956817627
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.13629364967346191
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.04207896813750267
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.040631115436553955
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": 0.03841596841812134
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.03688240051269531
-            }
-          ]
-        }
-      }
-    },
     "8476459": {
       "name": "Mika Zibanejad",
       "team": "NYR",
@@ -6733,6 +6479,133 @@
             {
               "feature": "prior_team_gf_pg",
               "contrib": -0.015789618715643883
+            }
+          ]
+        }
+      }
+    },
+    "8485366": {
+      "name": "Matthew Schaefer",
+      "team": "NYI",
+      "position": "D",
+      "stats": {
+        "goals": {
+          "pred": 0.28514701804974996,
+          "base_prior": -1.2712250313351032,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.49781572818756104
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.2583993673324585
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": 0.12972645461559296
+            },
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.10382850468158722
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.09178394824266434
+            },
+            {
+              "feature": "season_xg_pg",
+              "contrib": 0.06488440930843353
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.5997150501776556,
+          "base_prior": -0.8232003088081431,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.332546204328537
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": 0.11416811496019363
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.10480495542287827
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.07618504017591476
+            },
+            {
+              "feature": "season_toi_min_pg",
+              "contrib": 0.06965946406126022
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.06777998059988022
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.885,
+          "base_prior": -2.094425340143246,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.4802333265542984
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.31794259510934353
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.2458261465653777
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": 0.2438945695757866
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.11586879752576351
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.1037756409496069
+            }
+          ]
+        },
+        "sog": {
+          "pred": 2.7913041897959183,
+          "base_prior": 0.9914434542534998,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.4691154956817627
+            },
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.13629364967346191
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.04207896813750267
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.040631115436553955
+            },
+            {
+              "feature": "season_sog_pg",
+              "contrib": 0.03841596841812134
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.03688240051269531
             }
           ]
         }
@@ -7881,133 +7754,6 @@
         }
       }
     },
-    "8478042": {
-      "name": "Viktor Arvidsson",
-      "team": "DET",
-      "position": "L",
-      "stats": {
-        "goals": {
-          "pred": 0.39273011920944284,
-          "base_prior": -1.0152306797290587,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.2401132881641388
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.12179188430309296
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.055590081959962845
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.04188314452767372
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.03798800706863403
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.0282718688249588
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.44747633307156864,
-          "base_prior": -0.8668106746107854,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.30693501234054565
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.0505334809422493
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.03815723955631256
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.03241635486483574
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.02668711729347706
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.02532762661576271
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.84,
-          "base_prior": -1.8820413543398442,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.3053012148011476
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.22844886127859354
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.11980646918527782
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.09241662546992302
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.07040436193346977
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.05859950743615627
-            }
-          ]
-        },
-        "sog": {
-          "pred": 2.452865485679417,
-          "base_prior": 0.9306794693262548,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.33791235089302063
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.08175469934940338
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.040167078375816345
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.029607413336634636
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.02714112401008606
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.017095178365707397
-            }
-          ]
-        }
-      }
-    },
     "8476539": {
       "name": "Jonathan Marchessault",
       "team": "NSH",
@@ -8130,6 +7876,133 @@
             {
               "feature": "prior_g_pg",
               "contrib": -0.016192728653550148
+            }
+          ]
+        }
+      }
+    },
+    "8478042": {
+      "name": "Viktor Arvidsson",
+      "team": "DET",
+      "position": "L",
+      "stats": {
+        "goals": {
+          "pred": 0.39273011920944284,
+          "base_prior": -1.0152306797290587,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.2401132881641388
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.12179188430309296
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.055590081959962845
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.04188314452767372
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.03798800706863403
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.0282718688249588
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.44747633307156864,
+          "base_prior": -0.8668106746107854,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.30693501234054565
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.0505334809422493
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.03815723955631256
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.03241635486483574
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.02668711729347706
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.02532762661576271
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.84,
+          "base_prior": -1.8820413543398442,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.3053012148011476
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.22844886127859354
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.11980646918527782
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.09241662546992302
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.07040436193346977
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.05859950743615627
+            }
+          ]
+        },
+        "sog": {
+          "pred": 2.452865485679417,
+          "base_prior": 0.9306794693262548,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.33791235089302063
+            },
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.08175469934940338
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.040167078375816345
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.029607413336634636
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.02714112401008606
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.017095178365707397
             }
           ]
         }
@@ -9289,7 +9162,7 @@
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": -0.20124639570713043
+              "contrib": -0.19984599947929382
             },
             {
               "feature": "prior_sh_pct",
@@ -9297,63 +9170,63 @@
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.0554717518389225
+              "contrib": 0.055471789091825485
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.05054948106408119
+              "contrib": 0.050411514937877655
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.04402168095111847
+              "contrib": -0.044161684811115265
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.04315757751464844
+              "contrib": 0.0416155643761158
             }
           ]
         },
         "assists": {
-          "pred": 0.2982385654639921,
+          "pred": 0.30016380818886274,
           "base_prior": -1.540445040947149,
           "top": [
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.09928332269191742
+              "contrib": 0.09812735766172409
             },
             {
               "feature": "prior_a_pg",
-              "contrib": 0.07303883880376816
-            },
-            {
-              "feature": "is_home",
-              "contrib": -0.0354251004755497
+              "contrib": 0.07119147479534149
             },
             {
               "feature": "season_assists_pg",
-              "contrib": -0.033426929265260696
+              "contrib": -0.033364951610565186
+            },
+            {
+              "feature": "is_home",
+              "contrib": -0.033191706985235214
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.03111456334590912
+              "contrib": -0.03110118955373764
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.03011367842555046
+              "contrib": -0.030142225325107574
             }
           ]
         },
         "points": {
-          "pred": 0.597,
+          "pred": 0.599,
           "base_prior": -2.793208009442517,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": -0.19192748982459307
+              "contrib": -0.18969307374209166
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.14244090020656586
+              "contrib": 0.1397429220378399
             },
             {
               "feature": "prior_sh_pct",
@@ -9361,15 +9234,15 @@
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.07967748306691647
+              "contrib": 0.0795083474367857
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.07413535937666893
+              "contrib": -0.07430391013622284
             },
             {
               "feature": "prior_a_pg",
-              "contrib": 0.07290017968625762
+              "contrib": 0.07105281567783095
             }
           ]
         },
@@ -9379,23 +9252,23 @@
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.24047136306762695
+              "contrib": -0.2410496473312378
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.07520657032728195
+              "contrib": 0.07520833611488342
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.03494211286306381
+              "contrib": -0.03482257202267647
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.033027246594429016
+              "contrib": 0.032963864505290985
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.02241590991616249
+              "contrib": 0.022413162514567375
             },
             {
               "feature": "prior_team_gf_pg",
@@ -10548,133 +10421,6 @@
         }
       }
     },
-    "8484803": {
-      "name": "Trevor Connelly",
-      "team": "VGK",
-      "position": "L",
-      "stats": {
-        "goals": {
-          "pred": 0.38100246084346784,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 1.2318071126937866
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.11991748213768005
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.08960407972335815
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.07976170629262924
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": 0.06382229924201965
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.05980514734983444
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.8678238157367921,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 2.0431880950927734
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.26032754778862
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.1602819859981537
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.08449377119541168
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.04434315487742424
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": 0.0405396893620491
-            }
-          ]
-        },
-        "points": {
-          "pred": 1.249,
-          "base_prior": -5.991464547107982,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 2.0137269161641598
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 1.2035785783082247
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.38024502992630005
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.24988606572151184
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.1220518983900547
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.10414830222725868
-            }
-          ]
-        },
-        "sog": {
-          "pred": 5.58076877341273,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 3.5666985511779785
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.5304356813430786
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.12520982325077057
-            },
-            {
-              "feature": "season_shot_pg",
-              "contrib": 0.07370942085981369
-            },
-            {
-              "feature": "season_toi_min_pg",
-              "contrib": 0.062124960124492645
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.04876934736967087
-            }
-          ]
-        }
-      }
-    },
     "8485702": {
       "name": "Maxim Shabanov",
       "team": "MIN",
@@ -10797,6 +10543,133 @@
             {
               "feature": "prior_team_gf_pg",
               "contrib": -0.04595479369163513
+            }
+          ]
+        }
+      }
+    },
+    "8484803": {
+      "name": "Trevor Connelly",
+      "team": "VGK",
+      "position": "L",
+      "stats": {
+        "goals": {
+          "pred": 0.38191702636275726,
+          "base_prior": -2.995732273553991,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": 1.232051134109497
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.11991748213768005
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": 0.08960448205471039
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.08024154603481293
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": 0.0640803799033165
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.059799887239933014
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.8714521951294416,
+          "base_prior": -2.995732273553991,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 2.040034770965576
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.2595910131931305
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": 0.16345065832138062
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.08776557445526123
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.041011910885572433
+            },
+            {
+              "feature": "season_assists_pg",
+              "contrib": 0.04035776108503342
+            }
+          ]
+        },
+        "points": {
+          "pred": 1.253,
+          "base_prior": -5.991464547107982,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 2.0105735920369625
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 1.2038225997239351
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.37950849533081055
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": 0.253055140376091
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.12799002975225449
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.10081179812550545
+            }
+          ]
+        },
+        "sog": {
+          "pred": 5.58076877341273,
+          "base_prior": -2.995732273553991,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": 3.5663561820983887
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.5295820832252502
+            },
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.12521620094776154
+            },
+            {
+              "feature": "season_shot_pg",
+              "contrib": 0.0736914649605751
+            },
+            {
+              "feature": "season_toi_min_pg",
+              "contrib": 0.062124960124492645
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.04876934736967087
             }
           ]
         }
@@ -12453,133 +12326,6 @@
         }
       }
     },
-    "8482679": {
-      "name": "Matt Coronato",
-      "team": "CGY",
-      "position": "R",
-      "stats": {
-        "goals": {
-          "pred": 0.26508848048643063,
-          "base_prior": -1.491654876777717,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.10961543768644333
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.057820603251457214
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.04043891280889511
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.034844670444726944
-            },
-            {
-              "feature": "season_xg_pg",
-              "contrib": -0.02161635085940361
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.021534180268645287
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.3373150958357497,
-          "base_prior": -1.0861897686695525,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.17346729338169098
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.030744120478630066
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.03043876774609089
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.02747107669711113
-            },
-            {
-              "feature": "is_home",
-              "contrib": -0.026471378281712532
-            },
-            {
-              "feature": "roll10_points",
-              "contrib": -0.012900397181510925
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.602,
-          "base_prior": -2.5778446454472697,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.1725011900998652
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.10306556010618806
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.06790998950600624
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.06528343819081783
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.0585407183971256
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.05180733650922775
-            }
-          ]
-        },
-        "sog": {
-          "pred": 2.36669038688766,
-          "base_prior": 0.9011770940641068,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.2978260815143585
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.09021352231502533
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.03337332233786583
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.017651911824941635
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.015645813196897507
-            },
-            {
-              "feature": "prior_team_gf_pg",
-              "contrib": -0.015216411091387272
-            }
-          ]
-        }
-      }
-    },
     "8485395": {
       "name": "James Hagens",
       "team": "BOS",
@@ -12834,128 +12580,128 @@
         }
       }
     },
-    "8477942": {
-      "name": "Kevin Fiala",
-      "team": "LAK",
-      "position": "L",
+    "8482679": {
+      "name": "Matt Coronato",
+      "team": "CGY",
+      "position": "R",
       "stats": {
         "goals": {
-          "pred": 0.33674685337158466,
-          "base_prior": -1.1349799328389845,
+          "pred": 0.26508848048643063,
+          "base_prior": -1.491654876777717,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": -0.22350941598415375
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.06179877370595932
+              "contrib": -0.10961543768644333
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.056110527366399765
+              "contrib": 0.057820603251457214
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.03569617494940758
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.03514574468135834
+              "contrib": -0.04043891280889511
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.02984744869172573
+              "contrib": -0.034844670444726944
+            },
+            {
+              "feature": "season_xg_pg",
+              "contrib": -0.02161635085940361
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.021534180268645287
             }
           ]
         },
         "assists": {
-          "pred": 0.3610134056509139,
-          "base_prior": -0.9343092373768334,
+          "pred": 0.3373150958357497,
+          "base_prior": -1.0861897686695525,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.24911585450172424
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.051832277327775955
+              "contrib": -0.17346729338169098
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.03898001089692116
-            },
-            {
-              "feature": "is_home",
-              "contrib": -0.032808929681777954
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": -0.03234630450606346
+              "contrib": -0.030744120478630066
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.03042067587375641
+              "contrib": -0.03043876774609089
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.02747107669711113
+            },
+            {
+              "feature": "is_home",
+              "contrib": -0.026471378281712532
+            },
+            {
+              "feature": "roll10_points",
+              "contrib": -0.012900397181510925
             }
           ]
         },
         "points": {
-          "pred": 0.698,
-          "base_prior": -2.069289170215818,
+          "pred": 0.602,
+          "base_prior": -2.5778446454472697,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.24764776963274926
+              "contrib": -0.1725011900998652
             },
             {
               "feature": "prior_g_pg",
-              "contrib": -0.2140812585130334
+              "contrib": -0.10306556010618806
             },
             {
-              "feature": "roll5_toi_min",
-              "contrib": 0.08697802200913429
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.06296762521378696
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.06790998950600624
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.06026812456548214
+              "contrib": -0.06528343819081783
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.0585407183971256
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.057490916922688484
+              "contrib": -0.05180733650922775
             }
           ]
         },
         "sog": {
-          "pred": 2.475052815860378,
-          "base_prior": 0.965080896043587,
+          "pred": 2.36669038688766,
+          "base_prior": 0.9011770940641068,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.3372628092765808
+              "contrib": -0.2978260815143585
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.09303588420152664
+              "contrib": 0.09021352231502533
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.03995834290981293
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.025639107450842857
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.025070346891880035
+              "contrib": -0.03337332233786583
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.022206498309969902
+              "contrib": 0.017651911824941635
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.015645813196897507
+            },
+            {
+              "feature": "prior_team_gf_pg",
+              "contrib": -0.015216411091387272
             }
           ]
         }
@@ -13977,133 +13723,6 @@
         }
       }
     },
-    "8483524": {
-      "name": "Shane Wright",
-      "team": "SEA",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.2049258919690546,
-          "base_prior": -1.8191584434161694,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.09113875776529312
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.07856112718582153
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.05233584716916084
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.03247296065092087
-            },
-            {
-              "feature": "season_goals_pg",
-              "contrib": -0.025740046054124832
-            },
-            {
-              "feature": "opp_ga_pg",
-              "contrib": 0.019636286422610283
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.253304859940937,
-          "base_prior": -1.5960148921019597,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.09649422764778137
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": -0.03827638551592827
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": -0.032809801399707794
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.02787049673497677
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.024149643257260323
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.021507341414690018
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.458,
-          "base_prior": -3.415173335518129,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.09538499661721289
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.09211531601613387
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.07770289567997679
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.0530157585744746
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.052357668057084084
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": -0.04784519970417023
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.5350554600918875,
-          "base_prior": 0.270645885299213,
-          "top": [
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.06872206926345825
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": -0.029414379969239235
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.02621912583708763
-            },
-            {
-              "feature": "season_shot_pg",
-              "contrib": -0.014522334560751915
-            },
-            {
-              "feature": "prior_team_gf_pg",
-              "contrib": -0.014155715703964233
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.01391389686614275
-            }
-          ]
-        }
-      }
-    },
     "8480800": {
       "name": "Quinn Hughes",
       "team": "MIN",
@@ -14226,6 +13845,133 @@
             {
               "feature": "season_sog_pg",
               "contrib": 0.030031729489564896
+            }
+          ]
+        }
+      }
+    },
+    "8483524": {
+      "name": "Shane Wright",
+      "team": "SEA",
+      "position": "C",
+      "stats": {
+        "goals": {
+          "pred": 0.2049258919690546,
+          "base_prior": -1.8191584434161694,
+          "top": [
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.09113875776529312
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.07856112718582153
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.05233584716916084
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.03247296065092087
+            },
+            {
+              "feature": "season_goals_pg",
+              "contrib": -0.025740046054124832
+            },
+            {
+              "feature": "opp_ga_pg",
+              "contrib": 0.019636286422610283
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.253304859940937,
+          "base_prior": -1.5960148921019597,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.09649422764778137
+            },
+            {
+              "feature": "season_assists_pg",
+              "contrib": -0.03827638551592827
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": -0.032809801399707794
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.02787049673497677
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.024149643257260323
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.021507341414690018
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.458,
+          "base_prior": -3.415173335518129,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.09538499661721289
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.09211531601613387
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.07770289567997679
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.0530157585744746
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.052357668057084084
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": -0.04784519970417023
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.5350554600918875,
+          "base_prior": 0.270645885299213,
+          "top": [
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.06872206926345825
+            },
+            {
+              "feature": "season_sog_pg",
+              "contrib": -0.029414379969239235
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.02621912583708763
+            },
+            {
+              "feature": "season_shot_pg",
+              "contrib": -0.014522334560751915
+            },
+            {
+              "feature": "prior_team_gf_pg",
+              "contrib": -0.014155715703964233
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.01391389686614275
             }
           ]
         }
@@ -14739,133 +14485,6 @@
         }
       }
     },
-    "8480068": {
-      "name": "Ryan Poehling",
-      "team": "ANA",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.20016096563528096,
-          "base_prior": -1.91959284073794,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.08507344126701355
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.064887136220932
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.05576157942414284
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.05243394523859024
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.044724106788635254
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.030972132459282875
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.2602752044417425,
-          "base_prior": -1.0986122886681098,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.17983657121658325
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.14061960577964783
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": -0.0473930761218071
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.03391886502504349
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.028961390256881714
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.0269659161567688
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.46,
-          "base_prior": -3.0182051294060495,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.20550674200057983
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.1783351021585986
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.08635281026363373
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.08362101367674768
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.05993352271616459
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.05739615496713668
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.4772063568042015,
-          "base_prior": 0.2258066687336935,
-          "top": [
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.0653022825717926
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.029775099828839302
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.02879263274371624
-            },
-            {
-              "feature": "prior_team_gf_pg",
-              "contrib": -0.01898709125816822
-            },
-            {
-              "feature": "season_shot_pg",
-              "contrib": -0.01718495599925518
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": -0.015539265237748623
-            }
-          ]
-        }
-      }
-    },
     "8479525": {
       "name": "Ross Colton",
       "team": "NSH",
@@ -14988,6 +14607,133 @@
             {
               "feature": "prior_team_gf_pg",
               "contrib": -0.015078582800924778
+            }
+          ]
+        }
+      }
+    },
+    "8480068": {
+      "name": "Ryan Poehling",
+      "team": "ANA",
+      "position": "C",
+      "stats": {
+        "goals": {
+          "pred": 0.20016096563528096,
+          "base_prior": -1.91959284073794,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.08507344126701355
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.064887136220932
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.05576157942414284
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.05243394523859024
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.044724106788635254
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.030972132459282875
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.2602752044417425,
+          "base_prior": -1.0986122886681098,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.17983657121658325
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.14061960577964783
+            },
+            {
+              "feature": "season_assists_pg",
+              "contrib": -0.0473930761218071
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.03391886502504349
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.028961390256881714
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.0269659161567688
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.46,
+          "base_prior": -3.0182051294060495,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.20550674200057983
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.1783351021585986
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.08635281026363373
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.08362101367674768
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.05993352271616459
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.05739615496713668
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.4772063568042015,
+          "base_prior": 0.2258066687336935,
+          "top": [
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.0653022825717926
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.029775099828839302
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.02879263274371624
+            },
+            {
+              "feature": "prior_team_gf_pg",
+              "contrib": -0.01898709125816822
+            },
+            {
+              "feature": "season_shot_pg",
+              "contrib": -0.01718495599925518
+            },
+            {
+              "feature": "season_sog_pg",
+              "contrib": -0.015539265237748623
             }
           ]
         }
@@ -17031,122 +16777,122 @@
       "position": "L",
       "stats": {
         "goals": {
-          "pred": 0.2654753015354164,
+          "pred": 0.280736383566535,
           "base_prior": -1.2712250313351032,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": -0.19458213448524475
+              "contrib": -0.18449175357818604
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.1776506006717682
+              "contrib": -0.17568491399288177
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.06140509620308876
+              "contrib": 0.059445519000291824
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.051451969891786575
+              "contrib": 0.051733046770095825
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.043822355568408966
+              "contrib": -0.04231516271829605
             },
             {
-              "feature": "roll10_toi_min",
-              "contrib": -0.02169453352689743
+              "feature": "roll5_toi_min",
+              "contrib": 0.03421584889292717
             }
           ]
         },
         "assists": {
-          "pred": 0.42293998391752496,
+          "pred": 0.4254390865697465,
           "base_prior": -0.7691330875378672,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.30425015091896057
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.03932538256049156
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.035361286252737045
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.03530362248420715
+              "contrib": -0.30767983198165894
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.03444066643714905
+              "contrib": 0.04314478114247322
             },
             {
-              "feature": "season_assists_pg",
-              "contrib": 0.03196536749601364
+              "feature": "prior_p_pg",
+              "contrib": -0.03809962421655655
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.038019005209207535
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.03594934567809105
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.03238455578684807
             }
           ]
         },
         "points": {
-          "pred": 0.688,
+          "pred": 0.706,
           "base_prior": -2.0403581188729705,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.30191699089482427
+              "contrib": -0.30534667195752263
             },
             {
               "feature": "prior_g_pg",
-              "contrib": -0.18719390546903014
+              "contrib": -0.17774147493764758
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.16584885399788618
+              "contrib": -0.16388316731899977
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.0967663824558258
+              "contrib": 0.09539486467838287
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.07912597805261612
+              "contrib": -0.08033416792750359
             },
             {
-              "feature": "prior_p_pg",
-              "contrib": -0.05863356404006481
+              "feature": "roll5_toi_min",
+              "contrib": 0.07736063003540039
             }
           ]
         },
         "sog": {
-          "pred": 1.7371206761574909,
+          "pred": 1.756495517896889,
           "base_prior": 0.4836298809575007,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.10318497568368912
+              "contrib": -0.10307415574789047
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.0769423246383667
+              "contrib": 0.0769997239112854
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.04459045082330704
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": -0.02299913391470909
+              "contrib": -0.0431358739733696
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.021595925092697144
+              "contrib": 0.032617490738630295
+            },
+            {
+              "feature": "season_sog_pg",
+              "contrib": -0.02313392050564289
             },
             {
               "feature": "prior_team_gf_pg",
-              "contrib": -0.020374711602926254
+              "contrib": -0.020809708163142204
             }
           ]
         }
@@ -20841,122 +20587,122 @@
       "position": "R",
       "stats": {
         "goals": {
-          "pred": 0.19005729978146274,
+          "pred": 0.19400868382428316,
           "base_prior": -1.9095425048844386,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": 0.09084257483482361
+              "contrib": 0.08293362706899643
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.07966811954975128
+              "contrib": -0.05897993594408035
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.055073827505111694
+              "contrib": 0.05525645613670349
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.05283499136567116
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.0357825793325901
+              "contrib": 0.05258087068796158
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.03326908499002457
+              "contrib": -0.03423495590686798
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.034006163477897644
             }
           ]
         },
         "assists": {
-          "pred": 0.24570273260701486,
+          "pred": 0.24597761994508724,
           "base_prior": -1.0986122886681098,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.15520063042640686
+              "contrib": -0.15554460883140564
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.1466658115386963
+              "contrib": -0.13991481065750122
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.047020863741636276
+              "contrib": -0.04727008938789368
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.04700930416584015
+              "contrib": 0.043246880173683167
             },
             {
               "feature": "season_assists_pg",
-              "contrib": -0.042844370007514954
+              "contrib": -0.042795661836862564
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.03450002521276474
+              "contrib": -0.03453576937317848
             }
           ]
         },
         "points": {
-          "pred": 0.436,
+          "pred": 0.44,
           "base_prior": -3.0081547935525483,
           "top": [
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.22633393108844757
+              "contrib": -0.19889474660158157
             },
             {
               "feature": "prior_a_pg",
-              "contrib": -0.15394847106654197
+              "contrib": -0.15429096051957458
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.0998442955315113
+              "contrib": 0.09582775086164474
             },
             {
               "feature": "prior_g_pg",
-              "contrib": 0.0893747917143628
+              "contrib": 0.08140312880277634
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.0677691102027893
+              "contrib": -0.06877072528004646
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.06248779688030481
+              "contrib": -0.06280379928648472
             }
           ]
         },
         "sog": {
-          "pred": 1.5182106076404895,
+          "pred": 1.5322827220531434,
           "base_prior": 0.32850406697203605,
           "top": [
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.06540018320083618
+              "contrib": 0.06539271026849747
             },
             {
               "feature": "season_sog_pg",
-              "contrib": -0.04251859337091446
+              "contrib": -0.04242515563964844
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.036090511828660965
+              "contrib": -0.028294581919908524
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.026900362223386765
+              "contrib": -0.027709396556019783
             },
             {
               "feature": "prior_team_gf_pg",
-              "contrib": -0.020407089963555336
+              "contrib": -0.0204281285405159
             },
             {
               "feature": "season_shot_pg",
-              "contrib": -0.015700791031122208
+              "contrib": -0.01564650610089302
             }
           ]
         }
@@ -22486,6 +22232,133 @@
         }
       }
     },
+    "8475184": {
+      "name": "Chris Kreider",
+      "team": "MTL",
+      "position": "L",
+      "stats": {
+        "goals": {
+          "pred": 0.23272031955061626,
+          "base_prior": -1.2264456601779945,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.21180972456932068
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.12897072732448578
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.11463715881109238
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.06240715831518173
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.051326241344213486
+            },
+            {
+              "feature": "season_toi_min_pg",
+              "contrib": -0.03839973732829094
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.2521721857847217,
+          "base_prior": -0.9852836033611064,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.21728947758674622
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.16718338429927826
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.05206617712974548
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": -0.041516754776239395
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.038384247571229935
+            },
+            {
+              "feature": "season_assists_pg",
+              "contrib": -0.02673560008406639
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.485,
+          "base_prior": -2.211729263539101,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.28182054311037064
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.21531610400415957
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.20246600732207298
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.12734519643709064
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.11447333544492722
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": -0.06520326808094978
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.7301781562491914,
+          "base_prior": 0.6169858195943813,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.1593019813299179
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.07707077264785767
+            },
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.0752938762307167
+            },
+            {
+              "feature": "season_sog_pg",
+              "contrib": -0.04136631265282631
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.03844860941171646
+            },
+            {
+              "feature": "season_shot_pg",
+              "contrib": 0.02133546769618988
+            }
+          ]
+        }
+      }
+    },
     "8473986": {
       "name": "Alex Killorn",
       "team": "ANA",
@@ -22746,7 +22619,7 @@
       "position": "L",
       "stats": {
         "goals": {
-          "pred": 0.2045824692121614,
+          "pred": 0.20495242442614894,
           "base_prior": -1.5234954826333758,
           "top": [
             {
@@ -22771,7 +22644,7 @@
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": -0.042957112193107605
+              "contrib": -0.042897894978523254
             }
           ]
         },
@@ -22789,7 +22662,7 @@
             },
             {
               "feature": "prior_a_pg",
-              "contrib": 0.05566500872373581
+              "contrib": 0.05563429743051529
             },
             {
               "feature": "roll5_xg_xg",
@@ -22819,7 +22692,7 @@
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": -0.10869904607534409
+              "contrib": -0.10863982886075974
             },
             {
               "feature": "prior_team_save_pct",
@@ -22827,16 +22700,16 @@
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.06526705250144005
+              "contrib": -0.06617504730820656
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.06058703735470772
+              "contrib": -0.06055332347750664
             }
           ]
         },
         "sog": {
-          "pred": 1.484557232482703,
+          "pred": 1.48513567751363,
           "base_prior": 0.28768207245178085,
           "top": [
             {
@@ -22849,7 +22722,7 @@
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.024485597386956215
+              "contrib": -0.024482665583491325
             },
             {
               "feature": "prior_team_gf_pg",
@@ -22989,6 +22862,133 @@
             {
               "feature": "prior_opp_gf_pg",
               "contrib": -0.015146870166063309
+            }
+          ]
+        }
+      }
+    },
+    "8477446": {
+      "name": "Michael McCarron",
+      "team": "MIN",
+      "position": "C",
+      "stats": {
+        "goals": {
+          "pred": 0.2263560435635998,
+          "base_prior": -2.2900063107871858,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.2651641368865967
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.15031050145626068
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.06757213920354843
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.025406084954738617
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": 0.024060752242803574
+            },
+            {
+              "feature": "opp_ga_pg",
+              "contrib": 0.02368396706879139
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.21715705364814097,
+          "base_prior": -2.172223275130802,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.3876178562641144
+            },
+            {
+              "feature": "season_assists_pg",
+              "contrib": -0.03511077165603638
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.026356013491749763
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.025191783905029297
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.024159979075193405
+            },
+            {
+              "feature": "opp_win_pct",
+              "contrib": 0.019947897642850876
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.443,
+          "base_prior": -4.462229585917988,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.3825321444310248
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.24994854629039764
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.1470588876400143
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.06807763880351558
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.044157519936561584
+            },
+            {
+              "feature": "is_home",
+              "contrib": 0.043074024841189384
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.8926221288169283,
+          "base_prior": 0.32190002976212223,
+          "top": [
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.09448865056037903
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.019583730027079582
+            },
+            {
+              "feature": "prior_team_gf_pg",
+              "contrib": -0.018854381516575813
+            },
+            {
+              "feature": "season_sog_pg",
+              "contrib": 0.017276272177696228
+            },
+            {
+              "feature": "season_shot_pg",
+              "contrib": -0.016698887571692467
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.012041197158396244
             }
           ]
         }
@@ -23243,133 +23243,6 @@
             {
               "feature": "prior_team_gf_pg",
               "contrib": -0.014856458641588688
-            }
-          ]
-        }
-      }
-    },
-    "8477446": {
-      "name": "Michael McCarron",
-      "team": "MIN",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.2263560435635998,
-          "base_prior": -2.2900063107871858,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.2651641368865967
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.15031050145626068
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.06757213920354843
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.025406084954738617
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.024060752242803574
-            },
-            {
-              "feature": "opp_ga_pg",
-              "contrib": 0.02368396706879139
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.21715705364814097,
-          "base_prior": -2.172223275130802,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.3876178562641144
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": -0.03511077165603638
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.026356013491749763
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.025191783905029297
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.024159979075193405
-            },
-            {
-              "feature": "opp_win_pct",
-              "contrib": 0.019947897642850876
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.443,
-          "base_prior": -4.462229585917988,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.3825321444310248
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.24994854629039764
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.1470588876400143
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.06807763880351558
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.044157519936561584
-            },
-            {
-              "feature": "is_home",
-              "contrib": 0.043074024841189384
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.8926221288169283,
-          "base_prior": 0.32190002976212223,
-          "top": [
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.09448865056037903
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.019583730027079582
-            },
-            {
-              "feature": "prior_team_gf_pg",
-              "contrib": -0.018854381516575813
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": 0.017276272177696228
-            },
-            {
-              "feature": "season_shot_pg",
-              "contrib": -0.016698887571692467
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.012041197158396244
             }
           ]
         }
@@ -24152,7 +24025,7 @@
             },
             {
               "feature": "prior_g_pg",
-              "contrib": 0.045538827776908875
+              "contrib": 0.045509062707424164
             },
             {
               "feature": "roll10_toi_min",
@@ -24178,7 +24051,7 @@
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.09517375379800797
+              "contrib": -0.09499906748533249
             },
             {
               "feature": "season_points_pg",
@@ -24190,7 +24063,7 @@
             },
             {
               "feature": "season_assists_pg",
-              "contrib": -0.030038097873330116
+              "contrib": -0.02997441776096821
             },
             {
               "feature": "is_home",
@@ -24198,7 +24071,7 @@
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.028004618361592293
+              "contrib": -0.027912547811865807
             }
           ]
         },
@@ -24208,7 +24081,7 @@
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.09344741073437035
+              "contrib": -0.09327272442169487
             },
             {
               "feature": "roll10_xg_shots",
@@ -24216,7 +24089,7 @@
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.05063072219491005
+              "contrib": -0.04992099478840828
             },
             {
               "feature": "is_home",
@@ -24224,41 +24097,41 @@
             },
             {
               "feature": "prior_g_pg",
-              "contrib": 0.04644821025431156
+              "contrib": 0.04641844518482685
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.04484511725604534
+              "contrib": -0.04484569653868675
             }
           ]
         },
         "sog": {
-          "pred": 1.8436593047492562,
+          "pred": 1.829707856989669,
           "base_prior": 0.44973793178615257,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.10083438456058502
+              "contrib": -0.10169392824172974
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.08977165073156357
+              "contrib": 0.08973271399736404
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.031109938398003578
+              "contrib": -0.03127629682421684
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.01744295470416546
+              "contrib": 0.01745697110891342
             },
             {
               "feature": "prior_team_gf_pg",
-              "contrib": -0.014318270608782768
+              "contrib": -0.014323665760457516
             },
             {
               "feature": "prior_a_pg",
-              "contrib": -0.01415925845503807
+              "contrib": -0.014211438596248627
             }
           ]
         }
@@ -25545,11 +25418,11 @@
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": 1.1727418899536133
+              "contrib": 1.1727564334869385
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": 0.7773028016090393
+              "contrib": 0.7773116230964661
             },
             {
               "feature": "prior_p_pg",
@@ -25557,11 +25430,11 @@
             },
             {
               "feature": "season_shot_pg",
-              "contrib": 0.07047528773546219
+              "contrib": 0.07047975063323975
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.05289256572723389
+              "contrib": -0.05288952961564064
             },
             {
               "feature": "prior_opp_gf_pg",
@@ -25575,11 +25448,11 @@
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": 2.0851941108703613
+              "contrib": 2.0851783752441406
             },
             {
               "feature": "prior_p_pg",
-              "contrib": 0.25500014424324036
+              "contrib": 0.2549307644367218
             },
             {
               "feature": "roll5_toi_min",
@@ -25605,27 +25478,27 @@
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": 2.0526358634233475
+              "contrib": 2.0526201277971268
             },
             {
               "feature": "prior_g_pg",
-              "contrib": 1.1475149393081665
+              "contrib": 1.147531434893608
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": 0.7718570455908775
+              "contrib": 0.7718658670783043
             },
             {
               "feature": "prior_p_pg",
-              "contrib": 0.37578020989894867
+              "contrib": 0.3757108300924301
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.09597226604819298
+              "contrib": -0.09596922993659973
             },
             {
               "feature": "season_shot_pg",
-              "contrib": 0.08182413689792156
+              "contrib": 0.08182859979569912
             }
           ]
         },
@@ -25643,7 +25516,7 @@
             },
             {
               "feature": "prior_a_pg",
-              "contrib": -0.030690930783748627
+              "contrib": -0.030701782554388046
             },
             {
               "feature": "prior_g_pg",
@@ -25651,7 +25524,7 @@
             },
             {
               "feature": "prior_team_gf_pg",
-              "contrib": -0.025878464803099632
+              "contrib": -0.02587306872010231
             },
             {
               "feature": "season_sog_pg",
@@ -27445,12 +27318,12 @@
       "position": "C",
       "stats": {
         "goals": {
-          "pred": 0.21744682239095728,
+          "pred": 0.22169651308205082,
           "base_prior": -2.995732273553991,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": 1.1334969997406006
+              "contrib": 1.1397491693496704
             },
             {
               "feature": "prior_p_pg",
@@ -27458,109 +27331,109 @@
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": 0.08494776487350464
+              "contrib": 0.08503556996583939
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.08251973986625671
+              "contrib": -0.08286921679973602
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.07621800154447556
+              "contrib": 0.07616107910871506
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": 0.07546734809875488
+              "contrib": 0.0752025917172432
             }
           ]
         },
         "assists": {
-          "pred": 0.3534251258197318,
+          "pred": 0.39537850901155636,
           "base_prior": -2.995732273553991,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": 1.9064006805419922
+              "contrib": 1.9461725950241089
             },
             {
               "feature": "prior_p_pg",
-              "contrib": 0.2242003232240677
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.17180679738521576
+              "contrib": 0.22928331792354584
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": 0.13265854120254517
+              "contrib": 0.13265419006347656
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.1304011046886444
             },
             {
               "feature": "season_toi_min_pg",
-              "contrib": -0.1296072006225586
+              "contrib": -0.12936876714229584
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": -0.1139989122748375
+              "contrib": -0.09579107910394669
             }
           ]
         },
         "points": {
-          "pred": 0.57,
+          "pred": 0.617,
           "base_prior": -5.991464547107982,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": 1.8769879676401615
+              "contrib": 1.9167598821222782
             },
             {
               "feature": "prior_g_pg",
-              "contrib": 1.1056855022907257
+              "contrib": 1.1118265762925148
             },
             {
               "feature": "prior_p_pg",
-              "contrib": 0.333701528608799
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.2543265372514725
+              "contrib": 0.33878452330827713
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": 0.2176063060760498
+              "contrib": 0.21768976002931595
             },
             {
-              "feature": "roll10_toi_min",
-              "contrib": -0.1763841062784195
+              "feature": "roll5_toi_min",
+              "contrib": -0.21327032148838043
+            },
+            {
+              "feature": "season_toi_min_pg",
+              "contrib": -0.15389627031981945
             }
           ]
         },
         "sog": {
-          "pred": 2.5411017077318636,
+          "pred": 2.6292338946054197,
           "base_prior": -2.995732273553991,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": 3.4443306922912598
+              "contrib": 3.455143928527832
             },
             {
               "feature": "prior_p_pg",
-              "contrib": 0.41424134373664856
+              "contrib": 0.4152337312698364
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.10756822675466537
+              "contrib": 0.10757997632026672
             },
             {
               "feature": "season_sog_pg",
-              "contrib": -0.08207804709672928
+              "contrib": -0.07808604091405869
             },
             {
               "feature": "prior_team_gf_pg",
-              "contrib": -0.07892686128616333
+              "contrib": -0.07679759711027145
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.056354790925979614
+              "contrib": -0.06351012736558914
             }
           ]
         }
@@ -28207,16 +28080,16 @@
       "position": "D",
       "stats": {
         "goals": {
-          "pred": 0.11952928140449136,
+          "pred": 0.12174728706363218,
           "base_prior": -1.9459101490553135,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": -0.26513001322746277
+              "contrib": -0.2648548185825348
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.15793615579605103
+              "contrib": -0.15841136872768402
             },
             {
               "feature": "prior_team_save_pct",
@@ -28224,11 +28097,11 @@
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.05714759975671768
+              "contrib": -0.054431356489658356
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.05298962816596031
+              "contrib": 0.053339287638664246
             },
             {
               "feature": "season_assists_pg",
@@ -28237,16 +28110,16 @@
           ]
         },
         "assists": {
-          "pred": 0.3602062160607455,
+          "pred": 0.36124543094874173,
           "base_prior": -0.8811994120628849,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.3436935842037201
+              "contrib": -0.3440092206001282
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.0891711413860321
+              "contrib": -0.08937624096870422
             },
             {
               "feature": "prior_opp_gf_pg",
@@ -28258,29 +28131,29 @@
             },
             {
               "feature": "season_assists_pg",
-              "contrib": -0.04325896129012108
+              "contrib": -0.04452021047472954
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.030740510672330856
+              "contrib": -0.031690943986177444
             }
           ]
         },
         "points": {
-          "pred": 0.48,
+          "pred": 0.483,
           "base_prior": -2.8271095611181982,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.33004569821059704
+              "contrib": -0.3303613346070051
             },
             {
               "feature": "prior_g_pg",
-              "contrib": -0.24932275339961052
+              "contrib": -0.24870214611291885
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.13754672184586525
+              "contrib": -0.13802193477749825
             },
             {
               "feature": "prior_team_save_pct",
@@ -28288,25 +28161,25 @@
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.10162675566971302
+              "contrib": -0.10183185525238514
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.08861911669373512
+              "contrib": -0.08692464604973793
             }
           ]
         },
         "sog": {
-          "pred": 1.8483693146452487,
+          "pred": 1.862263318944383,
           "base_prior": 0.6190392084062235,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.29494592547416687
+              "contrib": -0.2930417060852051
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.13068887591362
+              "contrib": 0.13078123331069946
             },
             {
               "feature": "prior_a_pg",
@@ -29090,6 +28963,133 @@
         }
       }
     },
+    "8482122": {
+      "name": "Brock Faber",
+      "team": "MIN",
+      "position": "D",
+      "stats": {
+        "goals": {
+          "pred": 0.17367946522575714,
+          "base_prior": -1.6739764335716716,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.391876757144928
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.22127453982830048
+            },
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.11139664053916931
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.06507322937250137
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.05376163125038147
+            },
+            {
+              "feature": "season_shot_pg",
+              "contrib": 0.03397858142852783
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.5465389409480936,
+          "base_prior": -0.7985076962177716,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.35617178678512573
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.09632247686386108
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": 0.08874841034412384
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.07074853032827377
+            },
+            {
+              "feature": "season_toi_min_pg",
+              "contrib": 0.06538265198469162
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.04952350631356239
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.721,
+          "base_prior": -2.4724841297894433,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.3768787607550621
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.3394187092781067
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.20233085379004478
+            },
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.10640580533072352
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.10610371828079224
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.10328513756394386
+            }
+          ]
+        },
+        "sog": {
+          "pred": 2.3287260392603955,
+          "base_prior": 0.7712649598238974,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.37635475397109985
+            },
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.13357995450496674
+            },
+            {
+              "feature": "season_sog_pg",
+              "contrib": 0.04729529842734337
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.04101789742708206
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.0378766730427742
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.033435989171266556
+            }
+          ]
+        }
+      }
+    },
     "8477426": {
       "name": "Nick Paul",
       "team": "TOR",
@@ -29466,133 +29466,6 @@
             {
               "feature": "season_shot_pg",
               "contrib": -0.01430744118988514
-            }
-          ]
-        }
-      }
-    },
-    "8482122": {
-      "name": "Brock Faber",
-      "team": "MIN",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.17367946522575714,
-          "base_prior": -1.6739764335716716,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.391876757144928
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.22127453982830048
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.11139664053916931
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.06507322937250137
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.05376163125038147
-            },
-            {
-              "feature": "season_shot_pg",
-              "contrib": 0.03397858142852783
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.5465389409480936,
-          "base_prior": -0.7985076962177716,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.35617178678512573
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.09632247686386108
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": 0.08874841034412384
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.07074853032827377
-            },
-            {
-              "feature": "season_toi_min_pg",
-              "contrib": 0.06538265198469162
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.04952350631356239
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.721,
-          "base_prior": -2.4724841297894433,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.3768787607550621
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.3394187092781067
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.20233085379004478
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.10640580533072352
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.10610371828079224
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.10328513756394386
-            }
-          ]
-        },
-        "sog": {
-          "pred": 2.3287260392603955,
-          "base_prior": 0.7712649598238974,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.37635475397109985
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.13357995450496674
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": 0.04729529842734337
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.04101789742708206
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.0378766730427742
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.033435989171266556
             }
           ]
         }
@@ -32773,133 +32646,6 @@
         }
       }
     },
-    "8479398": {
-      "name": "Samuel Girard",
-      "team": "PIT",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.06995365080445742,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.15084202587604523
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.14746053516864777
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.0853261649608612
-            },
-            {
-              "feature": "opp_win_pct",
-              "contrib": -0.0690874308347702
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.05984910577535629
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.04415811225771904
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.2648603203873387,
-          "base_prior": -1.3217558399823195,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.10763762146234512
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": -0.0480327382683754
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.04671628028154373
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.04582877829670906
-            },
-            {
-              "feature": "roll10_xg_xg_per_shot",
-              "contrib": 0.028435930609703064
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.027810970321297646
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.335,
-          "base_prior": -4.31748811353631,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.14012167835608125
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.12723823264241219
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.08341418579220772
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.08285343321040273
-            },
-            {
-              "feature": "opp_win_pct",
-              "contrib": -0.08118696324527264
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.06514017283916473
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.1225798024431262,
-          "base_prior": -0.38077249551779285,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.2668456435203552
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.13322772085666656
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.04122896119952202
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.028905261307954788
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": -0.028053903952240944
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.026528142392635345
-            }
-          ]
-        }
-      }
-    },
     "8476892": {
       "name": "Colton Parayko",
       "team": "STL",
@@ -34049,7 +33795,7 @@
       "position": "D",
       "stats": {
         "goals": {
-          "pred": 0.14384349078372302,
+          "pred": 0.14370748656427948,
           "base_prior": -1.5612358106162227,
           "top": [
             {
@@ -34058,11 +33804,11 @@
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.19918325543403625
+              "contrib": -0.19906948506832123
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.08163726329803467
+              "contrib": -0.08053559064865112
             },
             {
               "feature": "roll5_xg_shots",
@@ -34074,25 +33820,25 @@
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.03212415426969528
+              "contrib": -0.032497793436050415
             }
           ]
         },
         "assists": {
-          "pred": 0.34972227628638847,
+          "pred": 0.3466186459625223,
           "base_prior": -0.9932517730102834,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.28592953085899353
+              "contrib": -0.2843608260154724
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.08443065732717514
+              "contrib": -0.08475515991449356
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.05413449928164482
+              "contrib": -0.05518210306763649
             },
             {
               "feature": "prior_team_save_pct",
@@ -34100,16 +33846,16 @@
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.03392637148499489
+              "contrib": -0.03396602347493172
             },
             {
               "feature": "roll10_xg_xg_pp",
-              "contrib": 0.027679622173309326
+              "contrib": 0.027207117527723312
             }
           ]
         },
         "points": {
-          "pred": 0.494,
+          "pred": 0.491,
           "base_prior": -2.554487583626506,
           "top": [
             {
@@ -34118,11 +33864,11 @@
             },
             {
               "feature": "prior_a_pg",
-              "contrib": -0.269752886146307
+              "contrib": -0.2681981362402439
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.18377581052482128
+              "contrib": -0.18366204015910625
             },
             {
               "feature": "prior_team_save_pct",
@@ -34130,25 +33876,25 @@
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.09493284020572901
+              "contrib": -0.09525734279304743
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.09264650382101536
+              "contrib": -0.09154483117163181
             }
           ]
         },
         "sog": {
-          "pred": 2.0004431502260345,
+          "pred": 2.0064722365455294,
           "base_prior": 0.7873343956196464,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.3736640214920044
+              "contrib": -0.3743274509906769
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.13131414353847504
+              "contrib": 0.1305554062128067
             },
             {
               "feature": "prior_a_pg",
@@ -34156,7 +33902,7 @@
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.033983174711465836
+              "contrib": -0.03398987278342247
             },
             {
               "feature": "prior_opp_gf_pg",
@@ -34164,7 +33910,7 @@
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.025248833000659943
+              "contrib": 0.025233464315533638
             }
           ]
         }
@@ -35059,133 +34805,6 @@
         }
       }
     },
-    "8484768": {
-      "name": "Zayne Parekh",
-      "team": "CGY",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.09429189399856146,
-          "base_prior": -2.2246235515243336,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.18586820363998413
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.1601976603269577
-            },
-            {
-              "feature": "roll10_xg_xg_per_shot",
-              "contrib": 0.029114212840795517
-            },
-            {
-              "feature": "season_xg_pg",
-              "contrib": 0.025565946474671364
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.025144409388303757
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.020914971828460693
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.22713479363723174,
-          "base_prior": -2.001480000210124,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.2596781253814697
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.054696403443813324
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": 0.035639919340610504
-            },
-            {
-              "feature": "season_shot_pg",
-              "contrib": 0.029379284009337425
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.02830304577946663
-            },
-            {
-              "feature": "roll10_xg_xg",
-              "contrib": 0.025000974535942078
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.321,
-          "base_prior": -4.226103551734457,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.25189747428521514
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.18585307463945355
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.13189461454749107
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.07984081283211708
-            },
-            {
-              "feature": "season_shot_pg",
-              "contrib": 0.04459149297326803
-            },
-            {
-              "feature": "season_xg_pg",
-              "contrib": 0.04041221644729376
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.5528996164384758,
-          "base_prior": 0.28090238546640217,
-          "top": [
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.12438473850488663
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.11736857891082764
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.040269024670124054
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.025770198553800583
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": 0.020412474870681763
-            },
-            {
-              "feature": "prior_team_gf_pg",
-              "contrib": -0.019627489149570465
-            }
-          ]
-        }
-      }
-    },
     "8484136": {
       "name": "Max Sasson",
       "team": "NYR",
@@ -35435,133 +35054,6 @@
             {
               "feature": "prior_g_pg",
               "contrib": -0.01612684689462185
-            }
-          ]
-        }
-      }
-    },
-    "8479996": {
-      "name": "Cody Glass",
-      "team": "NJD",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.19732449136840877,
-          "base_prior": -1.3040562628829186,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.18996615707874298
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.18278412520885468
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.1252315789461136
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.0652850791811943
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.046308811753988266
-            },
-            {
-              "feature": "season_toi_min_pg",
-              "contrib": -0.037084516137838364
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.14198992703871915,
-          "base_prior": -2.3025850929940455,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.4540731608867645
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.1574949026107788
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.05886995047330856
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": -0.04490206018090248
-            },
-            {
-              "feature": "roll5_xg_xg",
-              "contrib": -0.0396164245903492
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.03914167732000351
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.339,
-          "base_prior": -3.606641355876964,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.45054237986914814
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.2827264815568924
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.17452213447540998
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.15082447975873947
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.12415502965450287
-            },
-            {
-              "feature": "season_toi_min_pg",
-              "contrib": -0.07421959564089775
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.3946310875187373,
-          "base_prior": 0.3958956570920137,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.08966150879859924
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.08179537951946259
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.06296219676733017
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": -0.03898043930530548
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.0227490421384573
-            },
-            {
-              "feature": "season_shot_pg",
-              "contrib": -0.017409125342965126
             }
           ]
         }
@@ -35943,6 +35435,133 @@
             {
               "feature": "season_shot_pg",
               "contrib": -0.016338787972927094
+            }
+          ]
+        }
+      }
+    },
+    "8479996": {
+      "name": "Cody Glass",
+      "team": "NJD",
+      "position": "C",
+      "stats": {
+        "goals": {
+          "pred": 0.19732449136840877,
+          "base_prior": -1.3040562628829186,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.18996615707874298
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.18278412520885468
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.1252315789461136
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.0652850791811943
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.046308811753988266
+            },
+            {
+              "feature": "season_toi_min_pg",
+              "contrib": -0.037084516137838364
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.14198992703871915,
+          "base_prior": -2.3025850929940455,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.4540731608867645
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.1574949026107788
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.05886995047330856
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": -0.04490206018090248
+            },
+            {
+              "feature": "roll5_xg_xg",
+              "contrib": -0.0396164245903492
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.03914167732000351
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.339,
+          "base_prior": -3.606641355876964,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.45054237986914814
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.2827264815568924
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.17452213447540998
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.15082447975873947
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.12415502965450287
+            },
+            {
+              "feature": "season_toi_min_pg",
+              "contrib": -0.07421959564089775
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.3946310875187373,
+          "base_prior": 0.3958956570920137,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.08966150879859924
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.08179537951946259
+            },
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.06296219676733017
+            },
+            {
+              "feature": "season_sog_pg",
+              "contrib": -0.03898043930530548
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.0227490421384573
+            },
+            {
+              "feature": "season_shot_pg",
+              "contrib": -0.017409125342965126
             }
           ]
         }
@@ -36335,16 +35954,16 @@
       "position": "D",
       "stats": {
         "goals": {
-          "pred": 0.10795361075992344,
+          "pred": 0.10782450903961803,
           "base_prior": -3.164067588373206,
           "top": [
             {
               "feature": "prior_sh_pct",
-              "contrib": 0.5713260769844055
+              "contrib": 0.5712490677833557
             },
             {
               "feature": "prior_g_pg",
-              "contrib": 0.14997771382331848
+              "contrib": 0.15072870254516602
             },
             {
               "feature": "prior_sog_pg",
@@ -36352,11 +35971,11 @@
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.05397522449493408
+              "contrib": 0.05376198887825012
             },
             {
               "feature": "season_shot_pg",
-              "contrib": 0.04655041545629501
+              "contrib": 0.04651977866888046
             },
             {
               "feature": "season_points_pg",
@@ -36365,92 +35984,92 @@
           ]
         },
         "assists": {
-          "pred": 0.24644514379170396,
+          "pred": 0.2429738190440412,
           "base_prior": -1.0438040521731147,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.31328335404396057
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.05670340359210968
+              "contrib": -0.31557169556617737
             },
             {
               "feature": "season_assists_pg",
-              "contrib": -0.05626887455582619
+              "contrib": -0.05623882636427879
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.055368464440107346
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.05351223424077034
+              "contrib": -0.05216990411281586
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.047564759850502014
+              "contrib": -0.04746511951088905
             },
             {
               "feature": "season_sog_pg",
-              "contrib": -0.041378848254680634
+              "contrib": -0.04198014363646507
             }
           ]
         },
         "points": {
-          "pred": 0.354,
+          "pred": 0.351,
           "base_prior": -4.207871640546321,
           "top": [
             {
               "feature": "prior_sh_pct",
-              "contrib": 0.5532085038721561
+              "contrib": 0.5531288143247366
             },
             {
               "feature": "prior_a_pg",
-              "contrib": -0.2805844470858574
+              "contrib": -0.2828727886080742
             },
             {
               "feature": "prior_g_pg",
-              "contrib": 0.1410242486745119
+              "contrib": 0.1417494574561715
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.09387227892875671
+              "contrib": -0.09377263858914375
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.09379550442099571
+              "contrib": 0.09361914917826653
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.08602907508611679
+              "contrib": -0.08600864931941032
             }
           ]
         },
         "sog": {
-          "pred": 1.7290061681114892,
+          "pred": 1.7425832307715328,
           "base_prior": 0.642594901397114,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.30353716015815735
+              "contrib": -0.30189406871795654
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.12206482887268066
+              "contrib": 0.12164393067359924
             },
             {
               "feature": "prior_a_pg",
-              "contrib": -0.04121166840195656
+              "contrib": -0.04120698943734169
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.025476669892668724
+              "contrib": -0.025322679430246353
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.023976720869541168
+              "contrib": -0.02394818514585495
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.01929808221757412
+              "contrib": 0.019303174689412117
             }
           ]
         }
@@ -39261,23 +38880,23 @@
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": -0.15670034289360046
+              "contrib": -0.15731944143772125
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.06471648812294006
+              "contrib": -0.06501816213130951
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.06127770617604256
+              "contrib": 0.06129158288240433
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.04779321700334549
+              "contrib": -0.04950805753469467
             },
             {
               "feature": "season_points_pg",
-              "contrib": 0.03013055957853794
+              "contrib": 0.02876278944313526
             },
             {
               "feature": "prior_a_pg",
@@ -39291,7 +38910,7 @@
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.28686627745628357
+              "contrib": -0.28719785809516907
             },
             {
               "feature": "prior_p_pg",
@@ -39299,11 +38918,11 @@
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.04127318784594536
+              "contrib": -0.04126871004700661
             },
             {
               "feature": "season_assists_pg",
-              "contrib": 0.027664750814437866
+              "contrib": 0.02761094830930233
             },
             {
               "feature": "season_sog_pg",
@@ -39311,7 +38930,7 @@
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": 0.018843190744519234
+              "contrib": 0.01809416525065899
             }
           ]
         },
@@ -39321,19 +38940,19 @@
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.2600677814334631
+              "contrib": -0.2603993620723486
             },
             {
               "feature": "prior_g_pg",
-              "contrib": -0.1526658497750759
+              "contrib": -0.1532849483191967
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.0739581398665905
+              "contrib": -0.07414785027503967
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.06156604434363544
+              "contrib": 0.06157992104999721
             },
             {
               "feature": "prior_p_pg",
@@ -39341,21 +38960,21 @@
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.05807414837181568
+              "contrib": -0.05806967057287693
             }
           ]
         },
         "sog": {
-          "pred": 1.9500050790128067,
+          "pred": 1.9779026666146908,
           "base_prior": 0.6621849549559784,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.30339235067367554
+              "contrib": -0.3009595572948456
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.13213784992694855
+              "contrib": 0.13209086656570435
             },
             {
               "feature": "prior_a_pg",
@@ -39363,15 +38982,15 @@
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.02916942909359932
+              "contrib": 0.029134530574083328
             },
             {
               "feature": "prior_p_pg",
-              "contrib": -0.02750462293624878
+              "contrib": -0.02660343237221241
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.026283545419573784
+              "contrib": -0.025144191458821297
             }
           ]
         }
@@ -42806,133 +42425,6 @@
         }
       }
     },
-    "8481605": {
-      "name": "Jackson LaCombe",
-      "team": "ANA",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.1165822500275548,
-          "base_prior": -2.1041341542702074,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.30562400817871094
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.14361107349395752
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": 0.11561145633459091
-            },
-            {
-              "feature": "roll10_assists",
-              "contrib": 0.08031154423952103
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.07265988737344742
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.057867079973220825
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.6038573493762665,
-          "base_prior": -0.5355182363563622,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.4139956831932068
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": 0.10035467892885208
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.08769884705543518
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": 0.0682024285197258
-            },
-            {
-              "feature": "roll10_xg_xg_pp",
-              "contrib": 0.05395807698369026
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": 0.05161053687334061
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.721,
-          "base_prior": -2.6396523906265696,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.3965990524739027
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.30616168514825404
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": 0.215966135263443
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.14006471680477262
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": 0.11792441830039024
-            },
-            {
-              "feature": "roll10_assists",
-              "contrib": 0.1005721390247345
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.817094712109547,
-          "base_prior": 0.6495265580840549,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.3016776144504547
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.11955177038908005
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": -0.04191543161869049
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.04083775356411934
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.035726409405469894
-            },
-            {
-              "feature": "roll5_xg_xg_pp",
-              "contrib": 0.03332354873418808
-            }
-          ]
-        }
-      }
-    },
     "8483478": {
       "name": "Rieger Lorenz",
       "team": "MIN",
@@ -43055,6 +42547,133 @@
             {
               "feature": "roll5_toi_min",
               "contrib": -0.07517942786216736
+            }
+          ]
+        }
+      }
+    },
+    "8481605": {
+      "name": "Jackson LaCombe",
+      "team": "ANA",
+      "position": "D",
+      "stats": {
+        "goals": {
+          "pred": 0.1165822500275548,
+          "base_prior": -2.1041341542702074,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.30562400817871094
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.14361107349395752
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": 0.11561145633459091
+            },
+            {
+              "feature": "roll10_assists",
+              "contrib": 0.08031154423952103
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.07265988737344742
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.057867079973220825
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.6038573493762665,
+          "base_prior": -0.5355182363563622,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.4139956831932068
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": 0.10035467892885208
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.08769884705543518
+            },
+            {
+              "feature": "season_assists_pg",
+              "contrib": 0.0682024285197258
+            },
+            {
+              "feature": "roll10_xg_xg_pp",
+              "contrib": 0.05395807698369026
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.05161053687334061
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.721,
+          "base_prior": -2.6396523906265696,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.3965990524739027
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.30616168514825404
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": 0.215966135263443
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.14006471680477262
+            },
+            {
+              "feature": "season_assists_pg",
+              "contrib": 0.11792441830039024
+            },
+            {
+              "feature": "roll10_assists",
+              "contrib": 0.1005721390247345
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.817094712109547,
+          "base_prior": 0.6495265580840549,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.3016776144504547
+            },
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.11955177038908005
+            },
+            {
+              "feature": "season_sog_pg",
+              "contrib": -0.04191543161869049
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.04083775356411934
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.035726409405469894
+            },
+            {
+              "feature": "roll5_xg_xg_pp",
+              "contrib": 0.03332354873418808
             }
           ]
         }
@@ -44722,7 +44341,7 @@
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": 0.3963776230812073
+              "contrib": 0.39653879404067993
             },
             {
               "feature": "prior_sh_pct",
@@ -44730,109 +44349,109 @@
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.1955987960100174
+              "contrib": -0.19205977022647858
             },
             {
               "feature": "prior_team_save_pct",
               "contrib": 0.06636018306016922
             },
             {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.05968441069126129
-            },
-            {
               "feature": "season_points_pg",
               "contrib": -0.05962054058909416
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.05823119729757309
             }
           ]
         },
         "assists": {
-          "pred": 0.0950295492458056,
+          "pred": 0.09346718541119377,
           "base_prior": -2.505525936990736,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": 0.4838443398475647
+              "contrib": 0.4861900210380554
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.21798017621040344
+              "contrib": -0.23088029026985168
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": -0.07419266551733017
+              "contrib": -0.07424985617399216
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.0668826773762703
+              "contrib": -0.06746004521846771
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.056593623012304306
+              "contrib": 0.056785136461257935
             },
             {
               "feature": "season_toi_min_pg",
-              "contrib": -0.05545959249138832
+              "contrib": -0.055745553225278854
             }
           ]
         },
         "points": {
-          "pred": 0.205,
+          "pred": 0.203,
           "base_prior": -5.298733946433253,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": 0.48046344658359885
+              "contrib": 0.4828091277740896
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.41357897222042084
+              "contrib": -0.42294006049633026
             },
             {
               "feature": "prior_g_pg",
-              "contrib": 0.38529696874320507
+              "contrib": 0.3855495359748602
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": 0.20608297362923622
+              "contrib": 0.20609045680612326
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.12650321796536446
+              "contrib": -0.12708058580756187
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.12295380607247353
+              "contrib": 0.12314531952142715
             }
           ]
         },
         "sog": {
-          "pred": 1.3640856748650079,
+          "pred": 1.3631050076571924,
           "base_prior": 0.11551288712184424,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": 0.11342335492372513
+              "contrib": 0.11304187774658203
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.09130948781967163
+              "contrib": -0.09136480838060379
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.06684838235378265
+              "contrib": 0.06689707934856415
             },
             {
               "feature": "prior_team_gf_pg",
-              "contrib": -0.02246110700070858
+              "contrib": -0.022467439994215965
             },
             {
               "feature": "season_sog_pg",
-              "contrib": -0.018780572339892387
+              "contrib": -0.018730664625763893
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": -0.01593167521059513
+              "contrib": -0.01583675667643547
             }
           ]
         }
@@ -45352,122 +44971,122 @@
       "position": "C",
       "stats": {
         "goals": {
-          "pred": 0.1145434048239848,
+          "pred": 0.10536877318957251,
           "base_prior": -2.70805020110221,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": 0.29392677545547485
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.15514668822288513
+              "contrib": 0.28673607110977173
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.10797546058893204
+              "contrib": -0.1730489879846573
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.1547423005104065
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.06855426728725433
+              "contrib": 0.0646587386727333
             },
             {
               "feature": "roll10_xg_shots",
-              "contrib": 0.059892475605010986
+              "contrib": 0.05984232574701309
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.051315952092409134
+              "contrib": -0.05260811746120453
             }
           ]
         },
         "assists": {
-          "pred": 0.1749345314244198,
+          "pred": 0.17333767016923604,
           "base_prior": -1.5448993912965292,
           "top": [
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.23085418343544006
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.06987061351537704
+              "contrib": -0.23423516750335693
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": -0.0688619613647461
+              "contrib": -0.07400630414485931
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.0710882768034935
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.0688459575176239
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.05160234495997429
+              "contrib": -0.06871359050273895
             },
             {
               "feature": "season_assists_pg",
-              "contrib": -0.04666782170534134
+              "contrib": -0.047845326364040375
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.04780615121126175
             }
           ]
         },
         "points": {
-          "pred": 0.29,
+          "pred": 0.278,
           "base_prior": -4.252949592398739,
           "top": [
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.3388296440243721
+              "contrib": -0.4072841554880142
             },
             {
               "feature": "prior_g_pg",
-              "contrib": 0.285834114998579
+              "contrib": 0.2784535828977823
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": 0.1524376547895372
+              "contrib": 0.15203029522672296
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.13842488080263138
+              "contrib": 0.1357470154762268
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.12016190961003304
+              "contrib": -0.12132170796394348
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": -0.11179648712277412
+              "contrib": -0.1159292608499527
             }
           ]
         },
         "sog": {
-          "pred": 1.2028458917998675,
+          "pred": 1.2015618476304808,
           "base_prior": -0.12783337150988489,
           "top": [
             {
               "feature": "prior_sog_pg",
-              "contrib": 0.25085845589637756
+              "contrib": 0.25343260169029236
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.07001901417970657
+              "contrib": -0.07512319087982178
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.0670720711350441
+              "contrib": 0.06685461848974228
             },
             {
               "feature": "season_sog_pg",
-              "contrib": -0.041075699031353
+              "contrib": -0.04106445983052254
             },
             {
               "feature": "prior_opp_ga_pg",
-              "contrib": 0.033700380474328995
+              "contrib": 0.033389318734407425
             },
             {
               "feature": "prior_team_gf_pg",
-              "contrib": -0.02816298045217991
+              "contrib": -0.028297625482082367
             }
           ]
         }
@@ -47130,122 +46749,122 @@
       "position": "R",
       "stats": {
         "goals": {
-          "pred": 0.1978790493930568,
+          "pred": 0.2865877976209822,
           "base_prior": -2.995732273553991,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": 0.9658236503601074
+              "contrib": 1.1028741598129272
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": 0.70566326379776
+              "contrib": 0.7229562401771545
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.3426244556903839
+              "contrib": -0.1311749964952469
             },
             {
               "feature": "season_xg_pg",
-              "contrib": -0.08444970101118088
+              "contrib": -0.07478857040405273
             },
             {
-              "feature": "season_points_pg",
-              "contrib": -0.07322156429290771
+              "feature": "prior_team_save_pct",
+              "contrib": 0.06318862736225128
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": -0.07305096834897995
+              "contrib": -0.05942261964082718
             }
           ]
         },
         "assists": {
-          "pred": 0.12748764824088174,
+          "pred": 0.1368063805694536,
           "base_prior": -1.3862943611198906,
           "top": [
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.3351770043373108
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.11794760823249817
+              "contrib": -0.27299097180366516
             },
             {
               "feature": "prior_a_pg",
-              "contrib": -0.11097121983766556
+              "contrib": -0.1288382112979889
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.10055799037218094
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.08721937984228134
+              "contrib": -0.08584671467542648
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.07778584212064743
+              "contrib": 0.07250161468982697
             },
             {
               "feature": "season_assists_pg",
-              "contrib": -0.044085558503866196
+              "contrib": -0.04395760968327522
             }
           ]
         },
         "points": {
-          "pred": 0.325,
+          "pred": 0.424,
           "base_prior": -4.382026634673881,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": 0.9256716594099998
+              "contrib": 1.0625904574990273
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": 0.6951618129387498
+              "contrib": 0.7135203080251813
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.6778014600276947
+              "contrib": -0.40416596829891205
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": -0.19099857658147812
+              "contrib": -0.15998061001300812
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.16044094413518906
+              "contrib": -0.14439895376563072
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.12452022358775139
+              "contrib": 0.13569024205207825
             }
           ]
         },
         "sog": {
-          "pred": 1.387507508653979,
+          "pred": 1.4272826817532647,
           "base_prior": 0.4054651081081644,
           "top": [
             {
-              "feature": "roll5_toi_min",
-              "contrib": -0.10894941538572311
+              "feature": "prior_sog_pg",
+              "contrib": -0.09058796614408493
             },
             {
-              "feature": "prior_sog_pg",
-              "contrib": -0.08778190612792969
+              "feature": "roll5_toi_min",
+              "contrib": -0.08937607705593109
             },
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.061692290008068085
+              "contrib": 0.06271863728761673
             },
             {
               "feature": "season_sog_pg",
-              "contrib": -0.049784235656261444
+              "contrib": -0.04905133321881294
             },
             {
               "feature": "prior_g_pg",
-              "contrib": 0.036662694066762924
+              "contrib": 0.03665662184357643
             },
             {
               "feature": "prior_team_gf_pg",
-              "contrib": -0.028799446299672127
+              "contrib": -0.02788965404033661
             }
           ]
         }
@@ -48024,11 +47643,11 @@
           "top": [
             {
               "feature": "prior_sh_pct",
-              "contrib": 0.570861279964447
+              "contrib": 0.5684017539024353
             },
             {
               "feature": "prior_g_pg",
-              "contrib": 0.47842711210250854
+              "contrib": 0.4792107343673706
             },
             {
               "feature": "prior_team_save_pct",
@@ -48044,67 +47663,67 @@
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": 0.03306085616350174
+              "contrib": 0.0330997072160244
             }
           ]
         },
         "assists": {
-          "pred": 0.17099017719652082,
+          "pred": 0.17182293840730223,
           "base_prior": -1.7346010553881064,
           "top": [
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.1127016469836235
+              "contrib": -0.09969478845596313
             },
             {
               "feature": "season_assists_pg",
-              "contrib": -0.059877220541238785
+              "contrib": -0.05990232154726982
             },
             {
               "feature": "prior_a_pg",
-              "contrib": 0.0581398643553257
+              "contrib": 0.05723633989691734
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.04678229242563248
+              "contrib": -0.045783378183841705
             },
             {
               "feature": "roll10_toi_min",
-              "contrib": -0.043393462896347046
+              "contrib": -0.042849693447351456
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.04254861921072006
+              "contrib": 0.04251903295516968
             }
           ]
         },
         "points": {
-          "pred": 0.243,
+          "pred": 0.244,
           "base_prior": -5.646624060816253,
           "top": [
             {
               "feature": "prior_sh_pct",
-              "contrib": 0.5576858604326844
+              "contrib": 0.5552263343706727
             },
             {
               "feature": "prior_g_pg",
-              "contrib": 0.4715458797290921
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.13296794518828392
+              "contrib": 0.4713494423776865
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.12854063510894775
+              "contrib": 0.12851104885339737
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.12017750926315784
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.10448242351412773
+              "contrib": -0.10440855473279953
             },
             {
               "feature": "season_assists_pg",
-              "contrib": -0.08008688129484653
+              "contrib": -0.08011198230087757
             }
           ]
         },
@@ -48114,7 +47733,7 @@
           "top": [
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.12697358429431915
+              "contrib": 0.12697802484035492
             },
             {
               "feature": "prior_a_pg",
@@ -48122,11 +47741,11 @@
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.03737635910511017
+              "contrib": -0.03731261566281319
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.02692892961204052
+              "contrib": -0.02693776600062847
             },
             {
               "feature": "roll10_xg_shots",
@@ -48134,7 +47753,7 @@
             },
             {
               "feature": "prior_team_gf_pg",
-              "contrib": -0.016622386872768402
+              "contrib": -0.016631223261356354
             }
           ]
         }
@@ -53855,133 +53474,6 @@
         }
       }
     },
-    "8483510": {
-      "name": "Elias Salomonsson",
-      "team": "WPG",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.06194132116151251,
-          "base_prior": -3.4657359027997265,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.2723786532878876
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.21965311467647552
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.04869883880019188
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": -0.04806080088019371
-            },
-            {
-              "feature": "season_goals_pg",
-              "contrib": -0.029244674369692802
-            },
-            {
-              "feature": "is_home",
-              "contrib": -0.025802679359912872
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.19422769732850378,
-          "base_prior": -2.0794415416798357,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.2522158622741699
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": -0.037025995552539825
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": 0.03240726515650749
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.024154040962457657
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": 0.021468887105584145
-            },
-            {
-              "feature": "season_toi_min_pg",
-              "contrib": -0.015984253957867622
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.256,
-          "base_prior": -5.545177444479562,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.2643806850537658
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.24256497342139482
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.20526693388819695
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": -0.08508679643273354
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.05017592909280211
-            },
-            {
-              "feature": "is_home",
-              "contrib": -0.039936890825629234
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.4989738897043572,
-          "base_prior": 0.1451820098444979,
-          "top": [
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.13788191974163055
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.04089595004916191
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": 0.025951996445655823
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.02495206706225872
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.01911979727447033
-            },
-            {
-              "feature": "prior_team_gf_pg",
-              "contrib": -0.018662134185433388
-            }
-          ]
-        }
-      }
-    },
     "8474563": {
       "name": "Drew Doughty",
       "team": "LAK",
@@ -54750,122 +54242,122 @@
       "position": "D",
       "stats": {
         "goals": {
-          "pred": 0.07930022025676768,
+          "pred": 0.07808578643781638,
           "base_prior": -2.5336968139574325,
           "top": [
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.1280468851327896
+              "contrib": -0.12802082300186157
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.0969230979681015
+              "contrib": 0.0966920554637909
             },
             {
               "feature": "season_xg_pg",
-              "contrib": -0.04674594849348068
+              "contrib": -0.046421535313129425
             },
             {
               "feature": "prior_g_pg",
-              "contrib": -0.04554278030991554
+              "contrib": -0.04493998736143112
             },
             {
               "feature": "prior_opp_save_pct",
-              "contrib": -0.043005745857954025
+              "contrib": -0.04306613281369209
             },
             {
-              "feature": "roll10_xg_xg_per_shot",
-              "contrib": 0.029544705525040627
+              "feature": "prior_sog_pg",
+              "contrib": 0.03313784673810005
             }
           ]
         },
         "assists": {
-          "pred": 0.21271708622524138,
+          "pred": 0.21667381675350822,
           "base_prior": -2.1972245773362196,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": 0.31119075417518616
+              "contrib": 0.3166118860244751
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.0639437586069107
+              "contrib": 0.0643794983625412
             },
             {
               "feature": "roll10_xg_xg_per_shot",
-              "contrib": 0.04913800209760666
+              "contrib": 0.04914291948080063
             },
             {
               "feature": "season_assists_pg",
-              "contrib": 0.04312070831656456
+              "contrib": 0.04114627465605736
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": 0.03284115344285965
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.028289372101426125
-            },
-            {
-              "feature": "roll10_xg_xg",
-              "contrib": 0.024571815505623817
+              "contrib": -0.028214415535330772
             }
           ]
         },
         "points": {
-          "pred": 0.292,
+          "pred": 0.295,
           "base_prior": -4.730921391293652,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": 0.3031345382332802
+              "contrib": 0.3085556700825691
             },
             {
               "feature": "prior_team_save_pct",
-              "contrib": 0.1608668565750122
+              "contrib": 0.1610715538263321
             },
             {
               "feature": "prior_sh_pct",
-              "contrib": -0.13136873277835548
+              "contrib": -0.13119536521844566
             },
             {
               "feature": "roll10_xg_xg_per_shot",
-              "contrib": 0.07868270762264729
+              "contrib": 0.07857786305248737
             },
             {
               "feature": "season_xg_pg",
-              "contrib": -0.060446182265877724
+              "contrib": -0.05977439507842064
             },
             {
               "feature": "prior_opp_save_pct",
-              "contrib": -0.05321976635605097
+              "contrib": -0.05349828116595745
             }
           ]
         },
         "sog": {
-          "pred": 1.420556135101822,
+          "pred": 1.408194349593826,
           "base_prior": 0.25131442828090617,
           "top": [
             {
               "feature": "roll5_xg_shots",
-              "contrib": 0.12359553575515747
+              "contrib": 0.12358252704143524
             },
             {
               "feature": "prior_sog_pg",
-              "contrib": -0.1072801873087883
+              "contrib": -0.10852378606796265
             },
             {
               "feature": "prior_a_pg",
-              "contrib": -0.04038020968437195
+              "contrib": -0.040417373180389404
             },
             {
               "feature": "season_sog_pg",
-              "contrib": -0.031992536038160324
+              "contrib": -0.032124925404787064
             },
             {
               "feature": "prior_opp_gf_pg",
-              "contrib": -0.025650925934314728
+              "contrib": -0.026246512308716774
             },
             {
               "feature": "prior_team_gf_pg",
-              "contrib": -0.016655215993523598
+              "contrib": -0.01655043475329876
             }
           ]
         }
@@ -56649,133 +56141,6 @@
         }
       }
     },
-    "8475279": {
-      "name": "Ben Chiarot",
-      "team": "DET",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.07485073188700142,
-          "base_prior": -2.797281334830153,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.10844922065734863
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": -0.06883412599563599
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.051310550421476364
-            },
-            {
-              "feature": "season_xg_pg",
-              "contrib": -0.0360226184129715
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.03271174803376198
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": -0.03189419209957123
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.1728669915793883,
-          "base_prior": -2.1041341542702074,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.23664776980876923
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": -0.07309018820524216
-            },
-            {
-              "feature": "opp_gf_pg",
-              "contrib": 0.04694663733243942
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": -0.04362215846776962
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.03175504878163338
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.03150857985019684
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.248,
-          "base_prior": -4.90141548910036,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.22653373889625072
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": -0.11245628446340561
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.1057522555347532
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": -0.10498438030481339
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.06221034936606884
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.051165699362172745
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.4359364741959626,
-          "base_prior": 0.22800974096538265,
-          "top": [
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.1260337382555008
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.10694140195846558
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.04152853786945343
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": -0.020253917202353477
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.01797739416360855
-            },
-            {
-              "feature": "opp_gf_pg",
-              "contrib": 0.01743791066110134
-            }
-          ]
-        }
-      }
-    },
     "8478399": {
       "name": "Jonas Siegenthaler",
       "team": "NJD",
@@ -57279,133 +56644,6 @@
             {
               "feature": "roll10_sog",
               "contrib": -0.01715223863720894
-            }
-          ]
-        }
-      }
-    },
-    "8482459": {
-      "name": "Tyrel Bauer",
-      "team": "WPG",
-      "position": "D",
-      "stats": {
-        "goals": {
-          "pred": 0.09376312664659811,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.46393832564353943
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": 0.25609347224235535
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.13881278038024902
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 0.10230650752782822
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.08461102098226547
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": -0.07625444233417511
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.16478980238257152,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 1.5013420581817627
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.33059993386268616
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.24610643088817596
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.2429034262895584
-            },
-            {
-              "feature": "season_toi_min_pg",
-              "contrib": -0.1362229883670807
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": -0.06157275289297104
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.259,
-          "base_prior": -5.991464547107982,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": 1.4717689286917448
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.4601124043110758
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.3650207966566086
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.28106698021292686
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.27634697780013084
-            },
-            {
-              "feature": "roll10_sog",
-              "contrib": 0.24300846084952354
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.6758052669717929,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": 3.1693692207336426
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": 0.36545634269714355
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.15500856935977936
-            },
-            {
-              "feature": "season_sog_pg",
-              "contrib": -0.10715970396995544
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.06653715670108795
-            },
-            {
-              "feature": "season_toi_min_pg",
-              "contrib": -0.0557473823428154
             }
           ]
         }
@@ -58565,7 +57803,7 @@
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": 0.21693338453769684
+              "contrib": 0.2160124033689499
             },
             {
               "feature": "prior_sog_pg",
@@ -58590,20 +57828,20 @@
           ]
         },
         "assists": {
-          "pred": 0.20860610695341925,
+          "pred": 0.20988373246087913,
           "base_prior": -1.0861897686695525,
           "top": [
             {
               "feature": "prior_a_pg",
-              "contrib": -0.2580505609512329
+              "contrib": -0.2574734687805176
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.09066811949014664
+              "contrib": -0.08363250643014908
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.0628715306520462
+              "contrib": -0.06322730332612991
             },
             {
               "feature": "season_assists_pg",
@@ -58620,24 +57858,24 @@
           ]
         },
         "points": {
-          "pred": 0.26,
+          "pred": 0.261,
           "base_prior": -4.369604114675324,
           "top": [
             {
               "feature": "prior_g_pg",
-              "contrib": 0.20663785189390182
+              "contrib": 0.20571687072515488
             },
             {
               "feature": "prior_a_pg",
-              "contrib": -0.20151154696941376
+              "contrib": -0.20093445479869843
             },
             {
               "feature": "season_points_pg",
-              "contrib": -0.1248675137758255
+              "contrib": -0.1252232864499092
             },
             {
               "feature": "roll5_toi_min",
-              "contrib": -0.12296680733561516
+              "contrib": -0.1159311942756176
             },
             {
               "feature": "prior_team_save_pct",
