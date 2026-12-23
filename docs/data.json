@@ -1,9 +1,9 @@
 {
   "meta": {
     "status": "live",
-    "run_mode": "full",
-    "updated_utc": "2026-12-23 21:30:16 UTC",
-    "updated_et": "2026-12-23 04:30 PM ET",
+    "run_mode": "infer",
+    "updated_utc": "2026-12-23 21:31:47 UTC",
+    "updated_et": "2026-12-23 04:31 PM ET",
     "today_date": "2026-12-23",
     "nhl_season": "20262027",
     "nhl_season_label": "2026-27",
@@ -15,7 +15,7 @@
     "odds_enabled": false,
     "availability": {
       "injury_source": "espn",
-      "injury_count": 101,
+      "injury_count": 114,
       "goalie_source": "empty_slate",
       "goalie_count": 0
     },
@@ -28,7 +28,7 @@
     },
     "game_log_sync": {
       "downloaded": 32,
-      "cached": 160,
+      "cached": 0,
       "errors": 0,
       "total_rows": 15186
     },
@@ -4265,9 +4265,9 @@
     },
     {
       "team": "COL",
-      "ai_power": 10.56,
+      "ai_power": 10.57,
       "elo": 1579.9,
-      "avg_win_prob": 63.0,
+      "avg_win_prob": 63.1,
       "gp": 36,
       "streak": 1,
       "last_won": 1,
@@ -4311,12 +4311,12 @@
       "top3_xgoals": 46.0,
       "ga_gp": 2.62,
       "xga_gp": 2.9,
-      "def_multiplier": 0.96,
+      "def_multiplier": 0.959,
       "rank": 4
     },
     {
       "team": "MIN",
-      "ai_power": 10.03,
+      "ai_power": 10.04,
       "elo": 1548.5,
       "avg_win_prob": 58.6,
       "gp": 39,
@@ -4367,9 +4367,9 @@
     },
     {
       "team": "TBL",
-      "ai_power": 9.66,
+      "ai_power": 9.67,
       "elo": 1534.1,
-      "avg_win_prob": 55.5,
+      "avg_win_prob": 55.6,
       "gp": 37,
       "streak": -2,
       "last_won": 0,
@@ -4384,7 +4384,7 @@
     },
     {
       "team": "DAL",
-      "ai_power": 9.58,
+      "ai_power": 9.59,
       "elo": 1542.6,
       "avg_win_prob": 54.9,
       "gp": 36,
@@ -4396,7 +4396,7 @@
       "top3_xgoals": 45.0,
       "ga_gp": 2.64,
       "xga_gp": 2.87,
-      "def_multiplier": 0.972,
+      "def_multiplier": 0.971,
       "rank": 9
     },
     {
@@ -4435,7 +4435,7 @@
     },
     {
       "team": "MTL",
-      "ai_power": 9.15,
+      "ai_power": 9.16,
       "elo": 1516.4,
       "avg_win_prob": 51.3,
       "gp": 38,
@@ -4486,7 +4486,7 @@
     },
     {
       "team": "BUF",
-      "ai_power": 9.03,
+      "ai_power": 9.04,
       "elo": 1527.4,
       "avg_win_prob": 50.3,
       "gp": 37,
@@ -4505,7 +4505,7 @@
       "team": "NSH",
       "ai_power": 9.02,
       "elo": 1496.8,
-      "avg_win_prob": 50.1,
+      "avg_win_prob": 50.2,
       "gp": 37,
       "streak": -1,
       "last_won": 0,
@@ -4554,7 +4554,7 @@
     },
     {
       "team": "DET",
-      "ai_power": 8.92,
+      "ai_power": 8.93,
       "elo": 1471.9,
       "avg_win_prob": 49.4,
       "gp": 37,
@@ -4621,23 +4621,6 @@
       "rank": 22
     },
     {
-      "team": "NYR",
-      "ai_power": 8.66,
-      "elo": 1482.6,
-      "avg_win_prob": 47.2,
-      "gp": 38,
-      "streak": 1,
-      "last_won": 1,
-      "gsax": 4.5,
-      "starter_sv_pct": 0.904,
-      "top3_pts": 104,
-      "top3_xgoals": 30.1,
-      "ga_gp": 3.13,
-      "xga_gp": 3.21,
-      "def_multiplier": 1.001,
-      "rank": 23
-    },
-    {
       "team": "CBJ",
       "ai_power": 8.59,
       "elo": 1490.1,
@@ -4652,6 +4635,23 @@
       "ga_gp": 3.22,
       "xga_gp": 3.25,
       "def_multiplier": 1.018,
+      "rank": 23
+    },
+    {
+      "team": "NYR",
+      "ai_power": 8.57,
+      "elo": 1482.6,
+      "avg_win_prob": 46.4,
+      "gp": 38,
+      "streak": 1,
+      "last_won": 1,
+      "gsax": 4.5,
+      "starter_sv_pct": 0.904,
+      "top3_pts": 104,
+      "top3_xgoals": 30.1,
+      "ga_gp": 3.13,
+      "xga_gp": 3.21,
+      "def_multiplier": 1.002,
       "rank": 24
     },
     {
@@ -4777,7 +4777,7 @@
       "team": "VAN",
       "ai_power": 6.67,
       "elo": 1377.3,
-      "avg_win_prob": 30.5,
+      "avg_win_prob": 30.6,
       "gp": 39,
       "streak": 1,
       "last_won": 1,
