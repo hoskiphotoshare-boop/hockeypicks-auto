@@ -1,22 +1,22 @@
 {
   "calls": 203,
-  "graded": 201,
-  "open": 2,
-  "wins": 119,
-  "losses": 82,
-  "win_rate": 0.5920398009950248,
-  "brier": 0.23394171641791056,
+  "graded": 203,
+  "open": 0,
+  "wins": 120,
+  "losses": 83,
+  "win_rate": 0.5911330049261084,
+  "brier": 0.23420901477832523,
   "current_streak": {
     "type": "L",
     "n": 1
   },
   "by_confidence": {
     "50-55": {
-      "calls": 59,
-      "n": 59,
-      "wins": 30,
-      "losses": 29,
-      "win_rate": 0.5084745762711864
+      "calls": 61,
+      "n": 61,
+      "wins": 31,
+      "losses": 30,
+      "win_rate": 0.5081967213114754
     },
     "55-60": {
       "calls": 57,
@@ -298,11 +298,11 @@
       "first_snapshot_at": "2026-12-21T05:03:02.667162+00:00",
       "revision_count": 6,
       "freeze_rule": "last_pregame_run",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.511,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "win",
+      "final_score": "1-3",
+      "graded_at": "2026-12-23T15:18:59.788660+00:00",
       "closing_at": "2026-12-23T02:11:39.726047+00:00"
     },
     {
@@ -322,11 +322,11 @@
       "first_snapshot_at": "2026-12-21T05:03:02.667162+00:00",
       "revision_count": 2,
       "freeze_rule": "last_pregame_run",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.532,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "loss",
+      "final_score": "5-2",
+      "graded_at": "2026-12-23T15:18:59.788660+00:00",
       "closing_at": "2026-12-23T02:34:31.293482+00:00"
     }
   ]

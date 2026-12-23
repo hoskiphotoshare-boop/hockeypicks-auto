@@ -785,8 +785,83 @@
           "injury_out": false
         }
       },
-      "settled": false,
-      "results": null,
+      "settled": true,
+      "results": {
+        "hits_of_3": 1,
+        "total_picks": 3,
+        "group_hits": {
+          "1": {
+            "player": "Cutter Gauthier",
+            "team": "ANA",
+            "goals": 2,
+            "scored": true
+          },
+          "2": {
+            "player": "Beckett Sennecke",
+            "team": "ANA",
+            "goals": 0,
+            "scored": false
+          },
+          "3": {
+            "player": "Aleksanteri Kaskimaki",
+            "team": "STL",
+            "goals": 0,
+            "scored": false
+          }
+        },
+        "group_random_probs": {
+          "1": 0.6,
+          "2": 0.2667,
+          "3": 0.0667
+        },
+        "player_goals": {
+          "Cutter Gauthier": 2,
+          "Kyle Connor": 1,
+          "Tage Thompson": 0,
+          "Jason Robertson": 1,
+          "Wyatt Johnston": 1,
+          "Matt Boldy": 0,
+          "Jake Guentzel": 1,
+          "Jack Hughes": 1,
+          "Nikita Kucherov": 0,
+          "Macklin Celebrini": 1,
+          "Steven Stamkos": 0,
+          "Auston Matthews": 1,
+          "Alex DeBrincat": 1,
+          "Cole Caufield": 0,
+          "Ivar Stenberg": 0,
+          "Beckett Sennecke": 0,
+          "Filip Forsberg": 0,
+          "Dylan Larkin": 1,
+          "Alexis Lafreniere": 0,
+          "Mark Scheifele": 0,
+          "Jack Eichel": 0,
+          "Matthew Knies": 1,
+          "John Tavares": 1,
+          "Cam Lund": 0,
+          "Tristan Luneau": 0,
+          "Justin Hryckowian": 0,
+          "Alexandre Texier": 0,
+          "Collin Graf": 0,
+          "Nino Niederreiter": 1,
+          "Jackson LaCombe": 0,
+          "Aleksanteri Kaskimaki": 0,
+          "Jack Drury": 0,
+          "Carter Mazur": 0,
+          "Logan Mailloux": 0,
+          "Brandt Clarke": 0,
+          "Casey Cizikas": 0,
+          "Dmitry Orlov": 0,
+          "Tanner Jeannot": 0,
+          "Ben Meyers": 0,
+          "Justin Danforth": 0,
+          "Nic Dowd": 0,
+          "Keegan Kolesar": 0,
+          "Beck Malenstyn": 0,
+          "Brady Skjei": 0,
+          "Kyle MacLean": 1
+        }
+      },
       "timing": {
         "decision": "BORDERLINE_WATCH",
         "basis": "now",
@@ -872,7 +947,8 @@
           "lock_et": "7:00 PM ET",
           "selection_wave": 1
         }
-      ]
+      ],
+      "settled_et": "2026-12-23 10:18 AM ET"
     },
     {
       "date": "2026-12-21",
@@ -27727,25 +27803,25 @@
   ],
   "summary": {
     "total_days_logged": 35,
-    "settled_days": 34,
-    "pending_days": 1,
-    "ai_hits": 32,
-    "ai_possible": 102,
+    "settled_days": 35,
+    "pending_days": 0,
+    "ai_hits": 33,
+    "ai_possible": 105,
     "ai_hit_rate_pct": 31.4,
-    "random_expected_pct": 22.4,
-    "hit_1plus_days": 22,
+    "random_expected_pct": 22.7,
+    "hit_1plus_days": 23,
     "hit_2plus_days": 8,
     "sweep_3_days": 2,
     "group_hit_rates": {
-      "1": 47.1,
-      "2": 29.4,
-      "3": 17.6
+      "1": 48.6,
+      "2": 28.6,
+      "3": 17.1
     },
     "days": [
       {
         "date": "2026-12-22",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "BORDERLINE_WATCH",
           "basis": "now",
@@ -27832,25 +27908,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 1,
         "picks": {
           "1": {
             "player": "Cutter Gauthier",
             "team": "ANA",
             "score": 0.61,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Beckett Sennecke",
             "team": "ANA",
             "score": 0.452,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Aleksanteri Kaskimaki",
             "team": "STL",
             "score": 0.151,
-            "scored": null
+            "scored": false
           }
         }
       },
@@ -31026,7 +31102,7 @@
       {
         "date": "2026-12-22",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "BORDERLINE_WATCH",
           "basis": "now",
@@ -31113,25 +31189,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 1,
         "picks": {
           "1": {
             "player": "Cutter Gauthier",
             "team": "ANA",
             "score": 0.61,
-            "scored": null
+            "scored": true
           },
           "2": {
             "player": "Beckett Sennecke",
             "team": "ANA",
             "score": 0.452,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Aleksanteri Kaskimaki",
             "team": "STL",
             "score": 0.151,
-            "scored": null
+            "scored": false
           }
         }
       },
