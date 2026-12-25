@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T15:19:13.648707+00:00",
+  "updated_utc": "2026-12-25T21:19:06.609147+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-12-12T22:57:27.669066+00:00",
@@ -13596,133 +13596,6 @@
         }
       }
     },
-    "8482113": {
-      "name": "Anton Lundell",
-      "team": "FLA",
-      "position": "C",
-      "stats": {
-        "goals": {
-          "pred": 0.30251604835838947,
-          "base_prior": -1.2685113254635072,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.1892145872116089
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.09879667311906815
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.056238751858472824
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.05409187451004982
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.04606598615646362
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.019934820011258125
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.3585524935922295,
-          "base_prior": -0.9007865453381898,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.2739987373352051
-            },
-            {
-              "feature": "season_assists_pg",
-              "contrib": -0.04368186369538307
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.04100985452532768
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.03895667940378189
-            },
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.030970120802521706
-            },
-            {
-              "feature": "season_points_pg",
-              "contrib": -0.028064141049981117
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.662,
-          "base_prior": -2.169297870801697,
-          "top": [
-            {
-              "feature": "prior_a_pg",
-              "contrib": -0.2733664623228833
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.17989681847393513
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": -0.10123295336961746
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.0951017290353775
-            },
-            {
-              "feature": "prior_team_save_pct",
-              "contrib": 0.062233101576566696
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.058891499415040016
-            }
-          ]
-        },
-        "sog": {
-          "pred": 2.196399425305353,
-          "base_prior": 0.7683706017975328,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.2596268653869629
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.09328167885541916
-            },
-            {
-              "feature": "prior_p_pg",
-              "contrib": -0.04304073005914688
-            },
-            {
-              "feature": "roll10_xg_shots",
-              "contrib": 0.019817011430859566
-            },
-            {
-              "feature": "prior_team_gf_pg",
-              "contrib": -0.015622448176145554
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": -0.015540416352450848
-            }
-          ]
-        }
-      }
-    },
     "8480800": {
       "name": "Quinn Hughes",
       "team": "MIN",
@@ -13845,6 +13718,133 @@
             {
               "feature": "season_goals_pg",
               "contrib": 0.0306069478392601
+            }
+          ]
+        }
+      }
+    },
+    "8482113": {
+      "name": "Anton Lundell",
+      "team": "FLA",
+      "position": "C",
+      "stats": {
+        "goals": {
+          "pred": 0.30251604835838947,
+          "base_prior": -1.2685113254635072,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.1892145872116089
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.09879667311906815
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.056238751858472824
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.05409187451004982
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.04606598615646362
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.019934820011258125
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.3585524935922295,
+          "base_prior": -0.9007865453381898,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.2739987373352051
+            },
+            {
+              "feature": "season_assists_pg",
+              "contrib": -0.04368186369538307
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.04100985452532768
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.03895667940378189
+            },
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.030970120802521706
+            },
+            {
+              "feature": "season_points_pg",
+              "contrib": -0.028064141049981117
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.662,
+          "base_prior": -2.169297870801697,
+          "top": [
+            {
+              "feature": "prior_a_pg",
+              "contrib": -0.2733664623228833
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.17989681847393513
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": -0.10123295336961746
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.0951017290353775
+            },
+            {
+              "feature": "prior_team_save_pct",
+              "contrib": 0.062233101576566696
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.058891499415040016
+            }
+          ]
+        },
+        "sog": {
+          "pred": 2.196399425305353,
+          "base_prior": 0.7683706017975328,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.2596268653869629
+            },
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.09328167885541916
+            },
+            {
+              "feature": "prior_p_pg",
+              "contrib": -0.04304073005914688
+            },
+            {
+              "feature": "roll10_xg_shots",
+              "contrib": 0.019817011430859566
+            },
+            {
+              "feature": "prior_team_gf_pg",
+              "contrib": -0.015622448176145554
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": -0.015540416352450848
             }
           ]
         }
@@ -17533,6 +17533,133 @@
         }
       }
     },
+    "8484234": {
+      "name": "Aydar Suniev",
+      "team": "CGY",
+      "position": "L",
+      "stats": {
+        "goals": {
+          "pred": 0.48906680049510837,
+          "base_prior": -2.995732273553991,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": 1.1764967441558838
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.7619954347610474
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.0816381573677063
+            },
+            {
+              "feature": "season_shot_pg",
+              "contrib": 0.07072430849075317
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.06351561844348907
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.03196154534816742
+            }
+          ]
+        },
+        "assists": {
+          "pred": 0.1872287629671671,
+          "base_prior": -1.791759469228055,
+          "top": [
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.1353391706943512
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.09136077016592026
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": -0.05127811059355736
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.044545549899339676
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.04452543333172798
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.04233386367559433
+            }
+          ]
+        },
+        "points": {
+          "pred": 0.676,
+          "base_prior": -4.787491742782046,
+          "top": [
+            {
+              "feature": "prior_g_pg",
+              "contrib": 1.1252186335623264
+            },
+            {
+              "feature": "prior_sh_pct",
+              "contrib": 0.7526832036674023
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.2169773280620575
+            },
+            {
+              "feature": "roll10_toi_min",
+              "contrib": -0.10806116834282875
+            },
+            {
+              "feature": "prior_a_pg",
+              "contrib": 0.08614218095317483
+            },
+            {
+              "feature": "prior_opp_gf_pg",
+              "contrib": 0.0764869786798954
+            }
+          ]
+        },
+        "sog": {
+          "pred": 1.621137257493053,
+          "base_prior": 0.4054651081081644,
+          "top": [
+            {
+              "feature": "prior_sog_pg",
+              "contrib": -0.11194102466106415
+            },
+            {
+              "feature": "roll5_toi_min",
+              "contrib": -0.06999418884515762
+            },
+            {
+              "feature": "roll5_xg_shots",
+              "contrib": 0.0685381218791008
+            },
+            {
+              "feature": "prior_g_pg",
+              "contrib": 0.03550427034497261
+            },
+            {
+              "feature": "prior_opp_ga_pg",
+              "contrib": 0.02619929052889347
+            },
+            {
+              "feature": "prior_opp_save_pct",
+              "contrib": -0.023555167019367218
+            }
+          ]
+        }
+      }
+    },
     "8473419": {
       "name": "Brad Marchand",
       "team": "FLA",
@@ -18036,133 +18163,6 @@
             {
               "feature": "roll5_toi_min",
               "contrib": -0.026388615369796753
-            }
-          ]
-        }
-      }
-    },
-    "8484234": {
-      "name": "Aydar Suniev",
-      "team": "CGY",
-      "position": "L",
-      "stats": {
-        "goals": {
-          "pred": 0.48906680049510837,
-          "base_prior": -2.995732273553991,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 1.1764967441558838
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.7619954347610474
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.0816381573677063
-            },
-            {
-              "feature": "season_shot_pg",
-              "contrib": 0.07072430849075317
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.06351561844348907
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.03196154534816742
-            }
-          ]
-        },
-        "assists": {
-          "pred": 0.1872287629671671,
-          "base_prior": -1.791759469228055,
-          "top": [
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.1353391706943512
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.09136077016592026
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": -0.05127811059355736
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.044545549899339676
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.04452543333172798
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.04233386367559433
-            }
-          ]
-        },
-        "points": {
-          "pred": 0.676,
-          "base_prior": -4.787491742782046,
-          "top": [
-            {
-              "feature": "prior_g_pg",
-              "contrib": 1.1252186335623264
-            },
-            {
-              "feature": "prior_sh_pct",
-              "contrib": 0.7526832036674023
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.2169773280620575
-            },
-            {
-              "feature": "roll10_toi_min",
-              "contrib": -0.10806116834282875
-            },
-            {
-              "feature": "prior_a_pg",
-              "contrib": 0.08614218095317483
-            },
-            {
-              "feature": "prior_opp_gf_pg",
-              "contrib": 0.0764869786798954
-            }
-          ]
-        },
-        "sog": {
-          "pred": 1.621137257493053,
-          "base_prior": 0.4054651081081644,
-          "top": [
-            {
-              "feature": "prior_sog_pg",
-              "contrib": -0.11194102466106415
-            },
-            {
-              "feature": "roll5_toi_min",
-              "contrib": -0.06999418884515762
-            },
-            {
-              "feature": "roll5_xg_shots",
-              "contrib": 0.0685381218791008
-            },
-            {
-              "feature": "prior_g_pg",
-              "contrib": 0.03550427034497261
-            },
-            {
-              "feature": "prior_opp_ga_pg",
-              "contrib": 0.02619929052889347
-            },
-            {
-              "feature": "prior_opp_save_pct",
-              "contrib": -0.023555167019367218
             }
           ]
         }
