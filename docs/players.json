@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27T15:18:57.991698+00:00",
+  "updated_utc": "2026-12-27T21:18:48.240948+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-12-12T22:57:27.669066+00:00",
@@ -419,12 +419,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -643,10 +643,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -860,7 +860,7 @@
         "state": "FUT",
         "goal_rate": 0.482,
         "goal_prob": 0.38245293823532,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -1082,7 +1082,7 @@
         "state": "FUT",
         "goal_rate": 0.454,
         "goal_prob": 0.3649172667540719,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -1198,10 +1198,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -1418,12 +1418,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -1637,7 +1637,7 @@
         "state": "FUT",
         "goal_rate": 0.41,
         "goal_prob": 0.3363497498636806,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -1748,7 +1748,7 @@
         "state": "FUT",
         "goal_rate": 0.408,
         "goal_prob": 0.3350211211775981,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -1864,10 +1864,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -1888,117 +1888,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.729,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8477946,
-      "name": "Dylan Larkin",
-      "team": "MTL",
-      "position": "C",
-      "gp": 25,
-      "goals": 8,
-      "assists": 11,
-      "points": 19,
-      "sog": 75,
-      "toi_pg": 19.192,
-      "pp_points": 6,
-      "gpg": 0.32,
-      "ppg": 0.76,
-      "sog_pg": 3.0,
-      "last6": [
-        {
-          "date": "2026-12-12",
-          "opp": "CBJ",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 4,
-          "toi": "15:36"
-        },
-        {
-          "date": "2026-12-14",
-          "opp": "EDM",
-          "g": 1,
-          "a": 2,
-          "p": 3,
-          "sog": 4,
-          "toi": "14:49"
-        },
-        {
-          "date": "2026-12-18",
-          "opp": "BUF",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "16:57"
-        },
-        {
-          "date": "2026-12-19",
-          "opp": "MIN",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "17:00"
-        },
-        {
-          "date": "2026-12-22",
-          "opp": "CBJ",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 4,
-          "toi": "19:13"
-        },
-        {
-          "date": "2026-12-26",
-          "opp": "TOR",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "18:28"
-        }
-      ],
-      "tonight": {
-        "opp": "DAL",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.401,
-        "goal_prob": 0.33034993896206544,
-        "def_multiplier": 0.971,
-        "goalie": {
-          "team": "DAL",
-          "goalie_name": "Jake Oettinger",
-          "name_clean": "jake oettinger",
-          "confirmation": "Expected",
-          "sv_pct": 0.908,
-          "gaa": 2.16,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": "2",
-      "expected": {
-        "goals": 0.401,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.444,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.88,
-        "sog_lo": 0.0,
-        "sog_hi": 6.0,
-        "points": 0.845,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -2209,7 +2098,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.391,
         "goals_lo": 0.0,
@@ -2303,7 +2192,7 @@
         "state": "FUT",
         "goal_rate": 0.391,
         "goal_prob": 0.32361984396071086,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -2417,12 +2306,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -2639,12 +2528,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -2747,7 +2636,7 @@
         "state": "FUT",
         "goal_rate": 0.387,
         "goal_prob": 0.3209089050733632,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -2966,7 +2855,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.386,
         "goal_prob": 0.32022947431967896,
         "def_multiplier": 1.054,
@@ -2974,10 +2863,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -3188,7 +3077,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.38,
         "goal_prob": 0.31613859078764417,
         "def_multiplier": 1.054,
@@ -3196,10 +3085,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -3307,10 +3196,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -3640,10 +3529,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -3743,7 +3632,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.362,
         "goal_prob": 0.303717632158229,
         "def_multiplier": 0.996,
@@ -3751,10 +3640,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -3985,7 +3874,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.352,
         "goals_lo": 0.0,
@@ -4195,10 +4084,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -4409,7 +4298,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.339,
         "goal_prob": 0.2875175509108082,
         "def_multiplier": 1.054,
@@ -4417,10 +4306,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -4742,7 +4631,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.332,
         "goal_prob": 0.2825126771455567,
         "def_multiplier": 0.996,
@@ -4750,10 +4639,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -4861,10 +4750,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -4964,7 +4853,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.327,
         "goal_prob": 0.27891625697339295,
         "def_multiplier": 0.996,
@@ -4972,10 +4861,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -5075,7 +4964,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.324,
         "goal_prob": 0.27674975762015763,
         "def_multiplier": 0.996,
@@ -5083,10 +4972,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -5186,7 +5075,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.323,
         "goal_prob": 0.2760261456320847,
         "def_multiplier": 1.054,
@@ -5194,10 +5083,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -5446,117 +5335,6 @@
       }
     },
     {
-      "id": 8483515,
-      "name": "Juraj Slafkovsk",
-      "team": "MTL",
-      "position": "L",
-      "gp": 39,
-      "goals": 7,
-      "assists": 19,
-      "points": 26,
-      "sog": 91,
-      "toi_pg": 18.072,
-      "pp_points": 9,
-      "gpg": 0.1794871794871795,
-      "ppg": 0.6666666666666666,
-      "sog_pg": 2.3333333333333335,
-      "last6": [
-        {
-          "date": "2026-12-12",
-          "opp": "CBJ",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "16:56"
-        },
-        {
-          "date": "2026-12-14",
-          "opp": "EDM",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 3,
-          "toi": "19:01"
-        },
-        {
-          "date": "2026-12-18",
-          "opp": "BUF",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 3,
-          "toi": "18:33"
-        },
-        {
-          "date": "2026-12-19",
-          "opp": "MIN",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "17:28"
-        },
-        {
-          "date": "2026-12-22",
-          "opp": "CBJ",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "19:28"
-        },
-        {
-          "date": "2026-12-26",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "5:14"
-        }
-      ],
-      "tonight": {
-        "opp": "DAL",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.314,
-        "goal_prob": 0.26948097184057507,
-        "def_multiplier": 0.971,
-        "goalie": {
-          "team": "DAL",
-          "goalie_name": "Jake Oettinger",
-          "name_clean": "jake oettinger",
-          "confirmation": "Expected",
-          "sv_pct": 0.908,
-          "gaa": 2.16,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "Slafkovsky (lower body) is unlikely to be in the lineup Sunday versus the Stars, Eric Engels of Sportsnet reports."
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.314,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.409,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.135,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.723,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
       "id": 8477501,
       "name": "Valeri Nichushkin",
       "team": "CBJ",
@@ -5744,7 +5522,7 @@
         "state": "FUT",
         "goal_rate": 0.312,
         "goal_prob": 0.26801847177168736,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -6001,117 +5779,6 @@
       }
     },
     {
-      "id": 8484166,
-      "name": "Adam Fantilli",
-      "team": "CBJ",
-      "position": "C",
-      "gp": 35,
-      "goals": 12,
-      "assists": 6,
-      "points": 18,
-      "sog": 98,
-      "toi_pg": 19.713,
-      "pp_points": 4,
-      "gpg": 0.34285714285714286,
-      "ppg": 0.5142857142857142,
-      "sog_pg": 2.8,
-      "last6": [
-        {
-          "date": "2026-12-12",
-          "opp": "MTL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "18:18"
-        },
-        {
-          "date": "2026-12-13",
-          "opp": "NYR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "16:58"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "19:29"
-        },
-        {
-          "date": "2026-12-17",
-          "opp": "SEA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "19:13"
-        },
-        {
-          "date": "2026-12-19",
-          "opp": "LAK",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 5,
-          "toi": "23:44"
-        },
-        {
-          "date": "2026-12-21",
-          "opp": "PHI",
-          "g": 2,
-          "a": 0,
-          "p": 2,
-          "sog": 3,
-          "toi": "17:23"
-        }
-      ],
-      "tonight": {
-        "opp": "EDM",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.307,
-        "goal_prob": 0.2643493990927467,
-        "def_multiplier": 0.96,
-        "goalie": {
-          "team": "EDM",
-          "goalie_name": "Devon Levi",
-          "name_clean": "devon levi",
-          "confirmation": "Confirmed",
-          "sv_pct": 0.906,
-          "gaa": 2.47,
-          "details": "Levi will start in Columbus on Sunday. "
-        }
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.307,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.379,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.567,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.686,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
       "id": 8475172,
       "name": "Nazem Kadri",
       "team": "COL",
@@ -6296,7 +5963,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.302,
         "goal_prob": 0.2606619351104681,
         "def_multiplier": 0.996,
@@ -6304,10 +5971,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -6407,7 +6074,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.298,
         "goal_prob": 0.25769866025222565,
         "def_multiplier": 1.054,
@@ -6415,10 +6082,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -6427,7 +6094,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.298,
         "goals_lo": 0.0,
@@ -6526,10 +6193,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -6740,7 +6407,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.295,
         "goal_prob": 0.2554684125340906,
         "def_multiplier": 1.054,
@@ -6748,10 +6415,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -6970,10 +6637,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -7525,10 +7192,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -7634,12 +7301,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -7759,7 +7426,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.282,
         "goals_lo": 0.0,
@@ -7853,7 +7520,7 @@
         "state": "FUT",
         "goal_rate": 0.281,
         "goal_prob": 0.24497166451979202,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -7961,7 +7628,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.278,
         "goal_prob": 0.24270317848566447,
         "def_multiplier": 1.054,
@@ -7969,10 +7636,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -8075,7 +7742,7 @@
         "state": "FUT",
         "goal_rate": 0.277,
         "goal_prob": 0.24194550288949168,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -8300,12 +7967,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -8411,12 +8078,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -8519,7 +8186,7 @@
         "state": "FUT",
         "goal_rate": 0.27,
         "goal_prob": 0.23662050566314685,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -8746,10 +8413,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -8857,10 +8524,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -8960,7 +8627,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.265,
         "goal_prob": 0.23279405002414433,
         "def_multiplier": 1.054,
@@ -8968,10 +8635,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -9074,7 +8741,7 @@
         "state": "FUT",
         "goal_rate": 0.264,
         "goal_prob": 0.23202646034329388,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -9188,12 +8855,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -9301,10 +8968,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -9404,7 +9071,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.26,
         "goal_prob": 0.22894841419643375,
         "def_multiplier": 1.054,
@@ -9412,10 +9079,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -9515,7 +9182,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.256,
         "goal_prob": 0.2258580312077516,
         "def_multiplier": 1.054,
@@ -9523,10 +9190,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -9848,7 +9515,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.249,
         "goal_prob": 0.22042002661529958,
         "def_multiplier": 1.054,
@@ -9856,10 +9523,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -9967,10 +9634,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -10070,7 +9737,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.247,
         "goal_prob": 0.2188593064686235,
         "def_multiplier": 1.054,
@@ -10078,10 +9745,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -10330,108 +9997,6 @@
       }
     },
     {
-      "id": 8484984,
-      "name": "Ivan Demidov",
-      "team": "MTL",
-      "position": "R",
-      "gp": 5,
-      "goals": 1,
-      "assists": 1,
-      "points": 2,
-      "sog": 12,
-      "toi_pg": 16.953,
-      "pp_points": 0,
-      "gpg": 0.2,
-      "ppg": 0.4,
-      "sog_pg": 2.4,
-      "last6": [
-        {
-          "date": "2026-09-29",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "15:11"
-        },
-        {
-          "date": "2026-10-03",
-          "opp": "PIT",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 3,
-          "toi": "16:03"
-        },
-        {
-          "date": "2026-11-30",
-          "opp": "UTA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 4,
-          "toi": "18:15"
-        },
-        {
-          "date": "2026-12-02",
-          "opp": "TBL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 4,
-          "toi": "21:47"
-        },
-        {
-          "date": "2026-12-05",
-          "opp": "FLA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "13:30"
-        }
-      ],
-      "tonight": {
-        "opp": "DAL",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.242,
-        "goal_prob": 0.21494382244817045,
-        "def_multiplier": 0.971,
-        "goalie": {
-          "team": "DAL",
-          "goalie_name": "Jake Oettinger",
-          "name_clean": "jake oettinger",
-          "confirmation": "Expected",
-          "sv_pct": 0.908,
-          "gaa": 2.16,
-          "details": ""
-        }
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.242,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.393,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.874,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.635,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
       "id": 8482953,
       "name": "Taylor Makar",
       "team": "COL",
@@ -10624,10 +10189,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -10846,10 +10411,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -11068,10 +10633,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -11177,12 +10742,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -11191,7 +10756,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.235,
         "goals_lo": 0.0,
@@ -11401,10 +10966,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -11732,12 +11297,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -11837,7 +11402,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.226,
         "goal_prob": 0.20228189833432575,
         "def_multiplier": 1.054,
@@ -11845,10 +11410,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -11951,7 +11516,7 @@
         "state": "FUT",
         "goal_rate": 0.226,
         "goal_prob": 0.20228189833432575,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -12281,7 +11846,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.22,
         "goal_prob": 0.1974812020375215,
         "def_multiplier": 0.996,
@@ -12289,10 +11854,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -12836,7 +12401,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.211,
         "goal_prob": 0.1902259331187237,
         "def_multiplier": 1.054,
@@ -12844,10 +12409,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -12953,12 +12518,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -13061,7 +12626,7 @@
         "state": "FUT",
         "goal_rate": 0.207,
         "goal_prob": 0.18698035001242896,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -13177,10 +12742,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -13280,7 +12845,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.204,
         "goal_prob": 0.1845376288127073,
         "def_multiplier": 0.996,
@@ -13288,10 +12853,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -13399,10 +12964,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -13510,10 +13075,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -13616,7 +13181,7 @@
         "state": "FUT",
         "goal_rate": 0.2,
         "goal_prob": 0.18126924692201818,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -13732,10 +13297,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -13835,7 +13400,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.2,
         "goal_prob": 0.18126924692201818,
         "def_multiplier": 0.996,
@@ -13843,10 +13408,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -13946,7 +13511,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.2,
         "goal_prob": 0.18126924692201818,
         "def_multiplier": 0.996,
@@ -13954,10 +13519,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -14176,10 +13741,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -14282,7 +13847,7 @@
         "state": "FUT",
         "goal_rate": 0.196,
         "goal_prob": 0.17798776532181348,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -14398,10 +13963,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -14492,7 +14057,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.195,
         "goal_prob": 0.1771653419439816,
         "def_multiplier": 1.054,
@@ -14500,10 +14065,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -14611,10 +14176,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -14623,7 +14188,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.195,
         "goals_lo": 0.0,
@@ -14722,10 +14287,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -14831,12 +14396,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -14944,10 +14509,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -15055,10 +14620,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -15269,7 +14834,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.19,
         "goal_prob": 0.1730408660566377,
         "def_multiplier": 1.054,
@@ -15277,10 +14842,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -15388,10 +14953,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -15943,10 +15508,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -16288,7 +15853,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.183,
         "goals_lo": 0.0,
@@ -16609,10 +16174,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -16942,10 +16507,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -17053,10 +16618,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -17363,7 +16928,7 @@
         "state": "FUT",
         "goal_rate": 0.177,
         "goal_prob": 0.16222021547700616,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -17474,7 +17039,7 @@
         "state": "FUT",
         "goal_rate": 0.174,
         "goal_prob": 0.1597031023415686,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -17585,7 +17150,7 @@
         "state": "FUT",
         "goal_rate": 0.173,
         "goal_prob": 0.15886238515537676,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -17807,7 +17372,7 @@
         "state": "FUT",
         "goal_rate": 0.171,
         "goal_prob": 0.1571784265283801,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -17999,7 +17564,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.171,
         "goal_prob": 0.1571784265283801,
         "def_multiplier": 0.996,
@@ -18007,10 +17572,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -18118,10 +17683,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -18229,10 +17794,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -18332,7 +17897,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.167,
         "goal_prob": 0.15380038866281176,
         "def_multiplier": 0.996,
@@ -18340,10 +17905,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -18779,7 +18344,7 @@
         "state": "FUT",
         "goal_rate": 0.163,
         "goal_prob": 0.15040881158540975,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -19115,12 +18680,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -19445,7 +19010,7 @@
         "state": "FUT",
         "goal_rate": 0.158,
         "goal_prob": 0.1461502180315183,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -19553,7 +19118,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.157,
         "goal_prob": 0.14529594118231492,
         "def_multiplier": 0.996,
@@ -19561,10 +19126,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -19997,7 +19562,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.149,
         "goal_prob": 0.13843088510104173,
         "def_multiplier": 0.996,
@@ -20005,10 +19570,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -20338,10 +19903,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -20441,7 +20006,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.146,
         "goal_prob": 0.1358422968153572,
         "def_multiplier": 0.996,
@@ -20449,10 +20014,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -20560,10 +20125,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -20669,12 +20234,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -20774,7 +20339,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.144,
         "goal_prob": 0.134112251940795,
         "def_multiplier": 1.054,
@@ -20782,10 +20347,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -20893,10 +20458,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -20999,7 +20564,7 @@
         "state": "FUT",
         "goal_rate": 0.143,
         "goal_prob": 0.133245931104511,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -21115,10 +20680,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -21221,7 +20786,7 @@
         "state": "FUT",
         "goal_rate": 0.141,
         "goal_prob": 0.13151068830233215,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -21337,10 +20902,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -21349,7 +20914,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.14,
         "goals_lo": 0.0,
@@ -21443,7 +21008,7 @@
         "state": "FUT",
         "goal_rate": 0.14,
         "goal_prob": 0.13064176460119414,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -21551,7 +21116,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.139,
         "goal_prob": 0.12977197154174847,
         "def_multiplier": 1.054,
@@ -21559,10 +21124,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -21571,7 +21136,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.139,
         "goals_lo": 0.0,
@@ -21662,7 +21227,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.137,
         "goal_prob": 0.1280297738678906,
         "def_multiplier": 0.996,
@@ -21670,10 +21235,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -21773,7 +21338,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.137,
         "goal_prob": 0.1280297738678906,
         "def_multiplier": 0.996,
@@ -21781,10 +21346,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -22223,12 +21788,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -22445,12 +22010,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -22669,10 +22234,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -22886,7 +22451,7 @@
         "state": "FUT",
         "goal_rate": 0.124,
         "goal_prob": 0.1166201591172491,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -23002,10 +22567,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -23113,10 +22678,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -23236,7 +22801,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "3",
       "expected": {
         "goals": 0.123,
         "goals_lo": 0.0,
@@ -23441,7 +23006,7 @@
         "state": "FUT",
         "goal_rate": 0.121,
         "goal_prob": 0.11396604040712444,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -23549,7 +23114,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.119,
         "goal_prob": 0.1121921992380499,
         "def_multiplier": 0.996,
@@ -23557,10 +23122,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -23666,12 +23231,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -24001,10 +23566,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -24218,7 +23783,7 @@
         "state": "FUT",
         "goal_rate": 0.113,
         "goal_prob": 0.10684933988398448,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -24334,10 +23899,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -24539,7 +24104,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.11,
         "goal_prob": 0.10416586470347178,
         "def_multiplier": 1.054,
@@ -24547,10 +24112,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -24653,7 +24218,7 @@
         "state": "FUT",
         "goal_rate": 0.11,
         "goal_prob": 0.10416586470347178,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -25102,10 +24667,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -25205,7 +24770,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.107,
         "goal_prob": 0.1014743270096945,
         "def_multiplier": 1.054,
@@ -25213,10 +24778,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -25319,7 +24884,7 @@
         "state": "FUT",
         "goal_rate": 0.105,
         "goal_prob": 0.09967547741373439,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -25768,10 +25333,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -25871,7 +25436,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.101,
         "goal_prob": 0.09606696711413587,
         "def_multiplier": 1.054,
@@ -25879,10 +25444,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -26096,7 +25661,7 @@
         "state": "FUT",
         "goal_rate": 0.1,
         "goal_prob": 0.09516258196404048,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -26210,12 +25775,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -26434,10 +25999,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -26446,7 +26011,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.098,
         "goals_lo": 0.0,
@@ -26557,7 +26122,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "3",
       "expected": {
         "goals": 0.096,
         "goals_lo": 0.0,
@@ -26981,7 +26546,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.092,
         "goal_prob": 0.08789485045490963,
         "def_multiplier": 1.054,
@@ -26989,10 +26554,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -27211,10 +26776,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -27317,7 +26882,7 @@
         "state": "FUT",
         "goal_rate": 0.089,
         "goal_prob": 0.08515442642554805,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -27428,7 +26993,7 @@
         "state": "FUT",
         "goal_rate": 0.089,
         "goal_prob": 0.08515442642554805,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -27542,12 +27107,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -27647,7 +27212,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.088,
         "goal_prob": 0.08423912327667438,
         "def_multiplier": 0.996,
@@ -27655,10 +27220,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -27872,7 +27437,7 @@
         "state": "FUT",
         "goal_rate": 0.086,
         "goal_prob": 0.08240576877984906,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -28099,10 +27664,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -28111,7 +27676,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "3",
       "expected": {
         "goals": 0.086,
         "goals_lo": 0.0,
@@ -28321,10 +27886,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -28538,7 +28103,7 @@
         "state": "FUT",
         "goal_rate": 0.084,
         "goal_prob": 0.08056874390487534,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -28652,12 +28217,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -28868,7 +28433,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.077,
         "goal_prob": 0.07411014639350466,
         "def_multiplier": 0.996,
@@ -28876,10 +28441,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -28888,7 +28453,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.077,
         "goals_lo": 0.0,
@@ -28985,12 +28550,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -29096,12 +28661,12 @@
         "def_multiplier": 1.001,
         "goalie": {
           "team": "NYR",
-          "goalie_name": "Dylan Garand",
-          "name_clean": "dylan garand",
-          "confirmation": "Expected",
-          "sv_pct": 0.899,
-          "gaa": 2.75,
-          "details": ""
+          "goalie_name": "Joonas Korpisalo",
+          "name_clean": "joonas korpisalo",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.89,
+          "gaa": 3.25,
+          "details": "Korpisalo will start in St. Louis on Sunday. "
         }
       },
       "injury": {
@@ -29209,10 +28774,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -29542,10 +29107,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -29653,10 +29218,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -29759,7 +29324,7 @@
         "state": "FUT",
         "goal_rate": 0.069,
         "goal_prob": 0.06667331992179804,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -29870,7 +29435,7 @@
         "state": "FUT",
         "goal_rate": 0.068,
         "goal_prob": 0.06573952642278647,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -30089,7 +29654,7 @@
       "tonight": {
         "opp": "CHI",
         "home": false,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.067,
         "goal_prob": 0.06480479866322342,
         "def_multiplier": 1.054,
@@ -30097,10 +29662,10 @@
           "team": "CHI",
           "goalie_name": "Spencer Knight",
           "name_clean": "spencer knight",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.884,
           "gaa": 3.54,
-          "details": ""
+          "details": "Knight will start vs. Philadelphia on Sunday. "
         }
       },
       "injury": {
@@ -30203,7 +29768,7 @@
         "state": "FUT",
         "goal_rate": 0.065,
         "goal_prob": 0.06293253662259657,
-        "def_multiplier": 1.028,
+        "def_multiplier": 1.027,
         "goalie": {
           "team": "NYI",
           "goalie_name": "Semyon Varlamov",
@@ -30319,10 +29884,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -30533,7 +30098,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.062,
         "goal_prob": 0.06011711320891111,
         "def_multiplier": 0.996,
@@ -30541,10 +30106,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -30647,7 +30212,7 @@
         "state": "FUT",
         "goal_rate": 0.062,
         "goal_prob": 0.06011711320891111,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -30763,10 +30328,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -30869,7 +30434,7 @@
         "state": "FUT",
         "goal_rate": 0.061,
         "goal_prob": 0.05917676022399032,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -31522,10 +31087,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -31736,7 +31301,7 @@
       "tonight": {
         "opp": "PHI",
         "home": true,
-        "state": "FUT",
+        "state": "LIVE",
         "goal_rate": 0.053,
         "goal_prob": 0.051619987517701804,
         "def_multiplier": 0.996,
@@ -31744,10 +31309,10 @@
           "team": "PHI",
           "goalie_name": "Joseph Woll",
           "name_clean": "joseph woll",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.895,
           "gaa": 2.96,
-          "details": ""
+          "details": "Woll will start in Chicago on Sunday. "
         }
       },
       "injury": {
@@ -31850,7 +31415,7 @@
         "state": "FUT",
         "goal_rate": 0.051,
         "goal_prob": 0.04972132946757302,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -32188,10 +31753,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -32410,10 +31975,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -32516,7 +32081,7 @@
         "state": "FUT",
         "goal_rate": 0.043,
         "goal_prob": 0.04208860993296937,
-        "def_multiplier": 1.003,
+        "def_multiplier": 1.004,
         "goalie": {
           "team": "MTL",
           "goalie_name": "Jacob Fowler",
@@ -32632,10 +32197,10 @@
           "team": "OTT",
           "goalie_name": "Linus Ullmark",
           "name_clean": "linus ullmark",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.928,
           "gaa": 1.78,
-          "details": ""
+          "details": "Ullmark will start on Long Island on Sunday. "
         }
       },
       "injury": {
@@ -32743,10 +32308,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
@@ -33076,10 +32641,10 @@
           "team": "DAL",
           "goalie_name": "Jake Oettinger",
           "name_clean": "jake oettinger",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.908,
           "gaa": 2.16,
-          "details": ""
+          "details": "Oettinger will start in Montreal on Sunday. "
         }
       },
       "injury": {
@@ -33511,10 +33076,10 @@
           "team": "STL",
           "goalie_name": "Joel Hofer",
           "name_clean": "joel hofer",
-          "confirmation": "Expected",
+          "confirmation": "Confirmed",
           "sv_pct": 0.92,
           "gaa": 2.35,
-          "details": ""
+          "details": "Hofer will start vs. New York on Sunday. "
         }
       },
       "injury": {
