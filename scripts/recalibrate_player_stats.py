@@ -50,6 +50,30 @@ def main() -> None:
     prior = ep.season_rates()
     team_prior = ep.team_prior_rates()
     df = ep.build_features(df, team, prior, team_prior)
+    # Merge shot-level xG features when the aggregate exists — the bundle is
+    # trained with them (51 features), so the recalibration frame must carry
+    # the same columns or selecting ``cols`` raises KeyError. Mirrors the
+    # eval_player_stat_models.py training path and degrades to the plain
+    # feature set when the aggregate is missing.
+    xg_path = os.environ.get("HP_XG_PATH", "data/shot_xg_player_game.csv")
+    if os.path.exists(xg_path):
+        try:
+            from src.xg_features import add_xg_features, load_shot_xg
+            xg = load_shot_xg(xg_path)
+            df["Date"] = pd.to_datetime(df["Date"])
+            df["playerId"] = df["playerId"].astype("int64")
+            df["gameId"] = df["gameId"].astype("int64")
+            df = add_xg_features(df, xg)
+            print(f"xG features merged from {xg_path}", flush=True)
+        except Exception as exc:  # keep the plain-feature path working
+            print(f"WARNING: xG features skipped ({exc})", flush=True)
+    # Only use bundle features that exist in this frame (older bundles without
+    # the xG columns keep working, and a missing optional column is reported
+    # instead of crashing the weekly run).
+    missing = [c for c in cols if c not in df.columns]
+    if missing:
+        print(f"WARNING: bundle features missing from frame: {missing}", flush=True)
+    cols = [c for c in cols if c in df.columns]
     df = df[df["gp_season"] >= 3].copy()
     latest = df["Date"].max()
     recent = df[df["Date"] >= (latest - pd.Timedelta(days=30))].copy()
