@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28T15:19:11.957560+00:00",
+  "updated_utc": "2026-12-28T21:19:15.267359+00:00",
   "model_version": {
     "name": "xgboost-poisson-v1",
     "trained_utc": "2026-12-12T22:57:27.669066+00:00",
@@ -83,8 +83,16 @@
         "state": "FUT",
         "goal_rate": 0.547,
         "goal_prob": 0.4213167413160026,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -186,8 +194,16 @@
         "state": "FUT",
         "goal_rate": 0.539,
         "goal_prob": 0.4166687079023612,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -286,11 +302,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.537,
         "goal_prob": 0.41550087787741763,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -298,7 +322,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "1",
+      "tims_group": null,
       "expected": {
         "goals": 0.537,
         "goals_lo": 0.0,
@@ -392,8 +416,16 @@
         "state": "FUT",
         "goal_rate": 0.536,
         "goal_prob": 0.41491608640829314,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -496,7 +528,15 @@
         "goal_rate": 0.528,
         "goal_prob": 0.4102166423871496,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -598,8 +638,16 @@
         "state": "FUT",
         "goal_rate": 0.516,
         "goal_prob": 0.403096607325642,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -702,7 +750,15 @@
         "goal_rate": 0.516,
         "goal_prob": 0.403096607325642,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -801,11 +857,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.506,
         "goal_prob": 0.39709762849615793,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -813,7 +877,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "1",
+      "tims_group": null,
       "expected": {
         "goals": 0.506,
         "goals_lo": 0.0,
@@ -908,7 +972,15 @@
         "goal_rate": 0.504,
         "goal_prob": 0.3958906171441353,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -1011,7 +1083,15 @@
         "goal_rate": 0.497,
         "goal_prob": 0.3916470161888237,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -1114,7 +1194,15 @@
         "goal_rate": 0.497,
         "goal_prob": 0.3916470161888237,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1216,8 +1304,16 @@
         "state": "FUT",
         "goal_rate": 0.491,
         "goal_prob": 0.3879859259986501,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1319,8 +1415,16 @@
         "state": "FUT",
         "goal_rate": 0.485,
         "goal_prob": 0.38430280323571486,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -1422,8 +1526,16 @@
         "state": "FUT",
         "goal_rate": 0.482,
         "goal_prob": 0.38245293823532,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -1526,7 +1638,15 @@
         "goal_rate": 0.465,
         "goal_prob": 0.3718648948103592,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -1628,8 +1748,16 @@
         "state": "FUT",
         "goal_rate": 0.464,
         "goal_prob": 0.3712364455329016,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -1732,7 +1860,15 @@
         "goal_rate": 0.459,
         "goal_prob": 0.3680847551005041,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -1754,109 +1890,6 @@
         "points": 1.964,
         "points_lo": 0.0,
         "points_hi": 4.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8479542,
-      "name": "Brandon Hagel",
-      "team": "TBL",
-      "position": "L",
-      "gp": 23,
-      "goals": 13,
-      "assists": 12,
-      "points": 25,
-      "sog": 84,
-      "toi_pg": 19.943,
-      "pp_points": 4,
-      "gpg": 0.5652173913043478,
-      "ppg": 1.0869565217391304,
-      "sog_pg": 3.652173913043478,
-      "last6": [
-        {
-          "date": "2026-11-11",
-          "opp": "BUF",
-          "g": 2,
-          "a": 1,
-          "p": 3,
-          "sog": 5,
-          "toi": "17:10"
-        },
-        {
-          "date": "2026-11-12",
-          "opp": "CBJ",
-          "g": 2,
-          "a": 1,
-          "p": 3,
-          "sog": 6,
-          "toi": "19:40"
-        },
-        {
-          "date": "2026-11-14",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 4,
-          "toi": "19:30"
-        },
-        {
-          "date": "2026-11-25",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "19:46"
-        },
-        {
-          "date": "2026-11-27",
-          "opp": "OTT",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "19:36"
-        },
-        {
-          "date": "2026-12-26",
-          "opp": "FLA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "8:45"
-        }
-      ],
-      "tonight": {
-        "opp": "NSH",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.449,
-        "goal_prob": 0.3617339013062312,
-        "def_multiplier": 0.907,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.449,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.549,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.988,
-        "sog_lo": 0.0,
-        "sog_hi": 6.0,
-        "points": 0.998,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -1937,8 +1970,16 @@
         "state": "FUT",
         "goal_rate": 0.439,
         "goal_prob": 0.3553192203701987,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -2030,7 +2071,7 @@
           "g": 0,
           "a": 1,
           "p": 1,
-          "sog": 3,
+          "sog": 4,
           "toi": "20:48"
         }
       ],
@@ -2041,7 +2082,15 @@
         "goal_rate": 0.438,
         "goal_prob": 0.3546742171427054,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -2144,7 +2193,15 @@
         "goal_rate": 0.429,
         "goal_prob": 0.3488400708189675,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -2247,7 +2304,15 @@
         "goal_rate": 0.428,
         "goal_prob": 0.34818858520126805,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -2349,8 +2414,16 @@
         "state": "FUT",
         "goal_rate": 0.424,
         "goal_prob": 0.3455761180911414,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2452,8 +2525,16 @@
         "state": "FUT",
         "goal_rate": 0.424,
         "goal_prob": 0.3455761180911414,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -2556,7 +2637,15 @@
         "goal_rate": 0.423,
         "goal_prob": 0.34492136688819375,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -2659,7 +2748,15 @@
         "goal_rate": 0.412,
         "goal_prob": 0.3376757239478777,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2762,7 +2859,15 @@
         "goal_rate": 0.401,
         "goal_prob": 0.33034993896206544,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2864,8 +2969,16 @@
         "state": "FUT",
         "goal_rate": 0.401,
         "goal_prob": 0.33034993896206544,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -2968,7 +3081,15 @@
         "goal_rate": 0.399,
         "goal_prob": 0.32900929864655415,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -3070,8 +3191,16 @@
         "state": "FUT",
         "goal_rate": 0.396,
         "goal_prob": 0.3269933040626136,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3174,7 +3303,15 @@
         "goal_rate": 0.396,
         "goal_prob": 0.3269933040626136,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3276,8 +3413,16 @@
         "state": "FUT",
         "goal_rate": 0.394,
         "goal_prob": 0.3256459437595558,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -3380,7 +3525,15 @@
         "goal_rate": 0.394,
         "goal_prob": 0.3256459437595558,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -3482,8 +3635,16 @@
         "state": "FUT",
         "goal_rate": 0.388,
         "goal_prob": 0.32158765673589595,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -3503,109 +3664,6 @@
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 0.816,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8478042,
-      "name": "Viktor Arvidsson",
-      "team": "DET",
-      "position": "L",
-      "gp": 37,
-      "goals": 10,
-      "assists": 15,
-      "points": 25,
-      "sog": 93,
-      "toi_pg": 17.79,
-      "pp_points": 10,
-      "gpg": 0.2702702702702703,
-      "ppg": 0.6756756756756757,
-      "sog_pg": 2.5135135135135136,
-      "last6": [
-        {
-          "date": "2026-12-12",
-          "opp": "FLA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "20:53"
-        },
-        {
-          "date": "2026-12-15",
-          "opp": "LAK",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 2,
-          "toi": "14:37"
-        },
-        {
-          "date": "2026-12-17",
-          "opp": "WSH",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "16:41"
-        },
-        {
-          "date": "2026-12-18",
-          "opp": "PHI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "17:55"
-        },
-        {
-          "date": "2026-12-20",
-          "opp": "TBL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "18:26"
-        },
-        {
-          "date": "2026-12-22",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "17:01"
-        }
-      ],
-      "tonight": {
-        "opp": "NYR",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.385,
-        "goal_prob": 0.3195493637954123,
-        "def_multiplier": 1.015,
-        "goalie": null
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.385,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.41,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.337,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.795,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -3689,7 +3747,15 @@
         "goal_rate": 0.384,
         "goal_prob": 0.3188685728204529,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3792,7 +3858,15 @@
         "goal_rate": 0.377,
         "goal_prob": 0.31408392610397984,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -3894,8 +3968,16 @@
         "state": "FUT",
         "goal_rate": 0.372,
         "goal_prob": 0.3106457574757776,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -3998,7 +4080,15 @@
         "goal_rate": 0.371,
         "goal_prob": 0.309956058441211,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -4101,7 +4191,15 @@
         "goal_rate": 0.371,
         "goal_prob": 0.309956058441211,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -4203,8 +4301,16 @@
         "state": "FUT",
         "goal_rate": 0.369,
         "goal_prob": 0.3085745895496915,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -4212,7 +4318,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.369,
         "goals_lo": 0.0,
@@ -4306,8 +4412,16 @@
         "state": "FUT",
         "goal_rate": 0.369,
         "goal_prob": 0.3085745895496915,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -4409,8 +4523,16 @@
         "state": "FUT",
         "goal_rate": 0.364,
         "goal_prob": 0.3051088052570894,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -4513,7 +4635,15 @@
         "goal_rate": 0.361,
         "goal_prob": 0.3030210015331273,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -4616,7 +4746,15 @@
         "goal_rate": 0.36,
         "goal_prob": 0.302323673928969,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -4719,7 +4857,15 @@
         "goal_rate": 0.36,
         "goal_prob": 0.302323673928969,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -4803,8 +4949,16 @@
         "state": "FUT",
         "goal_rate": 0.359,
         "goal_prob": 0.30162564864842645,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -4896,18 +5050,26 @@
           "g": 0,
           "a": 0,
           "p": 0,
-          "sog": 4,
+          "sog": 3,
           "toi": "20:22"
         }
       ],
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.357,
         "goal_prob": 0.30022750226538897,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -4923,7 +5085,7 @@
         "assists": 0.484,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
-        "sog": 2.894,
+        "sog": 2.875,
         "sog_lo": 0.0,
         "sog_hi": 6.0,
         "points": 0.841,
@@ -5010,7 +5172,15 @@
         "goal_rate": 0.35,
         "goal_prob": 0.29531191028128656,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -5113,7 +5283,15 @@
         "goal_rate": 0.348,
         "goal_prob": 0.2939011237856156,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -5215,8 +5393,16 @@
         "state": "FUT",
         "goal_rate": 0.341,
         "goal_prob": 0.2889410917935903,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -5319,7 +5505,15 @@
         "goal_rate": 0.34,
         "goal_prob": 0.28822967723739035,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5422,7 +5616,15 @@
         "goal_rate": 0.332,
         "goal_prob": 0.2825126771455567,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5524,8 +5726,16 @@
         "state": "FUT",
         "goal_rate": 0.33,
         "goal_prob": 0.28107626656807383,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5628,7 +5838,15 @@
         "goal_rate": 0.33,
         "goal_prob": 0.28107626656807383,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -5731,7 +5949,15 @@
         "goal_rate": 0.329,
         "goal_prob": 0.2803569832529246,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -5739,7 +5965,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.329,
         "goals_lo": 0.0,
@@ -5751,109 +5977,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.592,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8478109,
-      "name": "Victor Olofsson",
-      "team": "VGK",
-      "position": "L",
-      "gp": 21,
-      "goals": 11,
-      "assists": 8,
-      "points": 19,
-      "sog": 47,
-      "toi_pg": 15.763,
-      "pp_points": 10,
-      "gpg": 0.5238095238095238,
-      "ppg": 0.9047619047619048,
-      "sog_pg": 2.238095238095238,
-      "last6": [
-        {
-          "date": "2026-12-01",
-          "opp": "LAK",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "20:31"
-        },
-        {
-          "date": "2026-12-03",
-          "opp": "UTA",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 0,
-          "toi": "14:04"
-        },
-        {
-          "date": "2026-12-05",
-          "opp": "WPG",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 4,
-          "toi": "16:50"
-        },
-        {
-          "date": "2026-12-08",
-          "opp": "MTL",
-          "g": 1,
-          "a": 1,
-          "p": 2,
-          "sog": 2,
-          "toi": "16:18"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "OTT",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "16:38"
-        },
-        {
-          "date": "2026-12-12",
-          "opp": "TOR",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "15:37"
-        }
-      ],
-      "tonight": {
-        "opp": "CHI",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.327,
-        "goal_prob": 0.27891625697339295,
-        "def_multiplier": 0.937,
-        "goalie": null
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.327,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.364,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.164,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.691,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -5933,11 +6056,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.324,
         "goal_prob": 0.27674975762015763,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -6040,7 +6171,15 @@
         "goal_rate": 0.314,
         "goal_prob": 0.26948097184057507,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -6143,7 +6282,15 @@
         "goal_rate": 0.313,
         "goal_prob": 0.26875008743111795,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6245,8 +6392,16 @@
         "state": "FUT",
         "goal_rate": 0.313,
         "goal_prob": 0.26875008743111795,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -6348,8 +6503,16 @@
         "state": "FUT",
         "goal_rate": 0.311,
         "goal_prob": 0.26728612413066755,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6452,7 +6615,15 @@
         "goal_rate": 0.308,
         "goal_prob": 0.26508468199093127,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -6555,7 +6726,15 @@
         "goal_rate": 0.304,
         "goal_prob": 0.2621391335494089,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6563,7 +6742,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.304,
         "goals_lo": 0.0,
@@ -6658,7 +6837,15 @@
         "goal_rate": 0.299,
         "goal_prob": 0.25844059056498947,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -6761,7 +6948,15 @@
         "goal_rate": 0.297,
         "goal_prob": 0.25695598763806016,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -6860,11 +7055,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.297,
         "goal_prob": 0.25695598763806016,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -6966,8 +7169,16 @@
         "state": "FUT",
         "goal_rate": 0.294,
         "goal_prob": 0.25472350855671133,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -7070,7 +7281,15 @@
         "goal_rate": 0.293,
         "goal_prob": 0.2539778593027785,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -7169,11 +7388,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.291,
         "goal_prob": 0.25248432198190895,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -7276,7 +7503,15 @@
         "goal_rate": 0.288,
         "goal_prob": 0.25023840776095874,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -7379,7 +7614,15 @@
         "goal_rate": 0.286,
         "goal_prob": 0.24873738405311396,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -7481,8 +7724,16 @@
         "state": "FUT",
         "goal_rate": 0.284,
         "goal_prob": 0.24723335529380375,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -7585,7 +7836,15 @@
         "goal_rate": 0.28,
         "goal_prob": 0.24421625854427453,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -7687,8 +7946,16 @@
         "state": "FUT",
         "goal_rate": 0.28,
         "goal_prob": 0.24421625854427453,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -7791,7 +8058,15 @@
         "goal_rate": 0.278,
         "goal_prob": 0.24270317848566447,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -7893,8 +8168,16 @@
         "state": "FUT",
         "goal_rate": 0.275,
         "goal_prob": 0.24042787677503152,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -7996,8 +8279,16 @@
         "state": "FUT",
         "goal_rate": 0.274,
         "goal_prob": 0.2396679247391179,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -8099,8 +8390,16 @@
         "state": "FUT",
         "goal_rate": 0.266,
         "goal_prob": 0.23356087249898083,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -8203,7 +8502,15 @@
         "goal_rate": 0.265,
         "goal_prob": 0.23279405002414433,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -8306,7 +8613,15 @@
         "goal_rate": 0.263,
         "goal_prob": 0.23125810268883973,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -8408,8 +8723,16 @@
         "state": "FUT",
         "goal_rate": 0.262,
         "goal_prob": 0.23048897629242415,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -8512,7 +8835,15 @@
         "goal_rate": 0.261,
         "goal_prob": 0.22971908038492084,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -8614,8 +8945,16 @@
         "state": "FUT",
         "goal_rate": 0.261,
         "goal_prob": 0.22971908038492084,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -8717,8 +9056,16 @@
         "state": "FUT",
         "goal_rate": 0.26,
         "goal_prob": 0.22894841419643375,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -8821,7 +9168,15 @@
         "goal_rate": 0.258,
         "goal_prob": 0.22740476789307196,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -8923,14 +9278,22 @@
         "state": "FUT",
         "goal_rate": 0.257,
         "goal_prob": 0.22663178623455094,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
-        "status": null,
+        "status": "DTD",
         "out": false,
-        "dtd": false,
-        "note": ""
+        "dtd": true,
+        "note": "day-to-day"
       },
       "tims_group": null,
       "expected": {
@@ -9027,7 +9390,15 @@
         "goal_rate": 0.255,
         "goal_prob": 0.22508350203891903,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -9129,8 +9500,16 @@
         "state": "FUT",
         "goal_rate": 0.254,
         "goal_prob": 0.22430819795352397,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -9138,7 +9517,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "2",
       "expected": {
         "goals": 0.254,
         "goals_lo": 0.0,
@@ -9152,6 +9531,117 @@
         "points": 0.598,
         "points_lo": 0.0,
         "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8484994,
+      "name": "Igor Chernyshov",
+      "team": "SJS",
+      "position": "L",
+      "gp": 11,
+      "goals": 2,
+      "assists": 2,
+      "points": 4,
+      "sog": 12,
+      "toi_pg": 13.573,
+      "pp_points": 0,
+      "gpg": 0.18181818181818182,
+      "ppg": 0.36363636363636365,
+      "sog_pg": 1.0909090909090908,
+      "last6": [
+        {
+          "date": "2026-10-13",
+          "opp": "BOS",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 3,
+          "toi": "15:53"
+        },
+        {
+          "date": "2026-10-15",
+          "opp": "NSH",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 0,
+          "toi": "11:10"
+        },
+        {
+          "date": "2026-10-17",
+          "opp": "DET",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "13:42"
+        },
+        {
+          "date": "2026-10-19",
+          "opp": "TOR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "15:59"
+        },
+        {
+          "date": "2026-10-20",
+          "opp": "MTL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "17:02"
+        },
+        {
+          "date": "2026-10-22",
+          "opp": "OTT",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "4:54"
+        }
+      ],
+      "tonight": {
+        "opp": "CGY",
+        "home": false,
+        "state": "FUT",
+        "goal_rate": 0.25,
+        "goal_prob": 0.22119921692859512,
+        "def_multiplier": 1.011,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.25,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.25,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.556,
+        "sog_lo": 0.0,
+        "sog_hi": 4.0,
+        "points": 0.5,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -9233,7 +9723,15 @@
         "goal_rate": 0.25,
         "goal_prob": 0.22119921692859512,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -9335,8 +9833,16 @@
         "state": "FUT",
         "goal_rate": 0.25,
         "goal_prob": 0.22119921692859512,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -9438,8 +9944,16 @@
         "state": "FUT",
         "goal_rate": 0.249,
         "goal_prob": 0.22042002661529958,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -9461,109 +9975,6 @@
         "points": 0.514,
         "points_lo": 0.0,
         "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8484770,
-      "name": "Sam O'Reilly",
-      "team": "TBL",
-      "position": "R",
-      "gp": 16,
-      "goals": 4,
-      "assists": 1,
-      "points": 5,
-      "sog": 20,
-      "toi_pg": 13.748,
-      "pp_points": 0,
-      "gpg": 0.25,
-      "ppg": 0.3125,
-      "sog_pg": 1.25,
-      "last6": [
-        {
-          "date": "2026-12-15",
-          "opp": "PIT",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "11:37"
-        },
-        {
-          "date": "2026-12-17",
-          "opp": "CGY",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 2,
-          "toi": "14:24"
-        },
-        {
-          "date": "2026-12-19",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "18:15"
-        },
-        {
-          "date": "2026-12-20",
-          "opp": "DET",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "14:13"
-        },
-        {
-          "date": "2026-12-22",
-          "opp": "STL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 4,
-          "toi": "14:24"
-        },
-        {
-          "date": "2026-12-26",
-          "opp": "FLA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "11:02"
-        }
-      ],
-      "tonight": {
-        "opp": "NSH",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.249,
-        "goal_prob": 0.22042002661529958,
-        "def_multiplier": 0.907,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.249,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.521,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 3.358,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.77,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -9644,8 +10055,16 @@
         "state": "FUT",
         "goal_rate": 0.248,
         "goal_prob": 0.21964005672196574,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -9748,7 +10167,15 @@
         "goal_rate": 0.248,
         "goal_prob": 0.21964005672196574,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -9851,7 +10278,15 @@
         "goal_rate": 0.243,
         "goal_prob": 0.21572848622844354,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -9953,8 +10388,16 @@
         "state": "FUT",
         "goal_rate": 0.238,
         "goal_prob": 0.2117973089062296,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -10056,8 +10499,16 @@
         "state": "FUT",
         "goal_rate": 0.237,
         "goal_prob": 0.21100871198239024,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -10160,7 +10611,15 @@
         "goal_rate": 0.235,
         "goal_prob": 0.20942915037126442,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -10263,7 +10722,15 @@
         "goal_rate": 0.235,
         "goal_prob": 0.20942915037126442,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -10365,8 +10832,16 @@
         "state": "FUT",
         "goal_rate": 0.233,
         "goal_prob": 0.20784642647568596,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -10388,109 +10863,6 @@
         "points": 1.039,
         "points_lo": 0.0,
         "points_hi": 2.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8479385,
-      "name": "Jordan Kyrou",
-      "team": "WSH",
-      "position": "R",
-      "gp": 24,
-      "goals": 6,
-      "assists": 10,
-      "points": 16,
-      "sog": 38,
-      "toi_pg": 14.278,
-      "pp_points": 7,
-      "gpg": 0.25,
-      "ppg": 0.6666666666666666,
-      "sog_pg": 1.5833333333333333,
-      "last6": [
-        {
-          "date": "2026-11-17",
-          "opp": "TBL",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "13:17"
-        },
-        {
-          "date": "2026-11-19",
-          "opp": "BUF",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 5,
-          "toi": "14:07"
-        },
-        {
-          "date": "2026-11-21",
-          "opp": "BOS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "11:21"
-        },
-        {
-          "date": "2026-12-17",
-          "opp": "DET",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 3,
-          "toi": "13:21"
-        },
-        {
-          "date": "2026-12-19",
-          "opp": "STL",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 1,
-          "toi": "14:14"
-        },
-        {
-          "date": "2026-12-21",
-          "opp": "TOR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 2,
-          "toi": "13:40"
-        }
-      ],
-      "tonight": {
-        "opp": "EDM",
-        "home": true,
-        "state": "FUT",
-        "goal_rate": 0.233,
-        "goal_prob": 0.20784642647568596,
-        "def_multiplier": 0.957,
-        "goalie": null
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.233,
-        "goals_lo": 0.0,
-        "goals_hi": 2.0,
-        "assists": 0.297,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.154,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.53,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -10572,7 +10944,15 @@
         "goal_rate": 0.232,
         "goal_prob": 0.20705387669331632,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -10592,109 +10972,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.483,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8485402,
-      "name": "Michael Misa",
-      "team": "SJS",
-      "position": "C",
-      "gp": 40,
-      "goals": 7,
-      "assists": 11,
-      "points": 18,
-      "sog": 64,
-      "toi_pg": 14.905,
-      "pp_points": 4,
-      "gpg": 0.175,
-      "ppg": 0.45,
-      "sog_pg": 1.6,
-      "last6": [
-        {
-          "date": "2026-12-09",
-          "opp": "LAK",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 3,
-          "toi": "15:56"
-        },
-        {
-          "date": "2026-12-11",
-          "opp": "LAK",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 5,
-          "toi": "15:58"
-        },
-        {
-          "date": "2026-12-14",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "14:40"
-        },
-        {
-          "date": "2026-12-16",
-          "opp": "VGK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "14:59"
-        },
-        {
-          "date": "2026-12-19",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 3,
-          "toi": "14:32"
-        },
-        {
-          "date": "2026-12-22",
-          "opp": "SEA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "2:55"
-        }
-      ],
-      "tonight": {
-        "opp": "CGY",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.232,
-        "goal_prob": 0.20705387669331632,
-        "def_multiplier": 1.011,
-        "goalie": null
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.232,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.256,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 1.531,
-        "sog_lo": 0.0,
-        "sog_hi": 4.0,
-        "points": 0.488,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -10778,7 +11055,15 @@
         "goal_rate": 0.232,
         "goal_prob": 0.20705387669331632,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -10880,14 +11165,22 @@
         "state": "FUT",
         "goal_rate": 0.229,
         "goal_prob": 0.20467146649490608,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
-        "status": "DTD",
+        "status": null,
         "out": false,
-        "dtd": true,
-        "note": "day-to-day"
+        "dtd": false,
+        "note": ""
       },
       "tims_group": null,
       "expected": {
@@ -10983,8 +11276,16 @@
         "state": "FUT",
         "goal_rate": 0.228,
         "goal_prob": 0.20387574016454624,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -11087,13 +11388,21 @@
         "goal_rate": 0.224,
         "goal_prob": 0.20068486563063492,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
-        "status": "DTD",
+        "status": null,
         "out": false,
-        "dtd": true,
-        "note": "day-to-day"
+        "dtd": false,
+        "note": ""
       },
       "tims_group": null,
       "expected": {
@@ -11190,7 +11499,15 @@
         "goal_rate": 0.223,
         "goal_prob": 0.19988515070544588,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -11293,7 +11610,15 @@
         "goal_rate": 0.219,
         "goal_prob": 0.19667828184637348,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -11396,7 +11721,15 @@
         "goal_rate": 0.218,
         "goal_prob": 0.19587455833344036,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -11495,11 +11828,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.217,
         "goal_prob": 0.1950700306949985,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -11601,8 +11942,16 @@
         "state": "FUT",
         "goal_rate": 0.216,
         "goal_prob": 0.19426469812652036,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -11704,8 +12053,16 @@
         "state": "FUT",
         "goal_rate": 0.216,
         "goal_prob": 0.19426469812652036,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -11807,8 +12164,16 @@
         "state": "FUT",
         "goal_rate": 0.215,
         "goal_prob": 0.19345855982267313,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -11911,7 +12276,15 @@
         "goal_rate": 0.215,
         "goal_prob": 0.19345855982267313,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -12013,8 +12386,16 @@
         "state": "FUT",
         "goal_rate": 0.215,
         "goal_prob": 0.19345855982267313,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -12113,11 +12494,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.212,
         "goal_prob": 0.1910353024335002,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -12219,8 +12608,16 @@
         "state": "FUT",
         "goal_rate": 0.212,
         "goal_prob": 0.1910353024335002,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -12323,7 +12720,15 @@
         "goal_rate": 0.212,
         "goal_prob": 0.1910353024335002,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12425,8 +12830,16 @@
         "state": "FUT",
         "goal_rate": 0.212,
         "goal_prob": 0.1910353024335002,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -12529,7 +12942,15 @@
         "goal_rate": 0.211,
         "goal_prob": 0.1902259331187237,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12632,7 +13053,15 @@
         "goal_rate": 0.21,
         "goal_prob": 0.18941575402981292,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -12735,7 +13164,15 @@
         "goal_rate": 0.209,
         "goal_prob": 0.18860476435658857,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -12838,7 +13275,15 @@
         "goal_rate": 0.209,
         "goal_prob": 0.18860476435658857,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -12940,8 +13385,16 @@
         "state": "FUT",
         "goal_rate": 0.209,
         "goal_prob": 0.18860476435658857,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -12961,6 +13414,117 @@
         "sog_lo": 0.0,
         "sog_hi": 5.0,
         "points": 0.882,
+        "points_lo": 0.0,
+        "points_hi": 2.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8479345,
+      "name": "Jakob Chychrun",
+      "team": "WSH",
+      "position": "D",
+      "gp": 24,
+      "goals": 3,
+      "assists": 13,
+      "points": 16,
+      "sog": 72,
+      "toi_pg": 23.445,
+      "pp_points": 5,
+      "gpg": 0.125,
+      "ppg": 0.6666666666666666,
+      "sog_pg": 3.0,
+      "last6": [
+        {
+          "date": "2026-11-17",
+          "opp": "TBL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 4,
+          "toi": "21:46"
+        },
+        {
+          "date": "2026-11-19",
+          "opp": "BUF",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "24:00"
+        },
+        {
+          "date": "2026-11-21",
+          "opp": "BOS",
+          "g": 1,
+          "a": 1,
+          "p": 2,
+          "sog": 3,
+          "toi": "23:12"
+        },
+        {
+          "date": "2026-11-25",
+          "opp": "PHI",
+          "g": 0,
+          "a": 1,
+          "p": 1,
+          "sog": 2,
+          "toi": "20:08"
+        },
+        {
+          "date": "2026-11-27",
+          "opp": "FLA",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 4,
+          "toi": "25:56"
+        },
+        {
+          "date": "2026-11-28",
+          "opp": "STL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "8:27"
+        }
+      ],
+      "tonight": {
+        "opp": "EDM",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.207,
+        "goal_prob": 0.18698035001242896,
+        "def_multiplier": 0.957,
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.207,
+        "goals_lo": 0.0,
+        "goals_hi": 2.0,
+        "assists": 0.399,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 2.591,
+        "sog_lo": 0.0,
+        "sog_hi": 5.0,
+        "points": 0.606,
         "points_lo": 0.0,
         "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
@@ -13034,8 +13598,16 @@
         "state": "FUT",
         "goal_rate": 0.206,
         "goal_prob": 0.18616692371707932,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -13129,7 +13701,15 @@
         "goal_rate": 0.206,
         "goal_prob": 0.18616692371707932,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -13228,11 +13808,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.205,
         "goal_prob": 0.18535268358858548,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -13334,8 +13922,16 @@
         "state": "FUT",
         "goal_rate": 0.204,
         "goal_prob": 0.1845376288127073,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -13438,7 +14034,15 @@
         "goal_rate": 0.203,
         "goal_prob": 0.1837217585743901,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -13541,7 +14145,15 @@
         "goal_rate": 0.203,
         "goal_prob": 0.1837217585743901,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -13643,8 +14255,16 @@
         "state": "FUT",
         "goal_rate": 0.203,
         "goal_prob": 0.1837217585743901,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -13747,7 +14367,15 @@
         "goal_rate": 0.202,
         "goal_prob": 0.1829050720577634,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -13849,8 +14477,16 @@
         "state": "FUT",
         "goal_rate": 0.202,
         "goal_prob": 0.1829050720577634,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -13953,7 +14589,15 @@
         "goal_rate": 0.201,
         "goal_prob": 0.1820875684461406,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14056,7 +14700,15 @@
         "goal_rate": 0.197,
         "goal_prob": 0.17880936668734204,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -14159,7 +14811,15 @@
         "goal_rate": 0.197,
         "goal_prob": 0.17880936668734204,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14262,7 +14922,15 @@
         "goal_rate": 0.196,
         "goal_prob": 0.17798776532181348,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -14365,7 +15033,15 @@
         "goal_rate": 0.195,
         "goal_prob": 0.1771653419439816,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14468,7 +15144,15 @@
         "goal_rate": 0.193,
         "goal_prob": 0.17551802586089182,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14544,7 +15228,15 @@
         "goal_rate": 0.192,
         "goal_prob": 0.17469313150831767,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -14646,8 +15338,16 @@
         "state": "FUT",
         "goal_rate": 0.191,
         "goal_prob": 0.17386741184880616,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -14749,8 +15449,16 @@
         "state": "FUT",
         "goal_rate": 0.19,
         "goal_prob": 0.1730408660566377,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -14852,8 +15560,16 @@
         "state": "FUT",
         "goal_rate": 0.19,
         "goal_prob": 0.1730408660566377,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -14952,11 +15668,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.188,
         "goal_prob": 0.1713852927673194,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -15059,7 +15783,15 @@
         "goal_rate": 0.185,
         "goal_prob": 0.16889571614787435,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15162,7 +15894,15 @@
         "goal_rate": 0.185,
         "goal_prob": 0.16889571614787435,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -15265,7 +16005,15 @@
         "goal_rate": 0.185,
         "goal_prob": 0.16889571614787435,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -15367,8 +16115,16 @@
         "state": "FUT",
         "goal_rate": 0.185,
         "goal_prob": 0.16889571614787435,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -15471,7 +16227,15 @@
         "goal_rate": 0.183,
         "goal_prob": 0.16723184426290905,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15573,8 +16337,16 @@
         "state": "FUT",
         "goal_rate": 0.183,
         "goal_prob": 0.16723184426290905,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -15676,8 +16448,16 @@
         "state": "FUT",
         "goal_rate": 0.181,
         "goal_prob": 0.16556464130421045,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -15779,8 +16559,16 @@
         "state": "FUT",
         "goal_rate": 0.18,
         "goal_prob": 0.164729788588728,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -15882,8 +16670,16 @@
         "state": "FUT",
         "goal_rate": 0.18,
         "goal_prob": 0.164729788588728,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -15986,7 +16782,15 @@
         "goal_rate": 0.177,
         "goal_prob": 0.16222021547700616,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16089,7 +16893,15 @@
         "goal_rate": 0.177,
         "goal_prob": 0.16222021547700616,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16173,8 +16985,16 @@
         "state": "FUT",
         "goal_rate": 0.176,
         "goal_prob": 0.16138201666292595,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -16196,109 +17016,6 @@
         "points": 0.311,
         "points_lo": 0.0,
         "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8478397,
-      "name": "Rasmus Andersson",
-      "team": "VGK",
-      "position": "D",
-      "gp": 37,
-      "goals": 4,
-      "assists": 9,
-      "points": 13,
-      "sog": 64,
-      "toi_pg": 19.795,
-      "pp_points": 1,
-      "gpg": 0.10810810810810811,
-      "ppg": 0.35135135135135137,
-      "sog_pg": 1.7297297297297298,
-      "last6": [
-        {
-          "date": "2026-12-08",
-          "opp": "MTL",
-          "g": 0,
-          "a": 1,
-          "p": 1,
-          "sog": 2,
-          "toi": "21:38"
-        },
-        {
-          "date": "2026-12-10",
-          "opp": "OTT",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "15:44"
-        },
-        {
-          "date": "2026-12-12",
-          "opp": "TOR",
-          "g": 1,
-          "a": 0,
-          "p": 1,
-          "sog": 4,
-          "toi": "24:55"
-        },
-        {
-          "date": "2026-12-16",
-          "opp": "SJS",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 6,
-          "toi": "20:32"
-        },
-        {
-          "date": "2026-12-18",
-          "opp": "NYI",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "20:51"
-        },
-        {
-          "date": "2026-12-21",
-          "opp": "CAR",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "18:44"
-        }
-      ],
-      "tonight": {
-        "opp": "CHI",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.176,
-        "goal_prob": 0.16138201666292595,
-        "def_multiplier": 0.937,
-        "goalie": null
-      },
-      "injury": {
-        "status": "DTD",
-        "out": false,
-        "dtd": true,
-        "note": "day-to-day"
-      },
-      "tims_group": null,
-      "expected": {
-        "goals": 0.176,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.408,
-        "assists_lo": 0.0,
-        "assists_hi": 2.0,
-        "sog": 2.15,
-        "sog_lo": 0.0,
-        "sog_hi": 5.0,
-        "points": 0.584,
-        "points_lo": 0.0,
-        "points_hi": 2.0,
         "model": "xgboost-poisson-v1"
       }
     },
@@ -16380,7 +17097,15 @@
         "goal_rate": 0.175,
         "goal_prob": 0.16054297923079264,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16483,7 +17208,15 @@
         "goal_rate": 0.171,
         "goal_prob": 0.1571784265283801,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16586,7 +17319,15 @@
         "goal_rate": 0.17,
         "goal_prob": 0.1563351834036163,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -16688,8 +17429,16 @@
         "state": "FUT",
         "goal_rate": 0.167,
         "goal_prob": 0.15380038866281176,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -16788,11 +17537,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.167,
         "goal_prob": 0.15380038866281176,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -16895,7 +17652,15 @@
         "goal_rate": 0.165,
         "goal_prob": 0.15210629591208413,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -16998,7 +17763,15 @@
         "goal_rate": 0.162,
         "goal_prob": 0.14955879545976702,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -17101,7 +17874,15 @@
         "goal_rate": 0.162,
         "goal_prob": 0.14955879545976702,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -17204,7 +17985,15 @@
         "goal_rate": 0.161,
         "goal_prob": 0.1487079288928489,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -17306,8 +18095,16 @@
         "state": "FUT",
         "goal_rate": 0.159,
         "goal_prob": 0.1470036410308685,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -17410,7 +18207,15 @@
         "goal_rate": 0.159,
         "goal_prob": 0.1470036410308685,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -17512,8 +18317,16 @@
         "state": "FUT",
         "goal_rate": 0.158,
         "goal_prob": 0.1461502180315183,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -17612,11 +18425,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.158,
         "goal_prob": 0.1461502180315183,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -17718,8 +18539,16 @@
         "state": "FUT",
         "goal_rate": 0.157,
         "goal_prob": 0.14529594118231492,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -17821,8 +18650,16 @@
         "state": "FUT",
         "goal_rate": 0.156,
         "goal_prob": 0.14444080962898154,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -17830,7 +18667,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "2",
+      "tims_group": null,
       "expected": {
         "goals": 0.156,
         "goals_lo": 0.0,
@@ -17924,8 +18761,16 @@
         "state": "FUT",
         "goal_rate": 0.156,
         "goal_prob": 0.14444080962898154,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -18027,8 +18872,16 @@
         "state": "FUT",
         "goal_rate": 0.153,
         "goal_prob": 0.1418702781886062,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -18127,17 +18980,25 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.153,
         "goal_prob": 0.1418702781886062,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
-        "status": "DTD",
+        "status": null,
         "out": false,
-        "dtd": true,
-        "note": "Foligno (undisclosed) is considered questionable for Monday's home clash against the Golden Knights, per Joe Smith of The Athletic."
+        "dtd": false,
+        "note": ""
       },
       "tims_group": null,
       "expected": {
@@ -18233,8 +19094,16 @@
         "state": "FUT",
         "goal_rate": 0.153,
         "goal_prob": 0.1418702781886062,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -18336,8 +19205,16 @@
         "state": "FUT",
         "goal_rate": 0.151,
         "goal_prob": 0.14015230134079448,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -18439,14 +19316,22 @@
         "state": "FUT",
         "goal_rate": 0.15,
         "goal_prob": 0.1392920235749422,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
-        "status": null,
+        "status": "DTD",
         "out": false,
-        "dtd": false,
-        "note": ""
+        "dtd": true,
+        "note": "day-to-day"
       },
       "tims_group": null,
       "expected": {
@@ -18542,8 +19427,16 @@
         "state": "FUT",
         "goal_rate": 0.149,
         "goal_prob": 0.13843088510104173,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -18627,8 +19520,16 @@
         "state": "FUT",
         "goal_rate": 0.149,
         "goal_prob": 0.13843088510104173,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -18727,11 +19628,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.148,
         "goal_prob": 0.1375688850579545,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -18833,8 +19742,16 @@
         "state": "FUT",
         "goal_rate": 0.148,
         "goal_prob": 0.1375688850579545,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -18936,8 +19853,16 @@
         "state": "FUT",
         "goal_rate": 0.147,
         "goal_prob": 0.1367060225836806,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -19039,8 +19964,16 @@
         "state": "FUT",
         "goal_rate": 0.145,
         "goal_prob": 0.1349777068892587,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -19142,8 +20075,16 @@
         "state": "FUT",
         "goal_rate": 0.144,
         "goal_prob": 0.134112251940795,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -19245,8 +20186,16 @@
         "state": "FUT",
         "goal_rate": 0.144,
         "goal_prob": 0.134112251940795,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -19349,7 +20298,15 @@
         "goal_rate": 0.144,
         "goal_prob": 0.134112251940795,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -19357,7 +20314,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "3",
       "expected": {
         "goals": 0.144,
         "goals_lo": 0.0,
@@ -19452,7 +20409,15 @@
         "goal_rate": 0.143,
         "goal_prob": 0.133245931104511,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -19555,7 +20520,15 @@
         "goal_rate": 0.138,
         "goal_prob": 0.12890130825420165,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -19658,7 +20631,15 @@
         "goal_rate": 0.138,
         "goal_prob": 0.12890130825420165,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -19761,7 +20742,15 @@
         "goal_rate": 0.137,
         "goal_prob": 0.1280297738678906,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -19864,7 +20853,15 @@
         "goal_rate": 0.137,
         "goal_prob": 0.1280297738678906,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -19966,8 +20963,16 @@
         "state": "FUT",
         "goal_rate": 0.135,
         "goal_prob": 0.12628408831196558,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -20070,7 +21075,15 @@
         "goal_rate": 0.135,
         "goal_prob": 0.12628408831196558,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -20172,8 +21185,16 @@
         "state": "FUT",
         "goal_rate": 0.135,
         "goal_prob": 0.12628408831196558,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -20276,7 +21297,15 @@
         "goal_rate": 0.135,
         "goal_prob": 0.12628408831196558,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -20379,7 +21408,15 @@
         "goal_rate": 0.134,
         "goal_prob": 0.125409935396666,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -20482,7 +21519,15 @@
         "goal_rate": 0.131,
         "goal_prob": 0.12278222560895646,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -20585,7 +21630,15 @@
         "goal_rate": 0.13,
         "goal_prob": 0.1219045690794387,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -20688,7 +21741,15 @@
         "goal_rate": 0.13,
         "goal_prob": 0.1219045690794387,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -20791,7 +21852,15 @@
         "goal_rate": 0.13,
         "goal_prob": 0.1219045690794387,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -20799,7 +21868,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "3",
       "expected": {
         "goals": 0.13,
         "goals_lo": 0.0,
@@ -20893,8 +21962,16 @@
         "state": "FUT",
         "goal_rate": 0.127,
         "goal_prob": 0.11926632740284304,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -20997,7 +22074,15 @@
         "goal_rate": 0.127,
         "goal_prob": 0.11926632740284304,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -21005,7 +22090,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.127,
         "goals_lo": 0.0,
@@ -21100,7 +22185,15 @@
         "goal_rate": 0.126,
         "goal_prob": 0.11838515321658394,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -21202,8 +22295,16 @@
         "state": "FUT",
         "goal_rate": 0.124,
         "goal_prob": 0.1166201591172491,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -21305,8 +22406,16 @@
         "state": "FUT",
         "goal_rate": 0.124,
         "goal_prob": 0.1166201591172491,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -21409,7 +22518,15 @@
         "goal_rate": 0.123,
         "goal_prob": 0.1157363374391791,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -21511,8 +22628,16 @@
         "state": "FUT",
         "goal_rate": 0.122,
         "goal_prob": 0.11485163149737287,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -21614,8 +22739,16 @@
         "state": "FUT",
         "goal_rate": 0.122,
         "goal_prob": 0.11485163149737287,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -21717,8 +22850,16 @@
         "state": "FUT",
         "goal_rate": 0.121,
         "goal_prob": 0.11396604040712444,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -21821,7 +22962,15 @@
         "goal_rate": 0.12,
         "goal_prob": 0.11307956328284252,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -21923,8 +23072,16 @@
         "state": "FUT",
         "goal_rate": 0.119,
         "goal_prob": 0.1121921992380499,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": "DTD",
@@ -22026,8 +23183,16 @@
         "state": "FUT",
         "goal_rate": 0.119,
         "goal_prob": 0.1121921992380499,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -22129,8 +23294,16 @@
         "state": "FUT",
         "goal_rate": 0.117,
         "goal_prob": 0.11041480683658866,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -22233,7 +23406,15 @@
         "goal_rate": 0.117,
         "goal_prob": 0.11041480683658866,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -22335,8 +23516,16 @@
         "state": "FUT",
         "goal_rate": 0.117,
         "goal_prob": 0.11041480683658866,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -22439,7 +23628,15 @@
         "goal_rate": 0.115,
         "goal_prob": 0.10863385609316867,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -22542,7 +23739,15 @@
         "goal_rate": 0.114,
         "goal_prob": 0.1077420441175917,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -22562,109 +23767,6 @@
         "sog_lo": 0.0,
         "sog_hi": 4.0,
         "points": 0.448,
-        "points_lo": 0.0,
-        "points_hi": 1.0,
-        "model": "xgboost-poisson-v1"
-      }
-    },
-    {
-      "id": 8482859,
-      "name": "Zack Ostapchuk",
-      "team": "SJS",
-      "position": "C",
-      "gp": 37,
-      "goals": 3,
-      "assists": 0,
-      "points": 3,
-      "sog": 26,
-      "toi_pg": 10.173,
-      "pp_points": 0,
-      "gpg": 0.08108108108108109,
-      "ppg": 0.08108108108108109,
-      "sog_pg": 0.7027027027027027,
-      "last6": [
-        {
-          "date": "2026-12-11",
-          "opp": "LAK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 1,
-          "toi": "8:58"
-        },
-        {
-          "date": "2026-12-14",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "10:08"
-        },
-        {
-          "date": "2026-12-16",
-          "opp": "VGK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "6:33"
-        },
-        {
-          "date": "2026-12-19",
-          "opp": "VAN",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "8:05"
-        },
-        {
-          "date": "2026-12-22",
-          "opp": "SEA",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "14:01"
-        },
-        {
-          "date": "2026-12-26",
-          "opp": "VGK",
-          "g": 0,
-          "a": 0,
-          "p": 0,
-          "sog": 0,
-          "toi": "8:03"
-        }
-      ],
-      "tonight": {
-        "opp": "CGY",
-        "home": false,
-        "state": "FUT",
-        "goal_rate": 0.114,
-        "goal_prob": 0.1077420441175917,
-        "def_multiplier": 1.011,
-        "goalie": null
-      },
-      "injury": {
-        "status": null,
-        "out": false,
-        "dtd": false,
-        "note": ""
-      },
-      "tims_group": "3",
-      "expected": {
-        "goals": 0.114,
-        "goals_lo": 0.0,
-        "goals_hi": 1.0,
-        "assists": 0.089,
-        "assists_lo": 0.0,
-        "assists_hi": 1.0,
-        "sog": 1.111,
-        "sog_lo": 0.0,
-        "sog_hi": 3.0,
-        "points": 0.203,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -22744,11 +23846,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.113,
         "goal_prob": 0.10684933988398448,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -22756,7 +23866,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.113,
         "goals_lo": 0.0,
@@ -22850,8 +23960,16 @@
         "state": "FUT",
         "goal_rate": 0.112,
         "goal_prob": 0.10595574249964279,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -22953,8 +24071,16 @@
         "state": "FUT",
         "goal_rate": 0.11,
         "goal_prob": 0.10416586470347178,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -23056,8 +24182,16 @@
         "state": "FUT",
         "goal_rate": 0.11,
         "goal_prob": 0.10416586470347178,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -23160,7 +24294,15 @@
         "goal_rate": 0.109,
         "goal_prob": 0.10326958250176455,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -23168,7 +24310,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "3",
       "expected": {
         "goals": 0.109,
         "goals_lo": 0.0,
@@ -23263,7 +24405,15 @@
         "goal_rate": 0.109,
         "goal_prob": 0.10326958250176455,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -23366,7 +24516,15 @@
         "goal_rate": 0.108,
         "goal_prob": 0.10237240356956512,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -23468,8 +24626,16 @@
         "state": "FUT",
         "goal_rate": 0.108,
         "goal_prob": 0.10237240356956512,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -23572,7 +24738,15 @@
         "goal_rate": 0.108,
         "goal_prob": 0.10237240356956512,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -23671,11 +24845,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.106,
         "goal_prob": 0.10057535192407596,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -23683,7 +24865,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": "3",
+      "tims_group": null,
       "expected": {
         "goals": 0.106,
         "goals_lo": 0.0,
@@ -23778,7 +24960,15 @@
         "goal_rate": 0.105,
         "goal_prob": 0.09967547741373439,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -23881,7 +25071,15 @@
         "goal_rate": 0.104,
         "goal_prob": 0.09877470257879517,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -23983,8 +25181,16 @@
         "state": "FUT",
         "goal_rate": 0.104,
         "goal_prob": 0.09877470257879517,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -24086,8 +25292,16 @@
         "state": "FUT",
         "goal_rate": 0.104,
         "goal_prob": 0.09877470257879517,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -24190,7 +25404,15 @@
         "goal_rate": 0.102,
         "goal_prob": 0.09697044833112323,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -24292,8 +25514,16 @@
         "state": "FUT",
         "goal_rate": 0.102,
         "goal_prob": 0.09697044833112323,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -24395,8 +25625,16 @@
         "state": "FUT",
         "goal_rate": 0.101,
         "goal_prob": 0.09606696711413587,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -24499,7 +25737,15 @@
         "goal_rate": 0.101,
         "goal_prob": 0.09606696711413587,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -24601,8 +25847,16 @@
         "state": "FUT",
         "goal_rate": 0.101,
         "goal_prob": 0.09606696711413587,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -24705,7 +25959,15 @@
         "goal_rate": 0.099,
         "goal_prob": 0.0942572919764515,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -24804,11 +26066,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.099,
         "goal_prob": 0.0942572919764515,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -24910,8 +26180,16 @@
         "state": "FUT",
         "goal_rate": 0.098,
         "goal_prob": 0.09335109624607907,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -25013,8 +26291,16 @@
         "state": "FUT",
         "goal_rate": 0.098,
         "goal_prob": 0.09335109624607907,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -25116,8 +26402,16 @@
         "state": "FUT",
         "goal_rate": 0.097,
         "goal_prob": 0.0924439938667273,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -25220,7 +26514,15 @@
         "goal_rate": 0.097,
         "goal_prob": 0.0924439938667273,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -25322,8 +26624,16 @@
         "state": "FUT",
         "goal_rate": 0.096,
         "goal_prob": 0.09153598393129381,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -25331,7 +26641,7 @@
         "dtd": false,
         "note": ""
       },
-      "tims_group": null,
+      "tims_group": "3",
       "expected": {
         "goals": 0.096,
         "goals_lo": 0.0,
@@ -25425,8 +26735,16 @@
         "state": "FUT",
         "goal_rate": 0.096,
         "goal_prob": 0.09153598393129381,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -25529,7 +26847,15 @@
         "goal_rate": 0.096,
         "goal_prob": 0.09153598393129381,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -25622,8 +26948,16 @@
         "state": "FUT",
         "goal_rate": 0.096,
         "goal_prob": 0.09153598393129381,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -25726,7 +27060,15 @@
         "goal_rate": 0.096,
         "goal_prob": 0.09153598393129381,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -25829,7 +27171,15 @@
         "goal_rate": 0.095,
         "goal_prob": 0.09062706553176858,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -25932,7 +27282,15 @@
         "goal_rate": 0.093,
         "goal_prob": 0.08880649970385945,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -26035,7 +27393,15 @@
         "goal_rate": 0.093,
         "goal_prob": 0.08880649970385945,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -26137,8 +27503,16 @@
         "state": "FUT",
         "goal_rate": 0.093,
         "goal_prob": 0.08880649970385945,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -26241,7 +27615,15 @@
         "goal_rate": 0.092,
         "goal_prob": 0.08789485045490963,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -26344,7 +27726,15 @@
         "goal_rate": 0.09,
         "goal_prob": 0.08606881472877181,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -26446,8 +27836,16 @@
         "state": "FUT",
         "goal_rate": 0.088,
         "goal_prob": 0.08423912327667438,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -26550,7 +27948,15 @@
         "goal_rate": 0.086,
         "goal_prob": 0.08240576877984906,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -26652,8 +28058,16 @@
         "state": "FUT",
         "goal_rate": 0.086,
         "goal_prob": 0.08240576877984906,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -26752,11 +28166,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.086,
         "goal_prob": 0.08240576877984906,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -26858,8 +28280,16 @@
         "state": "FUT",
         "goal_rate": 0.083,
         "goal_prob": 0.07964885277987532,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -26962,7 +28392,15 @@
         "goal_rate": 0.082,
         "goal_prob": 0.0787280413036513,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -27064,8 +28502,16 @@
         "state": "FUT",
         "goal_rate": 0.082,
         "goal_prob": 0.0787280413036513,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -27168,7 +28614,15 @@
         "goal_rate": 0.081,
         "goal_prob": 0.07780630855539195,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -27271,7 +28725,15 @@
         "goal_rate": 0.081,
         "goal_prob": 0.07780630855539195,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -27363,18 +28825,26 @@
           "g": 0,
           "a": 0,
           "p": 0,
-          "sog": 1,
+          "sog": 2,
           "toi": "20:54"
         }
       ],
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.079,
         "goal_prob": 0.07596007555491324,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -27387,13 +28857,13 @@
         "goals": 0.079,
         "goals_lo": 0.0,
         "goals_hi": 1.0,
-        "assists": 0.209,
+        "assists": 0.21,
         "assists_lo": 0.0,
         "assists_hi": 2.0,
         "sog": 1.324,
         "sog_lo": 0.0,
         "sog_hi": 3.0,
-        "points": 0.288,
+        "points": 0.289,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -27476,8 +28946,16 @@
         "state": "FUT",
         "goal_rate": 0.079,
         "goal_prob": 0.07596007555491324,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -27580,7 +29058,15 @@
         "goal_rate": 0.078,
         "goal_prob": 0.07503557345646072,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -27683,7 +29169,15 @@
         "goal_rate": 0.077,
         "goal_prob": 0.07411014639350466,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -27786,7 +29280,15 @@
         "goal_rate": 0.077,
         "goal_prob": 0.07411014639350466,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -27888,8 +29390,16 @@
         "state": "FUT",
         "goal_rate": 0.075,
         "goal_prob": 0.07225651367144714,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -27991,8 +29501,16 @@
         "state": "FUT",
         "goal_rate": 0.075,
         "goal_prob": 0.07225651367144714,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -28094,8 +29612,16 @@
         "state": "FUT",
         "goal_rate": 0.073,
         "goal_prob": 0.07039916997420725,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -28197,8 +29723,16 @@
         "state": "FUT",
         "goal_rate": 0.073,
         "goal_prob": 0.07039916997420725,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -28301,7 +29835,15 @@
         "goal_rate": 0.07,
         "goal_prob": 0.06760618009405173,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -28400,11 +29942,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.068,
         "goal_prob": 0.06573952642278647,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -28506,8 +30056,16 @@
         "state": "FUT",
         "goal_rate": 0.065,
         "goal_prob": 0.06293253662259657,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -28610,7 +30168,15 @@
         "goal_rate": 0.065,
         "goal_prob": 0.06293253662259657,
         "def_multiplier": 0.937,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -28713,13 +30279,21 @@
         "goal_rate": 0.064,
         "goal_prob": 0.061995000469270534,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
-        "status": null,
+        "status": "DTD",
         "out": false,
-        "dtd": false,
-        "note": ""
+        "dtd": true,
+        "note": "Roy (undisclosed) will be a game-time decision against Edmonton on Monday, according to Sammi Silber of The District Standard."
       },
       "tims_group": null,
       "expected": {
@@ -28815,8 +30389,16 @@
         "state": "FUT",
         "goal_rate": 0.063,
         "goal_prob": 0.06105652631086678,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -28915,11 +30497,19 @@
       "tonight": {
         "opp": "VGK",
         "home": true,
-        "state": "FUT",
+        "state": "CRIT",
         "goal_rate": 0.062,
         "goal_prob": 0.06011711320891111,
         "def_multiplier": 0.973,
-        "goalie": null
+        "goalie": {
+          "team": "VGK",
+          "goalie_name": "Carter Hart",
+          "name_clean": "carter hart",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.888,
+          "gaa": 2.83,
+          "details": "Hart will start in Minnesota on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -29021,8 +30611,16 @@
         "state": "FUT",
         "goal_rate": 0.062,
         "goal_prob": 0.06011711320891111,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -29124,8 +30722,16 @@
         "state": "FUT",
         "goal_rate": 0.061,
         "goal_prob": 0.05917676022399032,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -29228,7 +30834,15 @@
         "goal_rate": 0.06,
         "goal_prob": 0.05823546641575128,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -29331,7 +30945,15 @@
         "goal_rate": 0.06,
         "goal_prob": 0.05823546641575128,
         "def_multiplier": 0.907,
-        "goalie": null
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -29433,8 +31055,16 @@
         "state": "FUT",
         "goal_rate": 0.06,
         "goal_prob": 0.05823546641575128,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": "DTD",
@@ -29454,6 +31084,117 @@
         "sog_lo": 0.0,
         "sog_hi": 3.0,
         "points": 0.223,
+        "points_lo": 0.0,
+        "points_hi": 1.0,
+        "model": "xgboost-poisson-v1"
+      }
+    },
+    {
+      "id": 8476331,
+      "name": "Dylan DeMelo",
+      "team": "WPG",
+      "position": "D",
+      "gp": 20,
+      "goals": 1,
+      "assists": 7,
+      "points": 8,
+      "sog": 17,
+      "toi_pg": 19.37,
+      "pp_points": 0,
+      "gpg": 0.05,
+      "ppg": 0.4,
+      "sog_pg": 0.85,
+      "last6": [
+        {
+          "date": "2026-11-01",
+          "opp": "CAR",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "19:59"
+        },
+        {
+          "date": "2026-11-03",
+          "opp": "MTL",
+          "g": 0,
+          "a": 2,
+          "p": 2,
+          "sog": 1,
+          "toi": "18:38"
+        },
+        {
+          "date": "2026-11-05",
+          "opp": "VAN",
+          "g": 0,
+          "a": 2,
+          "p": 2,
+          "sog": 2,
+          "toi": "19:30"
+        },
+        {
+          "date": "2026-11-08",
+          "opp": "TBL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 1,
+          "toi": "17:28"
+        },
+        {
+          "date": "2026-11-10",
+          "opp": "NJD",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 2,
+          "toi": "20:59"
+        },
+        {
+          "date": "2026-11-12",
+          "opp": "DAL",
+          "g": 0,
+          "a": 0,
+          "p": 0,
+          "sog": 0,
+          "toi": "2:33"
+        }
+      ],
+      "tonight": {
+        "opp": "SJS",
+        "home": true,
+        "state": "FUT",
+        "goal_rate": 0.059,
+        "goal_prob": 0.05729323084290028,
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
+      },
+      "injury": {
+        "status": null,
+        "out": false,
+        "dtd": false,
+        "note": ""
+      },
+      "tims_group": null,
+      "expected": {
+        "goals": 0.059,
+        "goals_lo": 0.0,
+        "goals_hi": 1.0,
+        "assists": 0.202,
+        "assists_lo": 0.0,
+        "assists_hi": 2.0,
+        "sog": 1.227,
+        "sog_lo": 0.0,
+        "sog_hi": 3.0,
+        "points": 0.261,
         "points_lo": 0.0,
         "points_hi": 1.0,
         "model": "xgboost-poisson-v1"
@@ -29537,7 +31278,15 @@
         "goal_rate": 0.059,
         "goal_prob": 0.05729323084290028,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -29640,7 +31389,15 @@
         "goal_rate": 0.059,
         "goal_prob": 0.05729323084290028,
         "def_multiplier": 0.986,
-        "goalie": null
+        "goalie": {
+          "team": "CAR",
+          "goalie_name": "Pyotr Kochetkov",
+          "name_clean": "pyotr kochetkov",
+          "confirmation": "Expected",
+          "sv_pct": 0.912,
+          "gaa": 1.81,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -29742,8 +31499,16 @@
         "state": "FUT",
         "goal_rate": 0.059,
         "goal_prob": 0.05729323084290028,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -29845,8 +31610,16 @@
         "state": "FUT",
         "goal_rate": 0.058,
         "goal_prob": 0.05635005256320147,
-        "def_multiplier": 0.964,
-        "goalie": null
+        "def_multiplier": 0.963,
+        "goalie": {
+          "team": "NSH",
+          "goalie_name": "Juuse Saros",
+          "name_clean": "juuse saros",
+          "confirmation": "Expected",
+          "sv_pct": 0.911,
+          "gaa": 2.54,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -29940,7 +31713,15 @@
         "goal_rate": 0.057,
         "goal_prob": 0.05540593063347665,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -30043,7 +31824,15 @@
         "goal_rate": 0.057,
         "goal_prob": 0.05540593063347665,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -30145,8 +31934,16 @@
         "state": "FUT",
         "goal_rate": 0.056,
         "goal_prob": 0.05446086410960371,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -30248,8 +32045,16 @@
         "state": "FUT",
         "goal_rate": 0.056,
         "goal_prob": 0.05446086410960371,
-        "def_multiplier": 1.026,
-        "goalie": null
+        "def_multiplier": 1.027,
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -30352,7 +32157,15 @@
         "goal_rate": 0.056,
         "goal_prob": 0.05446086410960371,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -30455,7 +32268,15 @@
         "goal_rate": 0.056,
         "goal_prob": 0.05446086410960371,
         "def_multiplier": 1.011,
-        "goalie": null
+        "goalie": {
+          "team": "SJS",
+          "goalie_name": "Alex Nedeljkovic",
+          "name_clean": "alex nedeljkovic",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.886,
+          "gaa": 3.36,
+          "details": "Nedeljkovic will start in Winnipeg on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -30558,7 +32379,15 @@
         "goal_rate": 0.055,
         "goal_prob": 0.05351485204651618,
         "def_multiplier": 1.015,
-        "goalie": null
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -30660,8 +32489,16 @@
         "state": "FUT",
         "goal_rate": 0.054,
         "goal_prob": 0.05256789349820168,
-        "def_multiplier": 1.098,
-        "goalie": null
+        "def_multiplier": 1.095,
+        "goalie": {
+          "team": "VAN",
+          "goalie_name": "Kevin Lankinen",
+          "name_clean": "kevin lankinen",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.834,
+          "gaa": 4.63,
+          "details": "Lankinen will start vs. Los Angeles on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -30763,8 +32600,16 @@
         "state": "FUT",
         "goal_rate": 0.053,
         "goal_prob": 0.051619987517701804,
-        "def_multiplier": 1.005,
-        "goalie": null
+        "def_multiplier": 1.009,
+        "goalie": {
+          "team": "DET",
+          "goalie_name": "Michal Postava",
+          "name_clean": "michal postava",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.938,
+          "gaa": 1.64,
+          "details": "Postava will start in Buffalo on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -30866,8 +32711,16 @@
         "state": "FUT",
         "goal_rate": 0.051,
         "goal_prob": 0.04972132946757302,
-        "def_multiplier": 0.999,
-        "goalie": null
+        "def_multiplier": 1.001,
+        "goalie": {
+          "team": "LAK",
+          "goalie_name": "Anton Forsberg",
+          "name_clean": "anton forsberg",
+          "confirmation": "Likely",
+          "sv_pct": 0.908,
+          "gaa": 2.51,
+          "details": "Forsberg is expected to start vs. Vancouver on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -30970,7 +32823,15 @@
         "goal_rate": 0.044,
         "goal_prob": 0.04304604252695332,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -31073,7 +32934,15 @@
         "goal_rate": 0.043,
         "goal_prob": 0.04208860993296937,
         "def_multiplier": 1.0,
-        "goalie": null
+        "goalie": {
+          "team": "TBL",
+          "goalie_name": "Andrei Vasilevskiy",
+          "name_clean": "andrei vasilevskiy",
+          "confirmation": "Expected",
+          "sv_pct": 0.901,
+          "gaa": 2.45,
+          "details": ""
+        }
       },
       "injury": {
         "status": null,
@@ -31175,8 +33044,16 @@
         "state": "FUT",
         "goal_rate": 0.034,
         "goal_prob": 0.03342849536249337,
-        "def_multiplier": 1.007,
-        "goalie": null
+        "def_multiplier": 1.006,
+        "goalie": {
+          "team": "WSH",
+          "goalie_name": "Logan Thompson",
+          "name_clean": "logan thompson",
+          "confirmation": "Likely",
+          "sv_pct": 0.892,
+          "gaa": 2.8,
+          "details": "Thompson is expected to start vs. Edmonton on Monday. "
+        }
       },
       "injury": {
         "status": null,
@@ -31279,7 +33156,15 @@
         "goal_rate": 0.034,
         "goal_prob": 0.03342849536249337,
         "def_multiplier": 0.957,
-        "goalie": null
+        "goalie": {
+          "team": "EDM",
+          "goalie_name": "Tristan Jarry",
+          "name_clean": "tristan jarry",
+          "confirmation": "Confirmed",
+          "sv_pct": 0.907,
+          "gaa": 2.46,
+          "details": "Jarry will start in Washington on Monday. "
+        }
       },
       "injury": {
         "status": null,
