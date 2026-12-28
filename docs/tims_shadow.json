@@ -1,72 +1,72 @@
 {
-  "generated_utc": "2026-12-21 21:52 UTC",
+  "generated_utc": "2026-12-28 14:44 UTC",
   "window_days_requested": 30,
-  "eligible_days": 24,
+  "eligible_days": 28,
   "window": {
     "start": "2026-11-27",
-    "end": "2026-12-20",
-    "days": 24
+    "end": "2026-12-27",
+    "days": 28
   },
   "ready": false,
-  "remaining_days": 6,
+  "remaining_days": 2,
   "instrumentation_start": "2026-11-27",
   "note": "Eligible days are counted from 2026-11-27, the first capture with frozen prior-season inputs. Earlier settled days predate that instrumentation and cannot be reconstructed without post-lock information.",
   "challengers": {
     "model_eb": {
       "registered": "2026-12-15",
-      "days": 6,
+      "days": 10,
       "days_required": 30,
       "eligible": false
     }
   },
   "summary": {
     "model": {
-      "days": 24,
-      "hit_1plus_pct": 62.5,
-      "hit_2plus_pct": 20.83,
-      "sweep_3_pct": 4.17,
-      "mean_hits": 0.875,
-      "expected_points_per_day": 12.5
+      "days": 28,
+      "hit_1plus_pct": 60.71,
+      "hit_2plus_pct": 17.86,
+      "sweep_3_pct": 3.57,
+      "mean_hits": 0.821,
+      "expected_points_per_day": 11.43
     },
     "blend_50": {
-      "days": 24,
-      "hit_1plus_pct": 70.83,
-      "hit_2plus_pct": 20.83,
-      "sweep_3_pct": 4.17,
-      "mean_hits": 0.958,
-      "expected_points_per_day": 13.33
+      "days": 28,
+      "hit_1plus_pct": 67.86,
+      "hit_2plus_pct": 21.43,
+      "sweep_3_pct": 3.57,
+      "mean_hits": 0.929,
+      "expected_points_per_day": 12.68
     },
     "model_eb": {
-      "days": 24,
-      "hit_1plus_pct": 70.83,
-      "hit_2plus_pct": 16.67,
-      "sweep_3_pct": 4.17,
-      "mean_hits": 0.917,
-      "expected_points_per_day": 12.71
+      "days": 28,
+      "hit_1plus_pct": 67.86,
+      "hit_2plus_pct": 14.29,
+      "sweep_3_pct": 3.57,
+      "mean_hits": 0.857,
+      "expected_points_per_day": 11.61
     },
     "emp_blend": {
-      "days": 24,
-      "hit_1plus_pct": 70.83,
-      "hit_2plus_pct": 16.67,
-      "sweep_3_pct": 4.17,
-      "mean_hits": 0.917,
-      "expected_points_per_day": 12.71
+      "days": 28,
+      "hit_1plus_pct": 67.86,
+      "hit_2plus_pct": 17.86,
+      "sweep_3_pct": 3.57,
+      "mean_hits": 0.893,
+      "expected_points_per_day": 12.14
     },
     "prior_gp": {
-      "days": 24,
-      "hit_1plus_pct": 62.5,
-      "hit_2plus_pct": 20.83,
+      "days": 28,
+      "hit_1plus_pct": 60.71,
+      "hit_2plus_pct": 21.43,
       "sweep_3_pct": 0.0,
-      "mean_hits": 0.833,
-      "expected_points_per_day": 9.38
+      "mean_hits": 0.821,
+      "expected_points_per_day": 9.29
     },
     "shipped_actual": {
-      "days": 24,
-      "hit_1plus_pct": 62.5,
-      "hit_2plus_pct": 20.83,
-      "sweep_3_pct": 4.17,
-      "mean_hits": 0.875,
-      "expected_points_per_day": 12.5
+      "days": 28,
+      "hit_1plus_pct": 60.71,
+      "hit_2plus_pct": 17.86,
+      "sweep_3_pct": 3.57,
+      "mean_hits": 0.821,
+      "expected_points_per_day": 11.43
     }
   },
   "days": [
@@ -981,6 +981,158 @@
         ]
       },
       "shipped_hits": 1
+    },
+    {
+      "date": "2026-12-21",
+      "hits": {
+        "model": 1,
+        "blend_50": 2,
+        "model_eb": 1,
+        "emp_blend": 2,
+        "prior_gp": 2
+      },
+      "picks": {
+        "model": [
+          "Sebastian Aho",
+          "Jimmy Snuggerud",
+          "John Marino"
+        ],
+        "blend_50": [
+          "Dylan Guenther",
+          "Jimmy Snuggerud",
+          "Morgan Rielly"
+        ],
+        "model_eb": [
+          "Alex Tuch",
+          "Jimmy Snuggerud",
+          "John Marino"
+        ],
+        "emp_blend": [
+          "Dylan Guenther",
+          "Mark Stone",
+          "Morgan Rielly"
+        ],
+        "prior_gp": [
+          "Dylan Guenther",
+          "Mark Stone",
+          "Morgan Rielly"
+        ]
+      },
+      "shipped_hits": 1
+    },
+    {
+      "date": "2026-12-22",
+      "hits": {
+        "model": 1,
+        "blend_50": 1,
+        "model_eb": 1,
+        "emp_blend": 1,
+        "prior_gp": 0
+      },
+      "picks": {
+        "model": [
+          "Cutter Gauthier",
+          "Beckett Sennecke",
+          "Aleksanteri Kaskimaki"
+        ],
+        "blend_50": [
+          "Cutter Gauthier",
+          "Tristan Luneau",
+          "Jack Drury"
+        ],
+        "model_eb": [
+          "Cutter Gauthier",
+          "Filip Forsberg",
+          "Aleksanteri Kaskimaki"
+        ],
+        "emp_blend": [
+          "Cutter Gauthier",
+          "Filip Forsberg",
+          "Jack Drury"
+        ],
+        "prior_gp": [
+          "Cole Caufield",
+          "Tristan Luneau",
+          "Jack Drury"
+        ]
+      },
+      "shipped_hits": 1
+    },
+    {
+      "date": "2026-12-26",
+      "hits": {
+        "model": 0,
+        "blend_50": 0,
+        "model_eb": 0,
+        "emp_blend": 0,
+        "prior_gp": 0
+      },
+      "picks": {
+        "model": [
+          "Kirill Kaprizov",
+          "Jake Guentzel",
+          "Luca Cagnoni"
+        ],
+        "blend_50": [
+          "Kirill Kaprizov",
+          "Nikita Kucherov",
+          "Connor Dewar"
+        ],
+        "model_eb": [
+          "Kirill Kaprizov",
+          "Nikita Kucherov",
+          "Nick Blankenburg"
+        ],
+        "emp_blend": [
+          "Kirill Kaprizov",
+          "Nikita Kucherov",
+          "Connor Dewar"
+        ],
+        "prior_gp": [
+          "Cole Caufield",
+          "Nikita Kucherov",
+          "Connor Dewar"
+        ]
+      },
+      "shipped_hits": 0
+    },
+    {
+      "date": "2026-12-27",
+      "hits": {
+        "model": 0,
+        "blend_50": 0,
+        "model_eb": 0,
+        "emp_blend": 0,
+        "prior_gp": 1
+      },
+      "picks": {
+        "model": [
+          "Leon Draisaitl",
+          "Artturi Lehkonen",
+          "Denton Mateychuk"
+        ],
+        "blend_50": [
+          "Leon Draisaitl",
+          "Drake Batherson",
+          "Denton Mateychuk"
+        ],
+        "model_eb": [
+          "Leon Draisaitl",
+          "Artturi Lehkonen",
+          "Denton Mateychuk"
+        ],
+        "emp_blend": [
+          "Leon Draisaitl",
+          "Drake Batherson",
+          "Denton Mateychuk"
+        ],
+        "prior_gp": [
+          "Nathan MacKinnon",
+          "Drake Batherson",
+          "Denton Mateychuk"
+        ]
+      },
+      "shipped_hits": 0
     }
   ]
 }
