@@ -1,12 +1,12 @@
 {
-  "trained_utc": "2026-12-29T05:08:56.679893+00:00",
+  "trained_utc": "2026-12-29T15:24:24.336515+00:00",
   "source": "pipeline",
   "entries": [
     {
       "model": "pairwise_temperature",
       "a": 1.0,
-      "b": 1.007,
-      "n": 7617,
+      "b": 1.008,
+      "n": 7618,
       "enabled": true,
       "rmse_before": 0.667,
       "rmse_after": 0.667,
@@ -17,18 +17,18 @@
       "model": "spread",
       "a": 1.0,
       "b": 0.0,
-      "n": 7617,
+      "n": 7618,
       "enabled": true,
       "rmse_before": 0.2197,
-      "rmse_after": 0.2127,
-      "rmse_cv": 0.2127,
-      "improvement": 0.007
+      "rmse_after": 0.2126,
+      "rmse_cv": 0.2126,
+      "improvement": 0.0071
     },
     {
       "model": "total_over_5_5",
       "a": 1.0,
       "b": 0.0,
-      "n": 7617,
+      "n": 7618,
       "enabled": false,
       "rmse_before": 0.25,
       "rmse_after": 0.25,
