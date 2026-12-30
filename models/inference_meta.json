@@ -1,6 +1,6 @@
 {
   "artifact_schema_version": 4,
-  "trained_et": "2026-12-30 12:02 AM ET",
+  "trained_et": "2026-12-30 10:19 AM ET",
   "active_mp_year": 2026,
   "skater_baseline_source": "2026 Regular + 2025 Playoffs",
   "sync_stats": {
@@ -14,37 +14,37 @@
     "downloaded": 32,
     "cached": 160,
     "errors": 0,
-    "total_rows": 15254
+    "total_rows": 15258
   },
   "line_metrics": {
     "spread": {
       "brier": 0.2127,
-      "log_loss": 0.6151,
-      "accuracy": 0.6743,
-      "base_rate": 0.3259,
+      "log_loss": 0.6152,
+      "accuracy": 0.674,
+      "base_rate": 0.326,
       "base_brier": 0.2197,
       "base_log_loss": 0.6313,
       "validated": true
     },
     "margin": {
-      "mae": 2.1474,
+      "mae": 2.1469,
       "brier_at_minus_1_5": 0.213
     },
     "total": {
       "base_rates": {
-        "5": 0.7934,
+        "5": 0.7933,
         "6": 0.5736,
         "7": 0.4618,
-        "8": 0.2557
+        "8": 0.2556
       },
       "brier": {
-        "5": 0.1645,
-        "6": 0.2447,
+        "5": 0.1646,
+        "6": 0.2446,
         "7": 0.2484,
         "8": 0.1903
       },
       "log_loss": {
-        "5": 0.5112,
+        "5": 0.5113,
         "6": 0.6824,
         "7": 0.6899,
         "8": 0.5684
@@ -53,8 +53,8 @@
       "validated": false,
       "experimental": true,
       "stake_enabled": false,
-      "regressor_mae": 1.8615
+      "regressor_mae": 1.861
     }
   },
-  "league_total_prior": 6.2427
+  "league_total_prior": 6.2425
 }
