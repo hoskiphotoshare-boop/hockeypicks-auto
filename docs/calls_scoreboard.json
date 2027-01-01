@@ -1,22 +1,22 @@
 {
   "calls": 257,
-  "graded": 250,
-  "open": 7,
+  "graded": 251,
+  "open": 6,
   "wins": 146,
-  "losses": 104,
-  "win_rate": 0.584,
-  "brier": 0.23512038400000015,
+  "losses": 105,
+  "win_rate": 0.5816733067729084,
+  "brier": 0.23526094023904398,
   "current_streak": {
     "type": "L",
-    "n": 4
+    "n": 5
   },
   "by_confidence": {
     "50-55": {
-      "calls": 74,
-      "n": 74,
+      "calls": 75,
+      "n": 75,
       "wins": 39,
-      "losses": 35,
-      "win_rate": 0.527027027027027
+      "losses": 36,
+      "win_rate": 0.52
     },
     "55-60": {
       "calls": 75,
@@ -178,11 +178,11 @@
       "first_snapshot_at": "2026-12-30T05:02:56.111529+00:00",
       "revision_count": 2,
       "freeze_rule": "last_pregame_run",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.52,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "loss",
+      "final_score": "2-5",
+      "graded_at": "2027-01-01T03:37:45.865273+00:00",
       "closing_at": "2027-01-01T00:41:30.434400+00:00"
     },
     {
@@ -220,7 +220,7 @@
       "away_prob": 0.542,
       "home_prob": 0.45799999999999996,
       "kickoff": "2027-01-01T19:00:00Z",
-      "snapshot_at": "2027-01-01T03:01:28.004612+00:00",
+      "snapshot_at": "2027-01-01T03:37:45.865273+00:00",
       "first_pick": "FLA",
       "first_pick_prob": 0.5539999999999999,
       "first_snapshot_at": "2026-12-31T05:03:06.391609+00:00",
@@ -231,7 +231,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-01T03:01:28.004612+00:00"
+      "closing_at": "2027-01-01T03:37:45.865273+00:00"
     },
     {
       "id": 2026020651,
@@ -244,7 +244,7 @@
       "away_prob": 0.633,
       "home_prob": 0.36700000000000005,
       "kickoff": "2027-01-01T20:00:00Z",
-      "snapshot_at": "2027-01-01T03:01:28.004612+00:00",
+      "snapshot_at": "2027-01-01T03:37:45.865273+00:00",
       "first_pick": "BOS",
       "first_pick_prob": 0.634,
       "first_snapshot_at": "2026-12-31T05:03:06.391609+00:00",
@@ -255,7 +255,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-01T03:01:28.004612+00:00"
+      "closing_at": "2027-01-01T03:37:45.865273+00:00"
     },
     {
       "id": 2026020652,
@@ -268,7 +268,7 @@
       "away_prob": 0.5579999999999999,
       "home_prob": 0.442,
       "kickoff": "2027-01-01T21:00:00Z",
-      "snapshot_at": "2027-01-01T03:01:28.004612+00:00",
+      "snapshot_at": "2027-01-01T03:37:45.865273+00:00",
       "first_pick": "NJD",
       "first_pick_prob": 0.5579999999999999,
       "first_snapshot_at": "2026-12-31T05:03:06.391609+00:00",
@@ -279,7 +279,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-01T03:01:28.004612+00:00"
+      "closing_at": "2027-01-01T03:37:45.865273+00:00"
     },
     {
       "id": 2026020653,
@@ -292,7 +292,7 @@
       "away_prob": 0.49,
       "home_prob": 0.51,
       "kickoff": "2027-01-01T21:00:00Z",
-      "snapshot_at": "2027-01-01T03:01:28.004612+00:00",
+      "snapshot_at": "2027-01-01T03:37:45.865273+00:00",
       "first_pick": "SJS",
       "first_pick_prob": 0.511,
       "first_snapshot_at": "2026-12-31T05:03:06.391609+00:00",
@@ -303,7 +303,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-01T03:01:28.004612+00:00"
+      "closing_at": "2027-01-01T03:37:45.865273+00:00"
     },
     {
       "id": 2026020654,
@@ -316,7 +316,7 @@
       "away_prob": 0.685,
       "home_prob": 0.315,
       "kickoff": "2027-01-01T23:00:00Z",
-      "snapshot_at": "2027-01-01T03:01:28.004612+00:00",
+      "snapshot_at": "2027-01-01T03:37:45.865273+00:00",
       "first_pick": "MIN",
       "first_pick_prob": 0.6859999999999999,
       "first_snapshot_at": "2026-12-31T05:03:06.391609+00:00",
@@ -327,7 +327,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-01T03:01:28.004612+00:00"
+      "closing_at": "2027-01-01T03:37:45.865273+00:00"
     }
   ]
 }
