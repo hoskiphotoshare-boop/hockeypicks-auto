@@ -1,14 +1,14 @@
 {
   "calls": 257,
-  "graded": 249,
-  "open": 8,
+  "graded": 250,
+  "open": 7,
   "wins": 146,
-  "losses": 103,
-  "win_rate": 0.5863453815261044,
-  "brier": 0.23463328112449813,
+  "losses": 104,
+  "win_rate": 0.584,
+  "brier": 0.23512038400000015,
   "current_streak": {
     "type": "L",
-    "n": 3
+    "n": 4
   },
   "by_confidence": {
     "50-55": {
@@ -19,11 +19,11 @@
       "win_rate": 0.527027027027027
     },
     "55-60": {
-      "calls": 74,
-      "n": 74,
+      "calls": 75,
+      "n": 75,
       "wins": 39,
-      "losses": 35,
-      "win_rate": 0.527027027027027
+      "losses": 36,
+      "win_rate": 0.52
     },
     "60-65": {
       "calls": 50,
@@ -154,11 +154,11 @@
       "first_snapshot_at": "2026-12-30T05:02:56.111529+00:00",
       "revision_count": 2,
       "freeze_rule": "last_pregame_run",
-      "status": "open",
+      "status": "graded",
       "closing_prob": 0.597,
-      "result": null,
-      "final_score": null,
-      "graded_at": null,
+      "result": "loss",
+      "final_score": "1-2",
+      "graded_at": "2027-01-01T02:40:46.609740+00:00",
       "closing_at": "2026-12-31T22:41:33.656920+00:00"
     },
     {
@@ -220,7 +220,7 @@
       "away_prob": 0.542,
       "home_prob": 0.45799999999999996,
       "kickoff": "2027-01-01T19:00:00Z",
-      "snapshot_at": "2027-01-01T02:04:34.395807+00:00",
+      "snapshot_at": "2027-01-01T02:40:46.609740+00:00",
       "first_pick": "FLA",
       "first_pick_prob": 0.5539999999999999,
       "first_snapshot_at": "2026-12-31T05:03:06.391609+00:00",
@@ -231,7 +231,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-01T02:04:34.395807+00:00"
+      "closing_at": "2027-01-01T02:40:46.609740+00:00"
     },
     {
       "id": 2026020651,
@@ -244,7 +244,7 @@
       "away_prob": 0.633,
       "home_prob": 0.36700000000000005,
       "kickoff": "2027-01-01T20:00:00Z",
-      "snapshot_at": "2027-01-01T02:04:34.395807+00:00",
+      "snapshot_at": "2027-01-01T02:40:46.609740+00:00",
       "first_pick": "BOS",
       "first_pick_prob": 0.634,
       "first_snapshot_at": "2026-12-31T05:03:06.391609+00:00",
@@ -255,7 +255,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-01T02:04:34.395807+00:00"
+      "closing_at": "2027-01-01T02:40:46.609740+00:00"
     },
     {
       "id": 2026020652,
@@ -268,7 +268,7 @@
       "away_prob": 0.5579999999999999,
       "home_prob": 0.442,
       "kickoff": "2027-01-01T21:00:00Z",
-      "snapshot_at": "2027-01-01T02:04:34.395807+00:00",
+      "snapshot_at": "2027-01-01T02:40:46.609740+00:00",
       "first_pick": "NJD",
       "first_pick_prob": 0.5579999999999999,
       "first_snapshot_at": "2026-12-31T05:03:06.391609+00:00",
@@ -279,7 +279,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-01T02:04:34.395807+00:00"
+      "closing_at": "2027-01-01T02:40:46.609740+00:00"
     },
     {
       "id": 2026020653,
@@ -292,7 +292,7 @@
       "away_prob": 0.49,
       "home_prob": 0.51,
       "kickoff": "2027-01-01T21:00:00Z",
-      "snapshot_at": "2027-01-01T02:04:34.395807+00:00",
+      "snapshot_at": "2027-01-01T02:40:46.609740+00:00",
       "first_pick": "SJS",
       "first_pick_prob": 0.511,
       "first_snapshot_at": "2026-12-31T05:03:06.391609+00:00",
@@ -303,7 +303,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-01T02:04:34.395807+00:00"
+      "closing_at": "2027-01-01T02:40:46.609740+00:00"
     },
     {
       "id": 2026020654,
@@ -312,22 +312,22 @@
       "away": "MIN",
       "home": "PIT",
       "pick": "MIN",
-      "pick_prob": 0.685,
-      "away_prob": 0.685,
-      "home_prob": 0.315,
+      "pick_prob": 0.679,
+      "away_prob": 0.679,
+      "home_prob": 0.321,
       "kickoff": "2027-01-01T23:00:00Z",
-      "snapshot_at": "2027-01-01T02:04:34.395807+00:00",
+      "snapshot_at": "2027-01-01T02:40:46.609740+00:00",
       "first_pick": "MIN",
       "first_pick_prob": 0.6859999999999999,
       "first_snapshot_at": "2026-12-31T05:03:06.391609+00:00",
-      "revision_count": 3,
+      "revision_count": 4,
       "freeze_rule": "last_pregame_run",
       "status": "open",
-      "closing_prob": 0.685,
+      "closing_prob": 0.679,
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-01T02:04:34.395807+00:00"
+      "closing_at": "2027-01-01T02:40:46.609740+00:00"
     }
   ]
 }
