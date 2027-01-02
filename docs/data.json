@@ -2,8 +2,8 @@
   "meta": {
     "status": "live",
     "run_mode": "infer",
-    "updated_utc": "2027-01-02 01:29:46 UTC",
-    "updated_et": "2027-01-01 08:29 PM ET",
+    "updated_utc": "2027-01-02 02:05:54 UTC",
+    "updated_et": "2027-01-01 09:05 PM ET",
     "today_date": "2027-01-01",
     "nhl_season": "20262027",
     "nhl_season_label": "2026-27",
@@ -80,25 +80,25 @@
   },
   "tims_history": {
     "total_days_logged": 42,
-    "settled_days": 41,
-    "pending_days": 1,
+    "settled_days": 42,
+    "pending_days": 0,
     "ai_hits": 35,
-    "ai_possible": 123,
-    "ai_hit_rate_pct": 28.5,
-    "random_expected_pct": 22.6,
+    "ai_possible": 126,
+    "ai_hit_rate_pct": 27.8,
+    "random_expected_pct": 22.3,
     "hit_1plus_days": 24,
     "hit_2plus_days": 9,
     "sweep_3_days": 2,
     "group_hit_rates": {
-      "1": 41.5,
-      "2": 26.8,
-      "3": 17.1
+      "1": 40.5,
+      "2": 26.2,
+      "3": 16.7
     },
     "days": [
       {
         "date": "2027-01-01",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "BORDERLINE_WATCH",
           "basis": "now",
@@ -163,25 +163,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 0,
         "picks": {
           "1": {
             "player": "Cutter Gauthier",
             "team": "ANA",
             "score": 0.606,
-            "scored": null
+            "scored": false
           },
           "2": {
             "player": "Beckett Sennecke",
             "team": "ANA",
             "score": 0.432,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Stian Solberg",
             "team": "ANA",
             "score": 0.152,
-            "scored": null
+            "scored": false
           }
         }
       },
@@ -4031,7 +4031,7 @@
       {
         "date": "2027-01-01",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "BORDERLINE_WATCH",
           "basis": "now",
@@ -4096,25 +4096,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 0,
         "picks": {
           "1": {
             "player": "Cutter Gauthier",
             "team": "ANA",
             "score": 0.606,
-            "scored": null
+            "scored": false
           },
           "2": {
             "player": "Beckett Sennecke",
             "team": "ANA",
             "score": 0.432,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Stian Solberg",
             "team": "ANA",
             "score": 0.152,
-            "scored": null
+            "scored": false
           }
         }
       },
@@ -4721,7 +4721,7 @@
       "wave": 4,
       "wave_et": "6:00 PM ET",
       "goals": 1,
-      "game_state": "LIVE"
+      "game_state": "FINAL"
     },
     {
       "player": "Jared Spurgeon",
@@ -4731,13 +4731,13 @@
       "wave": 4,
       "wave_et": "6:00 PM ET",
       "goals": 1,
-      "game_state": "LIVE"
+      "game_state": "FINAL"
     }
   ],
   "tims_scoreboard_meta": {
     "date": "2027-01-01",
     "previous_day": false,
-    "all_final": false,
+    "all_final": true,
     "scorers": 5,
     "goals": 6
   },
@@ -4797,14 +4797,14 @@
       "prior_goals_per_game": 0.557,
       "prior_gp": 88.0,
       "prior_goals": 49.0,
-      "model_score": 0.6,
+      "model_score": 0.601,
       "live_gp": 42,
       "live_goals": 28,
       "live_shots": 119,
       "live_g_gp": 0.667,
       "eb_live_weight_pct": 57.6,
       "def_multiplier": 1.013,
-      "final_score": 0.6,
+      "final_score": 0.601,
       "mode": "Regular Season",
       "injury_status": null,
       "injury_out": false,
@@ -5470,7 +5470,7 @@
       "live_shots": 79,
       "live_g_gp": 0.421,
       "eb_live_weight_pct": 55.1,
-      "def_multiplier": 1.031,
+      "def_multiplier": 1.032,
       "final_score": 0.4,
       "mode": "Regular Season",
       "injury_status": null,
@@ -5617,6 +5617,29 @@
       "injury_note": ""
     },
     {
+      "player": "Carter Verhaeghe",
+      "team": "FLA",
+      "position": "C",
+      "opponent": "MTL",
+      "base_pred": 0.356,
+      "prior_goals_per_game": 0.325,
+      "prior_gp": 77.0,
+      "prior_goals": 25.0,
+      "model_score": 0.39,
+      "live_gp": 41,
+      "live_goals": 17,
+      "live_shots": 102,
+      "live_g_gp": 0.415,
+      "eb_live_weight_pct": 57.0,
+      "def_multiplier": 1.004,
+      "final_score": 0.39,
+      "mode": "Regular Season",
+      "injury_status": null,
+      "injury_out": false,
+      "injury_dtd": false,
+      "injury_note": ""
+    },
+    {
       "player": "Joel Eriksson Ek",
       "team": "MIN",
       "position": "C",
@@ -5633,29 +5656,6 @@
       "eb_live_weight_pct": 57.0,
       "def_multiplier": 1.023,
       "final_score": 0.39,
-      "mode": "Regular Season",
-      "injury_status": null,
-      "injury_out": false,
-      "injury_dtd": false,
-      "injury_note": ""
-    },
-    {
-      "player": "Carter Verhaeghe",
-      "team": "FLA",
-      "position": "C",
-      "opponent": "MTL",
-      "base_pred": 0.356,
-      "prior_goals_per_game": 0.325,
-      "prior_gp": 77.0,
-      "prior_goals": 25.0,
-      "model_score": 0.389,
-      "live_gp": 41,
-      "live_goals": 17,
-      "live_shots": 102,
-      "live_g_gp": 0.415,
-      "eb_live_weight_pct": 57.0,
-      "def_multiplier": 1.004,
-      "final_score": 0.389,
       "mode": "Regular Season",
       "injury_status": null,
       "injury_out": false,
@@ -5886,14 +5886,14 @@
       "is_today": true,
       "start_time_utc": "2027-01-01T23:00:00Z",
       "start_time_et": "6:00 PM ET",
-      "game_state": "LIVE",
+      "game_state": "FINAL",
       "game_type": 2,
       "away": "MIN",
       "home": "PIT",
-      "away_score": 4,
+      "away_score": 5,
       "home_score": 2,
-      "away_prob": 70.3,
-      "home_prob": 29.7,
+      "away_prob": 69.9,
+      "home_prob": 30.1,
       "home_roster_churn": 0.0,
       "away_roster_churn": 0.0,
       "home_roster_in": [],
@@ -5901,9 +5901,9 @@
       "away_roster_in": [],
       "away_roster_out": [],
       "favored": "MIN",
-      "fav_prob": 70.3,
-      "away_streak": 1,
-      "home_streak": -4,
+      "fav_prob": 69.9,
+      "away_streak": 2,
+      "home_streak": -5,
       "away_b2b": false,
       "home_b2b": true,
       "away_3in4": false,
@@ -5919,12 +5919,12 @@
       "away_goalie": {
         "name": "Jesper Wallstedt",
         "confirmation": "Confirmed",
-        "sv_pct": 0.903
+        "sv_pct": 0.904
       },
       "home_goalie": {
         "name": "Sergei Murashov",
         "confirmation": "Confirmed",
-        "sv_pct": 0.888
+        "sv_pct": 0.885
       },
       "away_injuries": [
         "Zach Bogosian (IR)",
@@ -6252,7 +6252,7 @@
       "favored": "MIN",
       "fav_prob": 57.2,
       "away_streak": 1,
-      "home_streak": 1,
+      "home_streak": 2,
       "away_b2b": false,
       "home_b2b": true,
       "away_3in4": false,
@@ -6269,7 +6269,7 @@
       "home_goalie": {
         "name": "Jesper Wallstedt",
         "confirmation": "Confirmed",
-        "sv_pct": 0.903
+        "sv_pct": 0.904
       },
       "away_injuries": [
         "Dillon Dube (IR)"
@@ -6660,11 +6660,11 @@
     },
     {
       "team": "MIN",
-      "ai_power": 10.18,
+      "ai_power": 10.17,
       "elo": 1547.8,
       "avg_win_prob": 59.8,
       "gp": 41,
-      "streak": 1,
+      "streak": 2,
       "last_won": 1,
       "gsax": -3.0,
       "starter_sv_pct": 0.904,
@@ -6747,7 +6747,7 @@
       "team": "WSH",
       "ai_power": 9.71,
       "elo": 1538.3,
-      "avg_win_prob": 56.0,
+      "avg_win_prob": 55.9,
       "gp": 38,
       "streak": 5,
       "last_won": 1,
@@ -6762,7 +6762,7 @@
     },
     {
       "team": "DAL",
-      "ai_power": 9.55,
+      "ai_power": 9.54,
       "elo": 1533.5,
       "avg_win_prob": 54.5,
       "gp": 39,
@@ -6830,7 +6830,7 @@
     },
     {
       "team": "NSH",
-      "ai_power": 9.19,
+      "ai_power": 9.18,
       "elo": 1500.5,
       "avg_win_prob": 51.5,
       "gp": 40,
@@ -6883,7 +6883,7 @@
       "team": "MTL",
       "ai_power": 9.02,
       "elo": 1522.5,
-      "avg_win_prob": 50.2,
+      "avg_win_prob": 50.1,
       "gp": 42,
       "streak": 1,
       "last_won": 1,
@@ -6934,7 +6934,7 @@
       "team": "STL",
       "ai_power": 8.8,
       "elo": 1511.3,
-      "avg_win_prob": 48.4,
+      "avg_win_prob": 48.3,
       "gp": 42,
       "streak": 1,
       "last_won": 1,
@@ -6995,12 +6995,12 @@
       "top3_xgoals": 37.3,
       "ga_gp": 2.83,
       "xga_gp": 3.48,
-      "def_multiplier": 1.031,
+      "def_multiplier": 1.032,
       "rank": 22
     },
     {
       "team": "CBJ",
-      "ai_power": 8.58,
+      "ai_power": 8.57,
       "elo": 1482.4,
       "avg_win_prob": 46.5,
       "gp": 40,
@@ -7034,11 +7034,11 @@
     },
     {
       "team": "PIT",
-      "ai_power": 8.23,
+      "ai_power": 8.28,
       "elo": 1471.7,
-      "avg_win_prob": 43.6,
+      "avg_win_prob": 44.0,
       "gp": 40,
-      "streak": -4,
+      "streak": -5,
       "last_won": 0,
       "gsax": -15.0,
       "starter_sv_pct": 0.891,
@@ -7046,7 +7046,7 @@
       "top3_xgoals": 31.1,
       "ga_gp": 3.67,
       "xga_gp": 3.36,
-      "def_multiplier": 1.045,
+      "def_multiplier": 1.044,
       "rank": 25
     },
     {
@@ -7063,7 +7063,7 @@
       "top3_xgoals": 22.1,
       "ga_gp": 3.12,
       "xga_gp": 3.06,
-      "def_multiplier": 1.001,
+      "def_multiplier": 1.002,
       "rank": 26
     },
     {
@@ -7172,15 +7172,15 @@
   "playoff_series": [],
   "calls_summary": {
     "calls": 271,
-    "graded": 256,
-    "open": 15,
-    "wins": 146,
+    "graded": 257,
+    "open": 14,
+    "wins": 147,
     "losses": 110,
-    "win_rate": 0.5703125,
-    "brier": 0.23697178515625014,
+    "win_rate": 0.5719844357976653,
+    "brier": 0.23639294163424138,
     "current_streak": {
-      "type": "L",
-      "n": 10
+      "type": "W",
+      "n": 1
     },
     "by_confidence": {
       "50-55": {
@@ -7205,11 +7205,11 @@
         "win_rate": 0.5686274509803921
       },
       "65+": {
-        "calls": 51,
-        "n": 51,
-        "wins": 39,
+        "calls": 52,
+        "n": 52,
+        "wins": 40,
         "losses": 12,
-        "win_rate": 0.7647058823529411
+        "win_rate": 0.7692307692307693
       }
     },
     "recent": [
@@ -7224,7 +7224,7 @@
         "away_prob": 0.46399999999999997,
         "home_prob": 0.536,
         "kickoff": "2027-01-03T00:00:00Z",
-        "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+        "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
         "first_pick": "TBL",
         "first_pick_prob": 0.536,
         "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7235,7 +7235,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2027-01-02T01:29:29.934447+00:00"
+        "closing_at": "2027-01-02T02:05:33.547735+00:00"
       },
       {
         "id": 2026020658,
@@ -7248,7 +7248,7 @@
         "away_prob": 0.46399999999999997,
         "home_prob": 0.536,
         "kickoff": "2027-01-03T00:00:00Z",
-        "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+        "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
         "first_pick": "WSH",
         "first_pick_prob": 0.536,
         "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7259,7 +7259,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2027-01-02T01:29:29.934447+00:00"
+        "closing_at": "2027-01-02T02:05:33.547735+00:00"
       },
       {
         "id": 2026020659,
@@ -7272,7 +7272,7 @@
         "away_prob": 0.195,
         "home_prob": 0.805,
         "kickoff": "2027-01-03T00:00:00Z",
-        "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+        "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
         "first_pick": "CAR",
         "first_pick_prob": 0.807,
         "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7283,7 +7283,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2027-01-02T01:29:29.934447+00:00"
+        "closing_at": "2027-01-02T02:05:33.547735+00:00"
       },
       {
         "id": 2026020660,
@@ -7296,7 +7296,7 @@
         "away_prob": 0.436,
         "home_prob": 0.564,
         "kickoff": "2027-01-03T00:00:00Z",
-        "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+        "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
         "first_pick": "CBJ",
         "first_pick_prob": 0.561,
         "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7307,7 +7307,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2027-01-02T01:29:29.934447+00:00"
+        "closing_at": "2027-01-02T02:05:33.547735+00:00"
       },
       {
         "id": 2026020661,
@@ -7320,7 +7320,7 @@
         "away_prob": 0.428,
         "home_prob": 0.5720000000000001,
         "kickoff": "2027-01-03T00:00:00Z",
-        "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+        "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
         "first_pick": "MIN",
         "first_pick_prob": 0.5670000000000001,
         "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7331,7 +7331,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2027-01-02T01:29:29.934447+00:00"
+        "closing_at": "2027-01-02T02:05:33.547735+00:00"
       },
       {
         "id": 2026020662,
@@ -7344,7 +7344,7 @@
         "away_prob": 0.42700000000000005,
         "home_prob": 0.573,
         "kickoff": "2027-01-03T00:00:00Z",
-        "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+        "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
         "first_pick": "WPG",
         "first_pick_prob": 0.57,
         "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7355,7 +7355,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2027-01-02T01:29:29.934447+00:00"
+        "closing_at": "2027-01-02T02:05:33.547735+00:00"
       },
       {
         "id": 2026020663,
@@ -7368,7 +7368,7 @@
         "away_prob": 0.534,
         "home_prob": 0.466,
         "kickoff": "2027-01-03T00:00:00Z",
-        "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+        "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
         "first_pick": "TOR",
         "first_pick_prob": 0.5660000000000001,
         "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7379,7 +7379,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2027-01-02T01:29:29.934447+00:00"
+        "closing_at": "2027-01-02T02:05:33.547735+00:00"
       },
       {
         "id": 2026020664,
@@ -7392,7 +7392,7 @@
         "away_prob": 0.23,
         "home_prob": 0.77,
         "kickoff": "2027-01-03T01:00:00Z",
-        "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+        "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
         "first_pick": "DAL",
         "first_pick_prob": 0.76,
         "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7403,7 +7403,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2027-01-02T01:29:29.934447+00:00"
+        "closing_at": "2027-01-02T02:05:33.547735+00:00"
       },
       {
         "id": 2026020665,
@@ -7416,7 +7416,7 @@
         "away_prob": 0.479,
         "home_prob": 0.521,
         "kickoff": "2027-01-03T02:00:00Z",
-        "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+        "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
         "first_pick": "LAK",
         "first_pick_prob": 0.531,
         "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7427,7 +7427,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2027-01-02T01:29:29.934447+00:00"
+        "closing_at": "2027-01-02T02:05:33.547735+00:00"
       },
       {
         "id": 2026020666,
@@ -7440,7 +7440,7 @@
         "away_prob": 0.256,
         "home_prob": 0.7440000000000001,
         "kickoff": "2027-01-03T03:00:00Z",
-        "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+        "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
         "first_pick": "UTA",
         "first_pick_prob": 0.7440000000000001,
         "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7451,7 +7451,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2027-01-02T01:29:29.934447+00:00"
+        "closing_at": "2027-01-02T02:05:33.547735+00:00"
       },
       {
         "id": 2026020667,
@@ -7464,7 +7464,7 @@
         "away_prob": 0.547,
         "home_prob": 0.45299999999999996,
         "kickoff": "2027-01-03T03:00:00Z",
-        "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+        "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
         "first_pick": "COL",
         "first_pick_prob": 0.541,
         "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7475,7 +7475,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2027-01-02T01:29:29.934447+00:00"
+        "closing_at": "2027-01-02T02:05:33.547735+00:00"
       },
       {
         "id": 2026020668,
@@ -7488,7 +7488,7 @@
         "away_prob": 0.525,
         "home_prob": 0.475,
         "kickoff": "2027-01-03T03:00:00Z",
-        "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+        "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
         "first_pick": "NYI",
         "first_pick_prob": 0.525,
         "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7499,7 +7499,7 @@
         "result": null,
         "final_score": null,
         "graded_at": null,
-        "closing_at": "2027-01-02T01:29:29.934447+00:00"
+        "closing_at": "2027-01-02T02:05:33.547735+00:00"
       }
     ]
   },
@@ -7515,7 +7515,7 @@
       "away_prob": 0.46399999999999997,
       "home_prob": 0.536,
       "kickoff": "2027-01-03T00:00:00Z",
-      "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+      "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
       "first_pick": "TBL",
       "first_pick_prob": 0.536,
       "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7526,7 +7526,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-02T01:29:29.934447+00:00"
+      "closing_at": "2027-01-02T02:05:33.547735+00:00"
     },
     {
       "id": 2026020658,
@@ -7539,7 +7539,7 @@
       "away_prob": 0.46399999999999997,
       "home_prob": 0.536,
       "kickoff": "2027-01-03T00:00:00Z",
-      "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+      "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
       "first_pick": "WSH",
       "first_pick_prob": 0.536,
       "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7550,7 +7550,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-02T01:29:29.934447+00:00"
+      "closing_at": "2027-01-02T02:05:33.547735+00:00"
     },
     {
       "id": 2026020659,
@@ -7563,7 +7563,7 @@
       "away_prob": 0.195,
       "home_prob": 0.805,
       "kickoff": "2027-01-03T00:00:00Z",
-      "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+      "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
       "first_pick": "CAR",
       "first_pick_prob": 0.807,
       "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7574,7 +7574,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-02T01:29:29.934447+00:00"
+      "closing_at": "2027-01-02T02:05:33.547735+00:00"
     },
     {
       "id": 2026020660,
@@ -7587,7 +7587,7 @@
       "away_prob": 0.436,
       "home_prob": 0.564,
       "kickoff": "2027-01-03T00:00:00Z",
-      "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+      "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
       "first_pick": "CBJ",
       "first_pick_prob": 0.561,
       "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7598,7 +7598,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-02T01:29:29.934447+00:00"
+      "closing_at": "2027-01-02T02:05:33.547735+00:00"
     },
     {
       "id": 2026020661,
@@ -7611,7 +7611,7 @@
       "away_prob": 0.428,
       "home_prob": 0.5720000000000001,
       "kickoff": "2027-01-03T00:00:00Z",
-      "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+      "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
       "first_pick": "MIN",
       "first_pick_prob": 0.5670000000000001,
       "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7622,7 +7622,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-02T01:29:29.934447+00:00"
+      "closing_at": "2027-01-02T02:05:33.547735+00:00"
     },
     {
       "id": 2026020662,
@@ -7635,7 +7635,7 @@
       "away_prob": 0.42700000000000005,
       "home_prob": 0.573,
       "kickoff": "2027-01-03T00:00:00Z",
-      "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+      "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
       "first_pick": "WPG",
       "first_pick_prob": 0.57,
       "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7646,7 +7646,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-02T01:29:29.934447+00:00"
+      "closing_at": "2027-01-02T02:05:33.547735+00:00"
     },
     {
       "id": 2026020663,
@@ -7659,7 +7659,7 @@
       "away_prob": 0.534,
       "home_prob": 0.466,
       "kickoff": "2027-01-03T00:00:00Z",
-      "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+      "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
       "first_pick": "TOR",
       "first_pick_prob": 0.5660000000000001,
       "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7670,7 +7670,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-02T01:29:29.934447+00:00"
+      "closing_at": "2027-01-02T02:05:33.547735+00:00"
     },
     {
       "id": 2026020664,
@@ -7683,7 +7683,7 @@
       "away_prob": 0.23,
       "home_prob": 0.77,
       "kickoff": "2027-01-03T01:00:00Z",
-      "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+      "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
       "first_pick": "DAL",
       "first_pick_prob": 0.76,
       "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7694,7 +7694,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-02T01:29:29.934447+00:00"
+      "closing_at": "2027-01-02T02:05:33.547735+00:00"
     },
     {
       "id": 2026020665,
@@ -7707,7 +7707,7 @@
       "away_prob": 0.479,
       "home_prob": 0.521,
       "kickoff": "2027-01-03T02:00:00Z",
-      "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+      "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
       "first_pick": "LAK",
       "first_pick_prob": 0.531,
       "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7718,7 +7718,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-02T01:29:29.934447+00:00"
+      "closing_at": "2027-01-02T02:05:33.547735+00:00"
     },
     {
       "id": 2026020666,
@@ -7731,7 +7731,7 @@
       "away_prob": 0.256,
       "home_prob": 0.7440000000000001,
       "kickoff": "2027-01-03T03:00:00Z",
-      "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+      "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
       "first_pick": "UTA",
       "first_pick_prob": 0.7440000000000001,
       "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7742,7 +7742,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-02T01:29:29.934447+00:00"
+      "closing_at": "2027-01-02T02:05:33.547735+00:00"
     },
     {
       "id": 2026020667,
@@ -7755,7 +7755,7 @@
       "away_prob": 0.547,
       "home_prob": 0.45299999999999996,
       "kickoff": "2027-01-03T03:00:00Z",
-      "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+      "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
       "first_pick": "COL",
       "first_pick_prob": 0.541,
       "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7766,7 +7766,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-02T01:29:29.934447+00:00"
+      "closing_at": "2027-01-02T02:05:33.547735+00:00"
     },
     {
       "id": 2026020668,
@@ -7779,7 +7779,7 @@
       "away_prob": 0.525,
       "home_prob": 0.475,
       "kickoff": "2027-01-03T03:00:00Z",
-      "snapshot_at": "2027-01-02T01:29:29.934447+00:00",
+      "snapshot_at": "2027-01-02T02:05:33.547735+00:00",
       "first_pick": "NYI",
       "first_pick_prob": 0.525,
       "first_snapshot_at": "2027-01-01T05:03:05.364295+00:00",
@@ -7790,7 +7790,7 @@
       "result": null,
       "final_score": null,
       "graded_at": null,
-      "closing_at": "2027-01-02T01:29:29.934447+00:00"
+      "closing_at": "2027-01-02T02:05:33.547735+00:00"
     }
   ],
   "tims_board_players": [

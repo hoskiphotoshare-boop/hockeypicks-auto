@@ -753,8 +753,81 @@
           "injury_out": false
         }
       },
-      "settled": false,
-      "results": null,
+      "settled": true,
+      "results": {
+        "hits_of_3": 0,
+        "total_picks": 3,
+        "group_hits": {
+          "1": {
+            "player": "Cutter Gauthier",
+            "team": "ANA",
+            "goals": 0,
+            "scored": false
+          },
+          "2": {
+            "player": "Beckett Sennecke",
+            "team": "ANA",
+            "goals": 0,
+            "scored": false
+          },
+          "3": {
+            "player": "Stian Solberg",
+            "team": "ANA",
+            "goals": 0,
+            "scored": false
+          }
+        },
+        "group_random_probs": {
+          "1": 0.0769,
+          "2": 0.0667,
+          "3": 0.0667
+        },
+        "player_goals": {
+          "Cutter Gauthier": 0,
+          "Kirill Kaprizov": 0,
+          "Matt Boldy": 0,
+          "Jack Hughes": 0,
+          "Macklin Celebrini": 0,
+          "Sam Reinhart": 0,
+          "Steven Stamkos": 0,
+          "Filip Forsberg": 0,
+          "David Pastrnak": 0,
+          "Brady Tkachuk": 0,
+          "Timo Meier": 1,
+          "Tyler Bertuzzi": 0,
+          "Bryan Rust": 0,
+          "Beckett Sennecke": 0,
+          "Nico Hischier": 0,
+          "Frank Nazar": 0,
+          "Connor Brown": 0,
+          "JJ Peterka": 0,
+          "Morgan Geekie": 0,
+          "Matvei Michkov": 0,
+          "Luke Evangelista": 0,
+          "Mason Marchment": 0,
+          "Anton Frondell": 0,
+          "Ryan Poehling": 0,
+          "Oliver Moore": 2,
+          "Jack Drury": 0,
+          "Sean Couturier": 0,
+          "Sam Colangelo": 0,
+          "Stian Solberg": 0,
+          "Lars Eller": 0,
+          "Sandis Vilmanis": 0,
+          "Travis Sanheim": 0,
+          "Rasmus Ristolainen": 0,
+          "Jacob Trouba": 0,
+          "Anton Wahlberg": 0,
+          "Aaron Ekblad": 0,
+          "Kris Letang": 0,
+          "Wyatt Kaiser": 0,
+          "Artyom Levshunov": 0,
+          "Luke Glendening": 0,
+          "Jared Spurgeon": 1,
+          "Brady Skjei": 0,
+          "Darnell Nurse": 0
+        }
+      },
       "timing": {
         "decision": "BORDERLINE_WATCH",
         "basis": "now",
@@ -818,7 +891,8 @@
           "lock_et": "2:00 PM ET",
           "selection_wave": 1
         }
-      ]
+      ],
+      "settled_et": "2027-01-01 09:05 PM ET"
     },
     {
       "date": "2026-12-31",
@@ -33992,25 +34066,25 @@
   ],
   "summary": {
     "total_days_logged": 42,
-    "settled_days": 41,
-    "pending_days": 1,
+    "settled_days": 42,
+    "pending_days": 0,
     "ai_hits": 35,
-    "ai_possible": 123,
-    "ai_hit_rate_pct": 28.5,
-    "random_expected_pct": 22.6,
+    "ai_possible": 126,
+    "ai_hit_rate_pct": 27.8,
+    "random_expected_pct": 22.3,
     "hit_1plus_days": 24,
     "hit_2plus_days": 9,
     "sweep_3_days": 2,
     "group_hit_rates": {
-      "1": 41.5,
-      "2": 26.8,
-      "3": 17.1
+      "1": 40.5,
+      "2": 26.2,
+      "3": 16.7
     },
     "days": [
       {
         "date": "2027-01-01",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "BORDERLINE_WATCH",
           "basis": "now",
@@ -34075,25 +34149,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 0,
         "picks": {
           "1": {
             "player": "Cutter Gauthier",
             "team": "ANA",
             "score": 0.606,
-            "scored": null
+            "scored": false
           },
           "2": {
             "player": "Beckett Sennecke",
             "team": "ANA",
             "score": 0.432,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Stian Solberg",
             "team": "ANA",
             "score": 0.152,
-            "scored": null
+            "scored": false
           }
         }
       },
@@ -37943,7 +38017,7 @@
       {
         "date": "2027-01-01",
         "mode": "Regular Season",
-        "settled": false,
+        "settled": true,
         "timing": {
           "decision": "BORDERLINE_WATCH",
           "basis": "now",
@@ -38008,25 +38082,25 @@
             "selection_wave": 1
           }
         ],
-        "hits_of_3": null,
+        "hits_of_3": 0,
         "picks": {
           "1": {
             "player": "Cutter Gauthier",
             "team": "ANA",
             "score": 0.606,
-            "scored": null
+            "scored": false
           },
           "2": {
             "player": "Beckett Sennecke",
             "team": "ANA",
             "score": 0.432,
-            "scored": null
+            "scored": false
           },
           "3": {
             "player": "Stian Solberg",
             "team": "ANA",
             "score": 0.152,
-            "scored": null
+            "scored": false
           }
         }
       },
